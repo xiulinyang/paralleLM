@@ -4,7 +4,7 @@ Code for the paper **ParalleLM: Parallel Training Does Not Guarantee Parallel Le
 
 This repository includes code for model evaluation, task fine-tuning, language-level analyses, and visualizations.
 
-Models are available on [Hugging Face](https://huggingface.co/parallelm).
+Models are available on [🤗Hugging Face](https://huggingface.co/parallelm).
 
 ⚠️ **Note:** When loading tokenizers, use `PreTrainedTokenizerFast` rather than `AutoTokenizer`.
 
