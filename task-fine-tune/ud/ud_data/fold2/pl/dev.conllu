@@ -1,0 +1,2242 @@
+# sent_id = n01062049
+# parallel_id = pud/n01062049
+# text = A wtedy reklama się kończy.
+# text_en = Then the commercial ends.
+1	A	a	CCONJ	conj	_	5	cc	5:cc	_
+2	wtedy	wtedy	ADV	adv	PronType=Dem	5	advmod	5:advmod	_
+3	reklama	reklama	NOUN	subst:sg:nom:f	Case=Nom|Gender=Fem|Number=Sing	5	nsubj	5:nsubj	_
+4	się	się	PRON	part	PronType=Prs|Reflex=Yes	5	expl:pv	5:expl:pv	_
+5	kończy	kończyć	VERB	fin:sg:ter:imperf	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	0:root	SpaceAfter=No
+6	.	.	PUNCT	interp	PunctType=Peri	5	punct	5:punct	_
+
+# sent_id = n01104011
+# parallel_id = pud/n01104011
+# text = Pojedynczy remis przy przewadze w grze łatwo zbagatelizować, ale trzy z rzędu sugerują już słabość.
+# text_en = To draw a game you have dominated is easy to brush off, but to do so three times is a row suggests a weakness.
+1	Pojedynczy	pojedynczy	ADJ	adj:sg:acc:m3:pos	Animacy=Inan|Case=Acc|Degree=Pos|Gender=Masc|Number=Sing	2	amod	2:amod	_
+2	remis	remis	NOUN	subst:sg:acc:m3	Animacy=Inan|Case=Acc|Gender=Masc|Number=Sing	8	obj	8:obj	_
+3	przy	przy	ADP	prep:loc	AdpType=Prep	4	case	4:case	Case=Loc
+4	przewadze	przewaga	NOUN	subst:sg:loc:f	Case=Loc|Gender=Fem|Number=Sing	8	obl	8:obl	_
+5	w	w	ADP	prep:loc:nwok	AdpType=Prep|Variant=Short	6	case	6:case	Case=Loc
+6	grze	gra	NOUN	subst:sg:loc:f	Case=Loc|Gender=Fem|Number=Sing	4	nmod:arg	4:nmod:arg	_
+7	łatwo	łatwo	ADV	adv:pos	Degree=Pos	8	advmod	8:advmod	_
+8	zbagatelizować	zbagatelizować	VERB	inf:perf	Aspect=Perf|VerbForm=Inf|Voice=Act	0	root	0:root	SpaceAfter=No
+9	,	,	PUNCT	interp	PunctType=Comm	14	punct	14:punct	_
+10	ale	ale	CCONJ	conj	_	14	cc	14:cc	_
+11	trzy	trzy	NUM	num:pl:nom:m3:congr:ncol	Animacy=Inan|Case=Nom|Gender=Masc|Number=Plur|NumForm=Word	14	nsubj	14:nsubj	_
+12	z	z	ADP	prep:gen:nwok	AdpType=Prep|Variant=Short	13	case	13:case	Case=Gen
+13	rzędu	rząd	NOUN	subst:sg:gen:m3	Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing	11	nmod	11:nmod	_
+14	sugerują	sugerować	VERB	fin:pl:ter:imperf	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	8	conj	0:root|8:conj	_
+15	już	już	PART	part	_	14	advmod:emph	14:advmod:emph	_
+16	słabość	słabość	NOUN	subst:sg:acc:f	Case=Acc|Gender=Fem|Number=Sing	14	obj	14:obj	SpaceAfter=No
+17	.	.	PUNCT	interp	PunctType=Peri	8	punct	8:punct	_
+
+# sent_id = n04006014
+# parallel_id = pud/n04006014
+# text = Najnowsze liczby odnoszą się do 24 października ubiegłego roku i mówią, że nasz olej napędowy kosztuje 1.335 euro za litr w porównaniu ze średnią 1.165 w strefie euro.
+# text_en = The latest figures relate to the 24th of October last year, and tell us that our diesel costs 1,335 euros per litre, compared with the eurozone average of 1,165 euros.
+1	Najnowsze	nowy	ADJ	adj:pl:nom:f:sup	Case=Nom|Degree=Sup|Gender=Fem|Number=Plur	2	amod	2:amod	_
+2	liczby	liczba	NOUN	subst:pl:nom:f	Case=Nom|Gender=Fem|Number=Plur	3	nsubj	3:nsubj|11:nsubj	_
+3	odnoszą	odnosić	VERB	fin:pl:ter:imperf	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	0:root	_
+4	się	się	PRON	part	PronType=Prs|Reflex=Yes	3	expl:pv	3:expl:pv	_
+5	do	do	ADP	prep:gen	AdpType=Prep	6	case	6:case	Case=Gen
+6	24	24	ADJ	adj:sg:gen:m3:pos	Animacy=Inan|Case=Gen|Degree=Pos|Gender=Masc|Number=Sing|NumForm=Digit|NumType=Ord	3	obl:arg	3:obl:arg	_
+7	października	październik	NOUN	subst:sg:gen:m3	Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing	6	nmod:flat	6:nmod:flat	_
+8	ubiegłego	ubiegły	ADJ	adj:sg:gen:m3:pos	Animacy=Inan|Case=Gen|Degree=Pos|Gender=Masc|Number=Sing	9	amod	9:amod	_
+9	roku	rok	NOUN	subst:sg:gen:m3	Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing	7	nmod:flat	7:nmod:flat	_
+10	i	i	CCONJ	conj	_	11	cc	11:cc	_
+11	mówią	mówić	VERB	fin:pl:ter:imperf	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	conj	0:root|3:conj	SpaceAfter=No
+12	,	,	PUNCT	interp	PunctType=Comm	17	punct	17:punct	_
+13	że	że	SCONJ	comp	_	17	mark	17:mark	_
+14	nasz	nasz	DET	adj:sg:nom:m3:pos	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing|Number[psor]=Plur|Person=1|Poss=Yes|PronType=Prs	15	det:poss	15:det:poss	_
+15	olej	olej	NOUN	subst:sg:nom:m3	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	17	nsubj	17:nsubj	_
+16	napędowy	napędowy	ADJ	adj:sg:nom:m3:pos	Animacy=Inan|Case=Nom|Degree=Pos|Gender=Masc|Number=Sing	15	amod	15:amod	_
+17	kosztuje	kosztować	VERB	fin:sg:ter:imperf	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	11	ccomp:obj	11:ccomp:obj	_
+18	1.335	1335	NUM	num:pl:acc:n:rec:ncol	Case=Acc|Gender=Neut|Number=Plur|NumForm=Digit|NumType=Card	19	nummod:gov	19:nummod:gov	_
+19	euro	euro	NOUN	subst:pl:gen:n:ncol	Case=Gen|Gender=Neut|Number=Plur	17	iobj	17:iobj	_
+20	za	za	ADP	prep:acc	AdpType=Prep	21	case	21:case	Case=Acc
+21	litr	litr	NOUN	subst:sg:acc:m3	Animacy=Inan|Case=Acc|Gender=Masc|Number=Sing	17	obl:arg	17:obl:arg	_
+22	w	w	ADP	prep:loc:nwok	AdpType=Prep|ExtPos=ADP|Variant=Short	25	case	25:case	Case=Loc
+23	porównaniu	porównanie	NOUN	subst:sg:loc:n:ncol	Case=Loc|Gender=Neut|Number=Sing	22	fixed	22:fixed	_
+24	ze	z	ADP	prep:inst:wok	AdpType=Prep|Variant=Long	22	fixed	22:fixed	Case=Ins
+25	średnią	średni	ADJ	adj:sg:inst:f:pos	Case=Ins|Degree=Pos|Gender=Fem|Number=Sing	17	obl:cmp	17:obl:cmp	_
+26	1.165	1165	X	dig	NumForm=Digit	25	obl	25:obl	_
+27	w	w	ADP	prep:loc:nwok	AdpType=Prep|Variant=Short	28	case	28:case	Case=Loc
+28	strefie	strefa	NOUN	subst:sg:loc:f	Case=Loc|Gender=Fem|Number=Sing	25	obl	25:obl	_
+29	euro	euro	NOUN	subst:sg:gen:n:ncol	Case=Gen|Gender=Neut|Number=Sing	28	nmod:arg	28:nmod:arg	SpaceAfter=No
+30	.	.	PUNCT	interp	PunctType=Peri	3	punct	3:punct	_
+
+# sent_id = w01111089
+# parallel_id = pud/w01111089
+# text = Winstone poznał swoją żonę Elaine podczas kręcenia „That Summer” w 1979 r.
+# text_en = Winstone met his wife, Elaine, while filming That Summer in 1979.
+1	Winstone	Winstone	PROPN	subst:sg:nom:m1	Animacy=Hum|Case=Nom|Gender=Masc|Number=Sing	2	nsubj	2:nsubj	_
+2	poznał	poznać	VERB	praet:sg:m1:perf	Animacy=Hum|Aspect=Perf|Gender=Masc|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	0	root	0:root	_
+3	swoją	swój	DET	adj:sg:acc:f:pos	Case=Acc|Gender=Fem|Number=Sing|Poss=Yes|PronType=Prs|Reflex=Yes	4	det:poss	4:det:poss	_
+4	żonę	żona	NOUN	subst:sg:acc:f	Case=Acc|Gender=Fem|Number=Sing	2	obj	2:obj	_
+5	Elaine	Elaine	PROPN	subst:sg:acc:f	Case=Acc|Gender=Fem|Number=Sing	4	appos	4:appos	_
+6	podczas	podczas	ADP	prep:gen	AdpType=Prep	7	case	7:case	Case=Gen
+7	kręcenia	kręcić	NOUN	ger:sg:gen:n:imperf:aff	Aspect=Imp|Case=Gen|Gender=Neut|Number=Sing|Polarity=Pos|VerbForm=Vnoun	2	obl	2:obl	_
+8	„	„	PUNCT	interp	PunctSide=Ini|PunctType=Quot	9	punct	9:punct	SpaceAfter=No
+9	That	That	PROPN	subst:sg:nom:m3	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	7	obj	7:obj	_
+10	Summer	Summer	PROPN	subst:sg:nom:m3	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	9	flat	9:flat	SpaceAfter=No
+11	”	”	PUNCT	interp	PunctSide=Fin|PunctType=Quot	9	punct	9:punct	_
+12	w	w	ADP	prep:loc:nwok	AdpType=Prep|Variant=Short	14	case	14:case	Case=Loc
+13	1979	1979	ADJ	adj:sg:loc:m3:pos	Animacy=Inan|Case=Loc|Degree=Pos|Gender=Masc|Number=Sing|NumForm=Digit|NumType=Ord	14	amod:flat	14:amod:flat	_
+14	r	rok	NOUN	brev:pun	Abbr=Yes	7	nmod	7:nmod	SpaceAfter=No
+15	.	.	PUNCT	interp	PunctType=Peri	2	punct	2:punct	_
+
+# sent_id = w01114053
+# parallel_id = pud/w01114053
+# text = Według jego oficjalnej biografii Kim skomponował również sześć oper i lubi reżyserować wypracowane musicale.
+# text_en = His official biography also claims that Kim composed six operas and enjoys staging elaborate musicals.
+1	Według	według	ADP	prep:gen	AdpType=Prep	4	case	4:case	Case=Gen
+2	jego	on	PRON	ppron3:sg:gen:m1:ter:akc:npraep	Animacy=Hum|Case=Gen|Gender=Masc|Number=Sing|Person=3|PrepCase=Npr|PronType=Prs|Variant=Long	4	nmod:poss	4:nmod:poss	_
+3	oficjalnej	oficjalny	ADJ	adj:sg:gen:f:pos	Case=Gen|Degree=Pos|Gender=Fem|Number=Sing	4	amod	4:amod	_
+4	biografii	biografia	NOUN	subst:sg:gen:f	Case=Gen|Gender=Fem|Number=Sing	6	parataxis:insert	6:parataxis:insert|11:parataxis:insert	_
+5	Kim	Kim	PROPN	subst:sg:nom:m1	Animacy=Hum|Case=Nom|Gender=Masc|Number=Sing	6	nsubj	6:nsubj|11:nsubj	_
+6	skomponował	skomponować	VERB	praet:sg:m1:perf	Animacy=Hum|Aspect=Perf|Gender=Masc|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	0	root	0:root	_
+7	również	również	PART	part	_	6	advmod:emph	6:advmod:emph	_
+8	sześć	sześć	NUM	num:pl:acc:f:rec:ncol	Case=Acc|Gender=Fem|Number=Plur|NumForm=Word	9	nummod:gov	9:nummod:gov	_
+9	oper	opera	NOUN	subst:pl:gen:f	Case=Gen|Gender=Fem|Number=Plur	6	obj	6:obj	_
+10	i	i	CCONJ	conj	_	11	cc	11:cc	_
+11	lubi	lubić	VERB	fin:sg:ter:imperf	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	6	conj	0:root|6:conj	_
+12	reżyserować	reżyserować	VERB	inf:imperf	Aspect=Imp|VerbForm=Inf|Voice=Act	11	xcomp	11:xcomp	_
+13	wypracowane	wypracować	ADJ	ppas:pl:acc:m3:perf:aff	Animacy=Inan|Aspect=Perf|Case=Acc|Gender=Masc|Number=Plur|Polarity=Pos|VerbForm=Part|Voice=Pass	14	amod	14:amod	_
+14	musicale	musical	NOUN	subst:pl:acc:m3	Animacy=Inan|Case=Acc|Gender=Masc|Number=Plur	12	obj	12:obj	SpaceAfter=No
+15	.	.	PUNCT	interp	PunctType=Peri	6	punct	6:punct	_
+
+# sent_id = n01065073
+# parallel_id = pud/n01065073
+# text = Ale poza tym nie było nic wyraźnie artystycznego w niej samej lub jej zachowaniu wobec ludzi.
+# text_en = But there was nothing else obviously artistic about her or in her behavior with other people.
+1	Ale	ale	CCONJ	conj	_	5	cc	5:cc	_
+2	poza	poza	ADP	prep:inst	AdpType=Prep|ExtPos=PART	5	advmod:emph	5:advmod:emph	Case=Ins
+3	tym	to	PRON	subst:sg:inst:n:ncol	Case=Ins|Gender=Neut|Number=Sing|PronType=Dem	2	fixed	2:fixed	_
+4	nie	nie	PART	part	Polarity=Neg	5	advmod:neg	5:advmod:neg	_
+5	było	być	VERB	praet:sg:n:imperf	Aspect=Imp|Gender=Neut|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	0	root	0:root	_
+6	nic	nic	PRON	subst:sg:gen:n:ncol	Case=Gen|Gender=Neut|Number=Sing|PronType=Neg	5	nsubj	5:nsubj	_
+7	wyraźnie	wyraźnie	ADV	adv:pos	Degree=Pos	8	advmod	8:advmod	_
+8	artystycznego	artystyczny	ADJ	adj:sg:gen:n:pos	Case=Gen|Degree=Pos|Gender=Neut|Number=Sing	6	amod	6:amod	_
+9	w	w	ADP	prep:loc:nwok	AdpType=Prep|Variant=Short	10	case	10:case|14:case	Case=Loc
+10	niej	on	PRON	ppron3:sg:loc:f:ter:akc:praep	Case=Loc|Gender=Fem|Number=Sing|Person=3|PrepCase=Pre|PronType=Prs|Variant=Long	5	obl:arg	5:obl:arg	_
+11	samej	sam	ADJ	adj:sg:loc:f:pos	Case=Loc|Degree=Pos|Gender=Fem|Number=Sing	10	amod	10:amod	_
+12	lub	lub	CCONJ	conj	_	14	cc	14:cc	_
+13	jej	on	PRON	ppron3:sg:gen:f:ter:akc:npraep	Case=Gen|Gender=Fem|Number=Sing|Person=3|PrepCase=Npr|PronType=Prs|Variant=Long	14	nmod:poss	14:nmod:poss	_
+14	zachowaniu	zachować	NOUN	ger:sg:loc:n:perf:aff	Aspect=Perf|Case=Loc|Gender=Neut|Number=Sing|Polarity=Pos|VerbForm=Vnoun	10	conj	5:obl:arg|10:conj	_
+15	wobec	wobec	ADP	prep:gen	AdpType=Prep	16	case	16:case	Case=Gen
+16	ludzi	człowiek	NOUN	subst:pl:gen:m1	Animacy=Hum|Case=Gen|Gender=Masc|Number=Plur	14	nmod	14:nmod	SpaceAfter=No
+17	.	.	PUNCT	interp	PunctType=Peri	5	punct	5:punct	_
+
+# sent_id = w01035081
+# parallel_id = pud/w01035081
+# text = Tereny rolne mogą realnie ucierpieć na zniszczeniu otaczającego je krajobrazu.
+# text_en = Agricultural land can actually suffer from the destruction of the surrounding landscape.
+1	Tereny	teren	NOUN	subst:pl:nom:m3	Animacy=Inan|Case=Nom|Gender=Masc|Number=Plur	3	nsubj	3:nsubj	_
+2	rolne	rolny	ADJ	adj:pl:nom:m3:pos	Animacy=Inan|Case=Nom|Degree=Pos|Gender=Masc|Number=Plur	1	amod	1:amod	_
+3	mogą	móc	VERB	fin:pl:ter:imperf	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	0:root	_
+4	realnie	realnie	ADV	adv:pos	Degree=Pos	5	advmod	5:advmod	_
+5	ucierpieć	ucierpieć	VERB	inf:perf	Aspect=Perf|VerbForm=Inf|Voice=Act	3	xcomp	3:xcomp	_
+6	na	na	ADP	prep:loc	AdpType=Prep	7	case	7:case	Case=Loc
+7	zniszczeniu	zniszczyć	NOUN	ger:sg:loc:n:perf:aff	Aspect=Perf|Case=Loc|Gender=Neut|Number=Sing|Polarity=Pos|VerbForm=Vnoun	5	obl	5:obl	_
+8	otaczającego	otaczać	ADJ	pact:sg:gen:m3:imperf:aff	Animacy=Inan|Aspect=Imp|Case=Gen|Gender=Masc|Number=Sing|Polarity=Pos|VerbForm=Part|Voice=Act	10	amod	10:amod	_
+9	je	on	PRON	ppron3:pl:acc:m3:ter:akc:npraep	Animacy=Inan|Case=Acc|Gender=Masc|Number=Plur|Person=3|PrepCase=Npr|PronType=Prs|Variant=Long	8	obj	8:obj	_
+10	krajobrazu	krajobraz	NOUN	subst:sg:gen:m3	Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing	7	obj	7:obj	SpaceAfter=No
+11	.	.	PUNCT	interp	PunctType=Peri	3	punct	3:punct	_
+
+# sent_id = w01056103
+# parallel_id = pud/w01056103
+# text = Ustanowił podstawy integracji, w której państwowe mechanizmy gospodarcze i sądowe mogły być stosowane w całym rejonie śródziemnomorskim, podobnie, jak wcześniej mechanizmy z Lacjum w całej Italii.
+# text_en = It set the basis for integration where the economic and judicial mechanisms of the state could be applied throughout the Mediterranean as was once done from Latium into all Italy.
+1	Ustanowił	ustanowić	VERB	praet:sg:m1:perf	Animacy=Hum|Aspect=Perf|Gender=Masc|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	0	root	0:root	_
+2	podstawy	podstawa	NOUN	subst:pl:acc:f	Case=Acc|Gender=Fem|Number=Plur	1	obj	1:obj	_
+3	integracji	integracja	NOUN	subst:sg:gen:f	Case=Gen|Gender=Fem|Number=Sing	2	nmod:arg	2:nmod:arg	SpaceAfter=No
+4	,	,	PUNCT	interp	PunctType=Comm	12	punct	12:punct	_
+5	w	w	ADP	prep:loc:nwok	AdpType=Prep|Variant=Short	6	case	6:case	Case=Loc
+6	której	który	DET	adj:sg:loc:f:pos	Case=Loc|Gender=Fem|Number=Sing|PronType=Rel	12	obl	12:obl	_
+7	państwowe	państwowy	ADJ	adj:pl:nom:m3:pos	Animacy=Inan|Case=Nom|Degree=Pos|Gender=Masc|Number=Plur	8	amod	8:amod	_
+8	mechanizmy	mechanizm	NOUN	subst:pl:nom:m3	Animacy=Inan|Case=Nom|Gender=Masc|Number=Plur	12	nsubj	12:nsubj	_
+9	gospodarcze	gospodarczy	ADJ	adj:pl:nom:m3:pos	Animacy=Inan|Case=Nom|Degree=Pos|Gender=Masc|Number=Plur	8	amod	8:amod	_
+10	i	i	CCONJ	conj	_	11	cc	11:cc	_
+11	sądowe	sądowy	ADJ	adj:pl:nom:m3:pos	Animacy=Inan|Case=Nom|Degree=Pos|Gender=Masc|Number=Plur	9	conj	8:amod|9:conj	_
+12	mogły	móc	VERB	praet:pl:m3:imperf	Animacy=Inan|Aspect=Imp|Gender=Masc|Mood=Ind|Number=Plur|Tense=Past|VerbForm=Fin|Voice=Act	3	acl:relcl	3:acl:relcl	_
+13	być	być	AUX	inf:imperf	Aspect=Imp|VerbForm=Inf|Voice=Act	14	aux:pass	14:aux:pass	_
+14	stosowane	stosować	ADJ	ppas:pl:nom:m3:imperf:aff	Animacy=Inan|Aspect=Imp|Case=Nom|Gender=Masc|Number=Plur|Polarity=Pos|VerbForm=Part|Voice=Pass	12	xcomp	12:xcomp	_
+15	w	w	ADP	prep:loc:nwok	AdpType=Prep|Variant=Short	17	case	17:case	Case=Loc
+16	całym	cały	ADJ	adj:sg:loc:m3:pos	Animacy=Inan|Case=Loc|Degree=Pos|Gender=Masc|Number=Sing	17	amod	17:amod	_
+17	rejonie	rejon	NOUN	subst:sg:loc:m3	Animacy=Inan|Case=Loc|Gender=Masc|Number=Sing	14	obl	14:obl	_
+18	śródziemnomorskim	śródziemnomorski	ADJ	adj:sg:loc:m3:pos	Animacy=Inan|Case=Loc|Degree=Pos|Gender=Masc|Number=Sing	17	amod	17:amod	SpaceAfter=No
+19	,	,	PUNCT	interp	PunctType=Comm	20	punct	20:punct	_
+20	podobnie	podobnie	ADV	adv:pos	Degree=Pos	14	advmod:cmp	14:advmod:cmp	SpaceAfter=No
+21	,	,	PUNCT	interp	PunctType=Comm	24	punct	24:punct	_
+22	jak	jak	SCONJ	comp	_	24	mark	24:mark	_
+23	wcześniej	wcześnie	ADV	adv:com	Degree=Cmp	24	advmod	24:advmod	_
+24	mechanizmy	mechanizm	NOUN	subst:pl:nom:m3	Animacy=Inan|Case=Nom|Gender=Masc|Number=Plur	20	ccomp	20:ccomp	_
+25	z	z	ADP	prep:gen:nwok	AdpType=Prep|Variant=Short	26	case	26:case	Case=Gen
+26	Lacjum	Lacjum	PROPN	subst:sg:gen:n:ncol	Case=Gen|Gender=Neut|Number=Sing	24	nmod	24:nmod	_
+27	w	w	ADP	prep:loc:nwok	AdpType=Prep|Variant=Short	29	case	29:case	Case=Loc
+28	całej	cały	ADJ	adj:sg:loc:f:pos	Case=Loc|Degree=Pos|Gender=Fem|Number=Sing	29	amod	29:amod	_
+29	Italii	Italia	PROPN	subst:sg:loc:f	Case=Loc|Gender=Fem|Number=Sing	24	nmod	24:nmod	SpaceAfter=No
+30	.	.	PUNCT	interp	PunctType=Peri	1	punct	1:punct	_
+
+# sent_id = n01003007
+# parallel_id = pud/n01003007
+# text = 5 tys. dolarów na osobę, dopuszczalne maksimum.
+# text_en = $5,000 per person, the maximum allowed.
+1	5	5	NUM	num:pl:nom:m3:congr	Animacy=Inan|Case=Nom|Gender=Masc|Number=Plur|NumForm=Digit|NumType=Card	4	nummod	4:nummod	_
+2	tys	tysiąc	NOUN	brev:pun	Abbr=Yes	1	flat	1:flat	SpaceAfter=No
+3	.	.	PUNCT	interp	PunctType=Peri	2	punct	2:punct	_
+4	dolarów	dolar	NOUN	subst:pl:gen:m2	Animacy=Nhum|Case=Gen|Gender=Masc|Number=Plur	0	root	0:root	_
+5	na	na	ADP	prep:acc	AdpType=Prep	6	case	6:case	Case=Acc
+6	osobę	osoba	NOUN	subst:sg:acc:f	Case=Acc|Gender=Fem|Number=Sing	4	nmod	4:nmod	SpaceAfter=No
+7	,	,	PUNCT	interp	PunctType=Comm	9	punct	9:punct	_
+8	dopuszczalne	dopuszczalny	ADJ	adj:sg:nom:n:pos	Case=Nom|Degree=Pos|Gender=Neut|Number=Sing	9	amod	9:amod	_
+9	maksimum	maksimum	NOUN	subst:sg:nom:n:ncol	Case=Nom|Gender=Neut|Number=Sing	4	appos	4:appos	SpaceAfter=No
+10	.	.	PUNCT	interp	PunctType=Peri	4	punct	4:punct	_
+
+# sent_id = w01027035
+# parallel_id = pud/w01027035
+# text = Północna Algieria leży w strefie umiarkowanej i cieszy się łagodnym, śródziemnomorskim klimatem.
+# text_en = Northern Algeria is in the temperate zone and enjoys a mild, Mediterranean climate.
+1	Północna	północny	ADJ	adj:sg:nom:f:pos	Case=Nom|Degree=Pos|Gender=Fem|Number=Sing	2	amod	2:amod	_
+2	Algieria	Algieria	PROPN	subst:sg:nom:f	Case=Nom|Gender=Fem|Number=Sing	3	nsubj	3:nsubj|8:nsubj	_
+3	leży	leżeć	VERB	fin:sg:ter:imperf	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	0:root	_
+4	w	w	ADP	prep:loc:nwok	AdpType=Prep|Variant=Short	5	case	5:case	Case=Loc
+5	strefie	strefa	NOUN	subst:sg:loc:f	Case=Loc|Gender=Fem|Number=Sing	3	obl	3:obl	_
+6	umiarkowanej	umiarkowany	ADJ	adj:sg:loc:f:pos	Case=Loc|Degree=Pos|Gender=Fem|Number=Sing	5	amod	5:amod	_
+7	i	i	CCONJ	conj	_	8	cc	8:cc	_
+8	cieszy	cieszyć	VERB	fin:sg:ter:imperf	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	conj	0:root|3:conj	_
+9	się	się	PRON	part	PronType=Prs|Reflex=Yes	8	expl:pv	8:expl:pv	_
+10	łagodnym	łagodny	ADJ	adj:sg:inst:m3:pos	Animacy=Inan|Case=Ins|Degree=Pos|Gender=Masc|Number=Sing	13	amod	13:amod	SpaceAfter=No
+11	,	,	PUNCT	interp	PunctType=Comm	12	punct	12:punct	_
+12	śródziemnomorskim	śródziemnomorski	ADJ	adj:sg:inst:m3:pos	Animacy=Inan|Case=Ins|Degree=Pos|Gender=Masc|Number=Sing	10	conj	10:conj|13:amod	_
+13	klimatem	klimat	NOUN	subst:sg:inst:m3	Animacy=Inan|Case=Ins|Gender=Masc|Number=Sing	8	iobj	8:iobj	SpaceAfter=No
+14	.	.	PUNCT	interp	PunctType=Peri	3	punct	3:punct	_
+
+# sent_id = w01018101
+# parallel_id = pud/w01018101
+# text = Raport departamentu pracy dotyczący najgorszych form pracy dziecięcej donosił, że 56% dzieci w wieku od 5 do 14 lat pracowało, a niemal 53% dzieci w wieku od 7 do 14 lat łączyło pracę ze szkołą.
+# text_en = Department of Labor Findings on the Worst Forms of Child Labor reported that 56% of children aged 5 to 14 were working children and that almost 53% of children aged 7 to 14 combined work and school.
+1	Raport	raport	NOUN	subst:sg:nom:m3	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	9	nsubj	9:nsubj	_
+2	departamentu	departament	NOUN	subst:sg:gen:m3	Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing	1	nmod	1:nmod	_
+3	pracy	praca	NOUN	subst:sg:gen:f	Case=Gen|Gender=Fem|Number=Sing	2	nmod:arg	2:nmod:arg	_
+4	dotyczący	dotyczyć	ADJ	pact:sg:nom:m3:imperf:aff	Animacy=Inan|Aspect=Imp|Case=Nom|Gender=Masc|Number=Sing|Polarity=Pos|VerbForm=Part|Voice=Act	1	amod	1:amod	_
+5	najgorszych	zły	ADJ	adj:pl:gen:f:sup	Case=Gen|Degree=Sup|Gender=Fem|Number=Plur	6	amod	6:amod	_
+6	form	forma	NOUN	subst:pl:gen:f	Case=Gen|Gender=Fem|Number=Plur	4	iobj	4:iobj	_
+7	pracy	praca	NOUN	subst:sg:gen:f	Case=Gen|Gender=Fem|Number=Sing	6	nmod:arg	6:nmod:arg	_
+8	dziecięcej	dziecięcy	ADJ	adj:sg:gen:f:pos	Case=Gen|Degree=Pos|Gender=Fem|Number=Sing	7	amod	7:amod	_
+9	donosił	donosić	VERB	praet:sg:m3:imperf	Animacy=Inan|Aspect=Imp|Gender=Masc|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	0	root	0:root	SpaceAfter=No
+10	,	,	PUNCT	interp	PunctType=Comm	22	punct	22:punct	_
+11	że	że	SCONJ	comp	_	22	mark	22:mark|36:mark	_
+12	56	56	NUM	num:pl:nom:m3:rec	Animacy=Inan|Case=Nom|Gender=Masc|Number=Plur|NumForm=Digit|NumType=Card	13	nummod:gov	13:nummod:gov	SpaceAfter=No
+13	%	procent	NOUN	brev:npun	Abbr=Yes	22	nsubj	22:nsubj	_
+14	dzieci	dziecko	NOUN	subst:pl:gen:n:col	Case=Gen|Gender=Neut|Number=Plur|NumType=Sets	13	nmod:arg	13:nmod:arg	_
+15	w	w	ADP	prep:loc:nwok	AdpType=Prep|Variant=Short	16	case	16:case	Case=Loc
+16	wieku	wiek	NOUN	subst:sg:loc:m3	Animacy=Inan|Case=Loc|Gender=Masc|Number=Sing	14	nmod	14:nmod	_
+17	od	od	ADP	prep:gen:nwok	AdpType=Prep|Variant=Short	18	case	18:case	Case=Gen
+18	5	5	NUM	num:pl:gen:m3:congr	Animacy=Inan|Case=Gen|Gender=Masc|Number=Plur|NumForm=Digit|NumType=Card	16	nmod	16:nmod	_
+19	do	do	ADP	prep:gen	AdpType=Prep	21	case	21:case	Case=Gen
+20	14	14	NUM	num:pl:gen:m3:congr	Animacy=Inan|Case=Gen|Gender=Masc|Number=Plur|NumForm=Digit|NumType=Card	21	nummod	21:nummod	_
+21	lat	rok	NOUN	subst:pl:gen:m3	Animacy=Inan|Case=Gen|Gender=Masc|Number=Plur	16	nmod	16:nmod	_
+22	pracowało	pracować	VERB	praet:sg:n:imperf	Aspect=Imp|Gender=Neut|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	9	ccomp	9:ccomp	SpaceAfter=No
+23	,	,	PUNCT	interp	PunctType=Comm	36	punct	36:punct	_
+24	a	a	CCONJ	conj	_	36	cc	36:cc	_
+25	niemal	niemal	PART	part	_	26	advmod:emph	26:advmod:emph	_
+26	53	53	NUM	num:pl:nom:m3:rec	Animacy=Inan|Case=Nom|Gender=Masc|Number=Plur|NumForm=Digit|NumType=Card	27	nummod:gov	27:nummod:gov	SpaceAfter=No
+27	%	procent	NOUN	brev:npun	Abbr=Yes	36	nsubj	36:nsubj	_
+28	dzieci	dziecko	NOUN	subst:pl:gen:n:col	Case=Gen|Gender=Neut|Number=Plur|NumType=Sets	27	nmod:arg	27:nmod:arg	_
+29	w	w	ADP	prep:loc:nwok	AdpType=Prep|Variant=Short	30	case	30:case	Case=Loc
+30	wieku	wiek	NOUN	subst:sg:loc:m3	Animacy=Inan|Case=Loc|Gender=Masc|Number=Sing	28	nmod	28:nmod	_
+31	od	od	ADP	prep:gen:nwok	AdpType=Prep|Variant=Short	32	case	32:case	Case=Gen
+32	7	7	NUM	num:pl:gen:m3:congr	Animacy=Inan|Case=Gen|Gender=Masc|Number=Plur|NumForm=Digit|NumType=Card	30	nmod	30:nmod	_
+33	do	do	ADP	prep:gen	AdpType=Prep	35	case	35:case	Case=Gen
+34	14	14	NUM	num:pl:gen:m3:congr	Animacy=Inan|Case=Gen|Gender=Masc|Number=Plur|NumForm=Digit|NumType=Card	35	nummod	35:nummod	_
+35	lat	rok	NOUN	subst:pl:gen:m3	Animacy=Inan|Case=Gen|Gender=Masc|Number=Plur	30	nmod	30:nmod	_
+36	łączyło	łączyć	VERB	praet:sg:n:imperf	Aspect=Imp|Gender=Neut|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	22	conj	9:ccomp|22:conj	_
+37	pracę	praca	NOUN	subst:sg:acc:f	Case=Acc|Gender=Fem|Number=Sing	36	obj	36:obj	_
+38	ze	z	ADP	prep:inst:wok	AdpType=Prep|Variant=Long	39	case	39:case	Case=Ins
+39	szkołą	szkoła	NOUN	subst:sg:inst:f	Case=Ins|Gender=Fem|Number=Sing	36	obl:arg	36:obl:arg	SpaceAfter=No
+40	.	.	PUNCT	interp	PunctType=Peri	9	punct	9:punct	_
+
+# sent_id = w01146099
+# parallel_id = pud/w01146099
+# text = Należy więc skonstruować odpowiednią teologię, biorąc pod uwagę jego przyszły cel.
+# text_en = A proper theology would therefore have to be constructed in the light of its future goal.
+1	Należy	należeć	VERB	fin:sg:ter:imperf	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	0:root	_
+2	więc	więc	SCONJ	comp	_	1	mark	1:mark	_
+3	skonstruować	skonstruować	VERB	inf:perf	Aspect=Perf|VerbForm=Inf|Voice=Act	1	xcomp	1:xcomp	_
+4	odpowiednią	odpowiedni	ADJ	adj:sg:acc:f:pos	Case=Acc|Degree=Pos|Gender=Fem|Number=Sing	5	amod	5:amod	_
+5	teologię	teologia	NOUN	subst:sg:acc:f	Case=Acc|Gender=Fem|Number=Sing	3	obj	3:obj	SpaceAfter=No
+6	,	,	PUNCT	interp	PunctType=Comm	7	punct	7:punct	_
+7	biorąc	brać	VERB	pcon:imperf	Aspect=Imp|Tense=Pres|VerbForm=Conv|Voice=Act	3	advcl	3:advcl	_
+8	pod	pod	ADP	prep:acc:nwok	AdpType=Prep|Variant=Short	9	case	9:case	Case=Acc
+9	uwagę	uwaga	NOUN	subst:sg:acc:f	Case=Acc|Gender=Fem|Number=Sing	7	obl:arg	7:obl:arg	_
+10	jego	on	PRON	ppron3:sg:gen:m1:ter:akc:npraep	Animacy=Hum|Case=Gen|Gender=Masc|Number=Sing|Person=3|PrepCase=Npr|PronType=Prs|Variant=Long	12	nmod:poss	12:nmod:poss	_
+11	przyszły	przyszły	ADJ	adj:sg:acc:m3:pos	Animacy=Inan|Case=Acc|Degree=Pos|Gender=Masc|Number=Sing	12	amod	12:amod	_
+12	cel	cel	NOUN	subst:sg:acc:m3	Animacy=Inan|Case=Acc|Gender=Masc|Number=Sing	7	obj	7:obj	SpaceAfter=No
+13	.	.	PUNCT	interp	PunctType=Peri	1	punct	1:punct	_
+
+# sent_id = n01136006
+# parallel_id = pud/n01136006
+# text = Jak wyraźnie pokazuje film, Lovingowie – a w szczególności Richard – brali udział w historii wbrew sobie.
+# text_en = As the movie makes clear, the Lovings -- and Richard in particular -- were reluctant participants in history.
+1	Jak	jak	SCONJ	comp	_	3	mark	3:mark	_
+2	wyraźnie	wyraźnie	ADV	adv:pos	Degree=Pos	3	advmod	3:advmod	_
+3	pokazuje	pokazywać	VERB	fin:sg:ter:imperf	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	13	advcl	13:advcl	_
+4	film	film	NOUN	subst:sg:nom:m3	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	3	nsubj	3:nsubj	SpaceAfter=No
+5	,	,	PUNCT	interp	PunctType=Comm	3	punct	3:punct	_
+6	Lovingowie	Loving	PROPN	subst:pl:nom:m1	Animacy=Hum|Case=Nom|Gender=Masc|Number=Plur	13	nsubj	13:nsubj	_
+7	–	–	PUNCT	interp	PunctType=Dash	11	punct	11:punct	_
+8	a	a	PART	part	_	11	advmod:emph	11:advmod:emph	_
+9	w	w	ADP	prep:loc:nwok	AdpType=Prep|ExtPos=PART|Variant=Short	11	advmod:emph	11:advmod:emph	Case=Loc
+10	szczególności	szczególność	NOUN	subst:sg:loc:f	Case=Loc|Gender=Fem|Number=Sing	9	fixed	9:fixed	_
+11	Richard	Richard	PROPN	subst:sg:nom:m1	Animacy=Hum|Case=Nom|Gender=Masc|Number=Sing	6	nmod	6:nmod	_
+12	–	–	PUNCT	interp	PunctType=Dash	11	punct	11:punct	_
+13	brali	brać	VERB	praet:pl:m1:imperf	Animacy=Hum|Aspect=Imp|Gender=Masc|Mood=Ind|Number=Plur|Tense=Past|VerbForm=Fin|Voice=Act	0	root	0:root	_
+14	udział	udział	NOUN	subst:sg:acc:m3	Animacy=Inan|Case=Acc|Gender=Masc|Number=Sing	13	obj	13:obj	_
+15	w	w	ADP	prep:loc:nwok	AdpType=Prep|Variant=Short	16	case	16:case	Case=Loc
+16	historii	historia	NOUN	subst:sg:loc:f	Case=Loc|Gender=Fem|Number=Sing	14	nmod:arg	14:nmod:arg	_
+17	wbrew	wbrew	ADP	prep:dat	AdpType=Prep	18	case	18:case	Case=Dat
+18	sobie	siebie	PRON	siebie:dat	Case=Dat|PronType=Prs|Reflex=Yes	13	obl	13:obl	SpaceAfter=No
+19	.	.	PUNCT	interp	PunctType=Peri	13	punct	13:punct	_
+
+# sent_id = n04005003
+# parallel_id = pud/n04005003
+# text = Starsi otrzymają od państwa 500 euro do wydania do 31 grudnia 2017 r.
+# text_en = Those of age will be offered 500 euros by the state, to be spent by 31st December 2017.
+1	Starsi	stary	ADJ	adj:pl:nom:m1:com	Animacy=Hum|Case=Nom|Degree=Cmp|Gender=Masc|Number=Plur	2	nsubj	2:nsubj	_
+2	otrzymają	otrzymać	VERB	fin:pl:ter:perf	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Fut|VerbForm=Fin|Voice=Act	0	root	0:root	_
+3	od	od	ADP	prep:gen:nwok	AdpType=Prep|Variant=Short	4	case	4:case	Case=Gen
+4	państwa	państwo	NOUN	subst:sg:gen:n:ncol	Case=Gen|Gender=Neut|Number=Sing	2	obl:arg	2:obl:arg	_
+5	500	500	NUM	num:pl:acc:n:rec	Case=Acc|Gender=Neut|Number=Plur|NumForm=Digit|NumType=Card	6	nummod:gov	6:nummod:gov	_
+6	euro	euro	NOUN	subst:pl:gen:n:ncol	Case=Gen|Gender=Neut|Number=Plur	2	obj	2:obj	_
+7	do	do	ADP	prep:gen	AdpType=Prep	8	case	8:case	Case=Gen
+8	wydania	wydać	NOUN	ger:sg:gen:n:perf:aff	Aspect=Perf|Case=Gen|Gender=Neut|Number=Sing|Polarity=Pos|VerbForm=Vnoun	2	obl	2:obl	_
+9	do	do	ADP	prep:gen	AdpType=Prep	10	case	10:case	Case=Gen
+10	31	31	ADJ	adj:sg:gen:m3:pos	Animacy=Inan|Case=Gen|Degree=Pos|Gender=Masc|Number=Sing|NumForm=Digit|NumType=Ord	8	nmod	8:nmod	_
+11	grudnia	grudzień	NOUN	subst:sg:gen:m3	Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing	10	nmod:flat	10:nmod:flat	_
+12	2017	2017	ADJ	adj:sg:gen:m3:pos	Animacy=Inan|Case=Gen|Degree=Pos|Gender=Masc|Number=Sing|NumForm=Digit|NumType=Ord	13	amod:flat	13:amod:flat	_
+13	r	rok	NOUN	brev:pun	Abbr=Yes	11	nmod:flat	11:nmod:flat	SpaceAfter=No
+14	.	.	PUNCT	interp	PunctType=Peri	2	punct	2:punct	_
+
+# sent_id = w01035079
+# parallel_id = pud/w01035079
+# text = Zniszczenie siedlisk bardzo zwiększa podatność obszaru na klęski żywiołowe takie jak powódź czy susza, nieurodzaj, rozprzestrzenianie się chorób i zanieczyszczenie wody.
+# text_en = Habitat destruction vastly increases an area's vulnerability to natural disasters like flood and drought, crop failure, spread of disease, and water contamination.
+1	Zniszczenie	zniszczyć	NOUN	ger:sg:nom:n:perf:aff	Aspect=Perf|Case=Nom|Gender=Neut|Number=Sing|Polarity=Pos|VerbForm=Vnoun	4	nsubj	4:nsubj	_
+2	siedlisk	siedlisko	NOUN	subst:pl:gen:n:ncol	Case=Gen|Gender=Neut|Number=Plur	1	obj	1:obj	_
+3	bardzo	bardzo	ADV	adv:pos	Degree=Pos	4	advmod	4:advmod	_
+4	zwiększa	zwiększać	VERB	fin:sg:ter:imperf	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	0:root	_
+5	podatność	podatność	NOUN	subst:sg:acc:f	Case=Acc|Gender=Fem|Number=Sing	4	obj	4:obj	_
+6	obszaru	obszar	NOUN	subst:sg:gen:m3	Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing	5	nmod:arg	5:nmod:arg	_
+7	na	na	ADP	prep:acc	AdpType=Prep	8	case	8:case	Case=Acc
+8	klęski	klęska	NOUN	subst:pl:acc:f	Case=Acc|Gender=Fem|Number=Plur	5	nmod:arg	5:nmod:arg	_
+9	żywiołowe	żywiołowy	ADJ	adj:pl:acc:f:pos	Case=Acc|Degree=Pos|Gender=Fem|Number=Plur	8	amod	8:amod	_
+10	takie	taki	DET	adj:pl:acc:f:pos	Case=Acc|Gender=Fem|Number=Plur|PronType=Dem	8	amod:cmp	8:amod:cmp	_
+11	jak	jak	SCONJ	comp	_	12	mark	12:mark|14:mark	_
+12	powódź	powódź	NOUN	subst:sg:nom:f	Case=Nom|Gender=Fem|Number=Sing	10	ccomp	10:ccomp	_
+13	czy	czy	CCONJ	conj	_	14	cc	14:cc	_
+14	susza	susza	NOUN	subst:sg:nom:f	Case=Nom|Gender=Fem|Number=Sing	12	conj	10:ccomp|12:conj	SpaceAfter=No
+15	,	,	PUNCT	interp	PunctType=Comm	16	punct	16:punct	_
+16	nieurodzaj	nieurodzaj	NOUN	subst:sg:nom:m3	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	14	conj	12:conj|14:conj	SpaceAfter=No
+17	,	,	PUNCT	interp	PunctType=Comm	18	punct	18:punct	_
+18	rozprzestrzenianie	rozprzestrzeniać	NOUN	ger:sg:nom:n:imperf:aff	Aspect=Imp|Case=Nom|Gender=Neut|Number=Sing|Polarity=Pos|VerbForm=Vnoun	14	conj	12:conj|14:conj	_
+19	się	się	PRON	part	PronType=Prs|Reflex=Yes	18	expl:pv	18:expl:pv	_
+20	chorób	choroba	NOUN	subst:pl:gen:f	Case=Gen|Gender=Fem|Number=Plur	18	nmod:arg	18:nmod:arg	_
+21	i	i	CCONJ	conj	_	22	cc	22:cc	_
+22	zanieczyszczenie	zanieczyszczenie	NOUN	subst:sg:nom:n:ncol	Case=Nom|Gender=Neut|Number=Sing	14	conj	12:conj|14:conj	_
+23	wody	woda	NOUN	subst:sg:gen:f	Case=Gen|Gender=Fem|Number=Sing	22	nmod:arg	22:nmod:arg	SpaceAfter=No
+24	.	.	PUNCT	interp	PunctType=Peri	4	punct	4:punct	_
+
+# sent_id = n01066068
+# parallel_id = pud/n01066068
+# text = Korespondując z Woodsem elektronicznie, próbowałem swoich sił w etymologii.
+# text_en = Corresponding with Woods by e-mail, I tried my hand at uncovering an etym.
+1	Korespondując	korespondować	VERB	pcon:imperf	Aspect=Imp|Tense=Pres|VerbForm=Conv|Voice=Act	6	advcl	6:advcl	_
+2	z	z	ADP	prep:inst:nwok	AdpType=Prep|Variant=Short	3	case	3:case	Case=Ins
+3	Woodsem	Woodsem	PROPN	subst:sg:inst:m1	Animacy=Hum|Case=Ins|Gender=Masc|Number=Sing	1	obl:arg	1:obl:arg	_
+4	elektronicznie	elektronicznie	ADV	adv:pos	Degree=Pos	1	advmod	1:advmod	SpaceAfter=No
+5	,	,	PUNCT	interp	PunctType=Comm	1	punct	1:punct	_
+6-7	próbowałem	_	_	_	_	_	_	_	_
+6	próbował	próbować	VERB	praet:sg:m1:imperf	Animacy=Hum|Aspect=Imp|Gender=Masc|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	0	root	0:root	_
+7	em	być	AUX	aglt:sg:pri:imperf:wok	Aspect=Imp|Number=Sing|Person=1|Variant=Long	6	aux:clitic	6:aux:clitic	_
+8	swoich	swój	DET	adj:pl:gen:f:pos	Case=Gen|Gender=Fem|Number=Plur|Poss=Yes|PronType=Prs|Reflex=Yes	9	det:poss	9:det:poss	_
+9	sił	siła	NOUN	subst:pl:gen:f	Case=Gen|Gender=Fem|Number=Plur	6	obj	6:obj	_
+10	w	w	ADP	prep:loc:nwok	AdpType=Prep|Variant=Short	11	case	11:case	Case=Loc
+11	etymologii	etymologia	NOUN	subst:sg:loc:f	Case=Loc|Gender=Fem|Number=Sing	6	obl:arg	6:obl:arg	SpaceAfter=No
+12	.	.	PUNCT	interp	PunctType=Peri	6	punct	6:punct	_
+
+# sent_id = n01119012
+# parallel_id = pud/n01119012
+# text = Z jednej strony sprawdza się jako przyjemny, bezpretensjonalny, pełen ciepła seans w sam raz na sobotnie popołudnie.
+# text_en = On one level, it works as an amiable, unpretentious heartwarmer that seems tailor-made for Sunday afternoon viewing.
+1	Z	z	ADP	prep:gen:nwok	AdpType=Prep|Variant=Short	3	case	3:case	Case=Gen
+2	jednej	jeden	ADJ	adj:sg:gen:f:pos	Case=Gen|Degree=Pos|Gender=Fem|Number=Sing	3	amod	3:amod	_
+3	strony	strona	NOUN	subst:sg:gen:f	Case=Gen|Gender=Fem|Number=Sing	4	obl	4:obl	_
+4	sprawdza	sprawdzać	VERB	fin:sg:ter:imperf	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	0:root	_
+5	się	się	PRON	part	PronType=Prs|Reflex=Yes	4	expl:pv	4:expl:pv	_
+6	jako	jako	SCONJ	comp	ConjType=Pred	13	mark	13:mark	_
+7	przyjemny	przyjemny	ADJ	adj:sg:nom:m3:pos	Animacy=Inan|Case=Nom|Degree=Pos|Gender=Masc|Number=Sing	13	amod	13:amod	SpaceAfter=No
+8	,	,	PUNCT	interp	PunctType=Comm	9	punct	9:punct	_
+9	bezpretensjonalny	bezpretensjonalny	ADJ	adj:sg:nom:m3:pos	Animacy=Inan|Case=Nom|Degree=Pos|Gender=Masc|Number=Sing	7	conj	7:conj|13:amod	SpaceAfter=No
+10	,	,	PUNCT	interp	PunctType=Comm	11	punct	11:punct	_
+11	pełen	pełny	ADJ	adj:sg:nom:m3:pos	Animacy=Inan|Case=Nom|Degree=Pos|Gender=Masc|Number=Sing	7	conj	7:conj|13:amod	_
+12	ciepła	ciepło	NOUN	subst:sg:gen:n:ncol	Case=Gen|Gender=Neut|Number=Sing	11	obl:arg	11:obl:arg	_
+13	seans	seans	NOUN	subst:sg:nom:m3	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	4	obl	4:obl	_
+14	w	w	ADP	prep:acc:nwok	AdpType=Prep|Variant=Short	16	case	16:case	Case=Acc
+15	sam	sam	ADJ	adj:sg:acc:m3:pos	Animacy=Inan|Case=Acc|Degree=Pos|Gender=Masc|Number=Sing	16	amod	16:amod	_
+16	raz	raz	NOUN	subst:sg:acc:m3	Animacy=Inan|Case=Acc|Gender=Masc|Number=Sing	19	nmod	19:nmod	_
+17	na	na	ADP	prep:acc	AdpType=Prep	19	case	19:case	Case=Acc
+18	sobotnie	sobotni	ADJ	adj:sg:acc:n:pos	Case=Acc|Degree=Pos|Gender=Neut|Number=Sing	19	amod	19:amod	_
+19	popołudnie	popołudnie	NOUN	subst:sg:acc:n:ncol	Case=Acc|Gender=Neut|Number=Sing	13	nmod	13:nmod	SpaceAfter=No
+20	.	.	PUNCT	interp	PunctType=Peri	4	punct	4:punct	_
+
+# sent_id = n02027021
+# parallel_id = pud/n02027021
+# text = Prawo określa kilka warunków, których spełnienie mogłoby przywrócić porozumienie: USA musiałyby wycofać wszystkie swoje oddziały z krajów, które weszły do NATO po 2000 r., wycofać wszelkie sankcje przeciwko Rosji oraz zwrócić koszty poniesione w wyniku sankcji.
+# text_en = The law delineates a number of conditions whose fulfillment could bring the agreement back into effect: the USA would have to withdraw all of its troops from countries who joined NATO after 2000, rescind all of the sanctions against Russia as well as reimburse the costs that have been incurred as a result of the sanctions.
+1	Prawo	prawo	NOUN	subst:sg:nom:n:ncol	Case=Nom|Gender=Neut|Number=Sing	2	nsubj	2:nsubj	_
+2	określa	określać	VERB	fin:sg:ter:imperf	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	0:root	_
+3	kilka	kilka	DET	num:pl:acc:n:rec:ncol	Case=Acc|Gender=Neut|Number=Plur|PronType=Ind	4	det:numgov	4:det:numgov	_
+4	warunków	warunki	NOUN	subst:pl:gen:n:pt	Case=Gen|Gender=Neut|Number=Ptan	2	obj	2:obj	SpaceAfter=No
+5	,	,	PUNCT	interp	PunctType=Comm	8	punct	8:punct	_
+6	których	który	DET	adj:pl:gen:n:pos	Case=Gen|Gender=Neut|Number=Plur|PronType=Rel	7	obj	7:obj	_
+7	spełnienie	spełnić	NOUN	ger:sg:nom:n:perf:aff	Aspect=Perf|Case=Nom|Gender=Neut|Number=Sing|Polarity=Pos|VerbForm=Vnoun	8	nsubj	8:nsubj	_
+8-9	mogłoby	_	_	_	_	_	_	_	_
+8	mogło	móc	VERB	praet:sg:n:imperf	Aspect=Imp|Gender=Neut|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	4	acl:relcl	4:acl:relcl	_
+9	by	by	AUX	part	_	8	aux:cnd	8:aux:cnd	_
+10	przywrócić	przywrócić	VERB	inf:perf	Aspect=Perf|VerbForm=Inf|Voice=Act	8	xcomp	8:xcomp	_
+11	porozumienie	porozumienie	NOUN	subst:sg:acc:n:ncol	Case=Acc|Gender=Neut|Number=Sing	10	obj	10:obj	SpaceAfter=No
+12	:	:	PUNCT	interp	PunctType=Colo	4	punct	4:punct	_
+13	USA	USA	PROPN	subst:pl:nom:n:pt	Case=Nom|Gender=Neut|Number=Ptan	14	nsubj	14:nsubj	_
+14-15	musiałyby	_	_	_	_	_	_	_	_
+14	musiały	musieć	VERB	praet:pl:n:imperf	Aspect=Imp|Gender=Neut|Mood=Ind|Number=Plur|Tense=Past|VerbForm=Fin|Voice=Act	4	acl	4:acl	_
+15	by	by	AUX	part	_	14	aux:cnd	14:aux:cnd	_
+16	wycofać	wycofać	VERB	inf:perf	Aspect=Perf|VerbForm=Inf|Voice=Act	14	xcomp	14:xcomp	_
+17	wszystkie	wszystek	DET	adj:pl:acc:m3:pos	Animacy=Inan|Case=Acc|Gender=Masc|Number=Plur|PronType=Tot	19	det	19:det	_
+18	swoje	swój	DET	adj:pl:acc:m3:pos	Animacy=Inan|Case=Acc|Gender=Masc|Number=Plur|Poss=Yes|PronType=Prs|Reflex=Yes	19	det:poss	19:det:poss	_
+19	oddziały	oddział	NOUN	subst:pl:acc:m3	Animacy=Inan|Case=Acc|Gender=Masc|Number=Plur	16	obj	16:obj	_
+20	z	z	ADP	prep:gen:nwok	AdpType=Prep|Variant=Short	21	case	21:case	Case=Gen
+21	krajów	kraj	NOUN	subst:pl:gen:m3	Animacy=Inan|Case=Gen|Gender=Masc|Number=Plur	16	obl	16:obl	SpaceAfter=No
+22	,	,	PUNCT	interp	PunctType=Comm	24	punct	24:punct	_
+23	które	który	DET	adj:pl:nom:m3:pos	Animacy=Inan|Case=Nom|Gender=Masc|Number=Plur|PronType=Rel	24	nsubj	24:nsubj	_
+24	weszły	wejść	VERB	praet:pl:m3:perf	Animacy=Inan|Aspect=Perf|Gender=Masc|Mood=Ind|Number=Plur|Tense=Past|VerbForm=Fin|Voice=Act	21	acl:relcl	21:acl:relcl	_
+25	do	do	ADP	prep:gen	AdpType=Prep	26	case	26:case	Case=Gen
+26	NATO	NATO	PROPN	subst:sg:gen:n:ncol	Case=Gen|Gender=Neut|Number=Sing	24	obl	24:obl	_
+27	po	po	ADP	prep:loc	AdpType=Prep	29	case	29:case	Case=Loc
+28	2000	2000	ADJ	adj:sg:loc:m3:pos	Animacy=Inan|Case=Loc|Degree=Pos|Gender=Masc|Number=Sing|NumForm=Digit|NumType=Ord	29	amod:flat	29:amod:flat	_
+29	r	rok	NOUN	brev:pun	Abbr=Yes	24	obl	24:obl	SpaceAfter=No
+30	.	.	PUNCT	interp	PunctType=Peri	29	punct	29:punct	SpaceAfter=No
+31	,	,	PUNCT	interp	PunctType=Comm	32	punct	32:punct	_
+32	wycofać	wycofać	VERB	inf:perf	Aspect=Perf|VerbForm=Inf|Voice=Act	16	conj	14:xcomp|16:conj	_
+33	wszelkie	wszelki	DET	adj:pl:acc:f:pos	Case=Acc|Gender=Fem|Number=Plur|PronType=Tot	34	det	34:det	_
+34	sankcje	sankcja	NOUN	subst:pl:acc:f	Case=Acc|Gender=Fem|Number=Plur	32	obj	32:obj	_
+35	przeciwko	przeciwko	ADP	prep:dat	AdpType=Prep	36	case	36:case	Case=Dat
+36	Rosji	Rosja	PROPN	subst:sg:dat:f	Case=Dat|Gender=Fem|Number=Sing	34	nmod	34:nmod	_
+37	oraz	oraz	CCONJ	conj	_	38	cc	38:cc	_
+38	zwrócić	zwrócić	VERB	inf:perf	Aspect=Perf|VerbForm=Inf|Voice=Act	16	conj	14:xcomp|16:conj	_
+39	koszty	koszt	NOUN	subst:pl:acc:m3	Animacy=Inan|Case=Acc|Gender=Masc|Number=Plur	38	obj	38:obj	_
+40	poniesione	ponieść	ADJ	ppas:pl:acc:m3:perf:aff	Animacy=Inan|Aspect=Perf|Case=Acc|Gender=Masc|Number=Plur|Polarity=Pos|VerbForm=Part|Voice=Pass	39	amod	39:amod	_
+41	w	w	ADP	prep:loc:nwok	AdpType=Prep|ExtPos=ADP|Variant=Short	43	case	43:case	Case=Loc
+42	wyniku	wynik	NOUN	subst:sg:loc:m3	Animacy=Inan|Case=Loc|Gender=Masc|Number=Sing	41	fixed	41:fixed	_
+43	sankcji	sankcja	NOUN	subst:pl:gen:f	Case=Gen|Gender=Fem|Number=Plur	40	obl	40:obl	SpaceAfter=No
+44	.	.	PUNCT	interp	PunctType=Peri	2	punct	2:punct	_
+
+# sent_id = n01080042
+# parallel_id = pud/n01080042
+# text = Chciałam obejrzeć go z nimi, ale oni w końcu postanowili obejrzeć go beze mnie.
+# text_en = I wanted to watch it with them, but they decided they’d rather watch it without me in the end.
+1-2	Chciałam	_	_	_	_	_	_	_	_
+1	Chciała	chcieć	VERB	praet:sg:f:imperf	Aspect=Imp|Gender=Fem|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	0	root	0:root	_
+2	m	być	AUX	aglt:sg:pri:imperf:nwok	Aspect=Imp|Number=Sing|Person=1|Variant=Short	1	aux:clitic	1:aux:clitic	_
+3	obejrzeć	obejrzeć	VERB	inf:perf	Aspect=Perf|VerbForm=Inf|Voice=Act	1	xcomp	1:xcomp	_
+4	go	on	PRON	ppron3:sg:acc:m3:ter:nakc:npraep	Animacy=Inan|Case=Acc|Gender=Masc|Number=Sing|Person=3|PrepCase=Npr|PronType=Prs|Variant=Short	3	obj	3:obj	_
+5	z	z	ADP	prep:inst:nwok	AdpType=Prep|Variant=Short	6	case	6:case	Case=Ins
+6	nimi	on	PRON	ppron3:pl:inst:m1:ter:akc:praep	Animacy=Hum|Case=Ins|Gender=Masc|Number=Plur|Person=3|PrepCase=Pre|PronType=Prs|Variant=Long	3	obl:arg	3:obl:arg	SpaceAfter=No
+7	,	,	PUNCT	interp	PunctType=Comm	12	punct	12:punct	_
+8	ale	ale	CCONJ	conj	_	12	cc	12:cc	_
+9	oni	on	PRON	ppron3:pl:nom:m1:ter:akc:npraep	Animacy=Hum|Case=Nom|Gender=Masc|Number=Plur|Person=3|PrepCase=Npr|PronType=Prs|Variant=Long	12	nsubj	12:nsubj	_
+10	w	w	ADP	prep:loc:nwok	AdpType=Prep|ExtPos=ADV|Variant=Short	12	advmod	12:advmod	Case=Loc
+11	końcu	koniec	NOUN	subst:sg:loc:m3	Animacy=Inan|Case=Loc|Gender=Masc|Number=Sing	10	fixed	10:fixed	_
+12	postanowili	postanowić	VERB	praet:pl:m1:perf	Animacy=Hum|Aspect=Perf|Gender=Masc|Mood=Ind|Number=Plur|Tense=Past|VerbForm=Fin|Voice=Act	1	conj	0:root|1:conj	_
+13	obejrzeć	obejrzeć	VERB	inf:perf	Aspect=Perf|VerbForm=Inf|Voice=Act	12	xcomp	12:xcomp	_
+14	go	on	PRON	ppron3:sg:acc:m3:ter:nakc:npraep	Animacy=Inan|Case=Acc|Gender=Masc|Number=Sing|Person=3|PrepCase=Npr|PronType=Prs|Variant=Short	13	obj	13:obj	_
+15	beze	bez	ADP	prep:gen:wok	AdpType=Prep|Variant=Long	16	case	16:case	Case=Gen
+16	mnie	ja	PRON	ppron12:sg:gen:m1:pri:akc	Animacy=Hum|Case=Gen|Gender=Masc|Number=Sing|Person=1|PronType=Prs|Variant=Long	13	obl:arg	13:obl:arg	SpaceAfter=No
+17	.	.	PUNCT	interp	PunctType=Peri	1	punct	1:punct	_
+
+# sent_id = w01039065
+# parallel_id = pud/w01039065
+# text = Rok 1987 został ogłoszony „Rokiem Rzeki” przez ówczesną burmistrz Brisbane Sallyanne Atkinson.
+# text_en = 1987 was proclaimed the "Year of the River" by the Lord Mayor of Brisbane at the time, Sallyanne Atkinson.
+1	Rok	rok	NOUN	subst:sg:nom:m3	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	4	nsubj:pass	4:nsubj:pass	_
+2	1987	1987	ADJ	adj:sg:nom:m3:pos	Animacy=Inan|Case=Nom|Degree=Pos|Gender=Masc|Number=Sing|NumForm=Digit|NumType=Ord	1	amod:flat	1:amod:flat	_
+3	został	zostać	AUX	praet:sg:m3:perf	Animacy=Inan|Aspect=Perf|Gender=Masc|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	4	aux:pass	4:aux:pass	_
+4	ogłoszony	ogłosić	ADJ	ppas:sg:nom:m3:perf:aff	Animacy=Inan|Aspect=Perf|Case=Nom|Gender=Masc|Number=Sing|Polarity=Pos|VerbForm=Part|Voice=Pass	0	root	0:root	_
+5	„	„	PUNCT	interp	PunctSide=Ini|PunctType=Quot	6	punct	6:punct	SpaceAfter=No
+6	Rokiem	rok	NOUN	subst:sg:inst:m3	Animacy=Inan|Case=Ins|Gender=Masc|Number=Sing	4	iobj	4:iobj	_
+7	Rzeki	rzeka	NOUN	subst:sg:gen:f	Case=Gen|Gender=Fem|Number=Sing	6	nmod:arg	6:nmod:arg	SpaceAfter=No
+8	”	”	PUNCT	interp	PunctSide=Fin|PunctType=Quot	6	punct	6:punct	_
+9	przez	przez	ADP	prep:acc:nwok	AdpType=Prep|Variant=Short	11	case	11:case	Case=Acc
+10	ówczesną	ówczesny	ADJ	adj:sg:acc:f:pos	Case=Acc|Degree=Pos|Gender=Fem|Number=Sing	11	amod	11:amod	_
+11	burmistrz	burmistrz	NOUN	subst:sg:acc:f	Case=Acc|Gender=Fem|Number=Sing	4	obl:agent	4:obl:agent	_
+12	Brisbane	Brisbane	PROPN	subst:sg:gen:n:ncol	Case=Gen|Gender=Neut|Number=Sing	11	nmod:arg	11:nmod:arg	_
+13	Sallyanne	Sallyanne	PROPN	subst:sg:nom:f	Case=Nom|Gender=Fem|Number=Sing	11	appos	11:appos	_
+14	Atkinson	Atkinson	PROPN	subst:sg:nom:f	Case=Nom|Gender=Fem|Number=Sing	13	flat	13:flat	SpaceAfter=No
+15	.	.	PUNCT	interp	PunctType=Peri	4	punct	4:punct	_
+
+# sent_id = w01137068
+# parallel_id = pud/w01137068
+# text = W przemówieniu do rządu wkrótce po przekroczeniu granicy przez Niemców Chamberlain obarczył winą zarówno Niemcy, jak Austrię.
+# text_en = In addressing the Cabinet shortly after German forces crossed the border, Chamberlain placed blame on both Germany and Austria.
+1	W	w	ADP	prep:loc:nwok	AdpType=Prep|Variant=Short	2	case	2:case	Case=Loc
+2	przemówieniu	przemówienie	NOUN	subst:sg:loc:n:ncol	Case=Loc|Gender=Neut|Number=Sing	12	obl	12:obl	_
+3	do	do	ADP	prep:gen	AdpType=Prep	4	case	4:case	Case=Gen
+4	rządu	rząd	NOUN	subst:sg:gen:m3	Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing	2	nmod:arg	2:nmod:arg	_
+5	wkrótce	wkrótce	ADV	adv	_	7	advmod	7:advmod	_
+6	po	po	ADP	prep:loc	AdpType=Prep	7	case	7:case	Case=Loc
+7	przekroczeniu	przekroczyć	NOUN	ger:sg:loc:n:perf:aff	Aspect=Perf|Case=Loc|Gender=Neut|Number=Sing|Polarity=Pos|VerbForm=Vnoun	12	obl	12:obl	_
+8	granicy	granica	NOUN	subst:sg:gen:f	Case=Gen|Gender=Fem|Number=Sing	7	obj	7:obj	_
+9	przez	przez	ADP	prep:acc:nwok	AdpType=Prep|Variant=Short	10	case	10:case	Case=Acc
+10	Niemców	Niemiec	PROPN	subst:pl:acc:m1	Animacy=Hum|Case=Acc|Gender=Masc|Number=Plur	7	nmod:arg	7:nmod:arg	_
+11	Chamberlain	Chamberlain	PROPN	subst:sg:nom:m1	Animacy=Hum|Case=Nom|Gender=Masc|Number=Sing	12	nsubj	12:nsubj	_
+12	obarczył	obarczyć	VERB	praet:sg:m1:perf	Animacy=Hum|Aspect=Perf|Gender=Masc|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	0	root	0:root	_
+13	winą	wina	NOUN	subst:sg:inst:f	Case=Ins|Gender=Fem|Number=Sing	12	iobj	12:iobj	_
+14	zarówno	zarówno	CCONJ	conj	_	15	cc:preconj	15:cc:preconj	_
+15	Niemcy	Niemcy	PROPN	subst:pl:acc:n:pt	Case=Acc|Gender=Neut|Number=Ptan	12	iobj	12:iobj	SpaceAfter=No
+16	,	,	PUNCT	interp	PunctType=Comm	18	punct	18:punct	_
+17	jak	jak	CCONJ	conj	_	18	cc	18:cc	_
+18	Austrię	Austria	PROPN	subst:sg:acc:f	Case=Acc|Gender=Fem|Number=Sing	15	conj	12:iobj|15:conj	SpaceAfter=No
+19	.	.	PUNCT	interp	PunctType=Peri	12	punct	12:punct	_
+
+# sent_id = n01069014
+# parallel_id = pud/n01069014
+# text = Tymczasem była żona rządowego szefa dyscypliny partyjnej rozpoczęła kampanię w celu zajęcia stanowiska.
+# text_en = Meanwhile, the estranged wife of a government whip has launched her campaign to take the seat.
+1	Tymczasem	tymczasem	CCONJ	conj	_	8	cc	8:cc	_
+2	była	były	ADJ	adj:sg:nom:f:pos	Case=Nom|Degree=Pos|Gender=Fem|Number=Sing	3	amod	3:amod	_
+3	żona	żona	NOUN	subst:sg:nom:f	Case=Nom|Gender=Fem|Number=Sing	8	nsubj	8:nsubj	_
+4	rządowego	rządowy	ADJ	adj:sg:gen:m1:pos	Animacy=Hum|Case=Gen|Degree=Pos|Gender=Masc|Number=Sing	5	amod	5:amod	_
+5	szefa	szef	NOUN	subst:sg:gen:m1	Animacy=Hum|Case=Gen|Gender=Masc|Number=Sing	3	nmod	3:nmod	_
+6	dyscypliny	dyscyplina	NOUN	subst:sg:gen:f	Case=Gen|Gender=Fem|Number=Sing	5	nmod:arg	5:nmod:arg	_
+7	partyjnej	partyjny	ADJ	adj:sg:gen:f:pos	Case=Gen|Degree=Pos|Gender=Fem|Number=Sing	6	amod	6:amod	_
+8	rozpoczęła	rozpocząć	VERB	praet:sg:f:perf	Aspect=Perf|Gender=Fem|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	0	root	0:root	_
+9	kampanię	kampania	NOUN	subst:sg:acc:f	Case=Acc|Gender=Fem|Number=Sing	8	obj	8:obj	_
+10	w	w	ADP	prep:loc:nwok	AdpType=Prep|ExtPos=ADP|Variant=Short	12	case	12:case	Case=Loc
+11	celu	cel	NOUN	subst:sg:loc:m3	Animacy=Inan|Case=Loc|Gender=Masc|Number=Sing	10	fixed	10:fixed	_
+12	zajęcia	zająć	NOUN	ger:sg:gen:n:perf:aff	Aspect=Perf|Case=Gen|Gender=Neut|Number=Sing|Polarity=Pos|VerbForm=Vnoun	8	obl	8:obl	_
+13	stanowiska	stanowisko	NOUN	subst:sg:gen:n:ncol	Case=Gen|Gender=Neut|Number=Sing	12	obj	12:obj	SpaceAfter=No
+14	.	.	PUNCT	interp	PunctType=Peri	8	punct	8:punct	_
+
+# sent_id = w01082055
+# parallel_id = pud/w01082055
+# text = Przez całą wojnę Pearl Harbor było często wykorzystywane w amerykańskiej propagandzie.
+# text_en = Throughout the war, Pearl Harbor was frequently used in American propaganda.
+1	Przez	przez	ADP	prep:acc:nwok	AdpType=Prep|Variant=Short	3	case	3:case	Case=Acc
+2	całą	cały	ADJ	adj:sg:acc:f:pos	Case=Acc|Degree=Pos|Gender=Fem|Number=Sing	3	amod	3:amod	_
+3	wojnę	wojna	NOUN	subst:sg:acc:f	Case=Acc|Gender=Fem|Number=Sing	8	obl	8:obl	_
+4	Pearl	Pearl	PROPN	subst:sg:nom:m3	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	8	nsubj:pass	8:nsubj:pass	_
+5	Harbor	Harbor	PROPN	subst:sg:nom:m3	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	4	flat	4:flat	_
+6	było	być	AUX	praet:sg:n:imperf	Aspect=Imp|Gender=Neut|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	8	aux:pass	8:aux:pass	_
+7	często	często	ADV	adv:pos	Degree=Pos	8	advmod	8:advmod	_
+8	wykorzystywane	wykorzystywać	ADJ	ppas:sg:nom:n:imperf:aff	Aspect=Imp|Case=Nom|Gender=Neut|Number=Sing|Polarity=Pos|VerbForm=Part|Voice=Pass	0	root	0:root	_
+9	w	w	ADP	prep:loc:nwok	AdpType=Prep|Variant=Short	11	case	11:case	Case=Loc
+10	amerykańskiej	amerykański	ADJ	adj:sg:loc:f:pos	Case=Loc|Degree=Pos|Gender=Fem|Number=Sing	11	amod	11:amod	_
+11	propagandzie	propaganda	NOUN	subst:sg:loc:f	Case=Loc|Gender=Fem|Number=Sing	8	obl:arg	8:obl:arg	SpaceAfter=No
+12	.	.	PUNCT	interp	PunctType=Peri	8	punct	8:punct	_
+
+# sent_id = w01105057
+# parallel_id = pud/w01105057
+# text = Odniósł taki sukces, że wojsko nadal korzystało z niego przez wiele lat po wojnie, a w niektórych krajach był wciąż w użyciu w latach 80.
+# text_en = It was so successful that the military continued to use it for many years after the war, and it was still in use in some countries in the 1980s.
+1	Odniósł	odnieść	VERB	praet:sg:m3:perf:nagl	Animacy=Inan|Aspect=Perf|Gender=Masc|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	0	root	0:root	_
+2	taki	taki	DET	adj:sg:acc:m3:pos	Animacy=Inan|Case=Acc|Gender=Masc|Number=Sing|PronType=Dem	3	det	3:det	_
+3	sukces	sukces	NOUN	subst:sg:acc:m3	Animacy=Inan|Case=Acc|Gender=Masc|Number=Sing	1	obj	1:obj	SpaceAfter=No
+4	,	,	PUNCT	interp	PunctType=Comm	8	punct	8:punct	_
+5	że	że	SCONJ	comp	_	8	mark	8:mark|24:mark	_
+6	wojsko	wojsko	NOUN	subst:sg:nom:n:ncol	Case=Nom|Gender=Neut|Number=Sing	8	nsubj	8:nsubj	_
+7	nadal	nadal	ADV	adv	_	8	advmod	8:advmod	_
+8	korzystało	korzystać	VERB	praet:sg:n:imperf	Aspect=Imp|Gender=Neut|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	3	ccomp	3:ccomp	_
+9	z	z	ADP	prep:gen:nwok	AdpType=Prep|Variant=Short	10	case	10:case	Case=Gen
+10	niego	on	PRON	ppron3:sg:gen:m3:ter:akc:praep	Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing|Person=3|PrepCase=Pre|PronType=Prs|Variant=Long	8	obl:arg	8:obl:arg	_
+11	przez	przez	ADP	prep:acc:nwok	AdpType=Prep|Variant=Short	13	case	13:case	Case=Acc
+12	wiele	wiele	DET	num:pl:acc:m3:rec	Animacy=Inan|Case=Acc|Gender=Masc|Number=Plur|PronType=Ind	13	det:numgov	13:det:numgov	_
+13	lat	rok	NOUN	subst:pl:gen:m3	Animacy=Inan|Case=Gen|Gender=Masc|Number=Plur	8	obl	8:obl	_
+14	po	po	ADP	prep:loc	AdpType=Prep	15	case	15:case	Case=Loc
+15	wojnie	wojna	NOUN	subst:sg:loc:f	Case=Loc|Gender=Fem|Number=Sing	8	obl	8:obl	SpaceAfter=No
+16	,	,	PUNCT	interp	PunctType=Comm	24	punct	24:punct	_
+17	a	a	CCONJ	conj	_	24	cc	24:cc	_
+18	w	w	ADP	prep:loc:nwok	AdpType=Prep|Variant=Short	20	case	20:case	Case=Loc
+19	niektórych	niektóry	DET	adj:pl:loc:m3:pos	Animacy=Inan|Case=Loc|Gender=Masc|Number=Plur|PronType=Ind	20	det	20:det	_
+20	krajach	kraj	NOUN	subst:pl:loc:m3	Animacy=Inan|Case=Loc|Gender=Masc|Number=Plur	24	obl	24:obl	_
+21	był	być	AUX	praet:sg:m3:imperf	Animacy=Inan|Aspect=Imp|Gender=Masc|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	24	cop	24:cop	_
+22	wciąż	wciąż	ADV	adv	_	24	advmod	24:advmod	_
+23	w	w	ADP	prep:loc:nwok	AdpType=Prep|Variant=Short	24	case	24:case	Case=Loc
+24	użyciu	użycie	NOUN	subst:sg:loc:n:ncol	Case=Loc|Gender=Neut|Number=Sing	8	conj	3:ccomp|8:conj	_
+25	w	w	ADP	prep:loc:nwok	AdpType=Prep|Variant=Short	26	case	26:case	Case=Loc
+26	latach	rok	NOUN	subst:pl:loc:m3	Animacy=Inan|Case=Loc|Gender=Masc|Number=Plur	24	obl	24:obl	_
+27	80	80	ADJ	adj:pl:loc:m3:pos	Animacy=Inan|Case=Loc|Degree=Pos|Gender=Masc|Number=Plur|NumForm=Digit|NumType=Ord	26	amod	26:amod	SpaceAfter=No
+28	.	.	PUNCT	interp	PunctType=Peri	1	punct	1:punct	_
+
+# sent_id = w01020019
+# parallel_id = pud/w01020019
+# text = Dwiema spośród najważniejszych cywilizacji śródziemnomorskich klasycznego antyku, z których obie intensywnie kolonizowały wybrzeża Morza Śródziemnego, były greckie państwa-miasta oraz Fenicjanie.
+# text_en = Two of the most notable Mediterranean civilisations in classical antiquity were the Greek city states and the Phoenicians, both of which extensively colonised the coastlines of the Mediterranean.
+1	Dwiema	dwa	NUM	num:pl:inst:f:congr:ncol	Case=Ins|Gender=Fem|Number=Plur|NumForm=Word	0	root	0:root	_
+2	spośród	spośród	ADP	prep:gen	AdpType=Prep	4	case	4:case	Case=Gen
+3	najważniejszych	ważny	ADJ	adj:pl:gen:f:sup	Case=Gen|Degree=Sup|Gender=Fem|Number=Plur	4	amod	4:amod	_
+4	cywilizacji	cywilizacja	NOUN	subst:pl:gen:f	Case=Gen|Gender=Fem|Number=Plur	1	obl	1:obl	_
+5	śródziemnomorskich	śródziemnomorski	ADJ	adj:pl:gen:f:pos	Case=Gen|Degree=Pos|Gender=Fem|Number=Plur	4	amod	4:amod	_
+6	klasycznego	klasyczny	ADJ	adj:sg:gen:m3:pos	Animacy=Inan|Case=Gen|Degree=Pos|Gender=Masc|Number=Sing	7	amod	7:amod	_
+7	antyku	antyk	NOUN	subst:sg:gen:m3	Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing	4	nmod	4:nmod	SpaceAfter=No
+8	,	,	PUNCT	interp	PunctType=Comm	13	punct	13:punct	_
+9	z	z	ADP	prep:gen:nwok	AdpType=Prep|Variant=Short	10	case	10:case	Case=Gen
+10	których	który	DET	adj:pl:gen:f:pos	Case=Gen|Gender=Fem|Number=Plur|PronType=Rel	13	obl	13:obl	_
+11	obie	oba	DET	num:pl:nom:f:congr:ncol	Case=Nom|Gender=Fem|Number=Plur|PronType=Ind	13	nsubj	13:nsubj	_
+12	intensywnie	intensywnie	ADV	adv:pos	Degree=Pos	13	advmod	13:advmod	_
+13	kolonizowały	kolonizować	VERB	praet:pl:f:imperf	Aspect=Imp|Gender=Fem|Mood=Ind|Number=Plur|Tense=Past|VerbForm=Fin|Voice=Act	1	acl:relcl	1:acl:relcl	_
+14	wybrzeża	wybrzeże	NOUN	subst:pl:acc:n:ncol	Case=Acc|Gender=Neut|Number=Plur	13	obj	13:obj	_
+15	Morza	Morze	PROPN	subst:sg:gen:n:ncol	Case=Gen|Gender=Neut|Number=Sing	14	nmod	14:nmod	_
+16	Śródziemnego	Śródziemny	ADJ	adj:sg:gen:n:pos	Case=Gen|Degree=Pos|Gender=Neut|Number=Sing	15	amod:flat	15:amod:flat	SpaceAfter=No
+17	,	,	PUNCT	interp	PunctType=Comm	13	punct	13:punct	_
+18	były	być	AUX	praet:pl:n:imperf	Aspect=Imp|Gender=Neut|Mood=Ind|Number=Plur|Tense=Past|VerbForm=Fin|Voice=Act	1	cop	1:cop	_
+19	greckie	grecki	ADJ	adj:pl:nom:n:pos	Case=Nom|Degree=Pos|Gender=Neut|Number=Plur	20	amod	20:amod|22:amod	_
+20	państwa	państwo	NOUN	subst:pl:nom:n:ncol	Case=Nom|Gender=Neut|Number=Plur	1	nsubj	1:nsubj	SpaceAfter=No
+21	-	-	PUNCT	interp	PunctType=Dash	22	punct	22:punct	SpaceAfter=No
+22	miasta	miasto	NOUN	subst:pl:nom:n:ncol	Case=Nom|Gender=Neut|Number=Plur	20	conj	20:conj	_
+23	oraz	oraz	CCONJ	conj	_	24	cc	24:cc	_
+24	Fenicjanie	Fenicjanin	PROPN	subst:pl:nom:m1	Animacy=Hum|Case=Nom|Gender=Masc|Number=Plur	20	conj	1:nsubj|20:conj	SpaceAfter=No
+25	.	.	PUNCT	interp	PunctType=Peri	1	punct	1:punct	_
+
+# sent_id = n01101003
+# parallel_id = pud/n01101003
+# text = To potencjalnie najpoważniejsza interwencja Pekinu od czasu przejęcia Hongkongu od Wielkiej Brytanii w 1997 r.
+# text_en = The intervention is potentially the most far-reaching by Beijing since the 1997 handover of Hong Kong from the UK.
+1	To	to	AUX	pred	Mood=Ind|Tense=Pres|VerbForm=Fin|VerbType=Quasi	4	cop	4:cop	_
+2	potencjalnie	potencjalnie	ADV	adv:pos	Degree=Pos	3	advmod	3:advmod	_
+3	najpoważniejsza	poważny	ADJ	adj:sg:nom:f:sup	Case=Nom|Degree=Sup|Gender=Fem|Number=Sing	4	amod	4:amod	_
+4	interwencja	interwencja	NOUN	subst:sg:nom:f	Case=Nom|Gender=Fem|Number=Sing	0	root	0:root	_
+5	Pekinu	Pekin	PROPN	subst:sg:gen:m3	Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing	4	nmod	4:nmod	_
+6	od	od	ADP	prep:gen:nwok	AdpType=Prep|Variant=Short	7	case	7:case	Case=Gen
+7	czasu	czas	NOUN	subst:sg:gen:m3	Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing	4	obl	4:obl	_
+8	przejęcia	przejąć	NOUN	ger:sg:gen:n:perf:aff	Aspect=Perf|Case=Gen|Gender=Neut|Number=Sing|Polarity=Pos|VerbForm=Vnoun	7	nmod:arg	7:nmod:arg	_
+9	Hongkongu	Hongkong	PROPN	subst:sg:gen:m3	Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing	8	obj	8:obj	_
+10	od	od	ADP	prep:gen:nwok	AdpType=Prep|Variant=Short	12	case	12:case	Case=Gen
+11	Wielkiej	Wielki	ADJ	adj:sg:gen:f:pos	Case=Gen|Degree=Pos|Gender=Fem|Number=Sing	12	amod:flat	12:amod:flat	_
+12	Brytanii	Brytania	PROPN	subst:sg:gen:f	Case=Gen|Gender=Fem|Number=Sing	8	nmod:arg	8:nmod:arg	_
+13	w	w	ADP	prep:loc:nwok	AdpType=Prep|Variant=Short	15	case	15:case	Case=Loc
+14	1997	1997	ADJ	adj:sg:loc:m3:pos	Animacy=Inan|Case=Loc|Degree=Pos|Gender=Masc|Number=Sing|NumForm=Digit|NumType=Ord	15	amod:flat	15:amod:flat	_
+15	r	rok	NOUN	brev:pun	Abbr=Yes	8	nmod	8:nmod	SpaceAfter=No
+16	.	.	PUNCT	interp	PunctType=Peri	4	punct	4:punct	_
+
+# sent_id = n01051007
+# parallel_id = pud/n01051007
+# text = Jest to najczęstszy guz u niemowląt, występujący raz na 35000 urodzeń.
+# text_en = It is the most common tumour found in babies, occurring in one of every 35,000 births.
+1	Jest	być	AUX	fin:sg:ter:imperf	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	aux	4:aux	_
+2	to	to	AUX	pred	Mood=Ind|Tense=Pres|VerbForm=Fin|VerbType=Quasi	4	cop	4:cop	_
+3	najczęstszy	częsty	ADJ	adj:sg:nom:m3:sup	Animacy=Inan|Case=Nom|Degree=Sup|Gender=Masc|Number=Sing	4	amod	4:amod	_
+4	guz	guz	NOUN	subst:sg:nom:m3	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	0	root	0:root	_
+5	u	u	ADP	prep:gen	AdpType=Prep	6	case	6:case	Case=Gen
+6	niemowląt	niemowlę	NOUN	subst:pl:gen:n:col	Case=Gen|Gender=Neut|Number=Plur|NumType=Sets	4	obl	4:obl	SpaceAfter=No
+7	,	,	PUNCT	interp	PunctType=Comm	8	punct	8:punct	_
+8	występujący	występować	ADJ	pact:sg:nom:m3:imperf:aff	Animacy=Inan|Aspect=Imp|Case=Nom|Gender=Masc|Number=Sing|Polarity=Pos|VerbForm=Part|Voice=Act	4	amod	4:amod	_
+9	raz	raz	NOUN	subst:sg:acc:m3	Animacy=Inan|Case=Acc|Gender=Masc|Number=Sing	8	obl	8:obl	_
+10	na	na	ADP	prep:acc	AdpType=Prep	12	case	12:case	Case=Acc
+11	35000	35000	NUM	num:pl:acc:n:rec	Case=Acc|Gender=Neut|Number=Plur|NumForm=Digit|NumType=Card	12	nummod:gov	12:nummod:gov	_
+12	urodzeń	urodzenie	NOUN	subst:pl:gen:n:ncol	Case=Gen|Gender=Neut|Number=Plur	9	nmod:arg	9:nmod:arg	SpaceAfter=No
+13	.	.	PUNCT	interp	PunctType=Peri	4	punct	4:punct	_
+
+# sent_id = n01116018
+# parallel_id = pud/n01116018
+# text = Skąd bierze się cała ta jej energia? I ten głos, który może wzbudzić falę uderzeniową?
+# text_en = Where does all her energy come from? Or that voice, which can blast out with a force to induce shockwaves?
+1	Skąd	skąd	ADV	adv	PronType=Int	2	advmod	2:advmod	_
+2	bierze	brać	VERB	fin:sg:ter:imperf	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	0:root	_
+3	się	się	PRON	part	PronType=Prs|Reflex=Yes	2	expl:pv	2:expl:pv	_
+4	cała	cały	ADJ	adj:sg:nom:f:pos	Case=Nom|Degree=Pos|Gender=Fem|Number=Sing	7	amod	7:amod	_
+5	ta	ten	DET	adj:sg:nom:f:pos	Case=Nom|Gender=Fem|Number=Sing|PronType=Dem	7	det	7:det	_
+6	jej	on	PRON	ppron3:sg:gen:f:ter:akc:npraep	Case=Gen|Gender=Fem|Number=Sing|Person=3|PrepCase=Npr|PronType=Prs|Variant=Long	7	nmod:poss	7:nmod:poss	_
+7	energia	energia	NOUN	subst:sg:nom:f	Case=Nom|Gender=Fem|Number=Sing	2	nsubj	2:nsubj	SpaceAfter=No
+8	?	?	PUNCT	interp	PunctType=Qest	2	punct	2:punct	_
+9	I	i	CCONJ	conj	_	11	cc	11:cc	_
+10	ten	ten	DET	adj:sg:nom:m3:pos	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing|PronType=Dem	11	det	11:det	_
+11	głos	głos	NOUN	subst:sg:nom:m3	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	2	conj	0:root|2:conj	SpaceAfter=No
+12	,	,	PUNCT	interp	PunctType=Comm	14	punct	14:punct	_
+13	który	który	DET	adj:sg:nom:m3:pos	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing|PronType=Rel	14	nsubj	14:nsubj	_
+14	może	móc	VERB	fin:sg:ter:imperf	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	11	acl:relcl	11:acl:relcl	_
+15	wzbudzić	wzbudzić	VERB	inf:perf	Aspect=Perf|VerbForm=Inf|Voice=Act	14	xcomp	14:xcomp	_
+16	falę	fala	NOUN	subst:sg:acc:f	Case=Acc|Gender=Fem|Number=Sing	15	obj	15:obj	_
+17	uderzeniową	uderzeniowy	ADJ	adj:sg:acc:f:pos	Case=Acc|Degree=Pos|Gender=Fem|Number=Sing	16	amod	16:amod	SpaceAfter=No
+18	?	?	PUNCT	interp	PunctType=Qest	11	punct	11:punct	_
+
+# sent_id = w05005086
+# parallel_id = pud/w05005086
+# text = Wyprawa została poprowadzona przez generała Josepha Burgoyne’a, który zamierzał dotrzeć do Albany.
+# text_en = The expedition was led by General Joseph Burgoyne who intended to reach Albany.
+1	Wyprawa	wyprawa	NOUN	subst:sg:nom:f	Case=Nom|Gender=Fem|Number=Sing	3	nsubj:pass	3:nsubj:pass	_
+2	została	zostać	AUX	praet:sg:f:perf	Aspect=Perf|Gender=Fem|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	3	aux:pass	3:aux:pass	_
+3	poprowadzona	poprowadzić	ADJ	ppas:sg:nom:f:perf:aff	Aspect=Perf|Case=Nom|Gender=Fem|Number=Sing|Polarity=Pos|VerbForm=Part|Voice=Pass	0	root	0:root	_
+4	przez	przez	ADP	prep:acc:nwok	AdpType=Prep|Variant=Short	5	case	5:case	Case=Acc
+5	generała	generał	NOUN	subst:sg:acc:m1	Animacy=Hum|Case=Acc|Gender=Masc|Number=Sing	3	obl:agent	3:obl:agent	_
+6	Josepha	Joseph	PROPN	subst:sg:acc:m1	Animacy=Hum|Case=Acc|Gender=Masc|Number=Sing	5	appos	5:appos	_
+7	Burgoyne’a	Burgoyne	PROPN	subst:sg:acc:m1	Animacy=Hum|Case=Acc|Gender=Masc|Number=Sing	6	flat	6:flat	SpaceAfter=No
+8	,	,	PUNCT	interp	PunctType=Comm	10	punct	10:punct	_
+9	który	który	DET	adj:sg:nom:m1:pos	Animacy=Hum|Case=Nom|Gender=Masc|Number=Sing|PronType=Rel	10	nsubj	10:nsubj	_
+10	zamierzał	zamierzać	VERB	praet:sg:m1:imperf	Animacy=Hum|Aspect=Imp|Gender=Masc|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	5	acl:relcl	5:acl:relcl	_
+11	dotrzeć	dotrzeć	VERB	inf:perf	Aspect=Perf|VerbForm=Inf|Voice=Act	10	xcomp	10:xcomp	_
+12	do	do	ADP	prep:gen	AdpType=Prep	13	case	13:case	Case=Gen
+13	Albany	Albana	PROPN	subst:sg:gen:f	Case=Gen|Gender=Fem|Number=Sing	11	obl	11:obl	SpaceAfter=No
+14	.	.	PUNCT	interp	PunctType=Peri	3	punct	3:punct	_
+
+# sent_id = n01045010
+# parallel_id = pud/n01045010
+# text = „Nie powinno mieć miejsca przyznawanie uprzywilejowanej pozycji w kontaktach z rządem, ani pozory takiej pozycji, w przypadku jednostek lub organizacji, które udzieliły wsparcia finansowego politykom lub partiom politycznym” – można przeczytać w wytycznych.
+# text_en = "There should be no preferential access to government, or appearance of preferential access, accorded to individuals or organizations because they have made financial contributions to politicians and political parties," the guidelines read.
+1	„	„	PUNCT	interp	PunctSide=Ini|PunctType=Quot	35	punct	35:punct	SpaceAfter=No
+2	Nie	nie	PART	part	Polarity=Neg	3	advmod:neg	3:advmod:neg	_
+3	powinno	powinien	VERB	winien:sg:n:imperf	Aspect=Imp|Gender=Neut|Mood=Ind|Number=Sing|Tense=Pres|VerbForm=Fin|VerbType=Mod|Voice=Act	35	parataxis:obj	35:parataxis:obj	_
+4	mieć	mieć	VERB	inf:imperf	Aspect=Imp|VerbForm=Inf|Voice=Act	3	xcomp	3:xcomp	_
+5	miejsca	miejsce	NOUN	subst:sg:gen:n:ncol	Case=Gen|Gender=Neut|Number=Sing	4	iobj	4:iobj	_
+6	przyznawanie	przyznawać	NOUN	ger:sg:acc:n:imperf:aff	Aspect=Imp|Case=Acc|Gender=Neut|Number=Sing|Polarity=Pos|VerbForm=Vnoun	3	nsubj	3:nsubj	_
+7	uprzywilejowanej	uprzywilejowany	ADJ	adj:sg:gen:f:pos	Case=Gen|Degree=Pos|Gender=Fem|Number=Sing	8	amod	8:amod	_
+8	pozycji	pozycja	NOUN	subst:sg:gen:f	Case=Gen|Gender=Fem|Number=Sing	6	obj	6:obj	_
+9	w	w	ADP	prep:loc:nwok	AdpType=Prep|Variant=Short	10	case	10:case	Case=Loc
+10	kontaktach	kontakt	NOUN	subst:pl:loc:m3	Animacy=Inan|Case=Loc|Gender=Masc|Number=Plur	6	nmod:arg	6:nmod:arg	_
+11	z	z	ADP	prep:inst:nwok	AdpType=Prep|Variant=Short	12	case	12:case	Case=Ins
+12	rządem	rząd	NOUN	subst:sg:inst:m3	Animacy=Inan|Case=Ins|Gender=Masc|Number=Sing	10	nmod:arg	10:nmod:arg	SpaceAfter=No
+13	,	,	PUNCT	interp	PunctType=Comm	15	punct	15:punct	_
+14	ani	ani	CCONJ	conj	_	15	cc	15:cc	_
+15	pozory	pozór	NOUN	subst:pl:acc:m3	Animacy=Inan|Case=Acc|Gender=Masc|Number=Plur	6	conj	3:nsubj|6:conj	_
+16	takiej	taki	DET	adj:sg:gen:f:pos	Case=Gen|Gender=Fem|Number=Sing|PronType=Dem	17	det	17:det	_
+17	pozycji	pozycja	NOUN	subst:sg:gen:f	Case=Gen|Gender=Fem|Number=Sing	15	nmod	15:nmod	SpaceAfter=No
+18	,	,	PUNCT	interp	PunctType=Comm	21	punct	21:punct	_
+19	w	w	ADP	prep:loc:nwok	AdpType=Prep|ExtPos=ADP|Variant=Short	21	case	21:case|23:case	Case=Loc
+20	przypadku	przypadek	NOUN	subst:sg:loc:m3	Animacy=Inan|Case=Loc|Gender=Masc|Number=Sing	19	fixed	19:fixed	_
+21	jednostek	jednostka	NOUN	subst:pl:gen:f	Case=Gen|Gender=Fem|Number=Plur	3	obl	3:obl	_
+22	lub	lub	CCONJ	conj	_	23	cc	23:cc	_
+23	organizacji	organizacja	NOUN	subst:pl:gen:f	Case=Gen|Gender=Fem|Number=Plur	21	conj	3:obl|21:conj	SpaceAfter=No
+24	,	,	PUNCT	interp	PunctType=Comm	26	punct	26:punct	_
+25	które	który	DET	adj:pl:nom:f:pos	Case=Nom|Gender=Fem|Number=Plur|PronType=Rel	26	nsubj	26:nsubj	_
+26	udzieliły	udzielić	VERB	praet:pl:f:perf	Aspect=Perf|Gender=Fem|Mood=Ind|Number=Plur|Tense=Past|VerbForm=Fin|Voice=Act	21	acl:relcl	21:acl:relcl|23:acl:relcl	_
+27	wsparcia	wsparcie	NOUN	subst:sg:gen:n:ncol	Case=Gen|Gender=Neut|Number=Sing	26	obj	26:obj	_
+28	finansowego	finansowy	ADJ	adj:sg:gen:n:pos	Case=Gen|Degree=Pos|Gender=Neut|Number=Sing	27	amod	27:amod	_
+29	politykom	polityk	NOUN	subst:pl:dat:m1	Animacy=Hum|Case=Dat|Gender=Masc|Number=Plur	26	iobj	26:iobj	_
+30	lub	lub	CCONJ	conj	_	31	cc	31:cc	_
+31	partiom	partia	NOUN	subst:pl:dat:f	Case=Dat|Gender=Fem|Number=Plur	29	conj	26:iobj|29:conj	_
+32	politycznym	polityczny	ADJ	adj:pl:dat:f:pos	Case=Dat|Degree=Pos|Gender=Fem|Number=Plur	31	amod	31:amod	SpaceAfter=No
+33	”	”	PUNCT	interp	PunctSide=Fin|PunctType=Quot	35	punct	35:punct	_
+34	–	–	PUNCT	interp	PunctType=Dash	35	punct	35:punct	_
+35	można	można	VERB	pred	Mood=Ind|Tense=Pres|VerbForm=Fin|VerbType=Quasi	0	root	0:root	_
+36	przeczytać	przeczytać	VERB	inf:perf	Aspect=Perf|VerbForm=Inf|Voice=Act	35	xcomp	35:xcomp	_
+37	w	w	ADP	prep:loc:nwok	AdpType=Prep|Variant=Short	38	case	38:case	Case=Loc
+38	wytycznych	wytyczna	NOUN	subst:pl:loc:f	Case=Loc|Gender=Fem|Number=Plur	36	obl	36:obl	SpaceAfter=No
+39	.	.	PUNCT	interp	PunctType=Peri	35	punct	35:punct	_
+
+# sent_id = w04001027
+# parallel_id = pud/w04001027
+# text = W niższej części znajdują się trzy palmy pochylające się nad morzem, które symbolizują miłość, jaką mieszkańcy wyspy darzą swoją ziemię.
+# text_en = In the lower part, there are three palm trees overlooking the sea, which represent the love that the people of this Island have for their land.
+1	W	w	ADP	prep:loc:nwok	AdpType=Prep|Variant=Short	3	case	3:case	Case=Loc
+2	niższej	niski	ADJ	adj:sg:loc:f:com	Case=Loc|Degree=Cmp|Gender=Fem|Number=Sing	3	amod	3:amod	_
+3	części	część	NOUN	subst:sg:loc:f	Case=Loc|Gender=Fem|Number=Sing	4	obl	4:obl	_
+4	znajdują	znajdować	VERB	fin:pl:ter:imperf	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	0:root	_
+5	się	się	PRON	part	PronType=Prs|Reflex=Yes	4	expl:pv	4:expl:pv	_
+6	trzy	trzy	NUM	num:pl:nom:f:congr:ncol	Case=Nom|Gender=Fem|Number=Plur|NumForm=Word	7	nummod	7:nummod	_
+7	palmy	palma	NOUN	subst:pl:nom:f	Case=Nom|Gender=Fem|Number=Plur	4	nsubj	4:nsubj	_
+8	pochylające	pochylać	ADJ	pact:pl:nom:f:imperf:aff	Aspect=Imp|Case=Nom|Gender=Fem|Number=Plur|Polarity=Pos|VerbForm=Part|Voice=Act	7	amod	7:amod	_
+9	się	się	PRON	part	PronType=Prs|Reflex=Yes	8	expl:pv	8:expl:pv	_
+10	nad	nad	ADP	prep:inst:nwok	AdpType=Prep|Variant=Short	11	case	11:case	Case=Ins
+11	morzem	morze	NOUN	subst:sg:inst:n:ncol	Case=Ins|Gender=Neut|Number=Sing	8	obl:arg	8:obl:arg	SpaceAfter=No
+12	,	,	PUNCT	interp	PunctType=Comm	14	punct	14:punct	_
+13	które	który	DET	adj:pl:nom:f:pos	Case=Nom|Gender=Fem|Number=Plur|PronType=Rel	14	nsubj	14:nsubj	_
+14	symbolizują	symbolizować	VERB	fin:pl:ter:imperf	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	7	acl:relcl	7:acl:relcl	_
+15	miłość	miłość	NOUN	subst:sg:acc:f	Case=Acc|Gender=Fem|Number=Sing	14	obj	14:obj	SpaceAfter=No
+16	,	,	PUNCT	interp	PunctType=Comm	20	punct	20:punct	_
+17	jaką	jaki	DET	adj:sg:inst:f:pos	Case=Ins|Gender=Fem|Number=Sing|PronType=Rel	20	iobj	20:iobj	_
+18	mieszkańcy	mieszkaniec	NOUN	subst:pl:nom:m1	Animacy=Hum|Case=Nom|Gender=Masc|Number=Plur	20	nsubj	20:nsubj	_
+19	wyspy	wyspa	NOUN	subst:sg:gen:f	Case=Gen|Gender=Fem|Number=Sing	18	nmod:arg	18:nmod:arg	_
+20	darzą	darzyć	VERB	fin:pl:ter:imperf	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	15	acl:relcl	15:acl:relcl	_
+21	swoją	swój	DET	adj:sg:acc:f:pos	Case=Acc|Gender=Fem|Number=Sing|Poss=Yes|PronType=Prs|Reflex=Yes	22	det:poss	22:det:poss	_
+22	ziemię	ziemia	NOUN	subst:sg:acc:f	Case=Acc|Gender=Fem|Number=Sing	20	obj	20:obj	SpaceAfter=No
+23	.	.	PUNCT	interp	PunctType=Peri	4	punct	4:punct	_
+
+# sent_id = w01049082
+# parallel_id = pud/w01049082
+# text = Pierwszą i najważniejszą było zapewnienie otwartej przestrzeni mieszkańcom miasta oraz lokalnej ludności szybko rozwijającego się obszaru.
+# text_en = First and foremost was the provision of open space for the benefit of townspeople and local residents within an area that was being rapidly built up.
+1	Pierwszą	pierwszy	ADJ	adj:sg:inst:f:pos	Case=Ins|Degree=Pos|Gender=Fem|Number=Sing	0	root	0:root	_
+2	i	i	CCONJ	conj	_	3	cc	3:cc	_
+3	najważniejszą	ważny	ADJ	adj:sg:inst:f:sup	Case=Ins|Degree=Sup|Gender=Fem|Number=Sing	1	conj	0:root|1:conj	_
+4	było	być	AUX	praet:sg:n:imperf	Aspect=Imp|Gender=Neut|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	1	cop	1:cop|3:cop	_
+5	zapewnienie	zapewnić	NOUN	ger:sg:nom:n:perf:aff	Aspect=Perf|Case=Nom|Gender=Neut|Number=Sing|Polarity=Pos|VerbForm=Vnoun	1	nsubj	1:nsubj|3:nsubj	_
+6	otwartej	otwarty	ADJ	adj:sg:gen:f:pos	Case=Gen|Degree=Pos|Gender=Fem|Number=Sing	7	amod	7:amod	_
+7	przestrzeni	przestrzeń	NOUN	subst:sg:gen:f	Case=Gen|Gender=Fem|Number=Sing	5	obj	5:obj	_
+8	mieszkańcom	mieszkaniec	NOUN	subst:pl:dat:m1	Animacy=Hum|Case=Dat|Gender=Masc|Number=Plur	5	iobj	5:iobj	_
+9	miasta	miasto	NOUN	subst:sg:gen:n:ncol	Case=Gen|Gender=Neut|Number=Sing	8	nmod:arg	8:nmod:arg	_
+10	oraz	oraz	CCONJ	conj	_	12	cc	12:cc	_
+11	lokalnej	lokalny	ADJ	adj:sg:gen:f:pos	Case=Gen|Degree=Pos|Gender=Fem|Number=Sing	12	amod	12:amod	_
+12	ludności	ludność	NOUN	subst:sg:gen:f	Case=Gen|Gender=Fem|Number=Sing	8	conj	5:iobj|8:conj	_
+13	szybko	szybko	ADV	adv:pos	Degree=Pos	14	advmod	14:advmod	_
+14	rozwijającego	rozwijać	ADJ	pact:sg:gen:m3:imperf:aff	Animacy=Inan|Aspect=Imp|Case=Gen|Gender=Masc|Number=Sing|Polarity=Pos|VerbForm=Part|Voice=Act	16	amod	16:amod	_
+15	się	się	PRON	part	PronType=Prs|Reflex=Yes	14	expl:pv	14:expl:pv	_
+16	obszaru	obszar	NOUN	subst:sg:gen:m3	Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing	12	nmod:arg	12:nmod:arg	SpaceAfter=No
+17	.	.	PUNCT	interp	PunctType=Peri	1	punct	1:punct	_
+
+# sent_id = w01105056
+# parallel_id = pud/w01105056
+# text = System był prosty, bezpośredni i działał dobrze nawet z nieprzeszkolonymi wcześniej pilotami.
+# text_en = The system was simple, direct, and worked well, even with previously untrained pilots.
+1	System	system	NOUN	subst:sg:nom:m3	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	3	nsubj	3:nsubj|7:nsubj	_
+2	był	być	AUX	praet:sg:m3:imperf	Animacy=Inan|Aspect=Imp|Gender=Masc|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	3	cop	3:cop|5:cop	_
+3	prosty	prosty	ADJ	adj:sg:nom:m3:pos	Animacy=Inan|Case=Nom|Degree=Pos|Gender=Masc|Number=Sing	0	root	0:root	SpaceAfter=No
+4	,	,	PUNCT	interp	PunctType=Comm	5	punct	5:punct	_
+5	bezpośredni	bezpośredni	ADJ	adj:sg:nom:m3:pos	Animacy=Inan|Case=Nom|Degree=Pos|Gender=Masc|Number=Sing	3	conj	3:conj	_
+6	i	i	CCONJ	conj	_	7	cc	7:cc	_
+7	działał	działać	VERB	praet:sg:m3:imperf	Animacy=Inan|Aspect=Imp|Gender=Masc|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	3	conj	0:root|3:conj	_
+8	dobrze	dobrze	ADV	adv:pos	Degree=Pos	7	advmod	7:advmod	_
+9	nawet	nawet	PART	part	_	13	advmod:emph	13:advmod:emph	_
+10	z	z	ADP	prep:inst:nwok	AdpType=Prep|Variant=Short	13	case	13:case	Case=Ins
+11	nieprzeszkolonymi	przeszkolić	ADJ	ppas:pl:inst:m1:perf:neg	Animacy=Hum|Aspect=Perf|Case=Ins|Gender=Masc|Number=Plur|Polarity=Neg|VerbForm=Part|Voice=Pass	13	amod	13:amod	_
+12	wcześniej	wcześnie	ADV	adv:com	Degree=Cmp	11	advmod	11:advmod	_
+13	pilotami	pilot	NOUN	subst:pl:inst:m1	Animacy=Hum|Case=Ins|Gender=Masc|Number=Plur	7	obl:arg	7:obl:arg	SpaceAfter=No
+14	.	.	PUNCT	interp	PunctType=Peri	3	punct	3:punct	_
+
+# sent_id = n04007023
+# parallel_id = pud/n04007023
+# text = Zostanie poddany ocenie.
+# text_en = It will go for assessment.
+1	Zostanie	zostać	AUX	fin:sg:ter:perf	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Fin|Voice=Act	2	aux:pass	2:aux:pass	_
+2	poddany	poddać	ADJ	ppas:sg:nom:m1:perf:aff	Animacy=Hum|Aspect=Perf|Case=Nom|Gender=Masc|Number=Sing|Polarity=Pos|VerbForm=Part|Voice=Pass	0	root	0:root	_
+3	ocenie	ocena	NOUN	subst:sg:dat:f	Case=Dat|Gender=Fem|Number=Sing	2	iobj	2:iobj	SpaceAfter=No
+4	.	.	PUNCT	interp	PunctType=Peri	2	punct	2:punct	_
+
+# sent_id = n01087018
+# parallel_id = pud/n01087018
+# text = Myślę, że właśnie dlatego zanurzyli się we wzorach i kolorach.
+# text_en = I think that’s why they immersed themselves in pattern and colour.
+1	Myślę	myśleć	VERB	fin:sg:pri:imperf	Aspect=Imp|Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	0:root	SpaceAfter=No
+2	,	,	PUNCT	interp	PunctType=Comm	6	punct	6:punct	_
+3	że	że	SCONJ	comp	_	6	mark	6:mark	_
+4	właśnie	właśnie	PART	part	_	5	advmod:emph	5:advmod:emph	_
+5	dlatego	dlatego	ADV	adv	PronType=Dem	6	advmod	6:advmod	_
+6	zanurzyli	zanurzyć	VERB	praet:pl:m1:perf	Animacy=Hum|Aspect=Perf|Gender=Masc|Mood=Ind|Number=Plur|Tense=Past|VerbForm=Fin|Voice=Act	1	ccomp	1:ccomp	_
+7	się	się	PRON	part	PronType=Prs|Reflex=Yes	6	expl:pv	6:expl:pv	_
+8	we	w	ADP	prep:loc:wok	AdpType=Prep|Variant=Long	9	case	9:case|11:case	Case=Loc
+9	wzorach	wzór	NOUN	subst:pl:loc:m3	Animacy=Inan|Case=Loc|Gender=Masc|Number=Plur	6	obl:arg	6:obl:arg	_
+10	i	i	CCONJ	conj	_	11	cc	11:cc	_
+11	kolorach	kolor	NOUN	subst:pl:loc:m3	Animacy=Inan|Case=Loc|Gender=Masc|Number=Plur	9	conj	6:obl:arg|9:conj	SpaceAfter=No
+12	.	.	PUNCT	interp	PunctType=Peri	1	punct	1:punct	_
+
+# sent_id = n01144023
+# parallel_id = pud/n01144023
+# text = Wciąż pojawiał się w mojej stodole, więc żartowałem z tym facetem, że wyraźnie nie chce być sprzedany.
+# text_en = He kept on turning up at my barn and I joked to the guy that clearly he didn't want to be sold.
+1	Wciąż	wciąż	ADV	adv	_	2	advmod	2:advmod	_
+2	pojawiał	pojawiać	VERB	praet:sg:m1:imperf	Animacy=Hum|Aspect=Imp|Gender=Masc|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	0	root	0:root	_
+3	się	się	PRON	part	PronType=Prs|Reflex=Yes	2	expl:pv	2:expl:pv	_
+4	w	w	ADP	prep:loc:nwok	AdpType=Prep|Variant=Short	6	case	6:case	Case=Loc
+5	mojej	mój	DET	adj:sg:loc:f:pos	Case=Loc|Gender=Fem|Number=Sing|Number[psor]=Sing|Person=1|Poss=Yes|PronType=Prs	6	det:poss	6:det:poss	_
+6	stodole	stodoła	NOUN	subst:sg:loc:f	Case=Loc|Gender=Fem|Number=Sing	2	obl	2:obl	SpaceAfter=No
+7	,	,	PUNCT	interp	PunctType=Comm	9	punct	9:punct	_
+8	więc	więc	SCONJ	comp	_	9	mark	9:mark	_
+9-10	żartowałem	_	_	_	_	_	_	_	_
+9	żartował	żartować	VERB	praet:sg:m1:imperf	Animacy=Hum|Aspect=Imp|Gender=Masc|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	2	advcl	2:advcl	_
+10	em	być	AUX	aglt:sg:pri:imperf:wok	Aspect=Imp|Number=Sing|Person=1|Variant=Long	9	aux:clitic	9:aux:clitic	_
+11	z	z	ADP	prep:inst:nwok	AdpType=Prep|Variant=Short	13	case	13:case	Case=Ins
+12	tym	ten	DET	adj:sg:inst:m1:pos	Animacy=Hum|Case=Ins|Gender=Masc|Number=Sing|PronType=Dem	13	det	13:det	_
+13	facetem	facet	NOUN	subst:sg:inst:m1	Animacy=Hum|Case=Ins|Gender=Masc|Number=Sing	9	obl:arg	9:obl:arg	SpaceAfter=No
+14	,	,	PUNCT	interp	PunctType=Comm	18	punct	18:punct	_
+15	że	że	SCONJ	comp	_	18	mark	18:mark	_
+16	wyraźnie	wyraźnie	ADV	adv:pos	Degree=Pos	18	advmod	18:advmod	_
+17	nie	nie	PART	part	Polarity=Neg	18	advmod:neg	18:advmod:neg	_
+18	chce	chcieć	VERB	fin:sg:ter:imperf	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	9	ccomp	9:ccomp	_
+19	być	być	AUX	inf:imperf	Aspect=Imp|VerbForm=Inf|Voice=Act	20	aux:pass	20:aux:pass	_
+20	sprzedany	sprzedać	ADJ	ppas:sg:nom:m1:perf:aff	Animacy=Hum|Aspect=Perf|Case=Nom|Gender=Masc|Number=Sing|Polarity=Pos|VerbForm=Part|Voice=Pass	18	xcomp	18:xcomp	SpaceAfter=No
+21	.	.	PUNCT	interp	PunctType=Peri	2	punct	2:punct	_
+
+# sent_id = n02042026
+# parallel_id = pud/n02042026
+# text = Pokolenie smartfona dostało aplikację, na jaką zasługiwało, w której w najlepszym wypadku najbardziej idiotyczna sytuacja zdobywa milionową widownię.
+# text_en = The smartphone generation received an app it deserved, where, in the best case scenario, the most idiotic situation received an audience of millions.
+1	Pokolenie	pokolenie	NOUN	subst:sg:nom:n:ncol	Case=Nom|Gender=Neut|Number=Sing	3	nsubj	3:nsubj	_
+2	smartfona	smartfon	NOUN	subst:sg:gen:m2	Animacy=Nhum|Case=Gen|Gender=Masc|Number=Sing	1	nmod	1:nmod	_
+3	dostało	dostać	VERB	praet:sg:n:perf	Aspect=Perf|Gender=Neut|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	0	root	0:root	_
+4	aplikację	aplikacja	NOUN	subst:sg:acc:f	Case=Acc|Gender=Fem|Number=Sing	3	iobj	3:iobj	SpaceAfter=No
+5	,	,	PUNCT	interp	PunctType=Comm	8	punct	8:punct	_
+6	na	na	ADP	prep:acc	AdpType=Prep	7	case	7:case	Case=Acc
+7	jaką	jaki	DET	adj:sg:acc:f:pos	Case=Acc|Gender=Fem|Number=Sing|PronType=Rel	8	obl:arg	8:obl:arg	_
+8	zasługiwało	zasługiwać	VERB	praet:sg:n:imperf	Aspect=Imp|Gender=Neut|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	4	acl:relcl	4:acl:relcl	SpaceAfter=No
+9	,	,	PUNCT	interp	PunctType=Comm	18	punct	18:punct	_
+10	w	w	ADP	prep:loc:nwok	AdpType=Prep|Variant=Short	11	case	11:case	Case=Loc
+11	której	który	DET	adj:sg:loc:f:pos	Case=Loc|Gender=Fem|Number=Sing|PronType=Rel	18	obl	18:obl	_
+12	w	w	ADP	prep:loc:nwok	AdpType=Prep|Variant=Short	14	case	14:case	Case=Loc
+13	najlepszym	dobry	ADJ	adj:sg:loc:m3:sup	Animacy=Inan|Case=Loc|Degree=Sup|Gender=Masc|Number=Sing	14	amod	14:amod	_
+14	wypadku	wypadek	NOUN	subst:sg:loc:m3	Animacy=Inan|Case=Loc|Gender=Masc|Number=Sing	18	obl	18:obl	_
+15	najbardziej	bardzo	ADV	adv:sup	Degree=Sup	16	advmod	16:advmod	_
+16	idiotyczna	idiotyczny	ADJ	adj:sg:nom:f:pos	Case=Nom|Degree=Pos|Gender=Fem|Number=Sing	17	amod	17:amod	_
+17	sytuacja	sytuacja	NOUN	subst:sg:nom:f	Case=Nom|Gender=Fem|Number=Sing	18	nsubj	18:nsubj	_
+18	zdobywa	zdobywać	VERB	fin:sg:ter:imperf	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	acl:relcl	4:acl:relcl	_
+19	milionową	milionowy	ADJ	adj:sg:acc:f:pos	Case=Acc|Degree=Pos|Gender=Fem|Number=Sing	20	amod	20:amod	_
+20	widownię	widownia	NOUN	subst:sg:acc:f	Case=Acc|Gender=Fem|Number=Sing	18	obj	18:obj	SpaceAfter=No
+21	.	.	PUNCT	interp	PunctType=Peri	3	punct	3:punct	_
+
+# sent_id = n01029007
+# parallel_id = pud/n01029007
+# text = Jako zapalony gitarzysta, zagrał tam koncert jeszcze w tym samym roku.
+# text_en = A keen guitarist, he played a concert there the same year.
+1	Jako	jako	SCONJ	comp	ConjType=Pred	3	mark	3:mark	_
+2	zapalony	zapalony	ADJ	adj:sg:nom:m1:pos	Animacy=Hum|Case=Nom|Degree=Pos|Gender=Masc|Number=Sing	3	amod	3:amod	_
+3	gitarzysta	gitarzysta	NOUN	subst:sg:nom:m1	Animacy=Hum|Case=Nom|Gender=Masc|Number=Sing	5	obl	5:obl	SpaceAfter=No
+4	,	,	PUNCT	interp	PunctType=Comm	3	punct	3:punct	_
+5	zagrał	zagrać	VERB	praet:sg:m1:perf	Animacy=Hum|Aspect=Perf|Gender=Masc|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	0	root	0:root	_
+6	tam	tam	ADV	adv	PronType=Dem	5	advmod	5:advmod	_
+7	koncert	koncert	NOUN	subst:sg:acc:m3	Animacy=Inan|Case=Acc|Gender=Masc|Number=Sing	5	obj	5:obj	_
+8	jeszcze	jeszcze	PART	part	_	12	advmod:emph	12:advmod:emph	_
+9	w	w	ADP	prep:loc:nwok	AdpType=Prep|Variant=Short	12	case	12:case	Case=Loc
+10	tym	ten	DET	adj:sg:loc:m3:pos	Animacy=Inan|Case=Loc|ExtPos=DET|Gender=Masc|Number=Sing|PronType=Dem	12	det	12:det	_
+11	samym	sam	ADJ	adj:sg:loc:m3:pos	Animacy=Inan|Case=Loc|Degree=Pos|Gender=Masc|Number=Sing	10	fixed	10:fixed	_
+12	roku	rok	NOUN	subst:sg:loc:m3	Animacy=Inan|Case=Loc|Gender=Masc|Number=Sing	5	obl	5:obl	SpaceAfter=No
+13	.	.	PUNCT	interp	PunctType=Peri	5	punct	5:punct	_
+
+# sent_id = n01116009
+# parallel_id = pud/n01116009
+# text = Zaczynała w RSC w połowie lat 60., grając pacjentkę szpitala dla obłąkanych w „Marat/Sade”.
+# text_en = She started out at the RSC in the mid-Sixties playing an asylum-inmate in Marat/Sade.
+1	Zaczynała	zaczynać	VERB	praet:sg:f:imperf	Aspect=Imp|Gender=Fem|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	0	root	0:root	_
+2	w	w	ADP	prep:loc:nwok	AdpType=Prep|Variant=Short	3	case	3:case	Case=Loc
+3	RSC	RSC	PROPN	subst:sg:loc:n:ncol	Case=Loc|Gender=Neut|Number=Sing	1	obl	1:obl	_
+4	w	w	ADP	prep:loc:nwok	AdpType=Prep|Variant=Short	5	case	5:case	Case=Loc
+5	połowie	połowa	NOUN	subst:sg:loc:f	Case=Loc|Gender=Fem|Number=Sing	1	obl	1:obl	_
+6	lat	rok	NOUN	subst:pl:gen:m3	Animacy=Inan|Case=Gen|Gender=Masc|Number=Plur	5	nmod:arg	5:nmod:arg	_
+7	60	60	ADJ	adj:pl:gen:m3:pos	Animacy=Inan|Case=Gen|Degree=Pos|Gender=Masc|Number=Plur|NumForm=Digit|NumType=Ord	6	amod	6:amod	SpaceAfter=No
+8	.	.	PUNCT	interp	PunctType=Peri	7	punct	7:punct	SpaceAfter=No
+9	,	,	PUNCT	interp	PunctType=Comm	10	punct	10:punct	_
+10	grając	grać	VERB	pcon:imperf	Aspect=Imp|Tense=Pres|VerbForm=Conv|Voice=Act	1	advcl	1:advcl	_
+11	pacjentkę	pacjentka	NOUN	subst:sg:acc:f	Case=Acc|Gender=Fem|Number=Sing	10	obj	10:obj	_
+12	szpitala	szpital	NOUN	subst:sg:gen:m3	Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing	11	nmod:arg	11:nmod:arg	_
+13	dla	dla	ADP	prep:gen	AdpType=Prep	14	case	14:case	Case=Gen
+14	obłąkanych	obłąkany	NOUN	subst:pl:gen:m1	Animacy=Hum|Case=Gen|Gender=Masc|Number=Plur	12	nmod	12:nmod	_
+15	w	w	ADP	prep:loc:nwok	AdpType=Prep|Variant=Short	17	case	17:case|19:case	Case=Loc
+16	„	„	PUNCT	interp	PunctSide=Ini|PunctType=Quot	17	punct	17:punct	SpaceAfter=No
+17	Marat	Marat	PROPN	subst:sg:loc:f	Case=Loc|Gender=Fem|Number=Sing	12	nmod	12:nmod	SpaceAfter=No
+18	/	/	PUNCT	interp	PunctType=Slsh	19	punct	19:punct	SpaceAfter=No
+19	Sade	Sade	PROPN	subst:sg:loc:n:ncol	Case=Loc|Gender=Neut|Number=Sing	17	conj	12:nmod|17:conj	SpaceAfter=No
+20	”	”	PUNCT	interp	PunctSide=Fin|PunctType=Quot	17	punct	17:punct	SpaceAfter=No
+21	.	.	PUNCT	interp	PunctType=Peri	1	punct	1:punct	_
+
+# sent_id = n02073024
+# parallel_id = pud/n02073024
+# text = Jak na razie ugoda między Aounem a Haririm zbliżyła do siebie wrogie frakcje.
+# text_en = For the time being, the deal between Aoun and Hariri has brought the two enemy factions closer together.
+1	Jak	jak	SCONJ	comp	_	3	mark	3:mark	_
+2	na	na	ADP	prep:loc	AdpType=Prep	3	case	3:case	Case=Loc
+3	razie	raz	NOUN	subst:sg:loc:m3	Animacy=Inan|Case=Loc|Gender=Masc|Number=Sing	9	advcl	9:advcl	_
+4	ugoda	ugoda	NOUN	subst:sg:nom:f	Case=Nom|Gender=Fem|Number=Sing	9	nsubj	9:nsubj	_
+5	między	między	ADP	prep:inst	AdpType=Prep	6	case	6:case|8:case	Case=Ins
+6	Aounem	Aoun	PROPN	subst:sg:inst:m1	Animacy=Hum|Case=Ins|Gender=Masc|Number=Sing	4	nmod:arg	4:nmod:arg	_
+7	a	a	CCONJ	conj	_	8	cc	8:cc	_
+8	Haririm	Hariri	PROPN	subst:sg:inst:m1	Animacy=Hum|Case=Ins|Gender=Masc|Number=Sing	6	conj	4:nmod:arg|6:conj	_
+9	zbliżyła	zbliżyć	VERB	praet:sg:f:perf	Aspect=Perf|Gender=Fem|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	0	root	0:root	_
+10	do	do	ADP	prep:gen	AdpType=Prep	11	case	11:case	Case=Gen
+11	siebie	siebie	PRON	siebie:gen	Case=Gen|PronType=Prs|Reflex=Yes	9	obl:arg	9:obl:arg	_
+12	wrogie	wrogi	ADJ	adj:pl:acc:f:pos	Case=Acc|Degree=Pos|Gender=Fem|Number=Plur	13	amod	13:amod	_
+13	frakcje	frakcja	NOUN	subst:pl:acc:f	Case=Acc|Gender=Fem|Number=Plur	9	obj	9:obj	SpaceAfter=No
+14	.	.	PUNCT	interp	PunctType=Peri	9	punct	9:punct	_
+
+# sent_id = n01073023
+# parallel_id = pud/n01073023
+# text = Czyżby ich boskie prawo do tytułu najlepszych na świecie nie było już zapewnione?
+# text_en = Was their divine right to the mantle as the world’s best no longer warranted?
+1	Czyżby	czyżby	PART	part	PartType=Int	13	advmod	13:advmod	_
+2	ich	on	PRON	ppron3:pl:gen:m1:ter:akc:npraep	Animacy=Hum|Case=Gen|Gender=Masc|Number=Plur|Person=3|PrepCase=Npr|PronType=Prs|Variant=Long	4	nmod:poss	4:nmod:poss	_
+3	boskie	boski	ADJ	adj:sg:nom:n:pos	Case=Nom|Degree=Pos|Gender=Neut|Number=Sing	4	amod	4:amod	_
+4	prawo	prawo	NOUN	subst:sg:nom:n:ncol	Case=Nom|Gender=Neut|Number=Sing	13	nsubj:pass	13:nsubj:pass	_
+5	do	do	ADP	prep:gen	AdpType=Prep	6	case	6:case	Case=Gen
+6	tytułu	tytuł	NOUN	subst:sg:gen:m3	Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing	4	nmod	4:nmod	_
+7	najlepszych	dobry	ADJ	adj:pl:gen:m1:sup	Animacy=Hum|Case=Gen|Degree=Sup|Gender=Masc|Number=Plur	6	amod	6:amod	_
+8	na	na	ADP	prep:loc	AdpType=Prep	9	case	9:case	Case=Loc
+9	świecie	świat	NOUN	subst:sg:loc:m3	Animacy=Inan|Case=Loc|Gender=Masc|Number=Sing	7	obl	7:obl	_
+10	nie	nie	PART	part	Polarity=Neg	11	advmod:neg	11:advmod:neg	_
+11	było	być	AUX	praet:sg:n:imperf	Aspect=Imp|Gender=Neut|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	13	aux:pass	13:aux:pass	_
+12	już	już	PART	part	_	13	advmod:emph	13:advmod:emph	_
+13	zapewnione	zapewnić	ADJ	ppas:sg:nom:n:perf:aff	Aspect=Perf|Case=Nom|Gender=Neut|Number=Sing|Polarity=Pos|VerbForm=Part|Voice=Pass	0	root	0:root	SpaceAfter=No
+14	?	?	PUNCT	interp	PunctType=Qest	13	punct	13:punct	_
+
+# sent_id = n01131007
+# parallel_id = pud/n01131007
+# text = Ponad 5,7 miliona mieszkańców Florydy oddało już głos w ramach dwutygodniowego, bezpośredniego głosowania przedterminowego.
+# text_en = More than 5.7 million Floridians have already hit the polls after about two weeks of in-person early voting.
+1	Ponad	ponad	PART	part	_	2	advmod:emph	2:advmod:emph	_
+2	5,7	5,7	NUM	num:pl:nom:m1:rec	Animacy=Hum|Case=Nom|Gender=Masc|Number=Plur|NumForm=Digit|NumType=Card	4	nummod:gov	4:nummod:gov	_
+3	miliona	milion	NOUN	subst:sg:gen:m3	Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing	2	flat	2:flat	_
+4	mieszkańców	mieszkaniec	NOUN	subst:pl:gen:m1	Animacy=Hum|Case=Gen|Gender=Masc|Number=Plur	6	nsubj	6:nsubj	_
+5	Florydy	Floryda	PROPN	subst:sg:gen:f	Case=Gen|Gender=Fem|Number=Sing	4	nmod:arg	4:nmod:arg	_
+6	oddało	oddać	VERB	praet:sg:n:perf	Aspect=Perf|Gender=Neut|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	0	root	0:root	_
+7	już	już	PART	part	_	6	advmod:emph	6:advmod:emph	_
+8	głos	głos	NOUN	subst:sg:acc:m3	Animacy=Inan|Case=Acc|Gender=Masc|Number=Sing	6	obj	6:obj	_
+9	w	w	ADP	prep:loc:nwok	AdpType=Prep|ExtPos=ADP|Variant=Short	14	case	14:case	Case=Loc
+10	ramach	ramy	NOUN	subst:pl:loc:n:pt	Case=Loc|Gender=Neut|Number=Ptan	9	fixed	9:fixed	_
+11	dwutygodniowego	dwutygodniowy	ADJ	adj:sg:gen:n:pos	Case=Gen|Degree=Pos|Gender=Neut|Number=Sing	14	amod	14:amod	SpaceAfter=No
+12	,	,	PUNCT	interp	PunctType=Comm	13	punct	13:punct	_
+13	bezpośredniego	bezpośredni	ADJ	adj:sg:gen:n:pos	Case=Gen|Degree=Pos|Gender=Neut|Number=Sing	11	conj	11:conj|14:amod	_
+14	głosowania	głosowanie	NOUN	subst:sg:gen:n:ncol	Case=Gen|Gender=Neut|Number=Sing	6	obl	6:obl	_
+15	przedterminowego	przedterminowy	ADJ	adj:sg:gen:n:pos	Case=Gen|Degree=Pos|Gender=Neut|Number=Sing	14	amod	14:amod	SpaceAfter=No
+16	.	.	PUNCT	interp	PunctType=Peri	6	punct	6:punct	_
+
+# sent_id = w05004031
+# parallel_id = pud/w05004031
+# text = Jest to część od tej drugiej granicy aż do granicy zewnętrznej, wyobrażonej linii, która łączy latarnię morską w Punta del Este z latarnią morską w Punta Rasa.
+# text_en = It is the portion from this second boundary up to the outer boundary, the imaginary line that connects the lighthouse landmark at Punta del Este to the lighthouse landmark at Punta Rasa.
+1	Jest	być	AUX	fin:sg:ter:imperf	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	aux	3:aux	_
+2	to	to	AUX	pred	Mood=Ind|Tense=Pres|VerbForm=Fin|VerbType=Quasi	3	cop	3:cop	_
+3	część	część	NOUN	subst:sg:nom:f	Case=Nom|Gender=Fem|Number=Sing	0	root	0:root	_
+4	od	od	ADP	prep:gen:nwok	AdpType=Prep|Variant=Short	7	case	7:case	Case=Gen
+5	tej	ten	DET	adj:sg:gen:f:pos	Case=Gen|Gender=Fem|Number=Sing|PronType=Dem	7	det	7:det	_
+6	drugiej	drugi	ADJ	adj:sg:gen:f:pos	Case=Gen|Degree=Pos|Gender=Fem|Number=Sing	7	amod	7:amod	_
+7	granicy	granica	NOUN	subst:sg:gen:f	Case=Gen|Gender=Fem|Number=Sing	3	nmod	3:nmod	_
+8	aż	aż	PART	part	_	10	advmod:emph	10:advmod:emph	_
+9	do	do	ADP	prep:gen	AdpType=Prep	10	case	10:case	Case=Gen
+10	granicy	granica	NOUN	subst:sg:gen:f	Case=Gen|Gender=Fem|Number=Sing	3	nmod	3:nmod	_
+11	zewnętrznej	zewnętrzny	ADJ	adj:sg:gen:f:pos	Case=Gen|Degree=Pos|Gender=Fem|Number=Sing	10	amod	10:amod	SpaceAfter=No
+12	,	,	PUNCT	interp	PunctType=Comm	14	punct	14:punct	_
+13	wyobrażonej	wyobrazić	ADJ	ppas:sg:gen:f:perf:aff	Aspect=Perf|Case=Gen|Gender=Fem|Number=Sing|Polarity=Pos|VerbForm=Part|Voice=Pass	14	amod	14:amod	_
+14	linii	linia	NOUN	subst:sg:gen:f	Case=Gen|Gender=Fem|Number=Sing	10	appos	10:appos	SpaceAfter=No
+15	,	,	PUNCT	interp	PunctType=Comm	17	punct	17:punct	_
+16	która	który	DET	adj:sg:nom:f:pos	Case=Nom|Gender=Fem|Number=Sing|PronType=Rel	17	nsubj	17:nsubj	_
+17	łączy	łączyć	VERB	fin:sg:ter:imperf	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	10	acl:relcl	10:acl:relcl	_
+18	latarnię	latarnia	NOUN	subst:sg:acc:f	Case=Acc|Gender=Fem|Number=Sing	17	obj	17:obj	_
+19	morską	morski	ADJ	adj:sg:acc:f:pos	Case=Acc|Degree=Pos|Gender=Fem|Number=Sing	18	amod	18:amod	_
+20	w	w	ADP	prep:loc:nwok	AdpType=Prep|Variant=Short	21	case	21:case	Case=Loc
+21	Punta	Punta	PROPN	subst:sg:loc:n:ncol	Case=Loc|Gender=Neut|Number=Sing	18	nmod	18:nmod	_
+22	del	del	X	frag	Foreign=Yes	21	flat	21:flat	_
+23	Este	Este	PROPN	subst:sg:loc:n:ncol	Case=Loc|Gender=Neut|Number=Sing	22	flat	22:flat	_
+24	z	z	ADP	prep:inst:nwok	AdpType=Prep|Variant=Short	25	case	25:case	Case=Ins
+25	latarnią	latarnia	NOUN	subst:sg:inst:f	Case=Ins|Gender=Fem|Number=Sing	17	obl:arg	17:obl:arg	_
+26	morską	morski	ADJ	adj:sg:inst:f:pos	Case=Ins|Degree=Pos|Gender=Fem|Number=Sing	25	amod	25:amod	_
+27	w	w	ADP	prep:loc:nwok	AdpType=Prep|Variant=Short	28	case	28:case	Case=Loc
+28	Punta	Punta	PROPN	subst:sg:loc:n:ncol	Case=Loc|Gender=Neut|Number=Sing	25	nmod	25:nmod	_
+29	Rasa	rasa	NOUN	subst:sg:loc:n:ncol	Case=Loc|Gender=Neut|Number=Sing	28	nmod:flat	28:nmod:flat	SpaceAfter=No
+30	.	.	PUNCT	interp	PunctType=Peri	3	punct	3:punct	_
+
+# sent_id = n01079015
+# parallel_id = pud/n01079015
+# text = W rogu jest dziewczyna w chuście i dżinsach, tak niepozorna, że biorę ją za kolejną asystentkę.
+# text_en = In the corner is a girl in a headscarf and jeans who looks so unassuming I think it’s another assistant.
+1	W	w	ADP	prep:loc:nwok	AdpType=Prep|Variant=Short	2	case	2:case	Case=Loc
+2	rogu	róg	NOUN	subst:sg:loc:m3	Animacy=Inan|Case=Loc|Gender=Masc|Number=Sing	3	obl	3:obl	_
+3	jest	być	VERB	fin:sg:ter:imperf	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	0:root	_
+4	dziewczyna	dziewczyna	NOUN	subst:sg:nom:f	Case=Nom|Gender=Fem|Number=Sing	3	nsubj	3:nsubj	_
+5	w	w	ADP	prep:loc:nwok	AdpType=Prep|Variant=Short	6	case	6:case|8:case	Case=Loc
+6	chuście	chusta	NOUN	subst:sg:loc:f	Case=Loc|Gender=Fem|Number=Sing	4	nmod	4:nmod	_
+7	i	i	CCONJ	conj	_	8	cc	8:cc	_
+8	dżinsach	dżinsy	NOUN	subst:pl:loc:n:pt	Case=Loc|Gender=Neut|Number=Ptan	6	conj	4:nmod|6:conj	SpaceAfter=No
+9	,	,	PUNCT	interp	PunctType=Comm	11	punct	11:punct	_
+10	tak	tak	ADV	adv:pos	Degree=Pos|PronType=Dem	11	advmod	11:advmod	_
+11	niepozorna	niepozorny	ADJ	adj:sg:nom:f:pos	Case=Nom|Degree=Pos|Gender=Fem|Number=Sing	4	amod	4:amod	SpaceAfter=No
+12	,	,	PUNCT	interp	PunctType=Comm	14	punct	14:punct	_
+13	że	że	SCONJ	comp	_	14	mark	14:mark	_
+14	biorę	brać	VERB	fin:sg:pri:imperf	Aspect=Imp|Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	10	ccomp	10:ccomp	_
+15	ją	on	PRON	ppron3:sg:acc:f:ter:akc:npraep	Case=Acc|Gender=Fem|Number=Sing|Person=3|PrepCase=Npr|PronType=Prs|Variant=Long	14	obj	14:obj	_
+16	za	za	ADP	prep:acc	AdpType=Prep	18	case	18:case	Case=Acc
+17	kolejną	kolejny	ADJ	adj:sg:acc:f:pos	Case=Acc|Degree=Pos|Gender=Fem|Number=Sing	18	amod	18:amod	_
+18	asystentkę	asystentka	NOUN	subst:sg:acc:f	Case=Acc|Gender=Fem|Number=Sing	14	obl:arg	14:obl:arg	SpaceAfter=No
+19	.	.	PUNCT	interp	PunctType=Peri	3	punct	3:punct	_
+
+# sent_id = n01130025
+# parallel_id = pud/n01130025
+# text = Donald Trump jest napuszonym, aroganckim, roszczeniowym człowiekiem, który dba tylko o siebie, a jego temperament jest szkodliwy dla Stanów Zjednoczonych.
+# text_en = Donald Trump is a pompous, arrogant, entitled person that cares about himself, and his temperament is toxic to the United States.
+1	Donald	Donald	PROPN	subst:sg:nom:m1	Animacy=Hum|Case=Nom|Gender=Masc|Number=Sing	9	nsubj	9:nsubj	_
+2	Trump	Trump	PROPN	subst:sg:nom:m1	Animacy=Hum|Case=Nom|Gender=Masc|Number=Sing	1	flat	1:flat	_
+3	jest	być	AUX	fin:sg:ter:imperf	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	9	cop	9:cop	_
+4	napuszonym	napuszony	ADJ	adj:sg:inst:m1:pos	Animacy=Hum|Case=Ins|Degree=Pos|Gender=Masc|Number=Sing	9	amod	9:amod	SpaceAfter=No
+5	,	,	PUNCT	interp	PunctType=Comm	6	punct	6:punct	_
+6	aroganckim	arogancki	ADJ	adj:sg:inst:m1:pos	Animacy=Hum|Case=Ins|Degree=Pos|Gender=Masc|Number=Sing	4	conj	4:conj|9:amod	SpaceAfter=No
+7	,	,	PUNCT	interp	PunctType=Comm	8	punct	8:punct	_
+8	roszczeniowym	roszczeniowy	ADJ	adj:sg:inst:m1:pos	Animacy=Hum|Case=Ins|Degree=Pos|Gender=Masc|Number=Sing	4	conj	4:conj|9:amod	_
+9	człowiekiem	człowiek	NOUN	subst:sg:inst:m1	Animacy=Hum|Case=Ins|Gender=Masc|Number=Sing	0	root	0:root	SpaceAfter=No
+10	,	,	PUNCT	interp	PunctType=Comm	12	punct	12:punct	_
+11	który	który	DET	adj:sg:nom:m1:pos	Animacy=Hum|Case=Nom|Gender=Masc|Number=Sing|PronType=Rel	12	nsubj	12:nsubj	_
+12	dba	dbać	VERB	fin:sg:ter:imperf	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	9	acl:relcl	9:acl:relcl	_
+13	tylko	tylko	PART	part	_	15	advmod:emph	15:advmod:emph	_
+14	o	o	ADP	prep:acc	AdpType=Prep	15	case	15:case	Case=Acc
+15	siebie	siebie	PRON	siebie:acc	Case=Acc|PronType=Prs|Reflex=Yes	12	obl:arg	12:obl:arg	SpaceAfter=No
+16	,	,	PUNCT	interp	PunctType=Comm	21	punct	21:punct	_
+17	a	a	CCONJ	conj	_	21	cc	21:cc	_
+18	jego	on	PRON	ppron3:sg:gen:m1:ter:akc:npraep	Animacy=Hum|Case=Gen|Gender=Masc|Number=Sing|Person=3|PrepCase=Npr|PronType=Prs|Variant=Long	19	nmod:poss	19:nmod:poss	_
+19	temperament	temperament	NOUN	subst:sg:nom:m3	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	21	nsubj	21:nsubj	_
+20	jest	być	AUX	fin:sg:ter:imperf	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	21	cop	21:cop	_
+21	szkodliwy	szkodliwy	ADJ	adj:sg:nom:m3:pos	Animacy=Inan|Case=Nom|Degree=Pos|Gender=Masc|Number=Sing	9	conj	0:root|9:conj	_
+22	dla	dla	ADP	prep:gen	AdpType=Prep	23	case	23:case	Case=Gen
+23	Stanów	Stany	PROPN	subst:pl:gen:n:pt	Case=Gen|Gender=Neut|Number=Ptan	21	obl	21:obl	_
+24	Zjednoczonych	Zjednoczony	ADJ	adj:pl:gen:n:pos	Case=Gen|Degree=Pos|Gender=Neut|Number=Plur	23	amod:flat	23:amod:flat	SpaceAfter=No
+25	.	.	PUNCT	interp	PunctType=Peri	9	punct	9:punct	_
+
+# sent_id = n02083054
+# parallel_id = pud/n02083054
+# text = Nie jest zaskoczeniem, że władze federalne i stanowe zaklasyfikowały Narodowe Dziedzictwo Przyrodnicze jako przedsięwzięcie ogólnokrajowe o najwyższym priorytecie i przypieczętowały to w 2005 r. koalicyjnym kontraktem.
+# text_en = It is no surprise that the federal and state governments have classified the National Natural Heritage as a nation-wide endeavor of the highest priority and have documented it starting in 2005 in a coalition contract.
+1	Nie	nie	PART	part	Polarity=Neg	2	advmod:neg	2:advmod:neg	_
+2	jest	być	AUX	fin:sg:ter:imperf	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	cop	3:cop	_
+3	zaskoczeniem	zaskoczenie	NOUN	subst:sg:inst:n:ncol	Case=Ins|Gender=Neut|Number=Sing	0	root	0:root	SpaceAfter=No
+4	,	,	PUNCT	interp	PunctType=Comm	10	punct	10:punct	_
+5	że	że	SCONJ	comp	_	10	mark	10:mark|21:mark	_
+6	władze	władza	NOUN	subst:pl:nom:f	Case=Nom|Gender=Fem|Number=Plur	10	nsubj	10:nsubj|21:nsubj	_
+7	federalne	federalny	ADJ	adj:pl:nom:f:pos	Case=Nom|Degree=Pos|Gender=Fem|Number=Plur	6	amod	6:amod	_
+8	i	i	CCONJ	conj	_	9	cc	9:cc	_
+9	stanowe	stanowy	ADJ	adj:pl:nom:f:pos	Case=Nom|Degree=Pos|Gender=Fem|Number=Plur	7	conj	6:amod|7:conj	_
+10	zaklasyfikowały	zaklasyfikować	VERB	praet:pl:f:perf	Aspect=Perf|Gender=Fem|Mood=Ind|Number=Plur|Tense=Past|VerbForm=Fin|Voice=Act	3	ccomp	3:ccomp	_
+11	Narodowe	narodowy	ADJ	adj:sg:acc:n:pos	Case=Acc|Degree=Pos|Gender=Neut|Number=Sing	12	amod:flat	12:amod:flat	_
+12	Dziedzictwo	dziedzictwo	NOUN	subst:sg:acc:n:ncol	Case=Acc|Gender=Neut|Number=Sing	10	obj	10:obj	_
+13	Przyrodnicze	przyrodniczy	ADJ	adj:sg:acc:n:pos	Case=Acc|Degree=Pos|Gender=Neut|Number=Sing	12	amod:flat	12:amod:flat	_
+14	jako	jako	SCONJ	comp	ConjType=Pred	15	mark	15:mark	_
+15	przedsięwzięcie	przedsięwzięcie	NOUN	subst:sg:acc:n:ncol	Case=Acc|Gender=Neut|Number=Sing	10	obl	10:obl	_
+16	ogólnokrajowe	ogólnokrajowy	ADJ	adj:sg:acc:n:pos	Case=Acc|Degree=Pos|Gender=Neut|Number=Sing	15	amod	15:amod	_
+17	o	o	ADP	prep:loc	AdpType=Prep	19	case	19:case	Case=Loc
+18	najwyższym	wysoki	ADJ	adj:sg:loc:m3:sup	Animacy=Inan|Case=Loc|Degree=Sup|Gender=Masc|Number=Sing	19	amod	19:amod	_
+19	priorytecie	priorytet	NOUN	subst:sg:loc:m3	Animacy=Inan|Case=Loc|Gender=Masc|Number=Sing	15	nmod	15:nmod	_
+20	i	i	CCONJ	conj	_	21	cc	21:cc	_
+21	przypieczętowały	przypieczętować	VERB	praet:pl:f:perf	Aspect=Perf|Gender=Fem|Mood=Ind|Number=Plur|Tense=Past|VerbForm=Fin|Voice=Act	10	conj	3:ccomp|10:conj	_
+22	to	to	PRON	subst:sg:acc:n:ncol	Case=Acc|Gender=Neut|Number=Sing|PronType=Dem	21	obj	21:obj	_
+23	w	w	ADP	prep:loc:nwok	AdpType=Prep|Variant=Short	25	case	25:case	Case=Loc
+24	2005	2005	ADJ	adj:sg:loc:m3:pos	Animacy=Inan|Case=Loc|Degree=Pos|Gender=Masc|Number=Sing|NumForm=Digit|NumType=Ord	25	amod:flat	25:amod:flat	_
+25	r	rok	NOUN	brev:pun	Abbr=Yes	21	obl	21:obl	SpaceAfter=No
+26	.	.	PUNCT	interp	PunctType=Peri	25	punct	25:punct	_
+27	koalicyjnym	koalicyjny	ADJ	adj:sg:inst:m3:pos	Animacy=Inan|Case=Ins|Degree=Pos|Gender=Masc|Number=Sing	28	amod	28:amod	_
+28	kontraktem	kontrakt	NOUN	subst:sg:inst:m3	Animacy=Inan|Case=Ins|Gender=Masc|Number=Sing	21	iobj	21:iobj	SpaceAfter=No
+29	.	.	PUNCT	interp	PunctType=Peri	3	punct	3:punct	_
+
+# sent_id = w03005016
+# parallel_id = pud/w03005016
+# text = Mniej więcej od VIII w. p.n.e. zaczęły pojawiać się państwa-miasta: małe, niezależne terytoria z własnymi systemami politycznymi.
+# text_en = From about the 8th century BC city states began to appear: small, self-governing territories with their own political systems.
+1	Mniej	mało	ADV	adv:com	Degree=Cmp|ExtPos=PART	5	advmod:emph	5:advmod:emph	_
+2	więcej	dużo	ADV	adv:com	Degree=Cmp	1	fixed	1:fixed	_
+3	od	od	ADP	prep:gen:nwok	AdpType=Prep|Variant=Short	5	case	5:case	Case=Gen
+4	VIII	VIII	ADJ	adj:sg:gen:m3:pos	Animacy=Inan|Case=Gen|Degree=Pos|Gender=Masc|Number=Sing|NumForm=Roman|NumType=Ord	5	amod:flat	5:amod:flat	_
+5	w	wiek	NOUN	brev:pun	Abbr=Yes	9	obl	9:obl	SpaceAfter=No
+6	.	.	PUNCT	interp	PunctType=Peri	5	punct	5:punct	_
+7	p.n.e	przed_naszą_erą	NOUN	brev:pun	Abbr=Yes	5	nmod	5:nmod	SpaceAfter=No
+8	.	.	PUNCT	interp	PunctType=Peri	7	punct	7:punct	_
+9	zaczęły	zacząć	VERB	praet:pl:n:perf	Aspect=Perf|Gender=Neut|Mood=Ind|Number=Plur|Tense=Past|VerbForm=Fin|Voice=Act	0	root	0:root	_
+10	pojawiać	pojawiać	VERB	inf:imperf	Aspect=Imp|VerbForm=Inf|Voice=Act	9	xcomp	9:xcomp	_
+11	się	się	PRON	part	PronType=Prs|Reflex=Yes	10	expl:pv	10:expl:pv	_
+12	państwa	państwo	NOUN	subst:pl:nom:n:ncol	Case=Nom|Gender=Neut|Number=Plur	9	nsubj	9:nsubj	SpaceAfter=No
+13	-	-	PUNCT	interp	PunctType=Dash	14	punct	14:punct	SpaceAfter=No
+14	miasta	miasto	NOUN	subst:pl:nom:n:ncol	Case=Nom|Gender=Neut|Number=Plur	12	conj	9:nsubj|12:conj	SpaceAfter=No
+15	:	:	PUNCT	interp	PunctType=Colo	12	punct	12:punct	_
+16	małe	mały	ADJ	adj:pl:nom:n:pos	Case=Nom|Degree=Pos|Gender=Neut|Number=Plur	19	amod	19:amod	SpaceAfter=No
+17	,	,	PUNCT	interp	PunctType=Comm	18	punct	18:punct	_
+18	niezależne	niezależny	ADJ	adj:pl:nom:n:pos	Case=Nom|Degree=Pos|Gender=Neut|Number=Plur	16	conj	16:conj|19:amod	_
+19	terytoria	terytorium	NOUN	subst:pl:nom:n:ncol	Case=Nom|Gender=Neut|Number=Plur	12	nmod	12:nmod|14:nmod	_
+20	z	z	ADP	prep:inst:nwok	AdpType=Prep|Variant=Short	22	case	22:case	Case=Ins
+21	własnymi	własny	ADJ	adj:pl:inst:m3:pos	Animacy=Inan|Case=Ins|Degree=Pos|Gender=Masc|Number=Plur	22	amod	22:amod	_
+22	systemami	system	NOUN	subst:pl:inst:m3	Animacy=Inan|Case=Ins|Gender=Masc|Number=Plur	19	nmod	19:nmod	_
+23	politycznymi	polityczny	ADJ	adj:pl:inst:m3:pos	Animacy=Inan|Case=Ins|Degree=Pos|Gender=Masc|Number=Plur	22	amod	22:amod	SpaceAfter=No
+24	.	.	PUNCT	interp	PunctType=Peri	9	punct	9:punct	_
+
+# sent_id = w01135038
+# parallel_id = pud/w01135038
+# text = W styczniu 2011 r. Blunt rozpoczęła zdjęcia do amerykańskiego filmu science-fiction „Looper” w reżyserii Riana Johnsona, w którym wystąpili też Bruce Willis i Joseph Gordon-Levitt; film miał premierę we wrześniu 2012.
+# text_en = In January 2011, Blunt began filming an American science-fiction film, Looper, directed by Rian Johnson and co-starring Bruce Willis and Joseph Gordon-Levitt; the film was released in September 2012.
+1	W	w	ADP	prep:loc:nwok	AdpType=Prep|Variant=Short	2	case	2:case	Case=Loc
+2	styczniu	styczeń	NOUN	subst:sg:loc:m3	Animacy=Inan|Case=Loc|Gender=Masc|Number=Sing	7	obl	7:obl	_
+3	2011	2011	ADJ	adj:sg:gen:m3:pos	Animacy=Inan|Case=Gen|Degree=Pos|Gender=Masc|Number=Sing|NumForm=Digit|NumType=Ord	4	amod:flat	4:amod:flat	_
+4	r	rok	NOUN	brev:pun	Abbr=Yes	2	nmod:flat	2:nmod:flat	SpaceAfter=No
+5	.	.	PUNCT	interp	PunctType=Peri	4	punct	4:punct	_
+6	Blunt	Blunt	PROPN	subst:sg:nom:f	Case=Nom|Gender=Fem|Number=Sing	7	nsubj	7:nsubj	_
+7	rozpoczęła	rozpocząć	VERB	praet:sg:f:perf	Aspect=Perf|Gender=Fem|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	0	root	0:root	_
+8	zdjęcia	zdjęcie	NOUN	subst:pl:acc:n:ncol	Case=Acc|Gender=Neut|Number=Plur	7	obj	7:obj	_
+9	do	do	ADP	prep:gen	AdpType=Prep	11	case	11:case	Case=Gen
+10	amerykańskiego	amerykański	ADJ	adj:sg:gen:m3:pos	Animacy=Inan|Case=Gen|Degree=Pos|Gender=Masc|Number=Sing	11	amod	11:amod	_
+11	filmu	film	NOUN	subst:sg:gen:m3	Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing	8	nmod:arg	8:nmod:arg	_
+12	science-fiction	science-fiction	ADJ	adj:sg:gen:m3:pos	Animacy=Inan|Case=Gen|Degree=Pos|Gender=Masc|Number=Sing	11	amod	11:amod	_
+13	„	„	PUNCT	interp	PunctSide=Ini|PunctType=Quot	14	punct	14:punct	SpaceAfter=No
+14	Looper	Looper	PROPN	subst:sg:nom:m3	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	11	nmod	11:nmod	SpaceAfter=No
+15	”	”	PUNCT	interp	PunctSide=Fin|PunctType=Quot	14	punct	14:punct	_
+16	w	w	ADP	prep:loc:nwok	AdpType=Prep|Variant=Short	17	case	17:case	Case=Loc
+17	reżyserii	reżyseria	NOUN	subst:sg:loc:f	Case=Loc|Gender=Fem|Number=Sing	11	nmod	11:nmod	_
+18	Riana	Rian	PROPN	subst:sg:gen:m1	Animacy=Hum|Case=Gen|Gender=Masc|Number=Sing	17	nmod	17:nmod	_
+19	Johnsona	Johnson	PROPN	subst:sg:gen:m1	Animacy=Hum|Case=Gen|Gender=Masc|Number=Sing	18	flat	18:flat	SpaceAfter=No
+20	,	,	PUNCT	interp	PunctType=Comm	23	punct	23:punct	_
+21	w	w	ADP	prep:loc:nwok	AdpType=Prep|Variant=Short	22	case	22:case	Case=Loc
+22	którym	który	DET	adj:sg:loc:m3:pos	Animacy=Inan|Case=Loc|Gender=Masc|Number=Sing|PronType=Rel	23	obl:arg	23:obl:arg	_
+23	wystąpili	wystąpić	VERB	praet:pl:m1:perf	Animacy=Hum|Aspect=Perf|Gender=Masc|Mood=Ind|Number=Plur|Tense=Past|VerbForm=Fin|Voice=Act	11	acl:relcl	11:acl:relcl	_
+24	też	też	PART	part	_	23	advmod:emph	23:advmod:emph	_
+25	Bruce	Bruce	PROPN	subst:sg:nom:m1	Animacy=Hum|Case=Nom|Gender=Masc|Number=Sing	23	nsubj	23:nsubj	_
+26	Willis	Willis	PROPN	subst:sg:nom:m1	Animacy=Hum|Case=Nom|Gender=Masc|Number=Sing	25	flat	25:flat	_
+27	i	i	CCONJ	conj	_	28	cc	28:cc	_
+28	Joseph	Joseph	PROPN	subst:sg:nom:m1	Animacy=Hum|Case=Nom|Gender=Masc|Number=Sing	25	conj	23:nsubj|25:conj	_
+29	Gordon-Levitt	Gordon-Levitt	PROPN	subst:sg:nom:m1	Animacy=Hum|Case=Nom|Gender=Masc|Number=Sing	28	flat	28:flat	SpaceAfter=No
+30	;	;	PUNCT	interp	PunctType=Semi	7	punct	7:punct	_
+31	film	film	NOUN	subst:sg:nom:m3	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	32	nsubj	32:nsubj	_
+32	miał	mieć	VERB	praet:sg:m3:imperf	Animacy=Inan|Aspect=Imp|Gender=Masc|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	7	parataxis	7:parataxis	_
+33	premierę	premiera	NOUN	subst:sg:acc:f	Case=Acc|Gender=Fem|Number=Sing	32	iobj	32:iobj	_
+34	we	w	ADP	prep:loc:wok	AdpType=Prep|Variant=Long	35	case	35:case	Case=Loc
+35	wrześniu	wrzesień	NOUN	subst:sg:loc:m3	Animacy=Inan|Case=Loc|Gender=Masc|Number=Sing	32	obl	32:obl	_
+36	2012	2012	ADJ	adj:sg:gen:m3:pos	Animacy=Inan|Case=Gen|Degree=Pos|Gender=Masc|Number=Sing|NumForm=Digit|NumType=Ord	35	amod:flat	35:amod:flat	SpaceAfter=No
+37	.	.	PUNCT	interp	PunctType=Peri	32	punct	32:punct	_
+
+# sent_id = w01028004
+# parallel_id = pud/w01028004
+# text = Pierwszym i najważniejszym była wpadająca do Missisipi rzeka Ohio.
+# text_en = The first and foremost was the Ohio River, which flowed into the Mississippi River.
+1	Pierwszym	pierwszy	ADJ	adj:sg:inst:m3:pos	Animacy=Inan|Case=Ins|Degree=Pos|Gender=Masc|Number=Sing	0	root	0:root	_
+2	i	i	CCONJ	conj	_	3	cc	3:cc	_
+3	najważniejszym	ważny	ADJ	adj:sg:inst:m3:sup	Animacy=Inan|Case=Ins|Degree=Sup|Gender=Masc|Number=Sing	1	conj	0:root|1:conj	_
+4	była	być	AUX	praet:sg:f:imperf	Aspect=Imp|Gender=Fem|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	1	cop	1:cop|3:cop	_
+5	wpadająca	wpadać	ADJ	pact:sg:nom:f:imperf:aff	Aspect=Imp|Case=Nom|Gender=Fem|Number=Sing|Polarity=Pos|VerbForm=Part|Voice=Act	8	amod	8:amod	_
+6	do	do	ADP	prep:gen	AdpType=Prep	7	case	7:case	Case=Gen
+7	Missisipi	Missisipi	PROPN	subst:sg:gen:n:ncol	Case=Gen|Gender=Neut|Number=Sing	5	obl:arg	5:obl:arg	_
+8	rzeka	rzeka	NOUN	subst:sg:nom:f	Case=Nom|Gender=Fem|Number=Sing	1	nsubj	1:nsubj|3:nsubj	_
+9	Ohio	Ohio	PROPN	subst:sg:nom:f	Case=Nom|Gender=Fem|Number=Sing	8	nmod	8:nmod	SpaceAfter=No
+10	.	.	PUNCT	interp	PunctType=Peri	1	punct	1:punct	_
+
+# sent_id = n01036002
+# parallel_id = pud/n01036002
+# text = Stowarzyszenie reprezentujące agentów nieruchomości w Ontario twierdzi, że należy zrobić więcej w celu ochrony klientów i ukarania agentów, którym udowodniono nieetyczne zachowania.
+# text_en = The association that represents real estate agents in Ontario says more needs to be done to protect consumers and punish agents found to have engaged in unethical behaviour.
+1	Stowarzyszenie	stowarzyszenie	NOUN	subst:sg:nom:n:ncol	Case=Nom|Gender=Neut|Number=Sing	7	nsubj	7:nsubj	_
+2	reprezentujące	reprezentować	ADJ	pact:sg:nom:n:imperf:aff	Aspect=Imp|Case=Nom|Gender=Neut|Number=Sing|Polarity=Pos|VerbForm=Part|Voice=Act	1	amod	1:amod	_
+3	agentów	agent	NOUN	subst:pl:acc:m1	Animacy=Hum|Case=Acc|Gender=Masc|Number=Plur	2	obj	2:obj	_
+4	nieruchomości	nieruchomość	NOUN	subst:sg:gen:f	Case=Gen|Gender=Fem|Number=Sing	3	nmod:arg	3:nmod:arg	_
+5	w	w	ADP	prep:loc:nwok	AdpType=Prep|Variant=Short	6	case	6:case	Case=Loc
+6	Ontario	Ontario	PROPN	subst:sg:loc:n:ncol	Case=Loc|Gender=Neut|Number=Sing	2	obl	2:obl	_
+7	twierdzi	twierdzić	VERB	fin:sg:ter:imperf	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	0:root	SpaceAfter=No
+8	,	,	PUNCT	interp	PunctType=Comm	10	punct	10:punct	_
+9	że	że	SCONJ	comp	_	10	mark	10:mark	_
+10	należy	należeć	VERB	fin:sg:ter:imperf	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	7	ccomp	7:ccomp	_
+11	zrobić	zrobić	VERB	inf:perf	Aspect=Perf|VerbForm=Inf|Voice=Act	10	xcomp	10:xcomp	_
+12	więcej	więcej	DET	num:pl:acc:f:rec	Case=Acc|Gender=Fem|Number=Plur|PronType=Ind	11	obj	11:obj	_
+13	w	w	ADP	prep:loc:nwok	AdpType=Prep|ExtPos=ADP|Variant=Short	15	case	15:case|18:case	Case=Loc
+14	celu	cel	NOUN	subst:sg:loc:m3	Animacy=Inan|Case=Loc|Gender=Masc|Number=Sing	13	fixed	13:fixed	_
+15	ochrony	ochrona	NOUN	subst:sg:gen:f	Case=Gen|Gender=Fem|Number=Sing	11	obl	11:obl	_
+16	klientów	klient	NOUN	subst:pl:gen:m1	Animacy=Hum|Case=Gen|Gender=Masc|Number=Plur	15	nmod:arg	15:nmod:arg	_
+17	i	i	CCONJ	conj	_	18	cc	18:cc	_
+18	ukarania	ukarać	NOUN	ger:sg:gen:n:perf:aff	Aspect=Perf|Case=Gen|Gender=Neut|Number=Sing|Polarity=Pos|VerbForm=Vnoun	15	conj	11:obl|15:conj	_
+19	agentów	agent	NOUN	subst:pl:gen:m1	Animacy=Hum|Case=Gen|Gender=Masc|Number=Plur	18	obj	18:obj	SpaceAfter=No
+20	,	,	PUNCT	interp	PunctType=Comm	22	punct	22:punct	_
+21	którym	który	DET	adj:pl:dat:m1:pos	Animacy=Hum|Case=Dat|Gender=Masc|Number=Plur|PronType=Rel	22	iobj	22:iobj	_
+22	udowodniono	udowodnić	VERB	imps:perf	Aspect=Perf|Mood=Ind|Person=0|Tense=Past|VerbForm=Fin|Voice=Act	19	acl:relcl	19:acl:relcl	_
+23	nieetyczne	nieetyczny	ADJ	adj:pl:acc:n:pos	Case=Acc|Degree=Pos|Gender=Neut|Number=Plur	24	amod	24:amod	_
+24	zachowania	zachowanie	NOUN	subst:pl:acc:n:ncol	Case=Acc|Gender=Neut|Number=Plur	22	obj	22:obj	SpaceAfter=No
+25	.	.	PUNCT	interp	PunctType=Peri	7	punct	7:punct	_
+
+# sent_id = n01097041
+# parallel_id = pud/n01097041
+# text = Zauważyłem kilka.
+# text_en = I spotted a few.
+1-2	Zauważyłem	_	_	_	_	_	_	_	_
+1	Zauważył	zauważyć	VERB	praet:sg:m1:perf	Animacy=Hum|Aspect=Perf|Gender=Masc|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	0	root	0:root	_
+2	em	być	AUX	aglt:sg:pri:imperf:wok	Aspect=Imp|Number=Sing|Person=1|Variant=Long	1	aux:clitic	1:aux:clitic	_
+3	kilka	kilka	DET	num:pl:acc:n:rec:ncol	Case=Acc|Gender=Neut|Number=Plur|PronType=Ind	1	obj	1:obj	SpaceAfter=No
+4	.	.	PUNCT	interp	PunctType=Peri	1	punct	1:punct	_
+
+# sent_id = n02030005
+# parallel_id = pud/n02030005
+# text = To jest proces polityczny, a ja zdecydowałem się nie być obecny, tak mówiono.
+# text_en = It is a political process and I have decided not to be present, so it was said.
+1	To	to	AUX	pred	Mood=Ind|Tense=Pres|VerbForm=Fin|VerbType=Quasi	3	cop	3:cop	_
+2	jest	być	AUX	fin:sg:ter:imperf	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	aux	3:aux	_
+3	proces	proces	NOUN	subst:sg:nom:m3	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	0	root	0:root	_
+4	polityczny	polityczny	ADJ	adj:sg:nom:m3:pos	Animacy=Inan|Case=Nom|Degree=Pos|Gender=Masc|Number=Sing	3	amod	3:amod	SpaceAfter=No
+5	,	,	PUNCT	interp	PunctType=Comm	8	punct	8:punct	_
+6	a	a	CCONJ	conj	_	8	cc	8:cc	_
+7	ja	ja	PRON	ppron12:sg:nom:m1:pri	Animacy=Hum|Case=Nom|Gender=Masc|Number=Sing|Person=1|PronType=Prs	8	nsubj	8:nsubj	_
+8-9	zdecydowałem	_	_	_	_	_	_	_	_
+8	zdecydował	zdecydować	VERB	praet:sg:m1:perf	Animacy=Hum|Aspect=Perf|Gender=Masc|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	3	conj	0:root|3:conj	_
+9	em	być	AUX	aglt:sg:pri:imperf:wok	Aspect=Imp|Number=Sing|Person=1|Variant=Long	8	aux:clitic	8:aux:clitic	_
+10	się	się	PRON	part	PronType=Prs|Reflex=Yes	8	expl:pv	8:expl:pv	_
+11	nie	nie	PART	part	Polarity=Neg	12	advmod:neg	12:advmod:neg	_
+12	być	być	AUX	inf:imperf	Aspect=Imp|VerbForm=Inf|Voice=Act	13	cop	13:cop	_
+13	obecny	obecny	ADJ	adj:sg:nom:m1:pos	Animacy=Hum|Case=Nom|Degree=Pos|Gender=Masc|Number=Sing	8	xcomp	8:xcomp	SpaceAfter=No
+14	,	,	PUNCT	interp	PunctType=Comm	16	punct	16:punct	_
+15	tak	tak	ADV	adv:pos	Degree=Pos|PronType=Dem	16	advmod	16:advmod	_
+16	mówiono	mówić	VERB	imps:imperf	Aspect=Imp|Mood=Ind|Person=0|Tense=Past|VerbForm=Fin|Voice=Act	3	parataxis:insert	3:parataxis:insert|8:parataxis:insert	SpaceAfter=No
+17	.	.	PUNCT	interp	PunctType=Peri	3	punct	3:punct	_
+
+# sent_id = n01136005
+# parallel_id = pud/n01136005
+# text = Z pomocą American Civil Liberties Union wreszcie przeciwstawili się państwu w sprawie, która w końcu trafiła do Sądu Najwyższego USA.
+# text_en = With help from the American Civil Liberties Union, they eventually challenged the state, in a case that eventually went to the U.S. Supreme Court.
+1	Z	z	ADP	prep:inst:nwok	AdpType=Prep|ExtPos=ADP|Variant=Short	3	case	3:case	Case=Ins
+2	pomocą	pomoc	NOUN	subst:sg:inst:f	Case=Ins|Gender=Fem|Number=Sing	1	fixed	1:fixed	_
+3	American	American	PROPN	subst:sg:gen:m3	Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing	8	obl	8:obl	_
+4	Civil	Civil	PROPN	subst:sg:gen:m3	Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing	3	flat	3:flat	_
+5	Liberties	Liberties	PROPN	subst:pl:nom:m3	Animacy=Inan|Case=Nom|Gender=Masc|Number=Plur	4	flat	4:flat	_
+6	Union	Union	PROPN	subst:sg:gen:m3	Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing	5	flat	5:flat	_
+7	wreszcie	wreszcie	PART	part	_	8	advmod:emph	8:advmod:emph	_
+8	przeciwstawili	przeciwstawić	VERB	praet:pl:m1:perf	Animacy=Hum|Aspect=Perf|Gender=Masc|Mood=Ind|Number=Plur|Tense=Past|VerbForm=Fin|Voice=Act	0	root	0:root	_
+9	się	się	PRON	part	PronType=Prs|Reflex=Yes	8	expl:pv	8:expl:pv	_
+10	państwu	państwo	NOUN	subst:sg:dat:n:ncol	Case=Dat|Gender=Neut|Number=Sing	8	iobj	8:iobj	_
+11	w	w	ADP	prep:loc:nwok	AdpType=Prep|Variant=Short	12	case	12:case	Case=Loc
+12	sprawie	sprawa	NOUN	subst:sg:loc:f	Case=Loc|Gender=Fem|Number=Sing	8	obl:arg	8:obl:arg	SpaceAfter=No
+13	,	,	PUNCT	interp	PunctType=Comm	17	punct	17:punct	_
+14	która	który	DET	adj:sg:nom:f:pos	Case=Nom|Gender=Fem|Number=Sing|PronType=Rel	17	nsubj	17:nsubj	_
+15	w	w	ADP	prep:loc:nwok	AdpType=Prep|ExtPos=ADV|Variant=Short	17	advmod	17:advmod	Case=Loc
+16	końcu	koniec	NOUN	subst:sg:loc:m3	Animacy=Inan|Case=Loc|Gender=Masc|Number=Sing	15	fixed	15:fixed	_
+17	trafiła	trafić	VERB	praet:sg:f:perf	Aspect=Perf|Gender=Fem|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	12	acl:relcl	12:acl:relcl	_
+18	do	do	ADP	prep:gen	AdpType=Prep	19	case	19:case	Case=Gen
+19	Sądu	sąd	NOUN	subst:sg:gen:m3	Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing	17	obl:arg	17:obl:arg	_
+20	Najwyższego	wysoki	ADJ	adj:sg:gen:m3:sup	Animacy=Inan|Case=Gen|Degree=Sup|Gender=Masc|Number=Sing	19	amod:flat	19:amod:flat	_
+21	USA	USA	PROPN	subst:pl:gen:n:pt	Case=Gen|Gender=Neut|Number=Ptan	19	flat	19:flat	SpaceAfter=No
+22	.	.	PUNCT	interp	PunctType=Peri	8	punct	8:punct	_
+
+# sent_id = n03001007
+# parallel_id = pud/n03001007
+# text = W odróżnieniu od tego z 28 października, list Comeya prawie nie był komentowany.
+# text_en = Unlike that of the 28th of October, Mr. Comey's letter has hardly been commented upon.
+1	W	w	ADP	prep:loc:nwok	AdpType=Prep|ExtPos=ADP|Variant=Short	4	case	4:case	Case=Loc
+2	odróżnieniu	odróżnienie	NOUN	subst:sg:loc:n:ncol	Case=Loc|Gender=Neut|Number=Sing	1	fixed	1:fixed	_
+3	od	od	ADP	prep:gen:nwok	AdpType=Prep|Variant=Short	1	fixed	1:fixed	Case=Gen
+4	tego	to	PRON	subst:sg:gen:n:ncol	Case=Gen|Gender=Neut|Number=Sing|PronType=Dem	14	obl	14:obl	_
+5	z	z	ADP	prep:gen:nwok	AdpType=Prep|Variant=Short	6	case	6:case	Case=Gen
+6	28	28	ADJ	adj:sg:gen:m3:pos	Animacy=Inan|Case=Gen|Degree=Pos|Gender=Masc|Number=Sing|NumForm=Digit|NumType=Ord	4	nmod	4:nmod	_
+7	października	październik	NOUN	subst:sg:gen:m3	Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing	6	nmod:flat	6:nmod:flat	SpaceAfter=No
+8	,	,	PUNCT	interp	PunctType=Comm	4	punct	4:punct	_
+9	list	list	NOUN	subst:sg:nom:m3	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	14	nsubj:pass	14:nsubj:pass	_
+10	Comeya	Comey	PROPN	subst:sg:gen:m1	Animacy=Hum|Case=Gen|Gender=Masc|Number=Sing	9	nmod	9:nmod	_
+11	prawie	prawie	PART	part	_	14	advmod:emph	14:advmod:emph	_
+12	nie	nie	PART	part	Polarity=Neg	13	advmod:neg	13:advmod:neg	_
+13	był	być	AUX	praet:sg:m3:imperf	Animacy=Inan|Aspect=Imp|Gender=Masc|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	14	aux:pass	14:aux:pass	_
+14	komentowany	komentować	ADJ	ppas:sg:nom:m3:imperf:aff	Animacy=Inan|Aspect=Imp|Case=Nom|Gender=Masc|Number=Sing|Polarity=Pos|VerbForm=Part|Voice=Pass	0	root	0:root	SpaceAfter=No
+15	.	.	PUNCT	interp	PunctType=Peri	14	punct	14:punct	_
+
+# sent_id = n01037020
+# parallel_id = pud/n01037020
+# text = Ostatnio jednak coraz liczniejsza klasa średnia w Chinach narzeka wyjątkowo dobitnie na trujące powietrze w miastach takich jak nękany dzień w dzień duszącym smogiem Pekin.
+# text_en = But China's growing middle class has been unusually vocal in its complaints about toxic air in cities like Beijing, which can see day after day of lung-choking smog.
+1	Ostatnio	ostatnio	ADV	adv:pos	Degree=Pos	9	advmod	9:advmod	_
+2	jednak	jednak	PART	part	_	1	advmod:emph	1:advmod:emph	_
+3	coraz	coraz	ADV	adv	_	4	advmod	4:advmod	_
+4	liczniejsza	liczny	ADJ	adj:sg:nom:f:com	Case=Nom|Degree=Cmp|Gender=Fem|Number=Sing	5	amod	5:amod	_
+5	klasa	klasa	NOUN	subst:sg:nom:f	Case=Nom|Gender=Fem|Number=Sing	9	nsubj	9:nsubj	_
+6	średnia	średni	ADJ	adj:sg:nom:f:pos	Case=Nom|Degree=Pos|Gender=Fem|Number=Sing	5	amod	5:amod	_
+7	w	w	ADP	prep:loc:nwok	AdpType=Prep|Variant=Short	8	case	8:case	Case=Loc
+8	Chinach	Chiny	PROPN	subst:pl:loc:n:pt	Case=Loc|Gender=Neut|Number=Ptan	9	obl	9:obl	_
+9	narzeka	narzekać	VERB	fin:sg:ter:imperf	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	0:root	_
+10	wyjątkowo	wyjątkowo	ADV	adv:pos	Degree=Pos	11	advmod	11:advmod	_
+11	dobitnie	dobitnie	ADV	adv:pos	Degree=Pos	9	advmod	9:advmod	_
+12	na	na	ADP	prep:acc	AdpType=Prep	14	case	14:case	Case=Acc
+13	trujące	truć	ADJ	pact:sg:acc:n:imperf:aff	Aspect=Imp|Case=Acc|Gender=Neut|Number=Sing|Polarity=Pos|VerbForm=Part|Voice=Act	14	amod	14:amod	_
+14	powietrze	powietrze	NOUN	subst:sg:acc:n:ncol	Case=Acc|Gender=Neut|Number=Sing	9	obl:arg	9:obl:arg	_
+15	w	w	ADP	prep:loc:nwok	AdpType=Prep|Variant=Short	16	case	16:case	Case=Loc
+16	miastach	miasto	NOUN	subst:pl:loc:n:ncol	Case=Loc|Gender=Neut|Number=Plur	14	nmod	14:nmod	_
+17	takich	taki	DET	adj:pl:loc:n:pos	Case=Loc|Gender=Neut|Number=Plur|PronType=Dem	16	amod:cmp	16:amod:cmp	_
+18	jak	jak	SCONJ	comp	_	25	mark	25:mark	_
+19	nękany	nękać	ADJ	ppas:sg:nom:m3:imperf:aff	Animacy=Inan|Aspect=Imp|Case=Nom|Gender=Masc|Number=Sing|Polarity=Pos|VerbForm=Part|Voice=Pass	25	amod	25:amod	_
+20	dzień	dzień	NOUN	subst:sg:nom:m3	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	19	obl	19:obl	_
+21	w	w	ADP	prep:acc:nwok	AdpType=Prep|Variant=Short	22	case	22:case	Case=Acc
+22	dzień	dzień	NOUN	subst:sg:acc:m3	Animacy=Inan|Case=Acc|Gender=Masc|Number=Sing	20	nmod:arg	20:nmod:arg	_
+23	duszącym	dusić	ADJ	pact:sg:inst:m3:imperf:aff	Animacy=Inan|Aspect=Imp|Case=Ins|Gender=Masc|Number=Sing|Polarity=Pos|VerbForm=Part|Voice=Act	24	amod	24:amod	_
+24	smogiem	smog	NOUN	subst:sg:inst:m3	Animacy=Inan|Case=Ins|Gender=Masc|Number=Sing	19	iobj	19:iobj	_
+25	Pekin	Pekin	PROPN	subst:sg:nom:m3	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	17	ccomp	17:ccomp	SpaceAfter=No
+26	.	.	PUNCT	interp	PunctType=Peri	9	punct	9:punct	_
+
+# sent_id = w01008043
+# parallel_id = pud/w01008043
+# text = Istnieją jednak ważne różnice pomiędzy przepisami i procedurami obowiązującymi w Irlandii Północnej a tymi w Anglii i Walii.
+# text_en = However, there are important differences in law and procedure between Northern Ireland and England and Wales.
+1	Istnieją	istnieć	VERB	fin:pl:ter:imperf	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	0:root	_
+2	jednak	jednak	PART	part	_	1	advmod:emph	1:advmod:emph	_
+3	ważne	ważny	ADJ	adj:pl:nom:f:pos	Case=Nom|Degree=Pos|Gender=Fem|Number=Plur	4	amod	4:amod	_
+4	różnice	różnica	NOUN	subst:pl:nom:f	Case=Nom|Gender=Fem|Number=Plur	1	nsubj	1:nsubj	_
+5	pomiędzy	pomiędzy	ADP	prep:inst	AdpType=Prep	6	case	6:case|14:case	Case=Ins
+6	przepisami	przepis	NOUN	subst:pl:inst:m3	Animacy=Inan|Case=Ins|Gender=Masc|Number=Plur	4	nmod:arg	4:nmod:arg	_
+7	i	i	CCONJ	conj	_	8	cc	8:cc	_
+8	procedurami	procedura	NOUN	subst:pl:inst:f	Case=Ins|Gender=Fem|Number=Plur	6	conj	6:conj	_
+9	obowiązującymi	obowiązywać	ADJ	pact:pl:inst:f:imperf:aff	Aspect=Imp|Case=Ins|Gender=Fem|Number=Plur|Polarity=Pos|VerbForm=Part|Voice=Act	6	amod	6:amod|8:amod	_
+10	w	w	ADP	prep:loc:nwok	AdpType=Prep|Variant=Short	11	case	11:case	Case=Loc
+11	Irlandii	Irlandia	PROPN	subst:sg:loc:f	Case=Loc|Gender=Fem|Number=Sing	9	obl	9:obl	_
+12	Północnej	północny	ADJ	adj:sg:loc:f:pos	Case=Loc|Degree=Pos|Gender=Fem|Number=Sing	11	amod:flat	11:amod:flat	_
+13	a	a	CCONJ	conj	_	14	cc	14:cc	_
+14	tymi	ten	DET	adj:pl:inst:f:pos	Case=Ins|Gender=Fem|Number=Plur|PronType=Dem	6	conj	4:nmod:arg|6:conj	_
+15	w	w	ADP	prep:loc:nwok	AdpType=Prep|Variant=Short	16	case	16:case|18:case	Case=Loc
+16	Anglii	Anglia	PROPN	subst:sg:loc:f	Case=Loc|Gender=Fem|Number=Sing	14	nmod	14:nmod	_
+17	i	i	CCONJ	conj	_	18	cc	18:cc	_
+18	Walii	Walia	PROPN	subst:sg:loc:f	Case=Loc|Gender=Fem|Number=Sing	16	conj	14:nmod|16:conj	SpaceAfter=No
+19	.	.	PUNCT	interp	PunctType=Peri	1	punct	1:punct	_
+
+# sent_id = n04007015
+# parallel_id = pud/n04007015
+# text = Jak powiedziano, decyzja jest przywilejem EBC i wyglądałoby to niewłaściwie, gdyby bank mówił we własnym imieniu, wykluczając możliwość szukania alternatyw.
+# text_en = As stated, the decision is the prerogative of the ECB and would appear inappropriate for the Bank to speak on its behalf by excluding the possibility of looking at other alternatives.
+1	Jak	jak	SCONJ	comp	_	2	mark	2:mark	_
+2	powiedziano	powiedzieć	VERB	imps:perf	Aspect=Perf|Mood=Ind|Person=0|Tense=Past|VerbForm=Fin|Voice=Act	6	parataxis:insert	6:parataxis:insert|9:parataxis:insert	SpaceAfter=No
+3	,	,	PUNCT	interp	PunctType=Comm	2	punct	2:punct	_
+4	decyzja	decyzja	NOUN	subst:sg:nom:f	Case=Nom|Gender=Fem|Number=Sing	6	nsubj	6:nsubj	_
+5	jest	być	AUX	fin:sg:ter:imperf	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	6	cop	6:cop	_
+6	przywilejem	przywilej	NOUN	subst:sg:inst:m3	Animacy=Inan|Case=Ins|Gender=Masc|Number=Sing	0	root	0:root	_
+7	EBC	EBC	PROPN	subst:sg:gen:n:ncol	Case=Gen|Gender=Neut|Number=Sing	6	nmod	6:nmod	_
+8	i	i	CCONJ	conj	_	9	cc	9:cc	_
+9-10	wyglądałoby	_	_	_	_	_	_	_	_
+9	wyglądało	wyglądać	VERB	praet:sg:n:imperf	Aspect=Imp|Gender=Neut|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	6	conj	0:root|6:conj	_
+10	by	by	AUX	part	_	9	aux:cnd	9:aux:cnd	_
+11	to	to	PRON	subst:sg:nom:n:ncol	Case=Nom|Gender=Neut|Number=Sing|PronType=Dem	9	nsubj	9:nsubj	_
+12	niewłaściwie	niewłaściwie	ADV	adv:pos	Degree=Pos	9	advmod	9:advmod	SpaceAfter=No
+13	,	,	PUNCT	interp	PunctType=Comm	16	punct	16:punct	_
+14	gdyby	gdyby	SCONJ	comp	_	16	mark	16:mark	_
+15	bank	bank	NOUN	subst:sg:nom:m3	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	16	nsubj	16:nsubj	_
+16	mówił	mówić	VERB	praet:sg:m3:imperf	Animacy=Inan|Aspect=Imp|Gender=Masc|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	9	advcl	9:advcl	_
+17	we	w	ADP	prep:loc:wok	AdpType=Prep|Variant=Long	19	case	19:case	Case=Loc
+18	własnym	własny	ADJ	adj:sg:loc:n:pos	Case=Loc|Degree=Pos|Gender=Neut|Number=Sing	19	amod	19:amod	_
+19	imieniu	imię	NOUN	subst:sg:loc:n:ncol	Case=Loc|Gender=Neut|Number=Sing	16	obl	16:obl	SpaceAfter=No
+20	,	,	PUNCT	interp	PunctType=Comm	21	punct	21:punct	_
+21	wykluczając	wykluczać	VERB	pcon:imperf	Aspect=Imp|Tense=Pres|VerbForm=Conv|Voice=Act	16	advcl	16:advcl	_
+22	możliwość	możliwość	NOUN	subst:sg:acc:f	Case=Acc|Gender=Fem|Number=Sing	21	obj	21:obj	_
+23	szukania	szukać	NOUN	ger:sg:gen:n:imperf:aff	Aspect=Imp|Case=Gen|Gender=Neut|Number=Sing|Polarity=Pos|VerbForm=Vnoun	22	nmod:arg	22:nmod:arg	_
+24	alternatyw	alternatywa	NOUN	subst:pl:gen:f	Case=Gen|Gender=Fem|Number=Plur	23	obj	23:obj	SpaceAfter=No
+25	.	.	PUNCT	interp	PunctType=Peri	6	punct	6:punct	_
+
+# sent_id = n01109008
+# parallel_id = pud/n01109008
+# text = Koszt będzie się zmieniał co miesiąc i oczekuje się, że cena będzie rosła zimą wraz ze zwiększonym zużyciem.
+# text_en = The cost will change monthly and the price is expected to rise in winter as usage increases.
+1	Koszt	koszt	NOUN	subst:sg:nom:m3	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	4	nsubj	4:nsubj	_
+2	będzie	być	AUX	bedzie:sg:ter:imperf	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Fin	4	aux	4:aux	_
+3	się	się	PRON	part	PronType=Prs|Reflex=Yes	4	expl:pv	4:expl:pv	_
+4	zmieniał	zmieniać	VERB	praet:sg:m3:imperf	Animacy=Inan|Aspect=Imp|Gender=Masc|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	0	root	0:root	_
+5	co	co	ADP	prep:acc	AdpType=Prep	6	case	6:case	Case=Acc
+6	miesiąc	miesiąc	NOUN	subst:sg:acc:m3	Animacy=Inan|Case=Acc|Gender=Masc|Number=Sing	4	obl	4:obl	_
+7	i	i	CCONJ	conj	_	8	cc	8:cc	_
+8	oczekuje	oczekiwać	VERB	fin:sg:ter:imperf	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	conj	0:root|4:conj	_
+9	się	się	PRON	part	PronType=Prs|Reflex=Yes	8	expl:pv	8:expl:pv	SpaceAfter=No
+10	,	,	PUNCT	interp	PunctType=Comm	14	punct	14:punct	_
+11	że	że	SCONJ	comp	_	14	mark	14:mark	_
+12	cena	cena	NOUN	subst:sg:nom:f	Case=Nom|Gender=Fem|Number=Sing	14	nsubj	14:nsubj	_
+13	będzie	być	AUX	bedzie:sg:ter:imperf	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Fin	14	aux	14:aux	_
+14	rosła	rosnąć	VERB	praet:sg:f:imperf	Aspect=Imp|Gender=Fem|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	8	ccomp:obj	8:ccomp:obj	_
+15	zimą	zima	NOUN	subst:sg:inst:f	Case=Ins|Gender=Fem|Number=Sing	14	obl	14:obl	_
+16	wraz	wraz	ADV	adv	ExtPos=ADP	19	case	19:case	_
+17	ze	z	ADP	prep:inst:wok	AdpType=Prep|Variant=Long	16	fixed	16:fixed	Case=Ins
+18	zwiększonym	zwiększyć	ADJ	ppas:sg:inst:n:perf:aff	Aspect=Perf|Case=Ins|Gender=Neut|Number=Sing|Polarity=Pos|VerbForm=Part|Voice=Pass	19	amod	19:amod	_
+19	zużyciem	zużycie	NOUN	subst:sg:inst:n:ncol	Case=Ins|Gender=Neut|Number=Sing	14	obl	14:obl	SpaceAfter=No
+20	.	.	PUNCT	interp	PunctType=Peri	4	punct	4:punct	_
+
+# sent_id = w01106073
+# parallel_id = pud/w01106073
+# text = Duża wysokość przyczynia się do ochłodzenia klimatu, który w przeciwnym razie byłby bardzo gorący.
+# text_en = The high altitude serves to cool the climate, which would otherwise be very hot.
+1	Duża	duży	ADJ	adj:sg:nom:f:pos	Case=Nom|Degree=Pos|Gender=Fem|Number=Sing	2	amod	2:amod	_
+2	wysokość	wysokość	NOUN	subst:sg:nom:f	Case=Nom|Gender=Fem|Number=Sing	3	nsubj	3:nsubj	_
+3	przyczynia	przyczyniać	VERB	fin:sg:ter:imperf	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	0:root	_
+4	się	się	PRON	part	PronType=Prs|Reflex=Yes	3	expl:pv	3:expl:pv	_
+5	do	do	ADP	prep:gen	AdpType=Prep	6	case	6:case	Case=Gen
+6	ochłodzenia	ochłodzić	NOUN	ger:sg:gen:n:perf:aff	Aspect=Perf|Case=Gen|Gender=Neut|Number=Sing|Polarity=Pos|VerbForm=Vnoun	3	obl:arg	3:obl:arg	_
+7	klimatu	klimat	NOUN	subst:sg:gen:m3	Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing	6	obj	6:obj	SpaceAfter=No
+8	,	,	PUNCT	interp	PunctType=Comm	16	punct	16:punct	_
+9	który	który	DET	adj:sg:nom:m3:pos	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing|PronType=Rel	16	nsubj	16:nsubj	_
+10	w	w	ADP	prep:loc:nwok	AdpType=Prep|Variant=Short	12	case	12:case	Case=Loc
+11	przeciwnym	przeciwny	ADJ	adj:sg:loc:m3:pos	Animacy=Inan|Case=Loc|Degree=Pos|Gender=Masc|Number=Sing	12	amod	12:amod	_
+12	razie	raz	NOUN	subst:sg:loc:m3	Animacy=Inan|Case=Loc|Gender=Masc|Number=Sing	16	obl	16:obl	_
+13-14	byłby	_	_	_	_	_	_	_	_
+13	był	być	AUX	praet:sg:m3:imperf	Animacy=Inan|Aspect=Imp|Gender=Masc|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	16	cop	16:cop	_
+14	by	by	AUX	part	_	16	aux:cnd	16:aux:cnd	_
+15	bardzo	bardzo	ADV	adv:pos	Degree=Pos	16	advmod	16:advmod	_
+16	gorący	gorący	ADJ	adj:sg:nom:m3:pos	Animacy=Inan|Case=Nom|Degree=Pos|Gender=Masc|Number=Sing	7	acl:relcl	7:acl:relcl	SpaceAfter=No
+17	.	.	PUNCT	interp	PunctType=Peri	3	punct	3:punct	_
+
+# sent_id = n03003025
+# parallel_id = pud/n03003025
+# text = Islamscy konserwatyści traktują tę odmowę jako uzasadnienie interpelacji.
+# text_en = The AKP's Islamic conservatives have taken this refusal as justification for the questionings.
+1	Islamscy	islamski	ADJ	adj:pl:nom:m1:pos	Animacy=Hum|Case=Nom|Degree=Pos|Gender=Masc|Number=Plur	2	amod	2:amod	_
+2	konserwatyści	konserwatysta	NOUN	subst:pl:nom:m1	Animacy=Hum|Case=Nom|Gender=Masc|Number=Plur	3	nsubj	3:nsubj	_
+3	traktują	traktować	VERB	fin:pl:ter:imperf	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	0:root	_
+4	tę	ten	DET	adj:sg:acc:f:pos	Case=Acc|Gender=Fem|Number=Sing|PronType=Dem	5	det	5:det	_
+5	odmowę	odmowa	NOUN	subst:sg:acc:f	Case=Acc|Gender=Fem|Number=Sing	3	obj	3:obj	_
+6	jako	jako	SCONJ	comp	ConjType=Pred	7	mark	7:mark	_
+7	uzasadnienie	uzasadnienie	NOUN	subst:sg:acc:n:ncol	Case=Acc|Gender=Neut|Number=Sing	3	ccomp	3:ccomp	_
+8	interpelacji	interpelacja	NOUN	subst:sg:gen:f	Case=Gen|Gender=Fem|Number=Sing	7	nmod:arg	7:nmod:arg	SpaceAfter=No
+9	.	.	PUNCT	interp	PunctType=Peri	3	punct	3:punct	_
+
+# sent_id = w01035083
+# parallel_id = pud/w01035083
+# text = Ludzie tracą również możliwość bezpośredniego wykorzystania siedlisk naturalnych, kiedy zostają one zniszczone.
+# text_en = Humans also lose direct uses of natural habitat when habitat is destroyed.
+1	Ludzie	człowiek	NOUN	subst:pl:nom:m1	Animacy=Hum|Case=Nom|Gender=Masc|Number=Plur	2	nsubj	2:nsubj	_
+2	tracą	tracić	VERB	fin:pl:ter:imperf	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	0:root	_
+3	również	również	PART	part	_	4	advmod:emph	4:advmod:emph	_
+4	możliwość	możliwość	NOUN	subst:sg:acc:f	Case=Acc|Gender=Fem|Number=Sing	2	obj	2:obj	_
+5	bezpośredniego	bezpośredni	ADJ	adj:sg:gen:n:pos	Case=Gen|Degree=Pos|Gender=Neut|Number=Sing	6	amod	6:amod	_
+6	wykorzystania	wykorzystać	NOUN	ger:sg:gen:n:perf:aff	Aspect=Perf|Case=Gen|Gender=Neut|Number=Sing|Polarity=Pos|VerbForm=Vnoun	4	nmod:arg	4:nmod:arg	_
+7	siedlisk	siedlisko	NOUN	subst:pl:gen:n:ncol	Case=Gen|Gender=Neut|Number=Plur	6	obj	6:obj	_
+8	naturalnych	naturalny	ADJ	adj:pl:gen:n:pos	Case=Gen|Degree=Pos|Gender=Neut|Number=Plur	7	amod	7:amod	SpaceAfter=No
+9	,	,	PUNCT	interp	PunctType=Comm	13	punct	13:punct	_
+10	kiedy	kiedy	ADV	adv	PronType=Int	13	advmod	13:advmod	_
+11	zostają	zostawać	AUX	fin:pl:ter:imperf	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	13	aux	13:aux	_
+12	one	on	PRON	ppron3:pl:nom:n:ter:akc:npraep	Case=Nom|Gender=Neut|Number=Plur|Person=3|PrepCase=Npr|PronType=Prs|Variant=Long	13	nsubj	13:nsubj	_
+13	zniszczone	zniszczony	ADJ	adj:pl:nom:n:pos	Case=Nom|Degree=Pos|Gender=Neut|Number=Plur	2	obl	2:obl	SpaceAfter=No
+14	.	.	PUNCT	interp	PunctType=Peri	2	punct	2:punct	_
+
+# sent_id = w01050070
+# parallel_id = pud/w01050070
+# text = Bogda Chan ogłosił, że zarówno Mongolia, jak Chiny pozostawały za czasów Qing pod władzą mandżurską, a po upadku dynastii Qing w 1911 r. umowa o podległości Mongolii Mandżurom przestała obowiązywać.
+# text_en = Bogd Khaan said that both Mongolia and China had been administered by the Manchu during the Qing, and after the fall of the Qing dynasty in 1911, the contract of Mongolian submission to the Manchu had become invalid.
+1	Bogda	Bogda	PROPN	subst:sg:nom:f	Case=Nom|Gender=Fem|Number=Sing	3	nsubj	3:nsubj	_
+2	Chan	chan	NOUN	subst:sg:nom:m1	Animacy=Hum|Case=Nom|Gender=Masc|Number=Sing	1	nmod:flat	1:nmod:flat	_
+3	ogłosił	ogłosić	VERB	praet:sg:m1:perf	Animacy=Hum|Aspect=Perf|Gender=Masc|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	0	root	0:root	SpaceAfter=No
+4	,	,	PUNCT	interp	PunctType=Comm	11	punct	11:punct	_
+5	że	że	SCONJ	comp	_	11	mark	11:mark|33:mark	_
+6	zarówno	zarówno	CCONJ	conj	_	7	cc:preconj	7:cc:preconj	_
+7	Mongolia	Mongolia	PROPN	subst:sg:nom:f	Case=Nom|Gender=Fem|Number=Sing	11	nsubj	11:nsubj	SpaceAfter=No
+8	,	,	PUNCT	interp	PunctType=Comm	10	punct	10:punct	_
+9	jak	jak	CCONJ	conj	_	10	cc	10:cc	_
+10	Chiny	Chiny	PROPN	subst:pl:nom:n:pt	Case=Nom|Gender=Neut|Number=Ptan	7	conj	7:conj|11:nsubj	_
+11	pozostawały	pozostawać	VERB	praet:pl:n:imperf	Aspect=Imp|Gender=Neut|Mood=Ind|Number=Plur|Tense=Past|VerbForm=Fin|Voice=Act	3	ccomp:obj	3:ccomp:obj	_
+12	za	za	ADP	prep:gen	AdpType=Prep	13	case	13:case	Case=Gen
+13	czasów	czas	NOUN	subst:pl:gen:m3	Animacy=Inan|Case=Gen|Gender=Masc|Number=Plur	11	obl	11:obl	_
+14	Qing	Qing	PROPN	subst:sg:gen:m1	Animacy=Hum|Case=Gen|Gender=Masc|Number=Sing	13	nmod	13:nmod	_
+15	pod	pod	ADP	prep:inst:nwok	AdpType=Prep|Variant=Short	16	case	16:case	Case=Ins
+16	władzą	władza	NOUN	subst:sg:inst:f	Case=Ins|Gender=Fem|Number=Sing	11	obl	11:obl	_
+17	mandżurską	mandżurski	ADJ	adj:sg:inst:f:pos	Case=Ins|Degree=Pos|Gender=Fem|Number=Sing	16	amod	16:amod	SpaceAfter=No
+18	,	,	PUNCT	interp	PunctType=Comm	33	punct	33:punct	_
+19	a	a	CCONJ	conj	_	33	cc	33:cc	_
+20	po	po	ADP	prep:loc	AdpType=Prep	21	case	21:case	Case=Loc
+21	upadku	upadek	NOUN	subst:sg:loc:m3	Animacy=Inan|Case=Loc|Gender=Masc|Number=Sing	33	obl	33:obl	_
+22	dynastii	dynastia	NOUN	subst:sg:gen:f	Case=Gen|Gender=Fem|Number=Sing	21	nmod:arg	21:nmod:arg	_
+23	Qing	Qing	PROPN	subst:sg:gen:m1	Animacy=Hum|Case=Gen|Gender=Masc|Number=Sing	22	nmod	22:nmod	_
+24	w	w	ADP	prep:loc:nwok	AdpType=Prep|Variant=Short	26	case	26:case	Case=Loc
+25	1911	1911	ADJ	adj:sg:loc:m3:pos	Animacy=Inan|Case=Loc|Degree=Pos|Gender=Masc|Number=Sing|NumForm=Digit|NumType=Ord	26	amod:flat	26:amod:flat	_
+26	r	rok	NOUN	brev:pun	Abbr=Yes	21	nmod	21:nmod	SpaceAfter=No
+27	.	.	PUNCT	interp	PunctType=Peri	26	punct	26:punct	_
+28	umowa	umowa	NOUN	subst:sg:nom:f	Case=Nom|Gender=Fem|Number=Sing	33	nsubj	33:nsubj	_
+29	o	o	ADP	prep:loc	AdpType=Prep	30	case	30:case	Case=Loc
+30	podległości	podległość	NOUN	subst:sg:loc:f	Case=Loc|Gender=Fem|Number=Sing	28	nmod:arg	28:nmod:arg	_
+31	Mongolii	Mongolia	PROPN	subst:sg:gen:f	Case=Gen|Gender=Fem|Number=Sing	30	nmod:arg	30:nmod:arg	_
+32	Mandżurom	Mandżur	PROPN	subst:pl:dat:m1	Animacy=Hum|Case=Dat|Gender=Masc|Number=Plur	30	iobj	30:iobj	_
+33	przestała	przestać	VERB	praet:sg:f:perf	Aspect=Perf|Gender=Fem|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	11	conj	3:ccomp:obj|11:conj	_
+34	obowiązywać	obowiązywać	VERB	inf:imperf	Aspect=Imp|VerbForm=Inf|Voice=Act	33	xcomp	33:xcomp	SpaceAfter=No
+35	.	.	PUNCT	interp	PunctType=Peri	3	punct	3:punct	_
+
+# sent_id = n01144041
+# parallel_id = pud/n01144041
+# text = Byłem zwykłym chłopcem w zabłoconych butach.
+# text_en = I was just a boy with muddy shoes.
+1-2	Byłem	_	_	_	_	_	_	_	_
+1	Był	być	AUX	praet:sg:m1:imperf	Animacy=Hum|Aspect=Imp|Gender=Masc|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	4	cop	4:cop	_
+2	em	być	AUX	aglt:sg:pri:imperf:wok	Aspect=Imp|Number=Sing|Person=1|Variant=Long	4	aux:clitic	4:aux:clitic	_
+3	zwykłym	zwykły	ADJ	adj:sg:inst:m1:pos	Animacy=Hum|Case=Ins|Degree=Pos|Gender=Masc|Number=Sing	4	amod	4:amod	_
+4	chłopcem	chłopiec	NOUN	subst:sg:inst:m1	Animacy=Hum|Case=Ins|Gender=Masc|Number=Sing	0	root	0:root	_
+5	w	w	ADP	prep:loc:nwok	AdpType=Prep|Variant=Short	7	case	7:case	Case=Loc
+6	zabłoconych	zabłocić	ADJ	ppas:pl:loc:m3:perf:aff	Animacy=Inan|Aspect=Perf|Case=Loc|Gender=Masc|Number=Plur|Polarity=Pos|VerbForm=Part|Voice=Pass	7	amod	7:amod	_
+7	butach	but	NOUN	subst:pl:loc:m3	Animacy=Inan|Case=Loc|Gender=Masc|Number=Plur	4	nmod	4:nmod	SpaceAfter=No
+8	.	.	PUNCT	interp	PunctType=Peri	4	punct	4:punct	_
+
+# sent_id = n01111030
+# parallel_id = pud/n01111030
+# text = Oznacza to, że nie skorzystali na hossie, jakiej przysporzył zagranicznym aktywom spadek wartości funta szterlinga.
+# text_en = This means that they have not benefited from the uplift that the fall in sterling has given to overseas assets.
+1	Oznacza	oznaczać	VERB	fin:sg:ter:imperf	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	0:root	_
+2	to	to	PRON	subst:sg:nom:n:ncol	Case=Nom|Gender=Neut|Number=Sing|PronType=Dem	1	nsubj	1:nsubj	SpaceAfter=No
+3	,	,	PUNCT	interp	PunctType=Comm	6	punct	6:punct	_
+4	że	że	SCONJ	comp	_	6	mark	6:mark	_
+5	nie	nie	PART	part	Polarity=Neg	6	advmod:neg	6:advmod:neg	_
+6	skorzystali	skorzystać	VERB	praet:pl:m1:perf	Animacy=Hum|Aspect=Perf|Gender=Masc|Mood=Ind|Number=Plur|Tense=Past|VerbForm=Fin|Voice=Act	1	ccomp	1:ccomp	_
+7	na	na	ADP	prep:loc	AdpType=Prep	8	case	8:case	Case=Loc
+8	hossie	hossa	NOUN	subst:sg:loc:f	Case=Loc|Gender=Fem|Number=Sing	6	obl:arg	6:obl:arg	SpaceAfter=No
+9	,	,	PUNCT	interp	PunctType=Comm	11	punct	11:punct	_
+10	jakiej	jaki	DET	adj:sg:gen:f:pos	Case=Gen|Gender=Fem|Number=Sing|PronType=Rel	11	iobj	11:iobj	_
+11	przysporzył	przysporzyć	VERB	praet:sg:m3:perf	Animacy=Inan|Aspect=Perf|Gender=Masc|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	8	acl:relcl	8:acl:relcl	_
+12	zagranicznym	zagraniczny	ADJ	adj:pl:dat:n:pos	Case=Dat|Degree=Pos|Gender=Neut|Number=Plur	13	amod	13:amod	_
+13	aktywom	aktywa	NOUN	subst:pl:dat:n:pt	Case=Dat|Gender=Neut|Number=Ptan	11	iobj	11:iobj	_
+14	spadek	spadek	NOUN	subst:sg:nom:m3	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	11	nsubj	11:nsubj	_
+15	wartości	wartość	NOUN	subst:sg:gen:f	Case=Gen|Gender=Fem|Number=Sing	14	nmod:arg	14:nmod:arg	_
+16	funta	funt	NOUN	subst:sg:gen:m2	Animacy=Nhum|Case=Gen|Gender=Masc|Number=Sing	15	nmod	15:nmod	_
+17	szterlinga	szterling	NOUN	subst:sg:gen:m2	Animacy=Nhum|Case=Gen|Gender=Masc|Number=Sing	16	nmod:flat	16:nmod:flat	SpaceAfter=No
+18	.	.	PUNCT	interp	PunctType=Peri	1	punct	1:punct	_
+
+# sent_id = w01131060
+# parallel_id = pud/w01131060
+# text = Zaangażowanych było co najmniej 330000 osób, w tym 10000 techników.
+# text_en = At least 330,000 people, including 10,000 technicians, were involved.
+1	Zaangażowanych	zaangażować	ADJ	ppas:pl:gen:m1:perf:aff	Animacy=Hum|Aspect=Perf|Case=Gen|Gender=Masc|Number=Plur|Polarity=Pos|VerbForm=Part|Voice=Pass	0	root	0:root	_
+2	było	być	AUX	praet:sg:n:imperf	Aspect=Imp|Gender=Neut|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	1	aux:pass	1:aux:pass	_
+3	co	co	PART	part	ExtPos=PART	5	advmod:emph	5:advmod:emph	_
+4	najmniej	mało	ADV	adv:sup	Degree=Sup	3	fixed	3:fixed	_
+5	330000	330000	NUM	num:pl:nom:f:rec	Case=Nom|Gender=Fem|Number=Plur|NumForm=Digit|NumType=Card	6	nummod:gov	6:nummod:gov	_
+6	osób	osoba	NOUN	subst:pl:gen:f	Case=Gen|Gender=Fem|Number=Plur	1	nsubj:pass	1:nsubj:pass	SpaceAfter=No
+7	,	,	PUNCT	interp	PunctType=Comm	11	punct	11:punct	_
+8	w	w	ADP	prep:loc:nwok	AdpType=Prep|Variant=Short	9	case	9:case	Case=Loc
+9	tym	to	PRON	subst:sg:loc:n:ncol	Case=Loc|Gender=Neut|Number=Sing|PronType=Dem	11	nmod	11:nmod	_
+10	10000	10000	NUM	num:pl:nom:m1:rec	Animacy=Hum|Case=Nom|Gender=Masc|Number=Plur|NumForm=Digit|NumType=Card	11	nummod:gov	11:nummod:gov	_
+11	techników	technik	NOUN	subst:pl:gen:m1	Animacy=Hum|Case=Gen|Gender=Masc|Number=Plur	6	nmod	6:nmod	SpaceAfter=No
+12	.	.	PUNCT	interp	PunctType=Peri	1	punct	1:punct	_
+
+# sent_id = n01129017
+# parallel_id = pud/n01129017
+# text = We wtorek będzie chodziło o zdobycie głosów, ale to na nic, jeśli zarejestrowany wyborca nie figuruje na liście.
+# text_en = Tuesday is all about getting out the vote, but it means nothing if a registered voter isn't on the list.
+1	We	w	ADP	prep:acc:wok	AdpType=Prep|Variant=Long	2	case	2:case	Case=Acc
+2	wtorek	wtorek	NOUN	subst:sg:acc:m3	Animacy=Inan|Case=Acc|Gender=Masc|Number=Sing	4	obl	4:obl	_
+3	będzie	być	AUX	bedzie:sg:ter:imperf	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Fin	4	aux	4:aux	_
+4	chodziło	chodzić	VERB	praet:sg:n:imperf	Aspect=Imp|Gender=Neut|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	0	root	0:root	_
+5	o	o	ADP	prep:acc	AdpType=Prep	6	case	6:case	Case=Acc
+6	zdobycie	zdobyć	NOUN	ger:sg:acc:n:perf:aff	Aspect=Perf|Case=Acc|Gender=Neut|Number=Sing|Polarity=Pos|VerbForm=Vnoun	4	obl:arg	4:obl:arg	_
+7	głosów	głos	NOUN	subst:pl:gen:m3	Animacy=Inan|Case=Gen|Gender=Masc|Number=Plur	6	obj	6:obj	SpaceAfter=No
+8	,	,	PUNCT	interp	PunctType=Comm	12	punct	12:punct	_
+9	ale	ale	CCONJ	conj	_	12	cc	12:cc	_
+10	to	to	AUX	pred	Mood=Ind|Tense=Pres|VerbForm=Fin|VerbType=Quasi	12	cop	12:cop	_
+11	na	na	ADP	prep:acc	AdpType=Prep	12	case	12:case	Case=Acc
+12	nic	nic	PRON	subst:sg:acc:n:ncol	Case=Acc|Gender=Neut|Number=Sing|PronType=Neg	4	conj	0:root|4:conj	SpaceAfter=No
+13	,	,	PUNCT	interp	PunctType=Comm	18	punct	18:punct	_
+14	jeśli	jeśli	SCONJ	comp	_	18	mark	18:mark	_
+15	zarejestrowany	zarejestrować	ADJ	ppas:sg:nom:m1:perf:aff	Animacy=Hum|Aspect=Perf|Case=Nom|Gender=Masc|Number=Sing|Polarity=Pos|VerbForm=Part|Voice=Pass	16	amod	16:amod	_
+16	wyborca	wyborca	NOUN	subst:sg:nom:m1	Animacy=Hum|Case=Nom|Gender=Masc|Number=Sing	18	nsubj	18:nsubj	_
+17	nie	nie	PART	part	Polarity=Neg	18	advmod:neg	18:advmod:neg	_
+18	figuruje	figurować	VERB	fin:sg:ter:imperf	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	12	advcl	12:advcl	_
+19	na	na	ADP	prep:loc	AdpType=Prep	20	case	20:case	Case=Loc
+20	liście	lista	NOUN	subst:sg:loc:f	Case=Loc|Gender=Fem|Number=Sing	18	obl	18:obl	SpaceAfter=No
+21	.	.	PUNCT	interp	PunctType=Peri	4	punct	4:punct	_
+
+# sent_id = n01063011
+# parallel_id = pud/n01063011
+# text = Producenci Miami Bass byli ekspertami w dziedzinie kręcenia tyłkami, które stanowiło ich główne zainteresowanie.
+# text_en = Miami Bass producers were clinical in the art of moving butts—their main concern.
+1	Producenci	producent	NOUN	subst:pl:nom:m1	Animacy=Hum|Case=Nom|Gender=Masc|Number=Plur	5	nsubj	5:nsubj	_
+2	Miami	Miami	PROPN	subst:sg:gen:n:ncol	Case=Gen|Gender=Neut|Number=Sing	1	nmod:arg	1:nmod:arg	_
+3	Bass	Bass	PROPN	subst:sg:gen:n:ncol	Case=Gen|Gender=Neut|Number=Sing	2	flat	2:flat	_
+4	byli	być	AUX	praet:pl:m1:imperf	Animacy=Hum|Aspect=Imp|Gender=Masc|Mood=Ind|Number=Plur|Tense=Past|VerbForm=Fin|Voice=Act	5	cop	5:cop	_
+5	ekspertami	ekspert	NOUN	subst:pl:inst:m1	Animacy=Hum|Case=Ins|Gender=Masc|Number=Plur	0	root	0:root	_
+6	w	w	ADP	prep:loc:nwok	AdpType=Prep|ExtPos=ADP|Variant=Short	8	case	8:case	Case=Loc
+7	dziedzinie	dziedzina	NOUN	subst:sg:loc:f	Case=Loc|Gender=Fem|Number=Sing	6	fixed	6:fixed	_
+8	kręcenia	kręcić	NOUN	ger:sg:gen:n:imperf:aff	Aspect=Imp|Case=Gen|Gender=Neut|Number=Sing|Polarity=Pos|VerbForm=Vnoun	5	nmod:arg	5:nmod:arg	_
+9	tyłkami	tyłek	NOUN	subst:pl:inst:m3	Animacy=Inan|Case=Ins|Gender=Masc|Number=Plur	8	iobj	8:iobj	SpaceAfter=No
+10	,	,	PUNCT	interp	PunctType=Comm	12	punct	12:punct	_
+11	które	który	DET	adj:sg:nom:n:pos	Case=Nom|Gender=Neut|Number=Sing|PronType=Rel	12	nsubj	12:nsubj	_
+12	stanowiło	stanowić	VERB	praet:sg:n:imperf	Aspect=Imp|Gender=Neut|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	9	acl:relcl	9:acl:relcl	_
+13	ich	on	PRON	ppron3:pl:gen:m1:ter:akc:npraep	Animacy=Hum|Case=Gen|Gender=Masc|Number=Plur|Person=3|PrepCase=Npr|PronType=Prs|Variant=Long	15	nmod:poss	15:nmod:poss	_
+14	główne	główny	ADJ	adj:sg:acc:n:pos	Case=Acc|Degree=Pos|Gender=Neut|Number=Sing	15	amod	15:amod	_
+15	zainteresowanie	zainteresowanie	NOUN	subst:sg:acc:n:ncol	Case=Acc|Gender=Neut|Number=Sing	12	xcomp:pred	12:xcomp:pred	SpaceAfter=No
+16	.	.	PUNCT	interp	PunctType=Peri	5	punct	5:punct	_
+
+# sent_id = n01009027
+# parallel_id = pud/n01009027
+# text = Khanzir być może jest dzisiaj samotną świnią, ale nie zawsze jest sam.
+# text_en = Today, Khanzir may be a lonely pig, but he isn’t always alone.
+1	Khanzir	Khanzir	PROPN	subst:sg:nom:m1	Animacy=Hum|Case=Nom|Gender=Masc|Number=Sing	7	nsubj	7:nsubj|13:nsubj	_
+2	być	być	VERB	inf:imperf	Aspect=Imp|ExtPos=PART|VerbForm=Inf|Voice=Act	7	advmod:emph	7:advmod:emph	_
+3	może	może	PART	part	PartType=Mod	2	fixed	2:fixed	_
+4	jest	być	AUX	fin:sg:ter:imperf	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	7	cop	7:cop	_
+5	dzisiaj	dzisiaj	ADV	adv	_	7	advmod	7:advmod	_
+6	samotną	samotny	ADJ	adj:sg:inst:f:pos	Case=Ins|Degree=Pos|Gender=Fem|Number=Sing	7	amod	7:amod	_
+7	świnią	świnia	NOUN	subst:sg:inst:f	Case=Ins|Gender=Fem|Number=Sing	0	root	0:root	SpaceAfter=No
+8	,	,	PUNCT	interp	PunctType=Comm	13	punct	13:punct	_
+9	ale	ale	CCONJ	conj	_	13	cc	13:cc	_
+10	nie	nie	PART	part	Polarity=Neg	11	advmod:neg	11:advmod:neg	_
+11	zawsze	zawsze	ADV	adv	PronType=Tot	13	advmod	13:advmod	_
+12	jest	być	AUX	fin:sg:ter:imperf	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	13	cop	13:cop	_
+13	sam	sam	ADJ	adj:sg:nom:m1:pos	Animacy=Hum|Case=Nom|Degree=Pos|Gender=Masc|Number=Sing	7	conj	0:root|7:conj	SpaceAfter=No
+14	.	.	PUNCT	interp	PunctType=Peri	7	punct	7:punct	_
+
+# sent_id = w01025087
+# parallel_id = pud/w01025087
+# text = Danevirke pozostaje od tamtej pory w posiadaniu Niemiec.
+# text_en = The Danevirke has remained in German possession ever since.
+1	Danevirke	Danevirke	PROPN	subst:sg:nom:n:ncol	Case=Nom|Gender=Neut|Number=Sing	2	nsubj	2:nsubj	_
+2	pozostaje	pozostawać	VERB	fin:sg:ter:imperf	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	0:root	_
+3	od	od	ADP	prep:gen:nwok	AdpType=Prep|Variant=Short	5	case	5:case	Case=Gen
+4	tamtej	tamten	DET	adj:sg:gen:f:pos	Case=Gen|Gender=Fem|Number=Sing|PronType=Dem	5	det	5:det	_
+5	pory	pora	NOUN	subst:sg:gen:f	Case=Gen|Gender=Fem|Number=Sing	2	obl	2:obl	_
+6	w	w	ADP	prep:loc:nwok	AdpType=Prep|Variant=Short	7	case	7:case	Case=Loc
+7	posiadaniu	posiadanie	NOUN	subst:sg:loc:n:ncol	Case=Loc|Gender=Neut|Number=Sing	2	obl:arg	2:obl:arg	_
+8	Niemiec	Niemcy	PROPN	subst:pl:gen:n:pt	Case=Gen|Gender=Neut|Number=Ptan	7	nmod	7:nmod	SpaceAfter=No
+9	.	.	PUNCT	interp	PunctType=Peri	2	punct	2:punct	_
+
+# sent_id = n04002029
+# parallel_id = pud/n04002029
+# text = Ocenimy, czy i jak przejść do kolejnego etapu.
+# text_en = We will evaluate whether and how to continue onto the next section.
+1	Ocenimy	ocenić	VERB	fin:pl:pri:perf	Aspect=Perf|Mood=Ind|Number=Plur|Person=1|Tense=Fut|VerbForm=Fin|Voice=Act	0	root	0:root	SpaceAfter=No
+2	,	,	PUNCT	interp	PunctType=Comm	6	punct	6:punct	_
+3	czy	czy	PART	part	PartType=Int	6	advmod	6:advmod	_
+4	i	i	CCONJ	conj	_	5	cc	5:cc	_
+5	jak	jak	ADV	adv:pos	Degree=Pos|PronType=Int	6	advmod	6:advmod	_
+6	przejść	przejść	VERB	inf:perf	Aspect=Perf|VerbForm=Inf|Voice=Act	1	xcomp	1:xcomp	_
+7	do	do	ADP	prep:gen	AdpType=Prep	9	case	9:case	Case=Gen
+8	kolejnego	kolejny	ADJ	adj:sg:gen:m3:pos	Animacy=Inan|Case=Gen|Degree=Pos|Gender=Masc|Number=Sing	9	amod	9:amod	_
+9	etapu	etap	NOUN	subst:sg:gen:m3	Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing	6	obl	6:obl	SpaceAfter=No
+10	.	.	PUNCT	interp	PunctType=Peri	1	punct	1:punct	_
+
+# sent_id = n01074020
+# parallel_id = pud/n01074020
+# text = Jego styl gry jest zarówno twardy, jak i subtelny.
+# text_en = He has got that hard edge to his game but also the soft hands.
+1	Jego	on	PRON	ppron3:sg:gen:m1:ter:akc:npraep	Animacy=Hum|Case=Gen|Gender=Masc|Number=Sing|Person=3|PrepCase=Npr|PronType=Prs|Variant=Long	2	nmod:poss	2:nmod:poss	_
+2	styl	styl	NOUN	subst:sg:nom:m3	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	6	nsubj	6:nsubj|10:nsubj	_
+3	gry	gra	NOUN	subst:sg:gen:f	Case=Gen|Gender=Fem|Number=Sing	2	nmod	2:nmod	_
+4	jest	być	AUX	fin:sg:ter:imperf	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	6	cop	6:cop|10:cop	_
+5	zarówno	zarówno	CCONJ	conj	_	6	cc:preconj	6:cc:preconj	_
+6	twardy	twardy	ADJ	adj:sg:nom:m3:pos	Animacy=Inan|Case=Nom|Degree=Pos|Gender=Masc|Number=Sing	0	root	0:root	SpaceAfter=No
+7	,	,	PUNCT	interp	PunctType=Comm	10	punct	10:punct	_
+8	jak	jak	CCONJ	conj	ExtPos=CCONJ	10	cc	10:cc	_
+9	i	i	CCONJ	conj	_	8	fixed	8:fixed	_
+10	subtelny	subtelny	ADJ	adj:sg:nom:m3:pos	Animacy=Inan|Case=Nom|Degree=Pos|Gender=Masc|Number=Sing	6	conj	0:root|6:conj	SpaceAfter=No
+11	.	.	PUNCT	interp	PunctType=Peri	6	punct	6:punct	_
+
+# sent_id = n03007006
+# parallel_id = pud/n03007006
+# text = Obie organizacje złożyły apelację, która została odrzucona przez sąd kasacyjny 12 października.
+# text_en = The two organisations launched an appeal which was thrown out by the Court of Cassation on the 12th of October.
+1	Obie	oba	DET	num:pl:nom:f:congr:ncol	Case=Nom|Gender=Fem|Number=Plur|PronType=Ind	2	det:nummod	2:det:nummod	_
+2	organizacje	organizacja	NOUN	subst:pl:nom:f	Case=Nom|Gender=Fem|Number=Plur	3	nsubj	3:nsubj	_
+3	złożyły	złożyć	VERB	praet:pl:f:perf	Aspect=Perf|Gender=Fem|Mood=Ind|Number=Plur|Tense=Past|VerbForm=Fin|Voice=Act	0	root	0:root	_
+4	apelację	apelacja	NOUN	subst:sg:acc:f	Case=Acc|Gender=Fem|Number=Sing	3	obj	3:obj	SpaceAfter=No
+5	,	,	PUNCT	interp	PunctType=Comm	8	punct	8:punct	_
+6	która	który	DET	adj:sg:nom:f:pos	Case=Nom|Gender=Fem|Number=Sing|PronType=Rel	8	nsubj:pass	8:nsubj:pass	_
+7	została	zostać	AUX	praet:sg:f:perf	Aspect=Perf|Gender=Fem|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	8	aux:pass	8:aux:pass	_
+8	odrzucona	odrzucić	ADJ	ppas:sg:nom:f:perf:aff	Aspect=Perf|Case=Nom|Gender=Fem|Number=Sing|Polarity=Pos|VerbForm=Part|Voice=Pass	4	acl:relcl	4:acl:relcl	_
+9	przez	przez	ADP	prep:acc:nwok	AdpType=Prep|Variant=Short	10	case	10:case	Case=Acc
+10	sąd	sąd	NOUN	subst:sg:acc:m3	Animacy=Inan|Case=Acc|Gender=Masc|Number=Sing	8	obl:agent	8:obl:agent	_
+11	kasacyjny	kasacyjny	ADJ	adj:sg:acc:m3:pos	Animacy=Inan|Case=Acc|Degree=Pos|Gender=Masc|Number=Sing	10	amod	10:amod	_
+12	12	12	ADJ	adj:sg:gen:m3:pos	Animacy=Inan|Case=Gen|Degree=Pos|Gender=Masc|Number=Sing|NumForm=Digit|NumType=Ord	8	obl	8:obl	_
+13	października	październik	NOUN	subst:sg:gen:m3	Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing	12	nmod:flat	12:nmod:flat	SpaceAfter=No
+14	.	.	PUNCT	interp	PunctType=Peri	3	punct	3:punct	_
+
+# sent_id = w02005028
+# parallel_id = pud/w02005028
+# text = Yerba Buena Gardens zostały zbudowane na początku lat 90. na dachu Moscone North Convention Cente.
+# text_en = The Yerba Buena Garden was built at the beginning of the 1990s on the roof of the Moscone North Convention Center.
+1	Yerba	yerba	NOUN	subst:sg:nom:f	Case=Nom|Gender=Fem|Number=Sing	5	nsubj:pass	5:nsubj:pass	_
+2	Buena	Buena	PROPN	subst:sg:nom:f	Case=Nom|Gender=Fem|Number=Sing	1	flat	1:flat	_
+3	Gardens	Gardens	PROPN	subst:sg:nom:m3	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	2	flat	2:flat	_
+4	zostały	zostać	AUX	praet:pl:m3:perf	Animacy=Inan|Aspect=Perf|Gender=Masc|Mood=Ind|Number=Plur|Tense=Past|VerbForm=Fin|Voice=Act	5	aux:pass	5:aux:pass	_
+5	zbudowane	zbudować	ADJ	ppas:pl:nom:m3:perf:aff	Animacy=Inan|Aspect=Perf|Case=Nom|Gender=Masc|Number=Plur|Polarity=Pos|VerbForm=Part|Voice=Pass	0	root	0:root	_
+6	na	na	ADP	prep:loc	AdpType=Prep	7	case	7:case	Case=Loc
+7	początku	początek	NOUN	subst:sg:loc:m3	Animacy=Inan|Case=Loc|Gender=Masc|Number=Sing	5	obl	5:obl	_
+8	lat	rok	NOUN	subst:pl:gen:m3	Animacy=Inan|Case=Gen|Gender=Masc|Number=Plur	7	nmod:arg	7:nmod:arg	_
+9	90	90	ADJ	adj:pl:gen:m3:pos	Animacy=Inan|Case=Gen|Degree=Pos|Gender=Masc|Number=Plur|NumForm=Digit|NumType=Ord	8	amod	8:amod	SpaceAfter=No
+10	.	.	PUNCT	interp	PunctType=Peri	9	punct	9:punct	_
+11	na	na	ADP	prep:loc	AdpType=Prep	12	case	12:case	Case=Loc
+12	dachu	dach	NOUN	subst:sg:loc:m3	Animacy=Inan|Case=Loc|Gender=Masc|Number=Sing	5	obl	5:obl	_
+13	Moscone	moscić	ADJ	ppas:sg:nom:m3:perf:aff	Animacy=Inan|Aspect=Perf|Case=Nom|Gender=Masc|Number=Sing|Polarity=Pos|VerbForm=Part|Voice=Pass	12	nmod:arg	12:nmod:arg	_
+14	North	North	PROPN	subst:sg:nom:m3	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	13	flat	13:flat	_
+15	Convention	Convention	PROPN	subst:sg:nom:m3	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	14	flat	14:flat	_
+16	Cente	Center	PROPN	subst:sg:nom:m3	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	15	flat	15:flat	SpaceAfter=No
+17	.	.	PUNCT	interp	PunctType=Peri	5	punct	5:punct	_
+
+# sent_id = n01061016
+# parallel_id = pud/n01061016
+# text = Ale w miarę jak krytyka wobec Clinton w roli pierwszej damy stawała się bardziej złośliwa, Karel okazywała więcej empatii.
+# text_en = But, as the criticism of Clinton as First Lady became more caustic, Karel became more empathetic.
+1	Ale	ale	CCONJ	conj	_	18	cc	18:cc	_
+2	w	w	ADP	prep:acc:nwok	AdpType=Prep|ExtPos=SCONJ|Variant=Short	12	mark	12:mark	Case=Acc
+3	miarę	miara	NOUN	subst:sg:acc:f	Case=Acc|Gender=Fem|Number=Sing	2	fixed	2:fixed	_
+4	jak	jak	SCONJ	comp	_	2	fixed	2:fixed	_
+5	krytyka	krytyka	NOUN	subst:sg:nom:f	Case=Nom|Gender=Fem|Number=Sing	12	nsubj	12:nsubj	_
+6	wobec	wobec	ADP	prep:gen	AdpType=Prep	7	case	7:case	Case=Gen
+7	Clinton	Clinton	PROPN	subst:sg:gen:f	Case=Gen|Gender=Fem|Number=Sing	5	nmod	5:nmod	_
+8	w	w	ADP	prep:loc:nwok	AdpType=Prep|ExtPos=ADP|Variant=Short	11	case	11:case	Case=Loc
+9	roli	rola	NOUN	subst:sg:loc:f	Case=Loc|Gender=Fem|Number=Sing	8	fixed	8:fixed	_
+10	pierwszej	pierwszy	ADJ	adj:sg:gen:f:pos	Case=Gen|Degree=Pos|Gender=Fem|Number=Sing	11	amod	11:amod	_
+11	damy	dama	NOUN	subst:sg:gen:f	Case=Gen|Gender=Fem|Number=Sing	7	nmod	7:nmod	_
+12	stawała	stawać	VERB	praet:sg:f:imperf	Aspect=Imp|Gender=Fem|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	18	advcl	18:advcl	_
+13	się	się	PRON	part	PronType=Prs|Reflex=Yes	12	expl:pv	12:expl:pv	_
+14	bardziej	bardzo	ADV	adv:com	Degree=Cmp	15	advmod	15:advmod	_
+15	złośliwa	złośliwy	ADJ	adj:sg:nom:f:pos	Case=Nom|Degree=Pos|Gender=Fem|Number=Sing	12	iobj	12:iobj	SpaceAfter=No
+16	,	,	PUNCT	interp	PunctType=Comm	12	punct	12:punct	_
+17	Karel	Karel	PROPN	subst:sg:nom:f	Case=Nom|Gender=Fem|Number=Sing	18	nsubj	18:nsubj	_
+18	okazywała	okazywać	VERB	praet:sg:f:imperf	Aspect=Imp|Gender=Fem|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	0	root	0:root	_
+19	więcej	więcej	DET	num:sg:acc:f:rec	Case=Acc|Gender=Fem|Number=Sing|PronType=Ind	20	det:numgov	20:det:numgov	_
+20	empatii	empatia	NOUN	subst:sg:gen:f	Case=Gen|Gender=Fem|Number=Sing	18	obj	18:obj	SpaceAfter=No
+21	.	.	PUNCT	interp	PunctType=Peri	18	punct	18:punct	_
+
+# sent_id = n01085011
+# parallel_id = pud/n01085011
+# text = Jakkolwiek zaskakujące może się to wydawać, nawet przez chmury z kwaśnym deszczem może przeświecać słońce.
+# text_en = Surprising as it may seem, even acid rain clouds can have a silver lining.
+1	Jakkolwiek	jakkolwiek	SCONJ	comp	_	3	mark	3:mark	_
+2	zaskakujące	zaskakujący	ADJ	adj:sg:nom:n:pos	Case=Nom|Degree=Pos|Gender=Neut|Number=Sing	6	xcomp:pred	6:xcomp:pred	_
+3	może	móc	VERB	fin:sg:ter:imperf	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	14	advcl	14:advcl	_
+4	się	się	PRON	part	PronType=Prs|Reflex=Yes	6	expl:pv	6:expl:pv	_
+5	to	to	PRON	subst:sg:nom:n:ncol	Case=Nom|Gender=Neut|Number=Sing|PronType=Dem	3	nsubj	3:nsubj	_
+6	wydawać	wydawać	VERB	inf:imperf	Aspect=Imp|VerbForm=Inf|Voice=Act	3	xcomp	3:xcomp	SpaceAfter=No
+7	,	,	PUNCT	interp	PunctType=Comm	3	punct	3:punct	_
+8	nawet	nawet	PART	part	_	10	advmod:emph	10:advmod:emph	_
+9	przez	przez	ADP	prep:acc:nwok	AdpType=Prep|Variant=Short	10	case	10:case	Case=Acc
+10	chmury	chmura	NOUN	subst:pl:acc:f	Case=Acc|Gender=Fem|Number=Plur	15	obl:arg	15:obl:arg	_
+11	z	z	ADP	prep:inst:nwok	AdpType=Prep|Variant=Short	13	case	13:case	Case=Ins
+12	kwaśnym	kwaśny	ADJ	adj:sg:inst:m3:pos	Animacy=Inan|Case=Ins|Degree=Pos|Gender=Masc|Number=Sing	13	amod	13:amod	_
+13	deszczem	deszcz	NOUN	subst:sg:inst:m3	Animacy=Inan|Case=Ins|Gender=Masc|Number=Sing	10	nmod	10:nmod	_
+14	może	móc	VERB	fin:sg:ter:imperf	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	0:root	_
+15	przeświecać	przeświecać	VERB	inf:imperf	Aspect=Imp|VerbForm=Inf|Voice=Act	14	xcomp	14:xcomp	_
+16	słońce	słońce	NOUN	subst:sg:nom:n:ncol	Case=Nom|Gender=Neut|Number=Sing	14	nsubj	14:nsubj	SpaceAfter=No
+17	.	.	PUNCT	interp	PunctType=Peri	14	punct	14:punct	_
+
+# sent_id = w01080132
+# parallel_id = pud/w01080132
+# text = Opanowawszy sąsiednie regiony Macedonii, Filip II zebrał dużą macedońską armię i wyruszył głęboko w Trację na długą kampanię podbojów.
+# text_en = Having secured the bordering regions of Macedon, Philip assembled a large Macedonian army and marched deep into Thrace for a long conquering campaign.
+1	Opanowawszy	opanować	VERB	pant:perf	Aspect=Perf|Tense=Past|VerbForm=Conv|Voice=Act	8	advcl	8:advcl|13:advcl	_
+2	sąsiednie	sąsiedni	ADJ	adj:pl:acc:m3:pos	Animacy=Inan|Case=Acc|Degree=Pos|Gender=Masc|Number=Plur	3	amod	3:amod	_
+3	regiony	region	NOUN	subst:pl:acc:m3	Animacy=Inan|Case=Acc|Gender=Masc|Number=Plur	1	obj	1:obj	_
+4	Macedonii	Macedonia	PROPN	subst:sg:gen:f	Case=Gen|Gender=Fem|Number=Sing	3	nmod:arg	3:nmod:arg	SpaceAfter=No
+5	,	,	PUNCT	interp	PunctType=Comm	1	punct	1:punct	_
+6	Filip	Filip	PROPN	subst:sg:nom:m1	Animacy=Hum|Case=Nom|Gender=Masc|Number=Sing	8	nsubj	8:nsubj|13:nsubj	_
+7	II	II	ADJ	adj:sg:nom:m1:pos	Animacy=Hum|Case=Nom|Degree=Pos|Gender=Masc|Number=Sing|NumForm=Roman|NumType=Ord	6	amod:flat	6:amod:flat	_
+8	zebrał	zebrać	VERB	praet:sg:m1:perf	Animacy=Hum|Aspect=Perf|Gender=Masc|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	0	root	0:root	_
+9	dużą	duży	ADJ	adj:sg:acc:f:pos	Case=Acc|Degree=Pos|Gender=Fem|Number=Sing	11	amod	11:amod	_
+10	macedońską	macedoński	ADJ	adj:sg:acc:f:pos	Case=Acc|Degree=Pos|Gender=Fem|Number=Sing	11	amod	11:amod	_
+11	armię	armia	NOUN	subst:sg:acc:f	Case=Acc|Gender=Fem|Number=Sing	8	obj	8:obj	_
+12	i	i	CCONJ	conj	_	13	cc	13:cc	_
+13	wyruszył	wyruszyć	VERB	praet:sg:m1:perf	Animacy=Hum|Aspect=Perf|Gender=Masc|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	8	conj	0:root|8:conj	_
+14	głęboko	głęboko	ADV	adv:pos	Degree=Pos	13	advmod	13:advmod	_
+15	w	w	ADP	prep:acc:nwok	AdpType=Prep|Variant=Short	16	case	16:case	Case=Acc
+16	Trację	Tracja	PROPN	subst:sg:acc:f	Case=Acc|Gender=Fem|Number=Sing	13	obl	13:obl	_
+17	na	na	ADP	prep:acc	AdpType=Prep	19	case	19:case	Case=Acc
+18	długą	długi	ADJ	adj:sg:acc:f:pos	Case=Acc|Degree=Pos|Gender=Fem|Number=Sing	19	amod	19:amod	_
+19	kampanię	kampania	NOUN	subst:sg:acc:f	Case=Acc|Gender=Fem|Number=Sing	13	obl	13:obl	_
+20	podbojów	podbój	NOUN	subst:pl:gen:m3	Animacy=Inan|Case=Gen|Gender=Masc|Number=Plur	19	nmod:arg	19:nmod:arg	SpaceAfter=No
+21	.	.	PUNCT	interp	PunctType=Peri	8	punct	8:punct	_
+
+# sent_id = w01030094
+# parallel_id = pud/w01030094
+# text = Miasta takie jak Mediolan są w 80% zależne od wody spływającej z Alp.
+# text_en = Cities such as Milan depend on 80 percent of water from Alpine runoff.
+1	Miasta	miasto	NOUN	subst:pl:nom:n:ncol	Case=Nom|Gender=Neut|Number=Plur	9	nsubj	9:nsubj	_
+2	takie	taki	DET	adj:pl:nom:n:pos	Case=Nom|Gender=Neut|Number=Plur|PronType=Dem	1	amod:cmp	1:amod:cmp	_
+3	jak	jak	SCONJ	comp	_	4	mark	4:mark	_
+4	Mediolan	Mediolan	PROPN	subst:sg:nom:m3	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	2	ccomp	2:ccomp	_
+5	są	być	AUX	fin:pl:ter:imperf	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	9	cop	9:cop	_
+6	w	w	ADP	prep:loc:nwok	AdpType=Prep|Variant=Short	8	case	8:case	Case=Loc
+7	80	80	NUM	num:pl:loc:m3:congr	Animacy=Inan|Case=Loc|Gender=Masc|Number=Plur|NumForm=Digit|NumType=Card	8	nummod	8:nummod	SpaceAfter=No
+8	%	procent	NOUN	brev:npun	Abbr=Yes	9	obl	9:obl	_
+9	zależne	zależny	ADJ	adj:pl:nom:n:pos	Case=Nom|Degree=Pos|Gender=Neut|Number=Plur	0	root	0:root	_
+10	od	od	ADP	prep:gen:nwok	AdpType=Prep|Variant=Short	11	case	11:case	Case=Gen
+11	wody	woda	NOUN	subst:sg:gen:f	Case=Gen|Gender=Fem|Number=Sing	9	obl:arg	9:obl:arg	_
+12	spływającej	spływać	ADJ	pact:sg:gen:f:imperf:aff	Aspect=Imp|Case=Gen|Gender=Fem|Number=Sing|Polarity=Pos|VerbForm=Part|Voice=Act	11	amod	11:amod	_
+13	z	z	ADP	prep:gen:nwok	AdpType=Prep|Variant=Short	14	case	14:case	Case=Gen
+14	Alp	Alpy	PROPN	subst:pl:gen:n:pt	Case=Gen|Gender=Neut|Number=Ptan	12	obl	12:obl	SpaceAfter=No
+15	.	.	PUNCT	interp	PunctType=Peri	9	punct	9:punct	_
+
+# sent_id = n01063043
+# parallel_id = pud/n01063043
+# text = W niedawnym wywiadzie Zay i Zayion opowiedzieli o nagrywaniu swojej wersji „Knuck If You Buck” na domowym laptopie.
+# text_en = In a recent interview, Zay and Zayion described recording their version of “Knuck If You Buck” on a home laptop.
+1	W	w	ADP	prep:loc:nwok	AdpType=Prep|Variant=Short	3	case	3:case	Case=Loc
+2	niedawnym	niedawny	ADJ	adj:sg:loc:m3:pos	Animacy=Inan|Case=Loc|Degree=Pos|Gender=Masc|Number=Sing	3	amod	3:amod	_
+3	wywiadzie	wywiad	NOUN	subst:sg:loc:m3	Animacy=Inan|Case=Loc|Gender=Masc|Number=Sing	7	obl	7:obl	_
+4	Zay	Zay	PROPN	subst:sg:nom:m1	Animacy=Hum|Case=Nom|Gender=Masc|Number=Sing	7	nsubj	7:nsubj	_
+5	i	i	CCONJ	conj	_	6	cc	6:cc	_
+6	Zayion	Zayion	PROPN	subst:sg:nom:m1	Animacy=Hum|Case=Nom|Gender=Masc|Number=Sing	4	conj	4:conj|7:nsubj	_
+7	opowiedzieli	opowiedzieć	VERB	praet:pl:m1:perf	Animacy=Hum|Aspect=Perf|Gender=Masc|Mood=Ind|Number=Plur|Tense=Past|VerbForm=Fin|Voice=Act	0	root	0:root	_
+8	o	o	ADP	prep:loc	AdpType=Prep	9	case	9:case	Case=Loc
+9	nagrywaniu	nagrywać	NOUN	ger:sg:loc:n:imperf:aff	Aspect=Imp|Case=Loc|Gender=Neut|Number=Sing|Polarity=Pos|VerbForm=Vnoun	7	obl:arg	7:obl:arg	_
+10	swojej	swój	DET	adj:sg:gen:f:pos	Case=Gen|Gender=Fem|Number=Sing|Poss=Yes|PronType=Prs|Reflex=Yes	11	det:poss	11:det:poss	_
+11	wersji	wersja	NOUN	subst:sg:gen:f	Case=Gen|Gender=Fem|Number=Sing	9	obj	9:obj	_
+12	„	„	PUNCT	interp	PunctSide=Ini|PunctType=Quot	13	punct	13:punct	SpaceAfter=No
+13	Knuck	knuck	X	ign	Foreign=Yes	11	nmod:arg	11:nmod:arg	_
+14	If	if	X	ign	Foreign=Yes	13	flat:foreign	13:flat:foreign	_
+15	You	you	X	ign	Foreign=Yes	14	flat:foreign	14:flat:foreign	_
+16	Buck	buck	X	ign	Foreign=Yes	15	flat:foreign	15:flat:foreign	SpaceAfter=No
+17	”	”	PUNCT	interp	PunctSide=Fin|PunctType=Quot	13	punct	13:punct	_
+18	na	na	ADP	prep:loc	AdpType=Prep	20	case	20:case	Case=Loc
+19	domowym	domowy	ADJ	adj:sg:loc:m3:pos	Animacy=Inan|Case=Loc|Degree=Pos|Gender=Masc|Number=Sing	20	amod	20:amod	_
+20	laptopie	laptop	NOUN	subst:sg:loc:m3	Animacy=Inan|Case=Loc|Gender=Masc|Number=Sing	9	nmod:arg	9:nmod:arg	SpaceAfter=No
+21	.	.	PUNCT	interp	PunctType=Peri	7	punct	7:punct	_
+
+# sent_id = w05002014
+# parallel_id = pud/w05002014
+# text = Zanim zostały ukształtowane Andy, zachodni kraniec Ameryki Południowej był już miejscem kilku orogenez.
+# text_en = Before the Andes were formed, the western margin of South America had already been the site of several orogenies.
+1	Zanim	zanim	SCONJ	comp	_	3	mark	3:mark	_
+2	zostały	zostać	AUX	praet:pl:n:perf	Aspect=Perf|Gender=Neut|Mood=Ind|Number=Plur|Tense=Past|VerbForm=Fin|Voice=Act	3	aux:pass	3:aux:pass	_
+3	ukształtowane	ukształtować	ADJ	ppas:pl:nom:n:perf:aff	Aspect=Perf|Case=Nom|Gender=Neut|Number=Plur|Polarity=Pos|VerbForm=Part|Voice=Pass	12	advcl	12:advcl	_
+4	Andy	Andy	PROPN	subst:pl:nom:n:pt	Case=Nom|Gender=Neut|Number=Ptan	3	nsubj:pass	3:nsubj:pass	SpaceAfter=No
+5	,	,	PUNCT	interp	PunctType=Comm	3	punct	3:punct	_
+6	zachodni	zachodni	ADJ	adj:sg:nom:m3:pos	Animacy=Inan|Case=Nom|Degree=Pos|Gender=Masc|Number=Sing	7	amod	7:amod	_
+7	kraniec	kraniec	NOUN	subst:sg:nom:m3	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	12	nsubj	12:nsubj	_
+8	Ameryki	Ameryka	PROPN	subst:sg:gen:f	Case=Gen|Gender=Fem|Number=Sing	7	nmod:arg	7:nmod:arg	_
+9	Południowej	południowy	ADJ	adj:sg:gen:f:pos	Case=Gen|Degree=Pos|Gender=Fem|Number=Sing	8	amod:flat	8:amod:flat	_
+10	był	być	AUX	praet:sg:m3:imperf	Animacy=Inan|Aspect=Imp|Gender=Masc|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	12	cop	12:cop	_
+11	już	już	PART	part	_	12	advmod:emph	12:advmod:emph	_
+12	miejscem	miejsce	NOUN	subst:sg:inst:n:ncol	Case=Ins|Gender=Neut|Number=Sing	0	root	0:root	_
+13	kilku	kilka	DET	num:pl:gen:f:congr:ncol	Case=Gen|Gender=Fem|Number=Plur|PronType=Ind	14	det:nummod	14:det:nummod	_
+14	orogenez	orogeneza	NOUN	subst:pl:gen:f	Case=Gen|Gender=Fem|Number=Plur	12	nmod:arg	12:nmod:arg	SpaceAfter=No
+15	.	.	PUNCT	interp	PunctType=Peri	12	punct	12:punct	_
+
+# sent_id = n02079042
+# parallel_id = pud/n02079042
+# text = Dwa wystawione obrazy Lucasa Cranacha Starszego szczególnie przyciągają wzrok.
+# text_en = The two paintings by Lucas Cranach the Elder on display are especially eye-catching.
+1	Dwa	dwa	NUM	num:pl:nom:m3:congr:ncol	Animacy=Inan|Case=Nom|Gender=Masc|Number=Plur|NumForm=Word	3	nummod	3:nummod	_
+2	wystawione	wystawić	ADJ	ppas:pl:nom:m3:perf:aff	Animacy=Inan|Aspect=Perf|Case=Nom|Gender=Masc|Number=Plur|Polarity=Pos|VerbForm=Part|Voice=Pass	3	amod	3:amod	_
+3	obrazy	obraz	NOUN	subst:pl:nom:m3	Animacy=Inan|Case=Nom|Gender=Masc|Number=Plur	8	nsubj	8:nsubj	_
+4	Lucasa	Lucas	PROPN	subst:sg:gen:m1	Animacy=Hum|Case=Gen|Gender=Masc|Number=Sing	3	nmod	3:nmod	_
+5	Cranacha	Cranach	PROPN	subst:sg:gen:m1	Animacy=Hum|Case=Gen|Gender=Masc|Number=Sing	4	flat	4:flat	_
+6	Starszego	stary	ADJ	adj:sg:gen:m1:com	Animacy=Hum|Case=Gen|Degree=Cmp|Gender=Masc|Number=Sing	5	amod:flat	5:amod:flat	_
+7	szczególnie	szczególnie	ADV	adv:pos	Degree=Pos	8	advmod	8:advmod	_
+8	przyciągają	przyciągać	VERB	fin:pl:ter:imperf	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	0:root	_
+9	wzrok	wzrok	NOUN	subst:sg:acc:m3	Animacy=Inan|Case=Acc|Gender=Masc|Number=Sing	8	obj	8:obj	SpaceAfter=No
+10	.	.	PUNCT	interp	PunctType=Peri	8	punct	8:punct	_
+
+# sent_id = n01150042
+# parallel_id = pud/n01150042
+# text = Nagrodzony budynek, zaprojektowany przez Juana Carlosa Salasa, przywodzi na myśl rzeźbę, a każdy jego szczegół ma swoje znaczenie
+# text_en = Designed by Juan Carlos Salas, the award-winning building has a sculptural appearance and every detail carries meaning.
+1	Nagrodzony	nagrodzić	ADJ	ppas:sg:nom:m3:perf:aff	Animacy=Inan|Aspect=Perf|Case=Nom|Gender=Masc|Number=Sing|Polarity=Pos|VerbForm=Part|Voice=Pass	2	amod	2:amod	_
+2	budynek	budynek	NOUN	subst:sg:nom:m3	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	10	nsubj	10:nsubj	SpaceAfter=No
+3	,	,	PUNCT	interp	PunctType=Comm	4	punct	4:punct	_
+4	zaprojektowany	zaprojektować	ADJ	ppas:sg:nom:m3:perf:aff	Animacy=Inan|Aspect=Perf|Case=Nom|Gender=Masc|Number=Sing|Polarity=Pos|VerbForm=Part|Voice=Pass	2	amod	2:amod	_
+5	przez	przez	ADP	prep:acc:nwok	AdpType=Prep|Variant=Short	6	case	6:case	Case=Acc
+6	Juana	Juan	PROPN	subst:sg:acc:m1	Animacy=Hum|Case=Acc|Gender=Masc|Number=Sing	4	obl:agent	4:obl:agent	_
+7	Carlosa	Carlos	PROPN	subst:sg:acc:m1	Animacy=Hum|Case=Acc|Gender=Masc|Number=Sing	6	flat	6:flat	_
+8	Salasa	Salas	PROPN	subst:sg:acc:m1	Animacy=Hum|Case=Acc|Gender=Masc|Number=Sing	7	flat	7:flat	SpaceAfter=No
+9	,	,	PUNCT	interp	PunctType=Comm	4	punct	4:punct	_
+10	przywodzi	przywodzić	VERB	fin:sg:ter:imperf	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	0:root	_
+11	na	na	ADP	prep:acc	AdpType=Prep	12	case	12:case	Case=Acc
+12	myśl	myśl	NOUN	subst:sg:acc:f	Case=Acc|Gender=Fem|Number=Sing	10	obl:arg	10:obl:arg	_
+13	rzeźbę	rzeźba	NOUN	subst:sg:acc:f	Case=Acc|Gender=Fem|Number=Sing	10	obj	10:obj	SpaceAfter=No
+14	,	,	PUNCT	interp	PunctType=Comm	19	punct	19:punct	_
+15	a	a	CCONJ	conj	_	19	cc	19:cc	_
+16	każdy	każdy	DET	adj:sg:nom:m3:pos	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing|PronType=Tot	18	det	18:det	_
+17	jego	on	PRON	ppron3:sg:gen:m3:ter:akc:npraep	Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing|Person=3|PrepCase=Npr|PronType=Prs|Variant=Long	18	nmod	18:nmod	_
+18	szczegół	szczegół	NOUN	subst:sg:nom:m3	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	19	nsubj	19:nsubj	_
+19	ma	mieć	VERB	fin:sg:ter:imperf	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	10	conj	0:root|10:conj	_
+20	swoje	swój	DET	adj:sg:acc:n:pos	Case=Acc|Gender=Neut|Number=Sing|Poss=Yes|PronType=Prs|Reflex=Yes	21	det:poss	21:det:poss	_
+21	znaczenie	znaczenie	NOUN	subst:sg:acc:n:ncol	Case=Acc|Gender=Neut|Number=Sing	19	iobj	19:iobj	_
+
+# sent_id = n01025025
+# parallel_id = pud/n01025025
+# text = — Wciąż jest coś odpychającego w całej idei kupowania i noszenia części ciała innych ludzi — mówi.
+# text_en = "There is still a 'yuk' factor to the whole idea of buying and wearing other people's body parts," she says.
+1	—	—	PUNCT	interp	PunctType=Dash	17	punct	17:punct	_
+2	Wciąż	wciąż	ADV	adv	_	3	advmod	3:advmod	_
+3	jest	być	VERB	fin:sg:ter:imperf	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	17	parataxis:obj	17:parataxis:obj	_
+4	coś	coś	PRON	subst:sg:nom:n:ncol	Case=Nom|Gender=Neut|Number=Sing|PronType=Ind	3	nsubj	3:nsubj	_
+5	odpychającego	odpychający	ADJ	adj:sg:gen:n:pos	Case=Gen|Degree=Pos|Gender=Neut|Number=Sing	4	amod	4:amod	_
+6	w	w	ADP	prep:loc:nwok	AdpType=Prep|Variant=Short	8	case	8:case	Case=Loc
+7	całej	cały	ADJ	adj:sg:loc:f:pos	Case=Loc|Degree=Pos|Gender=Fem|Number=Sing	8	amod	8:amod	_
+8	idei	idea	NOUN	subst:sg:loc:f	Case=Loc|Gender=Fem|Number=Sing	3	obl:arg	3:obl:arg	_
+9	kupowania	kupować	NOUN	ger:sg:gen:n:imperf:aff	Aspect=Imp|Case=Gen|Gender=Neut|Number=Sing|Polarity=Pos|VerbForm=Vnoun	8	nmod:arg	8:nmod:arg	_
+10	i	i	CCONJ	conj	_	11	cc	11:cc	_
+11	noszenia	nosić	NOUN	ger:sg:gen:n:imperf:aff	Aspect=Imp|Case=Gen|Gender=Neut|Number=Sing|Polarity=Pos|VerbForm=Vnoun	9	conj	8:nmod:arg|9:conj	_
+12	części	część	NOUN	subst:sg:gen:f	Case=Gen|Gender=Fem|Number=Sing	9	obj	9:obj|11:obj	_
+13	ciała	ciało	NOUN	subst:sg:gen:n:ncol	Case=Gen|Gender=Neut|Number=Sing	12	nmod:arg	12:nmod:arg	_
+14	innych	inny	ADJ	adj:pl:gen:m1:pos	Animacy=Hum|Case=Gen|Degree=Pos|Gender=Masc|Number=Plur	15	amod	15:amod	_
+15	ludzi	człowiek	NOUN	subst:pl:gen:m1	Animacy=Hum|Case=Gen|Gender=Masc|Number=Plur	13	nmod	13:nmod	_
+16	—	—	PUNCT	interp	PunctType=Dash	17	punct	17:punct	_
+17	mówi	mówić	VERB	fin:sg:ter:imperf	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	0:root	SpaceAfter=No
+18	.	.	PUNCT	interp	PunctType=Peri	17	punct	17:punct	_
+
+# sent_id = w01074088
+# parallel_id = pud/w01074088
+# text = Opublikowana w 1610 r. „Jin Ping Mei”, mimo iż zawiera wcześniejszy materiał, świadczy o tendencji do niezależnej kompozycji i zainteresowania psychologią.
+# text_en = Jin Ping Mei, published in 1610, although incorporating earlier material, marks the trend toward independent composition and concern with psychology.
+1	Opublikowana	opublikować	ADJ	ppas:sg:nom:f:perf:aff	Aspect=Perf|Case=Nom|Gender=Fem|Number=Sing|Polarity=Pos|VerbForm=Part|Voice=Pass	7	amod	7:amod	_
+2	w	w	ADP	prep:loc:nwok	AdpType=Prep|Variant=Short	4	case	4:case	Case=Loc
+3	1610	1610	ADJ	adj:sg:loc:m3:pos	Animacy=Inan|Case=Loc|Degree=Pos|Gender=Masc|Number=Sing|NumForm=Digit|NumType=Ord	4	amod:flat	4:amod:flat	_
+4	r	rok	NOUN	brev:pun	Abbr=Yes	1	obl	1:obl	SpaceAfter=No
+5	.	.	PUNCT	interp	PunctType=Peri	4	punct	4:punct	_
+6	„	„	PUNCT	interp	PunctSide=Ini|PunctType=Quot	7	punct	7:punct	SpaceAfter=No
+7	Jin	Jin	PROPN	subst:sg:nom:f	Case=Nom|Gender=Fem|Number=Sing	18	nsubj	18:nsubj	_
+8	Ping	Ping	PROPN	subst:sg:nom:f	Case=Nom|Gender=Fem|Number=Sing	7	flat	7:flat	_
+9	Mei	Mei	PROPN	subst:sg:nom:f	Case=Nom|Gender=Fem|Number=Sing	8	flat	8:flat	SpaceAfter=No
+10	”	”	PUNCT	interp	PunctSide=Fin|PunctType=Quot	7	punct	7:punct	SpaceAfter=No
+11	,	,	PUNCT	interp	PunctType=Comm	14	punct	14:punct	_
+12	mimo	mimo	ADP	prep:gen	AdpType=Prep|ExtPos=SCONJ	14	mark	14:mark	Case=Gen
+13	iż	iż	SCONJ	comp	_	12	fixed	12:fixed	_
+14	zawiera	zawierać	VERB	fin:sg:ter:imperf	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	18	advcl	18:advcl	_
+15	wcześniejszy	wczesny	ADJ	adj:sg:acc:m3:com	Animacy=Inan|Case=Acc|Degree=Cmp|Gender=Masc|Number=Sing	16	amod	16:amod	_
+16	materiał	materiał	NOUN	subst:sg:acc:m3	Animacy=Inan|Case=Acc|Gender=Masc|Number=Sing	14	obj	14:obj	SpaceAfter=No
+17	,	,	PUNCT	interp	PunctType=Comm	14	punct	14:punct	_
+18	świadczy	świadczyć	VERB	fin:sg:ter:imperf	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	0:root	_
+19	o	o	ADP	prep:loc	AdpType=Prep	20	case	20:case	Case=Loc
+20	tendencji	tendencja	NOUN	subst:sg:loc:f	Case=Loc|Gender=Fem|Number=Sing	18	obl:arg	18:obl:arg	_
+21	do	do	ADP	prep:gen	AdpType=Prep	23	case	23:case|25:case	Case=Gen
+22	niezależnej	niezależny	ADJ	adj:sg:gen:f:pos	Case=Gen|Degree=Pos|Gender=Fem|Number=Sing	23	amod	23:amod	_
+23	kompozycji	kompozycja	NOUN	subst:sg:gen:f	Case=Gen|Gender=Fem|Number=Sing	20	nmod:arg	20:nmod:arg	_
+24	i	i	CCONJ	conj	_	25	cc	25:cc	_
+25	zainteresowania	zainteresować	NOUN	ger:sg:gen:n:perf:aff	Aspect=Perf|Case=Gen|Gender=Neut|Number=Sing|Polarity=Pos|VerbForm=Vnoun	23	conj	20:nmod:arg|23:conj	_
+26	psychologią	psychologia	NOUN	subst:sg:inst:f	Case=Ins|Gender=Fem|Number=Sing	25	iobj	25:iobj	SpaceAfter=No
+27	.	.	PUNCT	interp	PunctType=Peri	18	punct	18:punct	_
+
+# sent_id = n01069004
+# parallel_id = pud/n01069004
+# text = Christian Wolmar, który napisał liczne książki poświęcone historii kolei, wystartuje w konkursie 1 grudnia.
+# text_en = Christian Wolmar, who has written a number of books on railway history, will stand in the contest on 1 December.
+1	Christian	Christian	PROPN	subst:sg:nom:m1	Animacy=Hum|Case=Nom|Gender=Masc|Number=Sing	12	nsubj	12:nsubj	_
+2	Wolmar	Wolmar	PROPN	subst:sg:nom:m1	Animacy=Hum|Case=Nom|Gender=Masc|Number=Sing	1	flat	1:flat	SpaceAfter=No
+3	,	,	PUNCT	interp	PunctType=Comm	5	punct	5:punct	_
+4	który	który	DET	adj:sg:nom:m1:pos	Animacy=Hum|Case=Nom|Gender=Masc|Number=Sing|PronType=Rel	5	nsubj	5:nsubj	_
+5	napisał	napisać	VERB	praet:sg:m1:perf	Animacy=Hum|Aspect=Perf|Gender=Masc|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	1	acl:relcl	1:acl:relcl	_
+6	liczne	liczny	ADJ	adj:pl:acc:f:pos	Case=Acc|Degree=Pos|Gender=Fem|Number=Plur	7	amod	7:amod	_
+7	książki	książka	NOUN	subst:pl:acc:f	Case=Acc|Gender=Fem|Number=Plur	5	obj	5:obj	_
+8	poświęcone	poświęcić	ADJ	ppas:pl:acc:f:perf:aff	Aspect=Perf|Case=Acc|Gender=Fem|Number=Plur|Polarity=Pos|VerbForm=Part|Voice=Pass	7	amod	7:amod	_
+9	historii	historia	NOUN	subst:sg:dat:f	Case=Dat|Gender=Fem|Number=Sing	8	iobj	8:iobj	_
+10	kolei	kolej	NOUN	subst:sg:gen:f	Case=Gen|Gender=Fem|Number=Sing	9	nmod	9:nmod	SpaceAfter=No
+11	,	,	PUNCT	interp	PunctType=Comm	5	punct	5:punct	_
+12	wystartuje	wystartować	VERB	fin:sg:ter:perf	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Fin|Voice=Act	0	root	0:root	_
+13	w	w	ADP	prep:loc:nwok	AdpType=Prep|Variant=Short	14	case	14:case	Case=Loc
+14	konkursie	konkurs	NOUN	subst:sg:loc:m3	Animacy=Inan|Case=Loc|Gender=Masc|Number=Sing	12	obl:arg	12:obl:arg	_
+15	1	1	ADJ	adj:sg:gen:m3:pos	Animacy=Inan|Case=Gen|Degree=Pos|Gender=Masc|Number=Sing|NumForm=Digit|NumType=Ord	16	amod:flat	16:amod:flat	_
+16	grudnia	grudzień	NOUN	subst:sg:gen:m3	Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing	12	obl	12:obl	SpaceAfter=No
+17	.	.	PUNCT	interp	PunctType=Peri	12	punct	12:punct	_
+
+# sent_id = w01047104
+# parallel_id = pud/w01047104
+# text = Zwróciło to na książkę uwagę przemysłu chemicznego i jego lobbystów, jak również dużej części Amerykanów.
+# text_en = This brought the book to the attention of the chemical industry and its lobbyists, as well as a wide swath of the American populace.
+1	Zwróciło	zwrócić	VERB	praet:sg:n:perf	Aspect=Perf|Gender=Neut|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	0	root	0:root	_
+2	to	to	PRON	subst:sg:nom:n:ncol	Case=Nom|Gender=Neut|Number=Sing|PronType=Dem	1	nsubj	1:nsubj	_
+3	na	na	ADP	prep:acc	AdpType=Prep	4	case	4:case	Case=Acc
+4	książkę	książka	NOUN	subst:sg:acc:f	Case=Acc|Gender=Fem|Number=Sing	1	obl:arg	1:obl:arg	_
+5	uwagę	uwaga	NOUN	subst:sg:acc:f	Case=Acc|Gender=Fem|Number=Sing	1	obj	1:obj	_
+6	przemysłu	przemysł	NOUN	subst:sg:gen:m3	Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing	5	nmod	5:nmod	_
+7	chemicznego	chemiczny	ADJ	adj:sg:gen:m3:pos	Animacy=Inan|Case=Gen|Degree=Pos|Gender=Masc|Number=Sing	6	amod	6:amod	_
+8	i	i	CCONJ	conj	_	10	cc	10:cc	_
+9	jego	on	PRON	ppron3:sg:gen:m3:ter:akc:npraep	Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing|Person=3|PrepCase=Npr|PronType=Prs|Variant=Long	10	nmod	10:nmod	_
+10	lobbystów	lobbysta	NOUN	subst:pl:gen:m1	Animacy=Hum|Case=Gen|Gender=Masc|Number=Plur	6	conj	6:conj	SpaceAfter=No
+11	,	,	PUNCT	interp	PunctType=Comm	15	punct	15:punct	_
+12	jak	jak	CCONJ	conj	ExtPos=CCONJ	15	cc	15:cc	_
+13	również	również	PART	part	_	12	fixed	12:fixed	_
+14	dużej	duży	ADJ	adj:sg:gen:f:pos	Case=Gen|Degree=Pos|Gender=Fem|Number=Sing	15	amod	15:amod	_
+15	części	część	NOUN	subst:sg:gen:f	Case=Gen|Gender=Fem|Number=Sing	6	conj	5:nmod|6:conj	_
+16	Amerykanów	Amerykanin	PROPN	subst:pl:gen:m1	Animacy=Hum|Case=Gen|Gender=Masc|Number=Plur	15	nmod	15:nmod	SpaceAfter=No
+17	.	.	PUNCT	interp	PunctType=Peri	1	punct	1:punct	_
+
+# sent_id = n04007002
+# parallel_id = pud/n04007002
+# text = Corrado Passera wycofuje ofertę dla posłów wobec „postawy całkowitego zamknięcia, jaką okazał nam bank”.
+# text_en = Corrado Passera withdraws the offer for Mps due to "the attitude of total closure that the Bank has shown to us".
+1	Corrado	Corrado	PROPN	subst:sg:nom:m1	Animacy=Hum|Case=Nom|Gender=Masc|Number=Sing	3	nsubj	3:nsubj	_
+2	Passera	Passera	PROPN	subst:sg:nom:m1	Animacy=Hum|Case=Nom|Gender=Masc|Number=Sing	1	flat	1:flat	_
+3	wycofuje	wycofywać	VERB	fin:sg:ter:imperf	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	0:root	_
+4	ofertę	oferta	NOUN	subst:sg:acc:f	Case=Acc|Gender=Fem|Number=Sing	3	obj	3:obj	_
+5	dla	dla	ADP	prep:gen	AdpType=Prep	6	case	6:case	Case=Gen
+6	posłów	poseł	NOUN	subst:pl:gen:m1	Animacy=Hum|Case=Gen|Gender=Masc|Number=Plur	4	nmod	4:nmod	_
+7	wobec	wobec	ADP	prep:gen	AdpType=Prep	9	case	9:case	Case=Gen
+8	„	„	PUNCT	interp	PunctSide=Ini|PunctType=Quot	9	punct	9:punct	SpaceAfter=No
+9	postawy	postawa	NOUN	subst:sg:gen:f	Case=Gen|Gender=Fem|Number=Sing	3	obl	3:obl	_
+10	całkowitego	całkowity	ADJ	adj:sg:gen:n:pos	Case=Gen|Degree=Pos|Gender=Neut|Number=Sing	11	amod	11:amod	_
+11	zamknięcia	zamknąć	NOUN	ger:sg:gen:n:perf:aff	Aspect=Perf|Case=Gen|Gender=Neut|Number=Sing|Polarity=Pos|VerbForm=Vnoun	9	nmod	9:nmod	SpaceAfter=No
+12	,	,	PUNCT	interp	PunctType=Comm	14	punct	14:punct	_
+13	jaką	jaki	DET	adj:sg:acc:f:pos	Case=Acc|Gender=Fem|Number=Sing|PronType=Rel	14	obj	14:obj	_
+14	okazał	okazać	VERB	praet:sg:m3:perf	Animacy=Inan|Aspect=Perf|Gender=Masc|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	9	acl:relcl	9:acl:relcl	_
+15	nam	my	PRON	ppron12:pl:dat:m1:pri	Animacy=Hum|Case=Dat|Gender=Masc|Number=Plur|Person=1|PronType=Prs	14	iobj	14:iobj	_
+16	bank	bank	NOUN	subst:sg:nom:m3	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	14	nsubj	14:nsubj	SpaceAfter=No
+17	”	”	PUNCT	interp	PunctSide=Fin|PunctType=Quot	9	punct	9:punct	SpaceAfter=No
+18	.	.	PUNCT	interp	PunctType=Peri	3	punct	3:punct	_
+
+# sent_id = w01023074
+# parallel_id = pud/w01023074
+# text = Podawano napoje alkoholowe, takie jak piwo, miód, bjórr (mocne wino owocowe) oraz, dla zamożniejszych, wino importowane.
+# text_en = Alcoholic drinks like beer, mead, bjórr (a strong fruit wine) and, for the rich, imported wine, were served.
+1	Podawano	podawać	VERB	imps:imperf	Aspect=Imp|Mood=Ind|Person=0|Tense=Past|VerbForm=Fin|Voice=Act	0	root	0:root	_
+2	napoje	napój	NOUN	subst:pl:acc:m3	Animacy=Inan|Case=Acc|Gender=Masc|Number=Plur	1	obj	1:obj	_
+3	alkoholowe	alkoholowy	ADJ	adj:pl:acc:m3:pos	Animacy=Inan|Case=Acc|Degree=Pos|Gender=Masc|Number=Plur	2	amod	2:amod	SpaceAfter=No
+4	,	,	PUNCT	interp	PunctType=Comm	5	punct	5:punct	_
+5	takie	taki	DET	adj:pl:acc:m3:pos	Animacy=Inan|Case=Acc|Gender=Masc|Number=Plur|PronType=Dem	2	amod:cmp	2:amod:cmp	_
+6	jak	jak	SCONJ	comp	_	7	mark	7:mark|9:mark|11:mark	_
+7	piwo	piwo	NOUN	subst:sg:nom:n:ncol	Case=Nom|Gender=Neut|Number=Sing	5	ccomp	5:ccomp	SpaceAfter=No
+8	,	,	PUNCT	interp	PunctType=Comm	9	punct	9:punct	_
+9	miód	miód	NOUN	subst:sg:nom:m3	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	7	conj	5:ccomp|7:conj	SpaceAfter=No
+10	,	,	PUNCT	interp	PunctType=Comm	11	punct	11:punct	_
+11	bjórr	bjórr	NOUN	subst:sg:nom:m3	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	7	conj	5:ccomp|7:conj	_
+12	(	(	PUNCT	interp	PunctSide=Ini|PunctType=Brck	14	punct	14:punct	SpaceAfter=No
+13	mocne	mocny	ADJ	adj:sg:nom:n:pos	Case=Nom|Degree=Pos|Gender=Neut|Number=Sing	14	amod	14:amod	_
+14	wino	wino	NOUN	subst:sg:nom:n:ncol	Case=Nom|Gender=Neut|Number=Sing	11	nmod	11:nmod	_
+15	owocowe	owocowy	ADJ	adj:sg:nom:n:pos	Case=Nom|Degree=Pos|Gender=Neut|Number=Sing	14	amod	14:amod	SpaceAfter=No
+16	)	)	PUNCT	interp	PunctSide=Fin|PunctType=Brck	14	punct	14:punct	_
+17	oraz	oraz	CCONJ	conj	_	22	cc	22:cc	SpaceAfter=No
+18	,	,	PUNCT	interp	PunctType=Comm	20	punct	20:punct	_
+19	dla	dla	ADP	prep:gen	AdpType=Prep	20	case	20:case	Case=Gen
+20	zamożniejszych	zamożny	ADJ	adj:pl:gen:n:com	Case=Gen|Degree=Cmp|Gender=Neut|Number=Plur	22	nmod	22:nmod	SpaceAfter=No
+21	,	,	PUNCT	interp	PunctType=Comm	20	punct	20:punct	_
+22	wino	wino	NOUN	subst:sg:acc:n:ncol	Case=Acc|Gender=Neut|Number=Sing	2	conj	1:obj|2:conj	_
+23	importowane	importować	ADJ	ppas:sg:acc:n:imperf:aff	Aspect=Imp|Case=Acc|Gender=Neut|Number=Sing|Polarity=Pos|VerbForm=Part|Voice=Pass	22	amod	22:amod	SpaceAfter=No
+24	.	.	PUNCT	interp	PunctType=Peri	1	punct	1:punct	_
+
+# sent_id = n02036018
+# parallel_id = pud/n02036018
+# text = Von Beust usprawiedliwił wzrosty kosztów brakiem szczegółowego planowania.
+# text_en = Von Beust justified the cost increases as lack of detailed planning.
+1	Von	von	X	frag	Foreign=Yes	3	nsubj	3:nsubj	_
+2	Beust	Beust	PROPN	subst:sg:nom:m1	Animacy=Hum|Case=Nom|Gender=Masc|Number=Sing	1	flat	1:flat	_
+3	usprawiedliwił	usprawiedliwić	VERB	praet:sg:m1:perf	Animacy=Hum|Aspect=Perf|Gender=Masc|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	0	root	0:root	_
+4	wzrosty	wzrost	NOUN	subst:pl:acc:m3	Animacy=Inan|Case=Acc|Gender=Masc|Number=Plur	3	obj	3:obj	_
+5	kosztów	koszt	NOUN	subst:pl:gen:m3	Animacy=Inan|Case=Gen|Gender=Masc|Number=Plur	4	nmod:arg	4:nmod:arg	_
+6	brakiem	brak	NOUN	subst:sg:inst:m3	Animacy=Inan|Case=Ins|Gender=Masc|Number=Sing	3	iobj	3:iobj	_
+7	szczegółowego	szczegółowy	ADJ	adj:sg:gen:n:pos	Case=Gen|Degree=Pos|Gender=Neut|Number=Sing	8	amod	8:amod	_
+8	planowania	planowanie	NOUN	subst:sg:gen:n:ncol	Case=Gen|Gender=Neut|Number=Sing	6	nmod:arg	6:nmod:arg	SpaceAfter=No
+9	.	.	PUNCT	interp	PunctType=Peri	3	punct	3:punct	_
+
+# sent_id = w01013083
+# parallel_id = pud/w01013083
+# text = Mimo pozostawania Islandii pod polityczną kontrolą Danii do dużo późniejszych czasów (1918), w języku islandzkim występuje bardzo niewiele wpływów i zapożyczeń z duńskiego.
+# text_en = Although Iceland was under the political control of Denmark until a much later date (1918), very little influence and borrowing from Danish has occurred in the Icelandic language.
+1	Mimo	mimo	ADP	prep:gen	AdpType=Prep	2	case	2:case	Case=Gen
+2	pozostawania	pozostawać	NOUN	ger:sg:gen:n:imperf:aff	Aspect=Imp|Case=Gen|Gender=Neut|Number=Sing|Polarity=Pos|VerbForm=Vnoun	19	obl	19:obl	_
+3	Islandii	Islandia	PROPN	subst:sg:gen:f	Case=Gen|Gender=Fem|Number=Sing	2	nmod:arg	2:nmod:arg	_
+4	pod	pod	ADP	prep:inst:nwok	AdpType=Prep|Variant=Short	6	case	6:case	Case=Ins
+5	polityczną	polityczny	ADJ	adj:sg:inst:f:pos	Case=Ins|Degree=Pos|Gender=Fem|Number=Sing	6	amod	6:amod	_
+6	kontrolą	kontrola	NOUN	subst:sg:inst:f	Case=Ins|Gender=Fem|Number=Sing	2	nmod	2:nmod	_
+7	Danii	Dania	PROPN	subst:sg:gen:f	Case=Gen|Gender=Fem|Number=Sing	6	nmod:arg	6:nmod:arg	_
+8	do	do	ADP	prep:gen	AdpType=Prep	11	case	11:case	Case=Gen
+9	dużo	dużo	ADV	adv:pos	Degree=Pos	10	advmod	10:advmod	_
+10	późniejszych	późny	ADJ	adj:pl:gen:m3:com	Animacy=Inan|Case=Gen|Degree=Cmp|Gender=Masc|Number=Plur	11	amod	11:amod	_
+11	czasów	czas	NOUN	subst:pl:gen:m3	Animacy=Inan|Case=Gen|Gender=Masc|Number=Plur	2	nmod	2:nmod	_
+12	(	(	PUNCT	interp	PunctSide=Ini|PunctType=Brck	13	punct	13:punct	SpaceAfter=No
+13	1918	1918	X	dig	NumForm=Digit	11	amod	11:amod	SpaceAfter=No
+14	)	)	PUNCT	interp	PunctSide=Fin|PunctType=Brck	13	punct	13:punct	SpaceAfter=No
+15	,	,	PUNCT	interp	PunctType=Comm	2	punct	2:punct	_
+16	w	w	ADP	prep:loc:nwok	AdpType=Prep|Variant=Short	17	case	17:case	Case=Loc
+17	języku	język	NOUN	subst:sg:loc:m3	Animacy=Inan|Case=Loc|Gender=Masc|Number=Sing	19	obl:arg	19:obl:arg	_
+18	islandzkim	islandzki	ADJ	adj:sg:loc:m3:pos	Animacy=Inan|Case=Loc|Degree=Pos|Gender=Masc|Number=Sing	17	amod	17:amod	_
+19	występuje	występować	VERB	fin:sg:ter:imperf	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	0:root	_
+20	bardzo	bardzo	ADV	adv:pos	Degree=Pos	22	advmod	22:advmod|24:advmod	_
+21	niewiele	niewiele	DET	num:pl:nom:m3:rec	Animacy=Inan|Case=Nom|Gender=Masc|Number=Plur|PronType=Ind	22	det:numgov	22:det:numgov|24:det:numgov	_
+22	wpływów	wpływ	NOUN	subst:pl:gen:m3	Animacy=Inan|Case=Gen|Gender=Masc|Number=Plur	19	nsubj	19:nsubj	_
+23	i	i	CCONJ	conj	_	24	cc	24:cc	_
+24	zapożyczeń	zapożyczenie	NOUN	subst:pl:gen:n:ncol	Case=Gen|Gender=Neut|Number=Plur	22	conj	19:nsubj|22:conj	_
+25	z	z	ADP	prep:gen:nwok	AdpType=Prep|Variant=Short	26	case	26:case	Case=Gen
+26	duńskiego	duński	ADJ	adj:sg:gen:m3:pos	Animacy=Inan|Case=Gen|Degree=Pos|Gender=Masc|Number=Sing	24	nmod:arg	24:nmod:arg	SpaceAfter=No
+27	.	.	PUNCT	interp	PunctType=Peri	19	punct	19:punct	_
+
+# sent_id = n01023034
+# parallel_id = pud/n01023034
+# text = Pozwoli to lepiej poznać naturę zmian środowiska, które objęły Ziemię i odesłały tak wiele gatunków — nie tylko dinozaury — w niebyt.
+# text_en = This will put new limits on the nature of the environmental changes that overtook the Earth and sent so many species - not just the dinosaurs - into oblivion.
+1	Pozwoli	pozwolić	VERB	fin:sg:ter:perf	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Fin|Voice=Act	0	root	0:root	_
+2	to	to	PRON	subst:sg:nom:n:ncol	Case=Nom|Gender=Neut|Number=Sing|PronType=Dem	1	nsubj	1:nsubj	_
+3	lepiej	dobrze	ADV	adv:com	Degree=Cmp	4	advmod	4:advmod	_
+4	poznać	poznać	VERB	inf:perf	Aspect=Perf|VerbForm=Inf|Voice=Act	1	xcomp	1:xcomp	_
+5	naturę	natura	NOUN	subst:sg:acc:f	Case=Acc|Gender=Fem|Number=Sing	4	obj	4:obj	_
+6	zmian	zmiana	NOUN	subst:pl:gen:f	Case=Gen|Gender=Fem|Number=Plur	5	nmod	5:nmod	_
+7	środowiska	środowisko	NOUN	subst:sg:gen:n:ncol	Case=Gen|Gender=Neut|Number=Sing	6	nmod	6:nmod	SpaceAfter=No
+8	,	,	PUNCT	interp	PunctType=Comm	10	punct	10:punct	_
+9	które	który	DET	adj:pl:nom:f:pos	Case=Nom|Gender=Fem|Number=Plur|PronType=Rel	10	nsubj	10:nsubj|13:nsubj	_
+10	objęły	objąć	VERB	praet:pl:f:perf	Aspect=Perf|Gender=Fem|Mood=Ind|Number=Plur|Tense=Past|VerbForm=Fin|Voice=Act	6	acl:relcl	6:acl:relcl	_
+11	Ziemię	Ziemia	PROPN	subst:sg:acc:f	Case=Acc|Gender=Fem|Number=Sing	10	obj	10:obj	_
+12	i	i	CCONJ	conj	_	13	cc	13:cc	_
+13	odesłały	odesłać	VERB	praet:pl:f:perf	Aspect=Perf|Gender=Fem|Mood=Ind|Number=Plur|Tense=Past|VerbForm=Fin|Voice=Act	10	conj	6:acl:relcl|10:conj	_
+14	tak	tak	PART	part	_	15	advmod:emph	15:advmod:emph	_
+15	wiele	wiele	DET	num:pl:acc:m3:rec	Animacy=Inan|Case=Acc|Gender=Masc|Number=Plur|PronType=Ind	16	det:numgov	16:det:numgov	_
+16	gatunków	gatunek	NOUN	subst:pl:gen:m3	Animacy=Inan|Case=Gen|Gender=Masc|Number=Plur	13	obj	13:obj	_
+17	—	—	PUNCT	interp	PunctType=Dash	20	punct	20:punct	_
+18	nie	nie	PART	part	Polarity=Neg	19	advmod:neg	19:advmod:neg	_
+19	tylko	tylko	PART	part	_	20	advmod:emph	20:advmod:emph	_
+20	dinozaury	dinozaur	NOUN	subst:pl:acc:m2	Animacy=Nhum|Case=Acc|Gender=Masc|Number=Plur	16	parataxis:insert	16:parataxis:insert	_
+21	—	—	PUNCT	interp	PunctType=Dash	20	punct	20:punct	_
+22	w	w	ADP	prep:acc:nwok	AdpType=Prep|Variant=Short	23	case	23:case	Case=Acc
+23	niebyt	niebyt	NOUN	subst:sg:acc:m3	Animacy=Inan|Case=Acc|Gender=Masc|Number=Sing	13	obl	13:obl	SpaceAfter=No
+24	.	.	PUNCT	interp	PunctType=Peri	1	punct	1:punct	_
+
+# sent_id = w03005013
+# parallel_id = pud/w03005013
+# text = Piśmiennictwo i pismo mykeńskie uległy zapomnieniu, ale Grecy przejęli alfabet fenicki, modyfikując go i tworząc alfabet grecki.
+# text_en = Literacy had been lost and Mycenaean script forgotten, but the Greeks adopted the Phoenician alphabet, modifying it to create the Greek alphabet.
+1	Piśmiennictwo	piśmiennictwo	NOUN	subst:sg:nom:n:ncol	Case=Nom|Gender=Neut|Number=Sing	5	nsubj	5:nsubj	_
+2	i	i	CCONJ	conj	_	3	cc	3:cc	_
+3	pismo	pismo	NOUN	subst:sg:nom:n:ncol	Case=Nom|Gender=Neut|Number=Sing	1	conj	1:conj|5:nsubj	_
+4	mykeńskie	mykeński	ADJ	adj:pl:nom:n:pos	Case=Nom|Degree=Pos|Gender=Neut|Number=Plur	1	amod	1:amod|3:amod	_
+5	uległy	ulec	VERB	praet:pl:n:perf	Aspect=Perf|Gender=Neut|Mood=Ind|Number=Plur|Tense=Past|VerbForm=Fin|Voice=Act	0	root	0:root	_
+6	zapomnieniu	zapomnienie	NOUN	subst:sg:dat:n:ncol	Case=Dat|Gender=Neut|Number=Sing	5	iobj	5:iobj	SpaceAfter=No
+7	,	,	PUNCT	interp	PunctType=Comm	10	punct	10:punct	_
+8	ale	ale	CCONJ	conj	_	10	cc	10:cc	_
+9	Grecy	Grek	PROPN	subst:pl:nom:m1	Animacy=Hum|Case=Nom|Gender=Masc|Number=Plur	10	nsubj	10:nsubj	_
+10	przejęli	przejąć	VERB	praet:pl:m1:perf	Animacy=Hum|Aspect=Perf|Gender=Masc|Mood=Ind|Number=Plur|Tense=Past|VerbForm=Fin|Voice=Act	5	conj	0:root|5:conj	_
+11	alfabet	alfabet	NOUN	subst:sg:acc:m3	Animacy=Inan|Case=Acc|Gender=Masc|Number=Sing	10	obj	10:obj	_
+12	fenicki	fenicki	ADJ	adj:sg:acc:m3:pos	Animacy=Inan|Case=Acc|Degree=Pos|Gender=Masc|Number=Sing	11	amod	11:amod	SpaceAfter=No
+13	,	,	PUNCT	interp	PunctType=Comm	14	punct	14:punct	_
+14	modyfikując	modyfikować	VERB	pcon:imperf	Aspect=Imp|Tense=Pres|VerbForm=Conv|Voice=Act	10	advcl	10:advcl	_
+15	go	on	PRON	ppron3:sg:acc:m3:ter:nakc:npraep	Animacy=Inan|Case=Acc|Gender=Masc|Number=Sing|Person=3|PrepCase=Npr|PronType=Prs|Variant=Short	14	obj	14:obj	_
+16	i	i	CCONJ	conj	_	17	cc	17:cc	_
+17	tworząc	tworzyć	VERB	pcon:imperf	Aspect=Imp|Tense=Pres|VerbForm=Conv|Voice=Act	14	conj	10:advcl|14:conj	_
+18	alfabet	alfabet	NOUN	subst:sg:acc:m3	Animacy=Inan|Case=Acc|Gender=Masc|Number=Sing	17	obj	17:obj	_
+19	grecki	grecki	ADJ	adj:sg:acc:m3:pos	Animacy=Inan|Case=Acc|Degree=Pos|Gender=Masc|Number=Sing	18	amod	18:amod	SpaceAfter=No
+20	.	.	PUNCT	interp	PunctType=Peri	5	punct	5:punct	_
+
+# sent_id = n01011011
+# parallel_id = pud/n01011011
+# text = Według policji zabiła Andre Price’a III wciskając jego twarz w materac dmuchany w salonie, a następnie próbowała zrobić to samo ze swoją córką Angel.
+# text_en = She killed Andre Price III by pressing his face into an air mattress in her sitting room before trying to do the same to her daughter, Angel, police said.
+1	Według	według	ADP	prep:gen	AdpType=Prep	2	case	2:case	Case=Gen
+2	policji	policja	NOUN	subst:sg:gen:f	Case=Gen|Gender=Fem|Number=Sing	3	parataxis:insert	3:parataxis:insert|18:parataxis:insert	_
+3	zabiła	zabić	VERB	praet:sg:f:perf	Aspect=Perf|Gender=Fem|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	0	root	0:root	_
+4	Andre	Andre	PROPN	subst:sg:acc:m1	Animacy=Hum|Case=Acc|Gender=Masc|Number=Sing	3	obj	3:obj	_
+5	Price’a	Price	PROPN	subst:sg:acc:m1	Animacy=Hum|Case=Acc|Gender=Masc|Number=Sing	4	flat	4:flat	_
+6	III	III	ADJ	adj:sg:acc:m1:pos	Animacy=Hum|Case=Acc|Degree=Pos|Gender=Masc|Number=Sing|NumForm=Roman|NumType=Ord	5	amod:flat	5:amod:flat	_
+7	wciskając	wciskać	VERB	pcon:imperf	Aspect=Imp|Tense=Pres|VerbForm=Conv|Voice=Act	3	advcl	3:advcl	_
+8	jego	on	PRON	ppron3:sg:gen:m1:ter:akc:npraep	Animacy=Hum|Case=Gen|Gender=Masc|Number=Sing|Person=3|PrepCase=Npr|PronType=Prs|Variant=Long	9	nmod:poss	9:nmod:poss	_
+9	twarz	twarz	NOUN	subst:sg:acc:f	Case=Acc|Gender=Fem|Number=Sing	7	obj	7:obj	_
+10	w	w	ADP	prep:acc:nwok	AdpType=Prep|Variant=Short	11	case	11:case	Case=Acc
+11	materac	materac	NOUN	subst:sg:acc:m3	Animacy=Inan|Case=Acc|Gender=Masc|Number=Sing	7	obl:arg	7:obl:arg	_
+12	dmuchany	dmuchać	ADJ	ppas:sg:acc:m3:imperf:aff	Animacy=Inan|Aspect=Imp|Case=Acc|Gender=Masc|Number=Sing|Polarity=Pos|VerbForm=Part|Voice=Pass	11	amod	11:amod	_
+13	w	w	ADP	prep:loc:nwok	AdpType=Prep|Variant=Short	14	case	14:case	Case=Loc
+14	salonie	salon	NOUN	subst:sg:loc:m3	Animacy=Inan|Case=Loc|Gender=Masc|Number=Sing	7	obl	7:obl	SpaceAfter=No
+15	,	,	PUNCT	interp	PunctType=Comm	18	punct	18:punct	_
+16	a	a	CCONJ	conj	_	18	cc	18:cc	_
+17	następnie	następnie	ADV	adv	_	18	advmod	18:advmod	_
+18	próbowała	próbować	VERB	praet:sg:f:imperf	Aspect=Imp|Gender=Fem|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	3	conj	0:root|3:conj	_
+19	zrobić	zrobić	VERB	inf:perf	Aspect=Perf|VerbForm=Inf|Voice=Act	18	xcomp	18:xcomp	_
+20	to	ten	DET	adj:sg:acc:n:pos	Case=Acc|ExtPos=DET|Gender=Neut|Number=Sing|PronType=Dem	19	obj	19:obj	_
+21	samo	sam	ADJ	adj:sg:acc:n:pos	Case=Acc|Degree=Pos|Gender=Neut|Number=Sing	20	fixed	20:fixed	_
+22	ze	z	ADP	prep:inst:wok	AdpType=Prep|Variant=Long	24	case	24:case	Case=Ins
+23	swoją	swój	DET	adj:sg:inst:f:pos	Case=Ins|Gender=Fem|Number=Sing|Poss=Yes|PronType=Prs|Reflex=Yes	24	det:poss	24:det:poss	_
+24	córką	córka	NOUN	subst:sg:inst:f	Case=Ins|Gender=Fem|Number=Sing	19	obl:arg	19:obl:arg	_
+25	Angel	Angel	PROPN	subst:sg:nom:f	Case=Nom|Gender=Fem|Number=Sing	24	appos	24:appos	SpaceAfter=No
+26	.	.	PUNCT	interp	PunctType=Peri	3	punct	3:punct	_
+
+# sent_id = n03001030
+# parallel_id = pud/n03001030
+# text = Zgodnie z programem będzie przemawiać o 23:45.
+# text_en = According to the programme, she will speak at 23.45.
+1	Zgodnie	zgodnie	ADV	adv:pos	Degree=Pos|ExtPos=ADP	3	case	3:case	_
+2	z	z	ADP	prep:inst:nwok	AdpType=Prep|Variant=Short	1	fixed	1:fixed	Case=Ins
+3	programem	program	NOUN	subst:sg:inst:m3	Animacy=Inan|Case=Ins|Gender=Masc|Number=Sing	5	obl	5:obl	_
+4	będzie	być	AUX	bedzie:sg:ter:imperf	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Fin	5	aux	5:aux	_
+5	przemawiać	przemawiać	VERB	inf:imperf	Aspect=Imp|VerbForm=Inf|Voice=Act	0	root	0:root	_
+6	o	o	ADP	prep:loc	AdpType=Prep	7	case	7:case	Case=Loc
+7	23:45	23:45	ADJ	adj:sg:loc:f:pos	Case=Loc|Degree=Pos|Gender=Fem|Number=Sing	5	obl	5:obl	SpaceAfter=No
+8	.	.	PUNCT	interp	PunctType=Peri	5	punct	5:punct	_
+
+# sent_id = n01052006
+# parallel_id = pud/n01052006
+# text = Opisał ją jako kobietę „nadzwyczajną”, „kochającą i wspaniałą”, która pozostawiła swoimi opowieściami trwały ślad w świecie literatury.
+# text_en = He described her as a "remarkable" and "loving and wonderful" woman who left her mark in the literary world with her stories.
+1	Opisał	opisać	VERB	praet:sg:m1:perf	Animacy=Hum|Aspect=Perf|Gender=Masc|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	0	root	0:root	_
+2	ją	on	PRON	ppron3:sg:acc:f:ter:akc:npraep	Case=Acc|Gender=Fem|Number=Sing|Person=3|PrepCase=Npr|PronType=Prs|Variant=Long	1	obj	1:obj	_
+3	jako	jako	SCONJ	comp	ConjType=Pred	4	mark	4:mark	_
+4	kobietę	kobieta	NOUN	subst:sg:acc:f	Case=Acc|Gender=Fem|Number=Sing	1	obl	1:obl	_
+5	„	„	PUNCT	interp	PunctSide=Ini|PunctType=Quot	6	punct	6:punct	SpaceAfter=No
+6	nadzwyczajną	nadzwyczajny	ADJ	adj:sg:acc:f:pos	Case=Acc|Degree=Pos|Gender=Fem|Number=Sing	4	amod	4:amod	SpaceAfter=No
+7	”	”	PUNCT	interp	PunctSide=Fin|PunctType=Quot	6	punct	6:punct	SpaceAfter=No
+8	,	,	PUNCT	interp	PunctType=Comm	10	punct	10:punct	_
+9	„	„	PUNCT	interp	PunctSide=Ini|PunctType=Quot	10	punct	10:punct	SpaceAfter=No
+10	kochającą	kochający	ADJ	adj:sg:acc:f:pos	Case=Acc|Degree=Pos|Gender=Fem|Number=Sing	6	conj	4:amod|6:conj	_
+11	i	i	CCONJ	conj	_	12	cc	12:cc	_
+12	wspaniałą	wspaniały	ADJ	adj:sg:acc:f:pos	Case=Acc|Degree=Pos|Gender=Fem|Number=Sing	6	conj	4:amod|6:conj	SpaceAfter=No
+13	”	”	PUNCT	interp	PunctSide=Fin|PunctType=Quot	6	punct	6:punct	SpaceAfter=No
+14	,	,	PUNCT	interp	PunctType=Comm	16	punct	16:punct	_
+15	która	który	DET	adj:sg:nom:f:pos	Case=Nom|Gender=Fem|Number=Sing|PronType=Rel	16	nsubj	16:nsubj	_
+16	pozostawiła	pozostawić	VERB	praet:sg:f:perf	Aspect=Perf|Gender=Fem|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	4	acl:relcl	4:acl:relcl	_
+17	swoimi	swój	DET	adj:pl:inst:f:pos	Case=Ins|Gender=Fem|Number=Plur|Poss=Yes|PronType=Prs|Reflex=Yes	18	det:poss	18:det:poss	_
+18	opowieściami	opowieść	NOUN	subst:pl:inst:f	Case=Ins|Gender=Fem|Number=Plur	16	iobj	16:iobj	_
+19	trwały	trwały	ADJ	adj:sg:acc:m3:pos	Animacy=Inan|Case=Acc|Degree=Pos|Gender=Masc|Number=Sing	20	amod	20:amod	_
+20	ślad	ślad	NOUN	subst:sg:acc:m3	Animacy=Inan|Case=Acc|Gender=Masc|Number=Sing	16	obj	16:obj	_
+21	w	w	ADP	prep:loc:nwok	AdpType=Prep|Variant=Short	22	case	22:case	Case=Loc
+22	świecie	świat	NOUN	subst:sg:loc:m3	Animacy=Inan|Case=Loc|Gender=Masc|Number=Sing	16	obl	16:obl	_
+23	literatury	literatura	NOUN	subst:sg:gen:f	Case=Gen|Gender=Fem|Number=Sing	22	nmod:arg	22:nmod:arg	SpaceAfter=No
+24	.	.	PUNCT	interp	PunctType=Peri	1	punct	1:punct	_
+
+# sent_id = n01115013
+# parallel_id = pud/n01115013
+# text = Ostatni rok był niewiarygodny i jestem gotów na jeszcze lepszy powrót w 2017.
+# text_en = Last year was an incredible year and I’m ready for us to come back even better in 2017.
+1	Ostatni	ostatni	ADJ	adj:sg:nom:m3:pos	Animacy=Inan|Case=Nom|Degree=Pos|Gender=Masc|Number=Sing	2	amod	2:amod	_
+2	rok	rok	NOUN	subst:sg:nom:m3	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	4	nsubj	4:nsubj	_
+3	był	być	AUX	praet:sg:m3:imperf	Animacy=Inan|Aspect=Imp|Gender=Masc|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	4	cop	4:cop	_
+4	niewiarygodny	niewiarygodny	ADJ	adj:sg:nom:m3:pos	Animacy=Inan|Case=Nom|Degree=Pos|Gender=Masc|Number=Sing	0	root	0:root	_
+5	i	i	CCONJ	conj	_	7	cc	7:cc	_
+6	jestem	być	AUX	fin:sg:pri:imperf	Aspect=Imp|Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	7	cop	7:cop	_
+7	gotów	gotowy	ADJ	adjc	Variant=Short	4	conj	0:root|4:conj	_
+8	na	na	ADP	prep:acc	AdpType=Prep	11	case	11:case	Case=Acc
+9	jeszcze	jeszcze	PART	part	_	10	advmod:emph	10:advmod:emph	_
+10	lepszy	dobry	ADJ	adj:sg:acc:m3:com	Animacy=Inan|Case=Acc|Degree=Cmp|Gender=Masc|Number=Sing	11	amod	11:amod	_
+11	powrót	powrót	NOUN	subst:sg:acc:m3	Animacy=Inan|Case=Acc|Gender=Masc|Number=Sing	7	obl:arg	7:obl:arg	_
+12	w	w	ADP	prep:loc:nwok	AdpType=Prep|Variant=Short	13	case	13:case	Case=Loc
+13	2017	2017	ADJ	adj:sg:loc:m3:pos	Animacy=Inan|Case=Loc|Degree=Pos|Gender=Masc|Number=Sing|NumForm=Digit|NumType=Ord	11	nmod	11:nmod	SpaceAfter=No
+14	.	.	PUNCT	interp	PunctType=Peri	4	punct	4:punct	_
+

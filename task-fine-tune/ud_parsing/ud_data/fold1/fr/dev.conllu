@@ -1,0 +1,3004 @@
+# newdoc id = n01113
+# sent_id = n01113021
+# parallel_id = pud/n01113021
+# text = Après avoir subi une intervention chirurgicale extraordinaire et des traitements de réadaptation physique difficiles, je me suis complétement remis.
+# text_en = After some genius surgery and a lot of very tough rehab, I have made a full recovery.
+1	Après	après	ADP	IN	_	3	mark	_	wordform=après
+2	avoir	avoir	AUX	VB	VerbForm=Inf	3	aux:tense	_	_
+3	subi	subir	VERB	VBN	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	20	advcl	_	_
+4	une	un	DET	DT	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	5	det	_	_
+5	intervention	intervention	NOUN	NN	Gender=Fem|Number=Sing	3	obj	_	_
+6	chirurgicale	chirurgical	ADJ	JJ	Gender=Fem|Number=Sing	5	amod	_	_
+7	extraordinaire	extraordinaire	ADJ	JJ	Gender=Fem|Number=Sing	5	amod	_	_
+8	et	et	CCONJ	CC	_	10	cc	_	_
+9	des	un	DET	DT	Definite=Ind|Gender=Masc|Number=Plur|PronType=Art	10	det	_	_
+10	traitements	traitement	NOUN	NN	Gender=Masc|Number=Plur	5	conj	_	_
+11	de	de	ADP	IN	_	12	case	_	_
+12	réadaptation	réadaptation	NOUN	NN	Gender=Fem|Number=Sing	10	nmod	_	_
+13	physique	physique	ADJ	JJ	Gender=Fem|Number=Sing	12	amod	_	_
+14	difficiles	difficile	ADJ	JJ	Gender=Masc|Number=Plur	10	amod	_	SpaceAfter=No
+15	,	,	PUNCT	,	_	3	punct	_	_
+16	je	moi	PRON	PRP	Gender=Masc|Number=Sing|Person=1|PronType=Prs	20	nsubj	_	_
+17	me	moi	PRON	PRP	Gender=Masc|Number=Sing|Person=1|PronType=Prs	20	expl:pv	_	_
+18	suis	être	AUX	VBC	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	20	aux:tense	_	_
+19	complétement	complétement	ADV	RB	_	20	advmod	_	_
+20	remis	remettre	VERB	VBN	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	0	root	_	SpaceAfter=No
+21	.	.	PUNCT	.	_	20	punct	_	_
+
+# newdoc id = w01039
+# sent_id = w01039032
+# parallel_id = pud/w01039032
+# text = C'est à cet endroit qu'ils ont volé un petit canoë abandonné par les aborigènes australiens de la région.
+# text_en = It was here they stole a small canoe left by the Australian Aborigines of the region.
+1	C'	ce	PRON	PDEM	PronType=Dem	2	expl:subj	_	SpaceAfter=No|wordform=c'
+2	est	être	VERB	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+3	à	à	ADP	IN	_	5	case	_	_
+4	cet	ce	DET	DT	Gender=Masc|Number=Sing|PronType=Dem	5	det	_	_
+5	endroit	endroit	NOUN	NN	Gender=Masc|Number=Sing	2	obl	_	_
+6	qu'	que	PRON	WP	PronType=Rel	9	obl	_	SpaceAfter=No
+7	ils	lui	PRON	PRP	Gender=Masc|Number=Plur|Person=3|PronType=Prs	9	nsubj	_	_
+8	ont	avoir	AUX	VBC	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	9	aux:tense	_	_
+9	volé	voler	VERB	VBN	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	2	acl:relcl	_	_
+10	un	un	DET	DT	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	12	det	_	_
+11	petit	petit	ADJ	JJ	Gender=Masc|Number=Sing	12	amod	_	_
+12	canoë	canoë	NOUN	NN	Gender=Masc|Number=Sing	9	obj	_	_
+13	abandonné	abandonner	VERB	VBN	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	12	acl	_	_
+14	par	par	ADP	IN	_	16	case	_	_
+15	les	le	DET	DT	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	16	det	_	_
+16	aborigènes	aborigène	NOUN	NN	Gender=Masc|Number=Plur	13	obl	_	_
+17	australiens	australien	ADJ	JJ	Gender=Masc|Number=Plur	16	amod	_	_
+18	de	de	ADP	IN	_	20	case	_	_
+19	la	le	DET	DT	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	20	det	_	_
+20	région	région	NOUN	NN	Gender=Fem|Number=Sing	16	nmod	_	SpaceAfter=No
+21	.	.	PUNCT	.	_	2	punct	_	_
+
+# sent_id = n01016032
+# parallel_id = pud/n01016032
+# text = Les téléphones Mate 9 ne disposent pas d'une interface intelligente telles que le Google Assistant ou le Siri de Apple.
+# text_en = The Mate 9 phones lack an artificial intelligence interface, like the Google Assistant or Apple's Siri.
+1	Les	le	DET	DT	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	2	det	_	wordform=les
+2	téléphones	téléphone	NOUN	NN	Gender=Masc|Number=Plur	6	nsubj	_	_
+3	Mate	Mate	PROPN	NNP	Number=Sing	2	appos	_	_
+4	9	9	NUM	CD	_	3	nummod	_	Proper=True
+5	ne	ne	ADV	RB	Polarity=Neg	6	advmod	_	_
+6	disposent	disposer	VERB	VBC	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+7	pas	pas	ADV	RB	Polarity=Neg	6	advmod	_	_
+8	d'	de	ADP	IN	_	10	case	_	SpaceAfter=No
+9	une	un	DET	DT	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	10	det	_	_
+10	interface	interface	NOUN	NN	Gender=Fem|Number=Sing	6	obl	_	_
+11	intelligente	intelligent	ADJ	JJ	Gender=Fem|Number=Sing	10	amod	_	_
+12	telles	tel	ADJ	JJ	Gender=Fem|Number=Plur	10	amod	_	_
+13	que	que	ADP	IN	_	15	case	_	_
+14	le	le	DET	DT	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	15	det	_	_
+15	Google	Google	PROPN	NNP	_	12	obl	_	_
+16	Assistant	Assistant	PROPN	NNP	_	15	flat:name	_	Proper=True
+17	ou	ou	CCONJ	CC	_	19	cc	_	_
+18	le	le	DET	DT	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	19	det	_	_
+19	Siri	Siri	PROPN	NNP	Gender=Masc|Number=Sing	15	conj	_	_
+20	de	de	ADP	IN	_	21	case	_	Proper=True
+21	Apple	Apple	PROPN	NNP	Number=Sing	19	nmod	_	SpaceAfter=No
+22	.	.	PUNCT	.	_	6	punct	_	_
+
+# sent_id = n01070020
+# parallel_id = pud/n01070020
+# text = Les gens s'y font tuer.
+# text_en = People got killed there.
+1	Les	le	DET	DT	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	2	det	_	wordform=les
+2	gens	gens	NOUN	NN	Gender=Masc|Number=Plur	6	nsubj:caus	_	_
+3	s'	soi	PRON	PRP	Person=3|PronType=Prs|Reflex=Yes	6	obj	_	SpaceAfter=No
+4	y	y	PRON	PRP	Person=3|PronType=Prs	6	obl	_	_
+5	font	faire	AUX	VBC	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	6	aux:caus	_	_
+6	tuer	tuer	VERB	VB	VerbForm=Inf	0	root	_	SpaceAfter=No
+7	.	.	PUNCT	.	_	6	punct	_	_
+
+# sent_id = w01009027
+# parallel_id = pud/w01009027
+# text = La mousson est un vent saisonnier dominant qui dure plusieurs mois, annonçant la saison pluvieuse d'une région.
+# text_en = A monsoon is a seasonal prevailing wind which lasts for several months, ushering in a region's rainy season.
+1	La	le	DET	DT	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	2	det	_	wordform=la
+2	mousson	mousson	NOUN	NN	Gender=Fem|Number=Sing	5	nsubj	_	_
+3	est	être	AUX	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	cop	_	_
+4	un	un	DET	DT	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	5	det	_	_
+5	vent	vent	NOUN	NN	Gender=Masc|Number=Sing	0	root	_	_
+6	saisonnier	saisonnier	ADJ	JJ	Gender=Masc|Number=Sing	5	amod	_	_
+7	dominant	dominant	ADJ	JJ	Gender=Masc|Number=Sing	5	amod	_	_
+8	qui	qui	PRON	WP	PronType=Rel	9	nsubj	_	_
+9	dure	durer	VERB	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	acl:relcl	_	_
+10	plusieurs	plusieurs	ADJ	JJ	Gender=Masc|Number=Plur	11	amod	_	_
+11	mois	mois	NOUN	NN	Gender=Masc|Number=Plur	9	obj	_	SpaceAfter=No
+12	,	,	PUNCT	,	_	13	punct	_	_
+13	annonçant	annoncer	VERB	VBG	Tense=Pres|VerbForm=Part	5	acl	_	_
+14	la	le	DET	DT	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	15	det	_	_
+15	saison	saison	NOUN	NN	Gender=Fem|Number=Sing	13	obj	_	_
+16	pluvieuse	pluvieux	ADJ	JJ	Gender=Fem|Number=Sing	15	amod	_	_
+17	d'	de	ADP	IN	_	19	case	_	SpaceAfter=No
+18	une	un	DET	DT	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	19	det	_	_
+19	région	région	NOUN	NN	Gender=Fem|Number=Sing	15	nmod	_	SpaceAfter=No
+20	.	.	PUNCT	.	_	5	punct	_	_
+
+# sent_id = w01079057
+# parallel_id = pud/w01079057
+# text = Le baptême forcé était contraire à la loi de l'Église catholique, et en théorie, toute personne qui était baptisée de force pouvait légalement retourner au judaïsme.
+# text_en = Forced baptism was contrary to the law of the Catholic Church, and theoretically anybody who had been forcibly baptized could legally return to Judaism.
+1	Le	le	DET	DT	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	2	det	_	wordform=le
+2	baptême	baptême	NOUN	NN	Gender=Masc|Number=Sing	5	nsubj	_	_
+3	forcé	forcer	VERB	VBN	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	2	acl	_	_
+4	était	être	AUX	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	5	cop	_	_
+5	contraire	contraire	ADJ	JJ	Gender=Masc|Number=Sing	0	root	_	_
+6	à	à	ADP	IN	_	8	case	_	_
+7	la	le	DET	DT	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	8	det	_	_
+8	loi	loi	NOUN	NN	Gender=Fem|Number=Sing	5	obl	_	_
+9	de	de	ADP	IN	_	11	case	_	_
+10	l'	le	DET	DT	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	11	det	_	SpaceAfter=No
+11	Église	église	NOUN	NN	Gender=Fem|Number=Sing	8	nmod	_	Proper=True|wordform=église
+12	catholique	catholique	ADJ	JJ	Gender=Fem|Number=Sing	11	amod	_	Proper=True|SpaceAfter=No
+13	,	,	PUNCT	,	_	25	punct	_	_
+14	et	et	CCONJ	CC	_	25	cc	_	_
+15	en	en	ADP	IN	_	16	case	_	_
+16	théorie	théorie	NOUN	NN	Gender=Fem|Number=Sing	25	obl	_	SpaceAfter=No
+17	,	,	PUNCT	,	_	16	punct	_	_
+18	toute	tout	DET	DT	Gender=Fem|Number=Sing|PronType=Ind	19	det	_	_
+19	personne	personne	NOUN	NN	Gender=Fem|Number=Sing	25	nsubj	_	_
+20	qui	qui	PRON	WP	PronType=Rel	22	nsubj:pass	_	_
+21	était	être	AUX	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	22	aux:pass	_	_
+22	baptisée	baptiser	VERB	VBN	Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part	19	acl:relcl	_	_
+23	de	de	ADP	IN	_	24	case	_	_
+24	force	force	NOUN	NN	Gender=Fem|Number=Sing	22	obl	_	_
+25	pouvait	pouvoir	VERB	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	5	conj	_	_
+26	légalement	légalement	ADV	RB	_	25	advmod	_	_
+27	retourner	retourner	VERB	VB	VerbForm=Inf	25	xcomp	_	_
+28-29	au	_	_	_	_	_	_	_	_
+28	à	à	ADP	INDT	_	30	case	_	_
+29	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	30	det	_	_
+30	judaïsme	judaïsme	NOUN	NN	Gender=Masc|Number=Sing	27	obl	_	SpaceAfter=No
+31	.	.	PUNCT	.	_	5	punct	_	_
+
+# newdoc id = n01125
+# sent_id = n01125009
+# parallel_id = pud/n01125009
+# text = Ce n'est plus un retour aux années soixante-dix, car le flocage (le revêtement d'une surface d'un quelconque matériel) est encore à la mode.
+# text_en = No longer a throwback to the Seventies, flock – or coating a surface is material – is flying again.
+1	Ce	ce	PRON	PDEM	PronType=Dem	6	nsubj	_	wordform=ce
+2	n'	ne	ADV	RB	Polarity=Neg	6	advmod	_	SpaceAfter=No
+3	est	être	AUX	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	cop	_	_
+4	plus	plus	ADV	RB	Polarity=Neg	6	advmod	_	_
+5	un	un	DET	DT	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	6	det	_	_
+6	retour	retour	NOUN	NN	Gender=Masc|Number=Sing	0	root	_	_
+7-8	aux	_	_	_	_	_	_	_	_
+7	à	à	ADP	INDT	_	9	case	_	_
+8	les	le	DET	_	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	9	det	_	_
+9	années	année	NOUN	NN	Gender=Fem|Number=Plur	6	nmod	_	_
+10	soixante-dix	soixante-dix	NUM	CD	_	9	appos	_	SpaceAfter=No
+11	,	,	PUNCT	,	_	26	punct	_	_
+12	car	car	CCONJ	CC	_	26	cc	_	_
+13	le	le	DET	DT	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	14	det	_	_
+14	flocage	flocage	NOUN	NN	Gender=Masc|Number=Sing	26	nsubj	_	_
+15	(	(	PUNCT	(	_	17	punct	_	SpaceAfter=No
+16	le	le	DET	DT	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	17	det	_	_
+17	revêtement	revêtement	NOUN	NN	Gender=Masc|Number=Sing	14	appos	_	_
+18	d'	de	ADP	IN	_	20	case	_	SpaceAfter=No
+19	une	un	DET	DT	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	20	det	_	_
+20	surface	surface	NOUN	NN	Gender=Fem|Number=Sing	17	nmod	_	_
+21	d'	de	ADP	IN	_	24	case	_	SpaceAfter=No
+22	un	un	DET	DT	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	24	det	_	_
+23	quelconque	quelconque	ADJ	JJ	Gender=Masc|Number=Sing	24	amod	_	_
+24	matériel	matériel	NOUN	NN	Gender=Masc|Number=Sing	20	nmod	_	SpaceAfter=No
+25	)	)	PUNCT	)	_	17	punct	_	_
+26	est	être	VERB	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	conj	_	_
+27	encore	encore	ADV	RB	_	26	advmod	_	_
+28	à	à	ADP	IN	_	30	case	_	_
+29	la	le	DET	DT	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	30	det	_	_
+30	mode	mode	NOUN	NN	Gender=Fem|Number=Sing	26	obl	_	SpaceAfter=No
+31	.	.	PUNCT	.	_	6	punct	_	_
+
+# newdoc id = w02002
+# sent_id = w02002032
+# parallel_id = pud/w02002032
+# text = En 1882, un système télégraphique équipé de 34 signaux d'alarme incendie a été mis en service.
+# text_en = In 1882, a telegraphic system equipped with 34 fire alarm signals was put in operation.
+1	En	en	ADP	IN	_	2	case	_	wordform=en
+2	1882	1882	NUM	CD	_	16	obl	_	SpaceAfter=No
+3	,	,	PUNCT	,	_	2	punct	_	_
+4	un	un	DET	DT	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	5	det	_	_
+5	système	système	NOUN	NN	Gender=Masc|Number=Sing	16	nsubj:pass	_	_
+6	télégraphique	télégraphique	ADJ	JJ	Gender=Masc|Number=Sing	5	amod	_	_
+7	équipé	équiper	VERB	VBN	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	5	acl	_	_
+8	de	de	ADP	IN	_	10	case	_	_
+9	34	34	NUM	CD	_	10	nummod	_	_
+10	signaux	signal	NOUN	NN	Gender=Masc|Number=Plur	7	obl	_	_
+11	d'	de	ADP	IN	_	12	case	_	SpaceAfter=No
+12	alarme	alarme	NOUN	NN	Gender=Fem|Number=Sing	10	nmod	_	_
+13	incendie	incendie	NOUN	NN	Gender=Masc|Number=Sing	12	nmod	_	_
+14	a	avoir	AUX	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	16	aux:tense	_	_
+15	été	être	AUX	VBN	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	16	aux:pass	_	_
+16	mis	mettre	VERB	VBN	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	0	root	_	_
+17	en	en	ADP	IN	_	18	case	_	_
+18	service	service	NOUN	NN	Gender=Masc|Number=Sing	16	obl	_	SpaceAfter=No
+19	.	.	PUNCT	.	_	16	punct	_	_
+
+# newdoc id = n01130
+# sent_id = n01130003
+# parallel_id = pud/n01130003
+# text = La Caroline du Nord est le point zéro de cet élection.
+# text_en = North Carolina is ground zero in this election.
+1	La	le	DET	DT	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	2	det	_	wordform=la
+2	Caroline	Caroline	PROPN	NNP	Gender=Fem|Number=Sing	8	nsubj	_	_
+3-4	du	_	_	_	_	_	_	_	Proper=True
+3	de	de	ADP	INDT	_	5	case	_	_
+4	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	5	det	_	_
+5	Nord	nord	NOUN	NN	Gender=Masc|Number=Sing	2	nmod	_	Proper=True|wordform=nord
+6	est	être	AUX	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	8	cop	_	_
+7	le	le	DET	DT	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	8	det	_	_
+8	point	point	NOUN	NN	Gender=Masc|Number=Sing	0	root	_	_
+9	zéro	zéro	NUM	CD	_	8	appos	_	_
+10	de	de	ADP	IN	_	12	case	_	_
+11	cet	ce	DET	DT	Gender=Fem|Number=Sing|PronType=Dem	12	det	_	_
+12	élection	élection	NOUN	NN	Gender=Fem|Number=Sing	8	nmod	_	SpaceAfter=No
+13	.	.	PUNCT	.	_	8	punct	_	_
+
+# sent_id = n01125030
+# parallel_id = pud/n01125030
+# text = Bien entendu, la tendance tactile est étroitement liée à notre obsession croissante pour la fabrication d'objets.
+# text_en = Of course, the tactile trend is closely linked to our growing obsession with making things.
+1	Bien	bien	ADV	RB	ExtPos=ADV	9	advmod	_	wordform=bien
+2	entendu	entendre	VERB	VBN	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	1	fixed	_	SpaceAfter=No
+3	,	,	PUNCT	,	_	1	punct	_	_
+4	la	le	DET	DT	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	5	det	_	_
+5	tendance	tendance	NOUN	NN	Gender=Fem|Number=Sing	9	nsubj:pass	_	_
+6	tactile	tactile	ADJ	JJ	Gender=Fem|Number=Sing	5	amod	_	_
+7	est	être	AUX	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	9	aux:pass	_	_
+8	étroitement	étroitement	ADV	RB	_	9	advmod	_	_
+9	liée	lier	VERB	VBN	Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part	0	root	_	_
+10	à	à	ADP	IN	_	12	case	_	_
+11	notre	son	DET	DTP$	Gender=Fem|Number=Sing|Number[psor]=Plur|Person=1|Person[psor]=1|Poss=Yes|PronType=Prs	12	det	_	_
+12	obsession	obsession	NOUN	NN	Gender=Fem|Number=Sing	9	obl	_	_
+13	croissante	croissant	ADJ	JJ	Gender=Fem|Number=Sing	12	amod	_	_
+14	pour	pour	ADP	IN	_	16	case	_	_
+15	la	le	DET	DT	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	16	det	_	_
+16	fabrication	fabrication	NOUN	NN	Gender=Fem|Number=Sing	12	nmod	_	_
+17	d'	de	ADP	IN	_	18	case	_	SpaceAfter=No
+18	objets	objet	NOUN	NN	Gender=Masc|Number=Plur	16	nmod	_	SpaceAfter=No
+19	.	.	PUNCT	.	_	9	punct	_	_
+
+# newdoc id = n01049
+# sent_id = n01049022
+# parallel_id = pud/n01049022
+# text = Cette souche apaise les douleurs dorsales, elle combat les nausées, ce produit aide à dormir la nuit, a déclaré Dietrich depuis le quartier général de la société à Denver, au Colorado, où la marijuana est vendue légalement.
+# text_en = "This strain helps with back pain, this strain helps with nausea, this product makes you sleep at night," says Dietrich from the company's headquarters in Denver, Colorado, where pot is sold legally.
+1	Cette	ce	DET	DT	Gender=Fem|Number=Sing|PronType=Dem	2	det	_	wordform=cette
+2	souche	souche	NOUN	NN	Gender=Fem|Number=Sing	3	nsubj	_	_
+3	apaise	apaiser	VERB	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	22	parataxis	_	_
+4	les	le	DET	DT	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	5	det	_	_
+5	douleurs	douleur	NOUN	NN	Gender=Fem|Number=Plur	3	obj	_	_
+6	dorsales	dorsal	ADJ	JJ	Gender=Fem|Number=Plur	5	amod	_	SpaceAfter=No
+7	,	,	PUNCT	,	_	9	punct	_	_
+8	elle	lui	PRON	PRP	Gender=Fem|Number=Sing|Person=3|PronType=Prs	9	nsubj	_	_
+9	combat	combattre	VERB	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	conj	_	_
+10	les	le	DET	DT	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	11	det	_	_
+11	nausées	nausée	NOUN	NN	Gender=Fem|Number=Plur	9	obj	_	SpaceAfter=No
+12	,	,	PUNCT	,	_	15	punct	_	_
+13	ce	ce	DET	DT	Gender=Masc|Number=Sing|PronType=Dem	14	det	_	_
+14	produit	produit	NOUN	NN	Gender=Masc|Number=Sing	15	nsubj	_	_
+15	aide	aider	VERB	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	conj	_	_
+16	à	à	ADP	IN	_	17	mark	_	_
+17	dormir	dormir	VERB	VB	VerbForm=Inf	15	xcomp	_	_
+18	la	le	DET	DT	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	19	det	_	_
+19	nuit	nuit	NOUN	NN	Gender=Fem|Number=Sing	17	obl:mod	_	SpaceAfter=No
+20	,	,	PUNCT	,	_	3	punct	_	_
+21	a	avoir	AUX	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	22	aux:tense	_	_
+22	déclaré	déclarer	VERB	VBN	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	0	root	_	_
+23	Dietrich	Dietrich	PROPN	NNP	Gender=Masc|Number=Sing	22	nsubj	_	_
+24	depuis	depuis	ADP	IN	_	26	case	_	_
+25	le	le	DET	DT	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	26	det	_	_
+26	quartier	quartier	NOUN	NN	Gender=Masc|Number=Sing	22	obl	_	_
+27	général	général	ADJ	JJ	Gender=Masc|Number=Sing	26	amod	_	_
+28	de	de	ADP	IN	_	30	case	_	_
+29	la	le	DET	DT	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	30	det	_	_
+30	société	société	NOUN	NN	Gender=Fem|Number=Sing	26	nmod	_	_
+31	à	à	ADP	IN	_	32	case	_	_
+32	Denver	Denver	PROPN	NNP	Number=Sing	22	obl	_	SpaceAfter=No
+33	,	,	PUNCT	,	_	36	punct	_	_
+34-35	au	_	_	_	_	_	_	_	_
+34	à	à	ADP	INDT	_	36	case	_	_
+35	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	36	det	_	_
+36	Colorado	Colorado	PROPN	NNP	Gender=Masc|Number=Sing	22	obl	_	SpaceAfter=No
+37	,	,	PUNCT	,	_	42	punct	_	_
+38	où	où	ADV	WP	PronType=Rel	42	obl:mod	_	_
+39	la	le	DET	DT	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	40	det	_	_
+40	marijuana	marijuana	NOUN	NN	Gender=Fem|Number=Sing	42	nsubj:pass	_	_
+41	est	être	AUX	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	42	aux:pass	_	_
+42	vendue	vendre	VERB	VBN	Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part	36	acl:relcl	_	_
+43	légalement	légalement	ADV	RB	_	42	advmod	_	SpaceAfter=No
+44	.	.	PUNCT	.	_	22	punct	_	_
+
+# sent_id = w01100048
+# parallel_id = pud/w01100048
+# text = L'île de Hong Kong a été cédée à la Grande-Bretagne, et certains ports, y compris ceux de Shanghai et Guangzhou, ont été ouverts au commerce et à la résidence britannique.
+# text_en = Hong Kong Island was ceded to Britain, and certain ports, including Shanghai and Guangzhou, were opened to British trade and residence.
+1	L'	le	DET	DT	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	2	det	_	SpaceAfter=No|wordform=l'
+2	île	île	NOUN	NN	Gender=Fem|Number=Sing	8	nsubj:pass	_	_
+3	de	de	ADP	IN	_	4	case	_	_
+4	Hong	Hong	PROPN	NNP	Number=Sing	2	nmod	_	_
+5	Kong	Kong	PROPN	NNP	Number=Sing	4	flat:name	_	_
+6	a	avoir	AUX	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	8	aux:tense	_	_
+7	été	être	AUX	VBN	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	8	aux:pass	_	_
+8	cédée	céder	VERB	VBN	Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part	0	root	_	_
+9	à	à	ADP	IN	_	11	case	_	_
+10	la	le	DET	DT	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	11	det	_	_
+11	Grande-Bretagne	Grande-Bretagne	PROPN	NNP	Gender=Fem|Number=Sing	8	obl	_	SpaceAfter=No
+12	,	,	PUNCT	,	_	27	punct	_	_
+13	et	et	CCONJ	CC	_	27	cc	_	_
+14	certains	certain	ADJ	JJ	Gender=Masc|Number=Plur	15	amod	_	_
+15	ports	port	NOUN	NN	Gender=Masc|Number=Plur	27	nsubj:pass	_	SpaceAfter=No
+16	,	,	PUNCT	,	_	17	punct	_	_
+17	y	y	PRON	PRP	ExtPos=CCONJ|Person=3|PronType=Prs	19	case	_	_
+18	compris	comprendre	VERB	VBN	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	17	fixed	_	_
+19	ceux	celui	PRON	PDEM	Gender=Masc|Number=Plur|PronType=Dem	15	nmod	_	_
+20	de	de	ADP	IN	_	21	case	_	_
+21	Shanghai	Shanghai	PROPN	NNP	Number=Sing	19	nmod	_	_
+22	et	et	CCONJ	CC	_	23	cc	_	_
+23	Guangzhou	Guangzhou	PROPN	NNP	Number=Sing	21	conj	_	SpaceAfter=No
+24	,	,	PUNCT	,	_	15	punct	_	_
+25	ont	avoir	AUX	VBC	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	27	aux:tense	_	_
+26	été	être	AUX	VBN	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	27	aux:pass	_	_
+27	ouverts	ouvrir	VERB	VBN	Gender=Masc|Number=Plur|Tense=Past|VerbForm=Part	8	conj	_	_
+28-29	au	_	_	_	_	_	_	_	_
+28	à	à	ADP	INDT	_	30	case	_	_
+29	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	30	det	_	_
+30	commerce	commerce	NOUN	NN	Gender=Masc|Number=Sing	27	obl	_	_
+31	et	et	CCONJ	CC	_	34	cc	_	_
+32	à	à	ADP	IN	_	34	case	_	_
+33	la	le	DET	DT	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	34	det	_	_
+34	résidence	résidence	NOUN	NN	Gender=Fem|Number=Sing	30	conj	_	_
+35	britannique	britannique	ADJ	JJ	Gender=Fem|Number=Sing	34	amod	_	SpaceAfter=No
+36	.	.	PUNCT	.	_	8	punct	_	_
+
+# newdoc id = n01072
+# sent_id = n01072010
+# parallel_id = pud/n01072010
+# text = Il a ensuite passé 4 ans à la radio de BBC World Service à Bush House.
+# text_en = He then spent four years with BBC World Service radio at Bush House.
+1	Il	lui	PRON	PRP	Gender=Masc|Number=Sing|Person=3|PronType=Prs	4	nsubj	_	wordform=il
+2	a	avoir	AUX	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	aux:tense	_	_
+3	ensuite	ensuite	ADV	RB	_	4	advmod	_	_
+4	passé	passer	VERB	VBN	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	0	root	_	_
+5	4	4	NUM	CD	_	6	nummod	_	_
+6	ans	an	NOUN	NN	Gender=Masc|Number=Plur	4	obj	_	_
+7	à	à	ADP	IN	_	9	case	_	_
+8	la	le	DET	DT	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	9	det	_	_
+9	radio	radio	NOUN	NN	Gender=Fem|Number=Sing	4	obl	_	_
+10	de	de	ADP	IN	_	11	case	_	_
+11	BBC	BBC	X	FW	Foreign=Yes	9	nmod	_	_
+12	World	World	X	FW	Foreign=Yes	11	flat:foreign	_	Proper=True
+13	Service	service	X	FW	Foreign=Yes	11	flat:foreign	_	Proper=True
+14	à	à	ADP	IN	_	15	case	_	_
+15	Bush	Bush	X	FW	Foreign=Yes	4	obl	_	_
+16	House	House	X	FW	Foreign=Yes	15	flat:foreign	_	Proper=True|SpaceAfter=No
+17	.	.	PUNCT	.	_	4	punct	_	_
+
+# sent_id = w01043065
+# parallel_id = pud/w01043065
+# text = Entre-temps, des contrôles supplémentaires sur le Nil ont favorisé le développement de l'île de Gezira et des zones côtières.
+# text_en = Meanwhile, additional controls of the Nile fostered development within Gezira Island and along the city's waterfront.
+1	Entre-temps	entre-temps	ADV	RB	_	10	advmod	_	SpaceAfter=No|wordform=entre-temps
+2	,	,	PUNCT	,	_	1	punct	_	_
+3	des	un	DET	DT	Definite=Ind|Gender=Masc|Number=Plur|PronType=Art	4	det	_	_
+4	contrôles	contrôle	NOUN	NN	Gender=Masc|Number=Plur	10	nsubj	_	_
+5	supplémentaires	supplémentaire	ADJ	JJ	Gender=Masc|Number=Plur	4	amod	_	_
+6	sur	sur	ADP	IN	_	8	case	_	_
+7	le	le	DET	DT	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	8	det	_	_
+8	Nil	Nil	PROPN	NNP	Gender=Masc|Number=Sing	4	nmod	_	_
+9	ont	avoir	AUX	VBC	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	10	aux:tense	_	_
+10	favorisé	favoriser	VERB	VBN	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	0	root	_	_
+11	le	le	DET	DT	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	12	det	_	_
+12	développement	développement	NOUN	NN	Gender=Masc|Number=Sing	10	obj	_	_
+13	de	de	ADP	IN	_	15	case	_	_
+14	l'	le	DET	DT	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	15	det	_	SpaceAfter=No
+15	île	île	NOUN	NN	Gender=Fem|Number=Sing	12	nmod	_	_
+16	de	de	ADP	IN	_	17	case	_	_
+17	Gezira	Gezira	PROPN	NNP	Number=Sing	15	nmod	_	_
+18	et	et	CCONJ	CC	_	21	cc	_	_
+19-20	des	_	_	_	_	_	_	_	_
+19	de	de	ADP	INDT	_	21	case	_	_
+20	les	le	DET	_	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	21	det	_	_
+21	zones	zone	NOUN	NN	Gender=Fem|Number=Plur	15	conj	_	_
+22	côtières	côtier	ADJ	JJ	Gender=Fem|Number=Plur	21	amod	_	SpaceAfter=No
+23	.	.	PUNCT	.	_	10	punct	_	_
+
+# newdoc id = n01099
+# sent_id = n01099035
+# parallel_id = pud/n01099035
+# text = Ensuite, vous pouvez parcourir le marché (entre 06h30 et 10h00) où s'achètent les sucettes de riz, les cocons de guêpes (les nymphes sont considérées comme une délicatesse), le poumon de buffle, l'écorce et les feuilles de bétel, les crapauds vivants et le poisson-chat.
+# text_en = Afterwards, browse at the morning market (6.30-10am): rice lollipops, wasp cocoons (the pupae are considered a delicacy), buffalo lung, betel-nut bark and leaves, live toads and catfish.
+1	Ensuite	ensuite	ADV	RB	_	4	advmod	_	SpaceAfter=No|wordform=ensuite
+2	,	,	PUNCT	,	_	1	punct	_	_
+3	vous	vous	PRON	PRP	Number=Plur|Person=2|PronType=Prs	4	nsubj	_	_
+4	pouvez	pouvoir	VERB	VBC	Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	0	root	_	_
+5	parcourir	parcourir	VERB	VB	VerbForm=Inf	4	xcomp	_	_
+6	le	le	DET	DT	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	7	det	_	_
+7	marché	marché	NOUN	NN	Gender=Masc|Number=Sing	5	obj	_	_
+8	(	(	PUNCT	(	_	10	punct	_	SpaceAfter=No
+9	entre	entre	ADP	IN	_	10	case	_	_
+10	06h30	06h30	NUM	CD	_	7	nmod	_	_
+11	et	et	CCONJ	CC	_	12	cc	_	_
+12	10h00	10h00	NUM	CD	_	10	conj	_	SpaceAfter=No
+13	)	)	PUNCT	)	_	10	punct	_	_
+14	où	où	ADV	WP	PronType=Rel	16	obl:mod	_	_
+15	s'	soi	PRON	PRP	Gender=Masc|Number=Plur|Person=3|PronType=Prs	16	obj	_	SpaceAfter=No
+16	achètent	acheter	VERB	VBC	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	7	acl:relcl	_	_
+17	les	le	DET	DT	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	18	det	_	_
+18	sucettes	sucette	NOUN	NN	Gender=Fem|Number=Plur	16	nsubj	_	_
+19	de	de	ADP	IN	_	20	case	_	_
+20	riz	riz	NOUN	NN	Gender=Masc|Number=Sing	18	nmod	_	SpaceAfter=No
+21	,	,	PUNCT	,	_	23	punct	_	_
+22	les	le	DET	DT	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	23	det	_	_
+23	cocons	cocon	NOUN	NN	Gender=Masc|Number=Plur	18	conj	_	_
+24	de	de	ADP	IN	_	25	case	_	_
+25	guêpes	guêpe	NOUN	NN	Gender=Fem|Number=Plur	23	nmod	_	_
+26	(	(	PUNCT	(	_	30	punct	_	SpaceAfter=No
+27	les	le	DET	DT	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	28	det	_	_
+28	nymphes	nymphe	NOUN	NN	Gender=Fem|Number=Plur	30	nsubj:pass	_	_
+29	sont	être	AUX	VBC	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	30	aux:pass	_	_
+30	considérées	considérer	VERB	VBN	Gender=Fem|Number=Plur|Tense=Past|VerbForm=Part	23	parataxis	_	_
+31	comme	comme	ADP	IN	_	33	case	_	_
+32	une	un	DET	DT	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	33	det	_	_
+33	délicatesse	délicatesse	NOUN	NN	Gender=Fem|Number=Sing	30	obl	_	SpaceAfter=No
+34	)	)	PUNCT	)	_	30	punct	_	SpaceAfter=No
+35	,	,	PUNCT	,	_	37	punct	_	_
+36	le	le	DET	DT	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	37	det	_	_
+37	poumon	poumon	NOUN	NN	Gender=Masc|Number=Sing	18	conj	_	_
+38	de	de	ADP	IN	_	39	case	_	_
+39	buffle	buffle	NOUN	NN	Gender=Masc|Number=Sing	37	nmod	_	SpaceAfter=No
+40	,	,	PUNCT	,	_	42	punct	_	_
+41	l'	le	DET	DT	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	42	det	_	SpaceAfter=No
+42	écorce	écorce	NOUN	NN	Gender=Fem|Number=Sing	18	conj	_	_
+43	et	et	CCONJ	CC	_	45	cc	_	_
+44	les	le	DET	DT	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	45	det	_	_
+45	feuilles	feuille	NOUN	NN	Gender=Fem|Number=Plur	42	conj	_	_
+46	de	de	ADP	IN	_	47	case	_	_
+47	bétel	bétel	NOUN	NN	Gender=Masc|Number=Sing	42	nmod	_	SpaceAfter=No
+48	,	,	PUNCT	,	_	50	punct	_	_
+49	les	le	DET	DT	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	50	det	_	_
+50	crapauds	crapaud	NOUN	NN	Gender=Masc|Number=Plur	18	conj	_	_
+51	vivants	vivant	ADJ	JJ	Gender=Masc|Number=Plur	50	amod	_	_
+52	et	et	CCONJ	CC	_	54	cc	_	_
+53	le	le	DET	DT	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	54	det	_	_
+54	poisson-chat	poisson-chat	NOUN	NN	Gender=Masc|Number=Sing	18	conj	_	SpaceAfter=No
+55	.	.	PUNCT	.	_	4	punct	_	_
+
+# newdoc id = n01090
+# sent_id = n01090004
+# parallel_id = pud/n01090004
+# text = J'ai regardé le motocross, et plus je le regardais, plus le visage d'une femme apparaissait, sur des photos qui semblaient prises dans les années 1970.
+# text_en = I looked at motocross and the more I looked, this one woman's face kept coming up, in photographs that looked as if they were from the 1970s.
+1	J'	moi	PRON	PRP	Number=Sing|Person=1|PronType=Prs	3	nsubj	_	SpaceAfter=No|wordform=j'
+2	ai	avoir	AUX	VBC	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	3	aux:tense	_	_
+3	regardé	regarder	VERB	VBN	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	0	root	_	_
+4	le	le	DET	DT	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	5	det	_	_
+5	motocross	motocross	NOUN	NN	Gender=Masc|Number=Sing	3	obj	_	SpaceAfter=No
+6	,	,	PUNCT	,	_	11	punct	_	_
+7	et	et	CCONJ	CC	_	11	cc	_	_
+8	plus	plus	ADV	RBR	_	11	advmod	_	_
+9	je	moi	PRON	PRP	Number=Sing|Person=1|PronType=Prs	11	nsubj	_	_
+10	le	lui	PRON	PRP	Gender=Masc|Number=Sing|Person=3|PronType=Prs	11	obj	_	_
+11	regardais	regarder	VERB	VBC	Mood=Ind|Number=Sing|Person=1|Tense=Imp|VerbForm=Fin	3	conj	_	SpaceAfter=No
+12	,	,	PUNCT	,	_	19	punct	_	_
+13	plus	plus	ADV	RBR	_	19	advmod	_	_
+14	le	le	DET	DT	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	15	det	_	_
+15	visage	visage	NOUN	NN	Gender=Masc|Number=Sing	19	nsubj	_	_
+16	d'	de	ADP	IN	_	18	case	_	SpaceAfter=No
+17	une	un	DET	DT	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	18	det	_	_
+18	femme	femme	NOUN	NN	Gender=Fem|Number=Sing	15	nmod	_	_
+19	apparaissait	apparaître	VERB	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	11	conj	_	SpaceAfter=No
+20	,	,	PUNCT	,	_	23	punct	_	_
+21	sur	sur	ADP	IN	_	23	case	_	_
+22	des	un	DET	DT	Definite=Ind|Gender=Fem|Number=Plur|PronType=Art	23	det	_	_
+23	photos	photo	NOUN	NN	Gender=Fem|Number=Plur	19	obl	_	_
+24	qui	qui	PRON	WP	PronType=Rel	25	nsubj:pass	_	_
+25	semblaient	sembler	VERB	VBC	Mood=Ind|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin	23	acl:relcl	_	_
+26	prises	prendre	VERB	VBN	Gender=Fem|Number=Plur|Tense=Past|VerbForm=Part	25	xcomp	_	_
+27	dans	dans	ADP	IN	_	29	case	_	_
+28	les	le	DET	DT	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	29	det	_	_
+29	années	année	NOUN	NN	Gender=Fem|Number=Plur	26	obl	_	_
+30	1970	1970	NUM	CD	_	29	nmod	_	SpaceAfter=No
+31	.	.	PUNCT	.	_	3	punct	_	_
+
+# sent_id = n01128025
+# parallel_id = pud/n01128025
+# text = Premièrement, nous devons sensibiliser nos clients à la nécessité de mieux se protéger en ligne.
+# text_en = First, we must educate people on how to protect themselves better online.
+1	Premièrement	premièrement	ADV	RB	_	4	advmod	_	SpaceAfter=No|wordform=premièrement
+2	,	,	PUNCT	,	_	1	punct	_	_
+3	nous	nous	PRON	PRP	Number=Plur|Person=1|PronType=Prs	4	nsubj	_	_
+4	devons	devoir	VERB	VBC	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	_
+5	sensibiliser	sensibiliser	VERB	VB	VerbForm=Inf	4	xcomp	_	_
+6	nos	son	DET	DTP$	Gender=Masc|Number=Plur|Number[psor]=Plur|Person=1|Person[psor]=1|Poss=Yes|PronType=Prs	7	det	_	_
+7	clients	client	NOUN	NN	Gender=Masc|Number=Plur	5	obj	_	_
+8	à	à	ADP	IN	_	10	case	_	_
+9	la	le	DET	DT	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	10	det	_	_
+10	nécessité	nécessité	NOUN	NN	Gender=Fem|Number=Sing	5	obl	_	_
+11	de	de	ADP	IN	_	14	mark	_	_
+12	mieux	mieux	ADV	RBR	_	14	advmod	_	_
+13	se	soi	PRON	PRP	Person=3|PronType=Prs|Reflex=Yes	14	obj	_	_
+14	protéger	protéger	VERB	VB	VerbForm=Inf	10	xcomp	_	_
+15	en	en	ADP	IN	_	16	case	_	_
+16	ligne	ligne	NOUN	NN	Gender=Fem|Number=Sing	14	obl	_	SpaceAfter=No
+17	.	.	PUNCT	.	_	4	punct	_	_
+
+# sent_id = w01050070
+# parallel_id = pud/w01050070
+# text = Le Bogdo Khan déclara que la Mongolie et la Chine avaient été dirigées par les Manchu lorsque les Qing étaient au pouvoir, et qu'après la chute de la dynastie Qing en 1911, le contrat de soumission des Mongols aux Manchu était rompu et nul.
+# text_en = Bogd Khaan said that both Mongolia and China had been administered by the Manchu during the Qing, and after the fall of the Qing dynasty in 1911, the contract of Mongolian submission to the Manchu had become invalid.
+1	Le	le	DET	DT	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	2	det	_	wordform=le
+2	Bogdo	Bogdo	PROPN	NNP	Gender=Masc|Number=Sing	4	nsubj	_	_
+3	Khan	Khan	PROPN	NNP	Gender=Masc|Number=Sing	2	flat:name	_	_
+4	déclara	déclarer	VERB	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
+5	que	que	SCONJ	IN	_	13	mark	_	_
+6	la	le	DET	DT	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	7	det	_	_
+7	Mongolie	Mongolie	PROPN	NNP	Gender=Fem|Number=Sing	13	nsubj:pass	_	_
+8	et	et	CCONJ	CC	_	10	cc	_	_
+9	la	le	DET	DT	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	10	det	_	_
+10	Chine	Chine	PROPN	NNP	Gender=Fem|Number=Sing	7	conj	_	_
+11	avaient	avoir	AUX	VBC	Mood=Ind|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin	13	aux:tense	_	_
+12	été	être	AUX	VBN	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	13	aux:pass	_	_
+13	dirigées	diriger	VERB	VBN	Gender=Fem|Number=Plur|Tense=Past|VerbForm=Part	4	ccomp	_	_
+14	par	par	ADP	IN	_	16	case	_	_
+15	les	le	DET	DT	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	16	det	_	_
+16	Manchu	Manchu	NOUN	NN	Gender=Masc|Number=Plur	13	obl	_	wordform=manchu
+17	lorsque	lorsque	SCONJ	IN	_	20	mark	_	_
+18	les	le	DET	DT	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	19	det	_	_
+19	Qing	Qing	PROPN	NNP	Gender=Masc|Number=Plur	20	nsubj	_	_
+20	étaient	être	VERB	VBC	Mood=Ind|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin	13	advcl	_	_
+21-22	au	_	_	_	_	_	_	_	_
+21	à	à	ADP	INDT	_	23	case	_	_
+22	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	23	det	_	_
+23	pouvoir	pouvoir	NOUN	NN	Gender=Masc|Number=Sing	20	obl	_	SpaceAfter=No
+24	,	,	PUNCT	,	_	48	punct	_	_
+25	et	et	CCONJ	CC	_	48	cc	_	_
+26	qu'	que	SCONJ	IN	_	48	mark	_	SpaceAfter=No
+27	après	après	ADP	IN	_	29	case	_	_
+28	la	le	DET	DT	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	29	det	_	_
+29	chute	chute	NOUN	NN	Gender=Fem|Number=Sing	48	obl	_	_
+30	de	de	ADP	IN	_	32	case	_	_
+31	la	le	DET	DT	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	32	det	_	_
+32	dynastie	dynastie	NOUN	NN	Gender=Fem|Number=Sing	29	nmod	_	_
+33	Qing	Qing	PROPN	NNP	Number=Sing	32	appos	_	_
+34	en	en	ADP	IN	_	35	case	_	_
+35	1911	1911	NUM	CD	_	29	nmod	_	SpaceAfter=No
+36	,	,	PUNCT	,	_	29	punct	_	_
+37	le	le	DET	DT	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	38	det	_	_
+38	contrat	contrat	NOUN	NN	Gender=Masc|Number=Sing	48	nsubj	_	_
+39	de	de	ADP	IN	_	40	case	_	_
+40	soumission	soumission	NOUN	NN	Gender=Fem|Number=Sing	38	nmod	_	_
+41-42	des	_	_	_	_	_	_	_	_
+41	de	de	ADP	INDT	_	43	case	_	_
+42	les	le	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	43	det	_	_
+43	Mongols	Mongol	NOUN	NN	Gender=Masc|Number=Plur	40	nmod	_	wordform=mongols
+44-45	aux	_	_	_	_	_	_	_	_
+44	à	à	ADP	INDT	_	46	case	_	_
+45	les	le	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	46	det	_	_
+46	Manchu	Manchu	NOUN	NN	Gender=Masc|Number=Plur	40	nmod	_	wordform=manchu
+47	était	être	AUX	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	48	cop	_	_
+48	rompu	rompu	ADJ	JJ	Gender=Masc|Number=Sing	13	conj	_	_
+49	et	et	CCONJ	CC	_	50	cc	_	_
+50	nul	nul	ADJ	JJ	Gender=Masc|Number=Sing	48	conj	_	SpaceAfter=No
+51	.	.	PUNCT	.	_	4	punct	_	_
+
+# sent_id = n01086031
+# parallel_id = pud/n01086031
+# text = Légitime et horrible, ça !
+# text_en = That's just legitimately horrendous.
+1	Légitime	légitime	ADJ	JJ	Gender=Masc|Number=Sing	0	root	_	wordform=légitime
+2	et	et	CCONJ	CC	_	3	cc	_	_
+3	horrible	horrible	ADJ	JJ	Gender=Masc|Number=Sing	1	conj	_	SpaceAfter=No
+4	,	,	PUNCT	,	_	5	punct	_	_
+5	ça	ça	PRON	PDEM	PronType=Dem	1	dislocated	_	_
+6	!	!	PUNCT	.	_	1	punct	_	_
+
+# newdoc id = n01016
+# sent_id = n01016014
+# parallel_id = pud/n01016014
+# text = La compagnie sud-coréenne a d'abord pensé que le défaut venait d'une batterie, et avait remplacé son propre matériel par la batterie d'un sous-traitant.
+# text_en = The South Korean company initially thought a battery fault was to blame, and switched its own component for a third-party power cell.
+1	La	le	DET	DT	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	2	det	_	wordform=la
+2	compagnie	compagnie	NOUN	NN	Gender=Fem|Number=Sing	7	nsubj	_	_
+3	sud-coréenne	sud-coréen	ADJ	JJ	Gender=Fem|Number=Sing	2	amod	_	_
+4	a	avoir	AUX	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	7	aux:tense	_	_
+5	d'	de	ADP	IN	ExtPos=ADV	7	advmod	_	SpaceAfter=No
+6	abord	abord	NOUN	NN	Gender=Masc|Number=Sing	5	fixed	_	_
+7	pensé	penser	VERB	VBN	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	0	root	_	_
+8	que	que	SCONJ	IN	_	11	mark	_	_
+9	le	le	DET	DT	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	10	det	_	_
+10	défaut	défaut	NOUN	NN	Gender=Masc|Number=Sing	11	nsubj	_	_
+11	venait	venir	VERB	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	7	ccomp	_	_
+12	d'	de	ADP	IN	_	14	case	_	SpaceAfter=No
+13	une	un	DET	DT	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	14	det	_	_
+14	batterie	batterie	NOUN	NN	Gender=Fem|Number=Sing	11	obl	_	SpaceAfter=No
+15	,	,	PUNCT	,	_	18	punct	_	_
+16	et	et	CCONJ	CC	_	18	cc	_	_
+17	avait	avoir	AUX	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	18	aux:tense	_	_
+18	remplacé	remplacer	VERB	VBN	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	7	conj	_	_
+19	son	son	DET	DTP$	Gender=Masc|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=3|Poss=Yes|PronType=Prs	21	det	_	_
+20	propre	propre	ADJ	JJ	Gender=Masc|Number=Sing	21	amod	_	_
+21	matériel	matériel	NOUN	NN	Gender=Masc|Number=Sing	18	obj	_	_
+22	par	par	ADP	IN	_	24	case	_	_
+23	la	le	DET	DT	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	24	det	_	_
+24	batterie	batterie	NOUN	NN	Gender=Fem|Number=Sing	18	obl	_	_
+25	d'	de	ADP	IN	_	27	case	_	SpaceAfter=No
+26	un	un	DET	DT	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	27	det	_	_
+27	sous-traitant	sous-traitant	NOUN	NN	Gender=Masc|Number=Sing	24	nmod	_	SpaceAfter=No
+28	.	.	PUNCT	.	_	7	punct	_	_
+
+# newdoc id = n01035
+# sent_id = n01035004
+# parallel_id = pud/n01035004
+# text = Malgré la photo rendue publique ce matin, la police en C.B. a dit qu'ils avaient plus de questions que de réponses à propos du soi-disant sans-abri accusé d'avoir mortellement poignardé une adolescente dans son collège d'Abbotsford.
+# text_en = Despite the release of a photo this morning, police in B.C. say they have more questions than answers about an apparently homeless man charged in the fatal stabbing of a teen girl at her Abbotsford high school.
+1	Malgré	malgré	ADP	IN	_	3	case	_	wordform=malgré
+2	la	le	DET	DT	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	3	det	_	_
+3	photo	photo	NOUN	NN	Gender=Fem|Number=Sing	14	obl:mod	_	_
+4	rendue	rendre	VERB	VBN	Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part	3	acl	_	_
+5	publique	public	ADJ	JJ	Gender=Fem|Number=Sing	4	xcomp	_	_
+6	ce	ce	DET	DT	Gender=Masc|Number=Sing|PronType=Dem	7	det	_	_
+7	matin	matin	NOUN	NN	Gender=Masc|Number=Sing	4	obl:mod	_	SpaceAfter=No
+8	,	,	PUNCT	,	_	3	punct	_	_
+9	la	le	DET	DT	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	10	det	_	_
+10	police	police	NOUN	NN	Gender=Fem|Number=Sing	14	nsubj	_	_
+11	en	en	ADP	IN	_	12	case	_	_
+12	C.B.	C.B.	PROPN	NNP	Gender=Fem|Number=Sing	10	nmod	_	_
+13	a	avoir	AUX	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	14	aux:tense	_	_
+14	dit	dire	VERB	VBN	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	0	root	_	_
+15	qu'	que	SCONJ	IN	_	17	mark	_	SpaceAfter=No
+16	ils	lui	PRON	PRP	Gender=Masc|Number=Plur|Person=3|PronType=Prs	17	nsubj	_	_
+17	avaient	avoir	VERB	VBC	Mood=Ind|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin	14	ccomp	_	_
+18	plus	plus	ADV	RBR	ExtPos=PRON	17	obj	_	_
+19	de	de	ADP	IN	_	20	case	_	_
+20	questions	question	NOUN	NN	Gender=Fem|Number=Plur	18	obl:arg	_	_
+21	que	que	ADP	IN	_	23	case	_	_
+22	de	de	ADP	IN	_	23	case	_	_
+23	réponses	réponse	NOUN	NN	Gender=Fem|Number=Plur	18	ccomp	_	_
+24	à	à	ADP	IN	ExtPos=ADP	29	case	_	_
+25	propos	propos	NOUN	NN	Gender=Masc|Number=Sing	24	fixed	_	_
+26-27	du	_	_	_	_	_	_	_	_
+26	de	de	ADP	INDT	_	24	fixed	_	_
+27	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	29	det	_	_
+28	soi-disant	soi-disant	ADJ	JJ	Gender=Masc|Number=Sing	29	amod	_	_
+29	sans-abri	sans-abri	NOUN	NN	Gender=Masc|Number=Sing	20	nmod	_	_
+30	accusé	accuser	VERB	VBN	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	29	acl	_	_
+31	d'	de	ADP	IN	_	34	mark	_	SpaceAfter=No
+32	avoir	avoir	AUX	VB	VerbForm=Inf	34	aux:tense	_	_
+33	mortellement	mortellement	ADV	RB	_	34	advmod	_	_
+34	poignardé	poignarder	VERB	VBN	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	30	xcomp	_	_
+35	une	un	DET	DT	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	36	det	_	_
+36	adolescente	adolescent	NOUN	NN	Gender=Fem|Number=Sing	34	obj	_	_
+37	dans	dans	ADP	IN	_	39	case	_	_
+38	son	son	DET	DTP$	Gender=Masc|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=3|Poss=Yes|PronType=Prs	39	det	_	_
+39	collège	collège	NOUN	NN	Gender=Masc|Number=Sing	34	obl	_	_
+40	d'	de	ADP	IN	_	41	case	_	SpaceAfter=No
+41	Abbotsford	Abbotsford	PROPN	NNP	Number=Sing	39	nmod	_	SpaceAfter=No
+42	.	.	PUNCT	.	_	14	punct	_	_
+
+# sent_id = w01062063
+# parallel_id = pud/w01062063
+# text = Il semble avoir voulu laisser le Sénat et l'état agir sans son aide, et ses ordres directs étaient assez vagues ; la nature de ses intentions, plutôt que l'implémentation de la loi, a suscité la controverse.
+# text_en = He seems to have wished for the Senate and the state to simply act without him and his direct orders were rather vague, inspiring debate more on what he actually meant than on passing his legislation.
+1	Il	lui	PRON	PRP	Gender=Masc|Number=Sing|Person=3|PronType=Prs	2	nsubj	_	wordform=il
+2	semble	sembler	VERB	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+3	avoir	avoir	AUX	VB	VerbForm=Inf	4	aux:tense	_	_
+4	voulu	vouloir	VERB	VBN	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	2	xcomp	_	_
+5	laisser	laisser	VERB	VB	VerbForm=Inf	4	xcomp	_	_
+6	le	le	DET	DT	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	7	det	_	_
+7	Sénat	sénat	NOUN	NN	Gender=Masc|Number=Sing	5	obj	_	Proper=True|wordform=sénat
+8	et	et	CCONJ	CC	_	10	cc	_	_
+9	l'	le	DET	DT	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	10	det	_	SpaceAfter=No
+10	état	état	NOUN	NN	Gender=Masc|Number=Sing	7	conj	_	_
+11	agir	agir	VERB	VB	VerbForm=Inf	5	xcomp	_	_
+12	sans	sans	ADP	IN	_	14	case	_	_
+13	son	son	DET	DTP$	Gender=Fem|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=3|Poss=Yes|PronType=Prs	14	det	_	_
+14	aide	aide	NOUN	NN	Gender=Fem|Number=Sing	11	obl	_	SpaceAfter=No
+15	,	,	PUNCT	,	_	22	punct	_	_
+16	et	et	CCONJ	CC	_	22	cc	_	_
+17	ses	son	DET	DTP$	Gender=Masc|Number=Plur|Number[psor]=Sing|Person=3|Person[psor]=3|Poss=Yes|PronType=Prs	18	det	_	_
+18	ordres	ordre	NOUN	NN	Gender=Masc|Number=Plur	22	nsubj	_	_
+19	directs	direct	ADJ	JJ	Gender=Masc|Number=Plur	18	amod	_	_
+20	étaient	être	AUX	VBC	Mood=Ind|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin	22	cop	_	_
+21	assez	assez	ADV	RB	_	22	advmod	_	_
+22	vagues	vague	ADJ	JJ	Gender=Masc|Number=Plur	2	conj	_	_
+23	;	;	PUNCT	:	_	22	punct	_	_
+24	la	le	DET	DT	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	25	det	_	_
+25	nature	nature	NOUN	NN	Gender=Fem|Number=Sing	39	nsubj	_	_
+26	de	de	ADP	IN	_	28	case	_	_
+27	ses	son	DET	DTP$	Gender=Fem|Number=Plur|Number[psor]=Sing|Person=3|Person[psor]=3|Poss=Yes|PronType=Prs	28	det	_	_
+28	intentions	intention	NOUN	NN	Gender=Fem|Number=Plur	25	nmod	_	SpaceAfter=No
+29	,	,	PUNCT	,	_	30	punct	_	_
+30	plutôt	plutôt	ADV	RB	_	25	advmod	_	_
+31	que	que	ADP	IN	_	33	mark	_	_
+32	l'	le	DET	DT	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	33	det	_	SpaceAfter=No
+33	implémentation	implémentation	NOUN	NN	Gender=Fem|Number=Sing	30	ccomp	_	_
+34	de	de	ADP	IN	_	36	case	_	_
+35	la	le	DET	DT	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	36	det	_	_
+36	loi	loi	NOUN	NN	Gender=Fem|Number=Sing	33	nmod	_	SpaceAfter=No
+37	,	,	PUNCT	,	_	33	punct	_	_
+38	a	avoir	AUX	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	39	aux:tense	_	_
+39	suscité	susciter	VERB	VBN	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	2	parataxis	_	_
+40	la	le	DET	DT	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	41	det	_	_
+41	controverse	controverse	NOUN	NN	Gender=Fem|Number=Sing	39	obj	_	SpaceAfter=No
+42	.	.	PUNCT	.	_	2	punct	_	_
+
+# sent_id = w05010024
+# parallel_id = pud/w05010024
+# text = César fut personnellement informé des actions de Pompée par Curio, alors qu'à cette époque, ce dernier avait terminé son mandat.
+# text_en = César was personally informed of Pompey's actions by Curio, who at that time had finished his term in office.
+1	César	César	PROPN	NNP	Gender=Masc|Number=Sing	4	nsubj:pass	_	_
+2	fut	être	AUX	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	4	aux:pass	_	_
+3	personnellement	personnellement	ADV	RB	_	4	advmod	_	_
+4	informé	informer	VERB	VBN	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	0	root	_	_
+5-6	des	_	_	_	_	_	_	_	_
+5	de	de	ADP	INDT	_	7	case	_	_
+6	les	le	DET	_	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	7	det	_	_
+7	actions	action	NOUN	NN	Gender=Fem|Number=Plur	4	obl	_	_
+8	de	de	ADP	IN	_	9	case	_	_
+9	Pompée	Pompée	PROPN	NNP	Gender=Masc|Number=Sing	7	nmod	_	_
+10	par	par	ADP	IN	_	11	case	_	_
+11	Curio	Curio	PROPN	NNP	Gender=Masc|Number=Sing	4	obl	_	SpaceAfter=No
+12	,	,	PUNCT	,	_	22	punct	_	_
+13	alors	alors	ADV	RB	ExtPos=SCONJ	22	mark	_	_
+14	qu'	que	SCONJ	IN	_	13	fixed	_	SpaceAfter=No
+15	à	à	ADP	IN	_	17	case	_	_
+16	cette	ce	DET	DT	Gender=Fem|Number=Sing|PronType=Dem	17	det	_	_
+17	époque	époque	NOUN	NN	Gender=Fem|Number=Sing	22	obl	_	SpaceAfter=No
+18	,	,	PUNCT	,	_	17	punct	_	_
+19	ce	ce	DET	DT	Gender=Masc|Number=Sing|PronType=Dem	20	det	_	_
+20	dernier	dernier	ADJ	JJ	Gender=Masc|Number=Sing	22	nsubj	_	_
+21	avait	avoir	AUX	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	22	aux:tense	_	_
+22	terminé	terminer	VERB	VBN	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	4	advcl	_	_
+23	son	son	DET	DTP$	Gender=Masc|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=3|Poss=Yes|PronType=Prs	24	det	_	_
+24	mandat	mandat	NOUN	NN	Gender=Masc|Number=Sing	22	obj	_	SpaceAfter=No
+25	.	.	PUNCT	.	_	4	punct	_	_
+
+# sent_id = w04003054
+# parallel_id = pud/w04003054
+# text = L'émission de pièces est principalement de nature numismatique, avec l'intention d'être vendues principalement aux collectionneurs.
+# text_en = The issuing of coinage is predominantly numismatic in nature, with the intention of being sold mainly to collectors.
+1	L'	le	DET	DT	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	2	det	_	SpaceAfter=No|wordform=l'
+2	émission	émission	NOUN	NN	Gender=Fem|Number=Sing	5	nsubj	_	_
+3	de	de	ADP	IN	_	4	case	_	_
+4	pièces	pièce	NOUN	NN	Gender=Fem|Number=Plur	2	nmod	_	_
+5	est	être	VERB	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+6	principalement	principalement	ADV	RB	_	5	advmod	_	_
+7	de	de	ADP	IN	_	8	case	_	_
+8	nature	nature	NOUN	NN	Gender=Fem|Number=Sing	5	obl	_	_
+9	numismatique	numismatique	ADJ	JJ	Gender=Fem|Number=Sing	8	amod	_	SpaceAfter=No
+10	,	,	PUNCT	,	_	13	punct	_	_
+11	avec	avec	ADP	IN	_	13	case	_	_
+12	l'	le	DET	DT	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	13	det	_	SpaceAfter=No
+13	intention	intention	NOUN	NN	Gender=Fem|Number=Sing	5	obl	_	_
+14	d'	de	ADP	IN	_	16	mark	_	SpaceAfter=No
+15	être	être	AUX	VB	VerbForm=Inf	16	aux:pass	_	_
+16	vendues	vendre	VERB	VBN	Gender=Fem|Number=Plur|Tense=Past|VerbForm=Part	13	xcomp	_	_
+17	principalement	principalement	ADV	RB	_	16	advmod	_	_
+18-19	aux	_	_	_	_	_	_	_	_
+18	à	à	ADP	INDT	_	20	case	_	_
+19	les	le	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	20	det	_	_
+20	collectionneurs	collectionneur	NOUN	NN	Gender=Masc|Number=Plur	16	obl	_	SpaceAfter=No
+21	.	.	PUNCT	.	_	5	punct	_	_
+
+# sent_id = w01046056
+# parallel_id = pud/w01046056
+# text = Le gouvernement local de Cape Town est la « City of Cape Town », une municipalité métropolitaine.
+# text_en = Cape Town's local government is the City of Cape Town, which is a metropolitan municipality.
+1	Le	le	DET	DT	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	2	det	_	wordform=le
+2	gouvernement	gouvernement	NOUN	NN	Gender=Masc|Number=Sing	10	nsubj	_	_
+3	local	local	ADJ	JJ	Gender=Masc|Number=Sing	2	amod	_	_
+4	de	de	ADP	IN	_	5	case	_	_
+5	Cape	Cape	PROPN	NNP	_	2	nmod	_	Proper=True
+6	Town	town	PROPN	NNP	_	5	flat:name	_	Proper=True
+7	est	être	AUX	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	10	cop	_	_
+8	la	le	DET	DT	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	10	det	_	_
+9	«	«	PUNCT	``	_	10	punct	_	_
+10	City	City	X	FW	Foreign=Yes	0	root	_	Proper=True
+11	of	of	X	FW	Foreign=Yes	10	flat:foreign	_	Proper=True
+12	Cape	Cape	X	FW	Foreign=Yes	10	flat:foreign	_	Proper=True
+13	Town	town	X	FW	Foreign=Yes	10	flat:foreign	_	Proper=True
+14	»	»	PUNCT	''	_	10	punct	_	SpaceAfter=No
+15	,	,	PUNCT	,	_	17	punct	_	_
+16	une	un	DET	DT	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	17	det	_	_
+17	municipalité	municipalité	NOUN	NN	Gender=Fem|Number=Sing	10	appos	_	_
+18	métropolitaine	métropolitain	ADJ	JJ	Gender=Fem|Number=Sing	17	amod	_	SpaceAfter=No
+19	.	.	PUNCT	.	_	10	punct	_	_
+
+# sent_id = w01029049
+# parallel_id = pud/w01029049
+# text = Ils constituaient, pour tous les Amérindiens, l'essentiel de leurs traitements médicaux.
+# text_en = Native Americans across the Americas relied on it as a staple of their medical treatments.
+1	Ils	lui	PRON	PRP	Gender=Masc|Number=Plur|Person=3|PronType=Prs	2	nsubj	_	wordform=ils
+2	constituaient	constituer	VERB	VBC	Mood=Ind|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin	0	root	_	SpaceAfter=No
+3	,	,	PUNCT	,	_	7	punct	_	_
+4	pour	pour	ADP	IN	_	7	case	_	_
+5	tous	tout	ADJ	PDT	Gender=Masc|Number=Plur	7	amod	_	_
+6	les	le	DET	DT	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	7	det	_	_
+7	Amérindiens	amérindien	NOUN	NN	Gender=Masc|Number=Plur	2	obl	_	SpaceAfter=No|wordform=amérindiens
+8	,	,	PUNCT	,	_	7	punct	_	_
+9	l'	le	DET	DT	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	10	det	_	SpaceAfter=No
+10	essentiel	essentiel	NOUN	NN	Gender=Masc|Number=Sing	2	obj	_	_
+11	de	de	ADP	IN	_	13	case	_	_
+12	leurs	son	DET	DTP$	Gender=Masc|Number=Plur|Number[psor]=Plur|Person=3|Person[psor]=3|Poss=Yes|PronType=Prs	13	det	_	_
+13	traitements	traitement	NOUN	NN	Gender=Masc|Number=Plur	10	nmod	_	_
+14	médicaux	médical	ADJ	JJ	Gender=Masc|Number=Plur	13	amod	_	SpaceAfter=No
+15	.	.	PUNCT	.	_	2	punct	_	_
+
+# sent_id = w01141137
+# parallel_id = pud/w01141137
+# text = Eugénie Bouchard a subi la défaite en trois manches.
+# text_en = Bouchard suffered a shocking three-set loss.
+1	Eugénie	Eugénie	PROPN	NNP	Gender=Fem|Number=Sing	4	nsubj	_	_
+2	Bouchard	Bouchard	PROPN	NNP	Gender=Fem|Number=Sing	1	flat:name	_	_
+3	a	avoir	AUX	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	aux:tense	_	_
+4	subi	subir	VERB	VBN	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	0	root	_	_
+5	la	le	DET	DT	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	6	det	_	_
+6	défaite	défaite	NOUN	NN	Gender=Fem|Number=Sing	4	obj	_	_
+7	en	en	ADP	IN	_	9	case	_	_
+8	trois	trois	NUM	CD	_	9	nummod	_	_
+9	manches	manche	NOUN	NN	Gender=Fem|Number=Plur	4	obl	_	SpaceAfter=No
+10	.	.	PUNCT	.	_	4	punct	_	_
+
+# sent_id = w01150047
+# parallel_id = pud/w01150047
+# text = Après qu'il est devenu évident que l'Empire ottoman perdrait toute la Macédoine et son rattachement territorial avec l'Albanie, les grandes puissances se sont rendues compte qu'elles devaient changer leur décision.
+# text_en = After it became obvious that Ottoman Empire would lose all of Macedonia and its territorial connection with Albania, the Great Powers realized they had to change their decision.
+1	Après	après	ADP	IN	_	5	mark	_	wordform=après
+2	qu'	que	SCONJ	IN	_	5	mark	_	SpaceAfter=No
+3	il	lui	PRON	PRP	Gender=Masc|Number=Sing|Person=3|PronType=Prs	5	nsubj	_	_
+4	est	être	AUX	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	aux:tense	_	_
+5	devenu	devenir	VERB	VBN	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	28	advcl	_	_
+6	évident	évident	ADJ	JJ	Gender=Masc|Number=Sing	5	xcomp	_	_
+7	que	que	SCONJ	IN	_	11	mark	_	_
+8	l'	le	DET	DT	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	9	det	_	SpaceAfter=No
+9	Empire	empire	NOUN	NN	Gender=Masc|Number=Sing	11	nsubj	_	Proper=True|wordform=empire
+10	ottoman	ottoman	ADJ	JJ	Gender=Masc|Number=Sing	9	amod	_	Proper=True
+11	perdrait	perdre	VERB	VBC	Mood=Cnd|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	ccomp	_	_
+12	toute	tout	ADJ	PDT	Gender=Fem|Number=Sing	14	amod	_	_
+13	la	le	DET	DT	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	14	det	_	_
+14	Macédoine	Macédoine	PROPN	NNP	Gender=Fem|Number=Sing	11	obj	_	_
+15	et	et	CCONJ	CC	_	17	cc	_	_
+16	son	son	DET	DTP$	Gender=Masc|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=3|Poss=Yes|PronType=Prs	17	det	_	_
+17	rattachement	rattachement	NOUN	NN	Gender=Masc|Number=Sing	14	conj	_	_
+18	territorial	territorial	ADJ	JJ	Gender=Masc|Number=Sing	17	amod	_	_
+19	avec	avec	ADP	IN	_	21	case	_	_
+20	l'	le	DET	DT	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	21	det	_	SpaceAfter=No
+21	Albanie	Albanie	PROPN	NNP	Gender=Fem|Number=Sing	17	nmod	_	SpaceAfter=No
+22	,	,	PUNCT	,	_	11	punct	_	_
+23	les	le	DET	DT	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	25	det	_	_
+24	grandes	grand	ADJ	JJ	Gender=Fem|Number=Plur	25	amod	_	_
+25	puissances	puissance	NOUN	NN	Gender=Fem|Number=Plur	28	nsubj	_	_
+26	se	soi	PRON	PRP	Person=3|PronType=Prs|Reflex=Yes	28	expl:pv	_	_
+27	sont	être	AUX	VBC	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	28	aux:tense	_	_
+28	rendues	rendre	VERB	VBN	Gender=Fem|Number=Plur|Tense=Past|VerbForm=Part	0	root	_	_
+29	compte	compte	NOUN	NN	Gender=Masc|Number=Sing	28	obj	_	_
+30	qu'	que	SCONJ	IN	_	32	mark	_	SpaceAfter=No
+31	elles	lui	PRON	PRP	Gender=Fem|Number=Plur|Person=3|PronType=Prs	32	nsubj	_	_
+32	devaient	devoir	VERB	VBC	Mood=Ind|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin	28	ccomp	_	_
+33	changer	changer	VERB	VB	VerbForm=Inf	32	xcomp	_	_
+34	leur	son	DET	DTP$	Gender=Fem|Number=Sing|Number[psor]=Plur|Person=3|Person[psor]=3|Poss=Yes|PronType=Prs	35	det	_	_
+35	décision	décision	NOUN	NN	Gender=Fem|Number=Sing	33	obj	_	SpaceAfter=No
+36	.	.	PUNCT	.	_	28	punct	_	_
+
+# newdoc id = n01043
+# sent_id = n01043005
+# parallel_id = pud/n01043005
+# text = Les directeurs ont également reçu une « prime de rendement » pour atteinte ou dépassement de leurs objectifs ; ils se sont ainsi partagé une enveloppe d'un milliard et demi de dollars, ce qui équivaut à 15 000 dollars en moyenne par personne.
+# text_en = The executives also received so-called "performance pay" for succeeding or surpassing expectations, sharing a pot of $1.5 million among them, or an estimated $15,000 each on average.
+1	Les	le	DET	DT	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	2	det	_	wordform=les
+2	directeurs	directeur	NOUN	NN	Gender=Masc|Number=Plur	5	nsubj	_	_
+3	ont	avoir	AUX	VBC	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	5	aux:tense	_	_
+4	également	également	ADV	RB	_	5	advmod	_	_
+5	reçu	recevoir	VERB	VBN	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	0	root	_	_
+6	une	un	DET	DT	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	8	det	_	_
+7	«	«	PUNCT	``	_	8	punct	_	_
+8	prime	prime	NOUN	NN	Gender=Fem|Number=Sing	5	obj	_	_
+9	de	de	ADP	IN	_	10	case	_	_
+10	rendement	rendement	NOUN	NN	Gender=Masc|Number=Sing	8	nmod	_	_
+11	»	»	PUNCT	''	_	8	punct	_	_
+12	pour	pour	ADP	IN	_	13	case	_	_
+13	atteinte	atteinte	NOUN	NN	Gender=Fem|Number=Sing	8	nmod	_	_
+14	ou	ou	CCONJ	CC	_	15	cc	_	_
+15	dépassement	dépassement	NOUN	NN	Gender=Masc|Number=Sing	13	conj	_	_
+16	de	de	ADP	IN	_	18	case	_	_
+17	leurs	son	DET	DTP$	Gender=Masc|Number=Plur|Number[psor]=Plur|Person=3|Person[psor]=3|Poss=Yes|PronType=Prs	18	det	_	_
+18	objectifs	objectif	NOUN	NN	Gender=Masc|Number=Plur	13	nmod	_	_
+19	;	;	PUNCT	:	_	24	punct	_	_
+20	ils	lui	PRON	PRP	Gender=Masc|Number=Plur|Person=3|PronType=Prs	24	nsubj	_	_
+21	se	soi	PRON	PRP	Person=3|PronType=Prs|Reflex=Yes	24	expl:pv	_	_
+22	sont	être	AUX	VBC	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	24	aux:tense	_	_
+23	ainsi	ainsi	ADV	RB	_	24	advmod	_	_
+24	partagé	partager	VERB	VBN	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	5	parataxis	_	_
+25	une	un	DET	DT	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	26	det	_	_
+26	enveloppe	enveloppe	NOUN	NN	Gender=Fem|Number=Sing	24	obj	_	_
+27	d'	de	ADP	IN	_	29	case	_	SpaceAfter=No
+28	un	un	NUM	CD	_	29	nummod	_	_
+29	milliard	milliard	NUM	CD	_	26	nmod	_	_
+30	et	et	CCONJ	CC	_	31	cc	_	_
+31	demi	demi	NOUN	NN	Gender=Masc|Number=Sing	29	conj	_	_
+32	de	de	ADP	IN	_	33	case	_	_
+33	dollars	dollar	NOUN	NN	Gender=Masc|Number=Plur	29	nmod	_	SpaceAfter=No
+34	,	,	PUNCT	,	_	35	punct	_	_
+35	ce	ce	PRON	PDEM	PronType=Dem	29	parataxis	_	_
+36	qui	qui	PRON	WP	PronType=Rel	37	nsubj	_	_
+37	équivaut	équivaloir	VERB	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	35	acl:relcl	_	_
+38	à	à	ADP	IN	_	40	case	_	_
+39	15 000	15 000	NUM	CD	_	40	nummod	_	_
+40	dollars	dollar	NOUN	NN	Gender=Masc|Number=Plur	37	obl	_	_
+41	en	en	ADP	IN	_	42	case	_	_
+42	moyenne	moyenne	NOUN	NN	Gender=Fem|Number=Sing	37	obl	_	_
+43	par	par	ADP	IN	_	44	case	_	_
+44	personne	personne	NOUN	NN	Gender=Fem|Number=Sing	37	obl	_	SpaceAfter=No
+45	.	.	PUNCT	.	_	5	punct	_	_
+
+# newdoc id = n03009
+# sent_id = n03009006
+# parallel_id = pud/n03009006
+# text = Il estime également que « l'existence d'un tel fichier laisse la porte ouverte à des dérives aussi probables qu'inacceptables ».
+# text_en = He also remarked that "the existence of such a document could lead to consequences that are as likely as they are unacceptable".
+1	Il	lui	PRON	PRP	Gender=Masc|Number=Sing|Person=3|PronType=Prs	2	nsubj	_	wordform=il
+2	estime	estimer	VERB	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+3	également	également	ADV	RB	_	2	advmod	_	_
+4	que	que	SCONJ	IN	_	12	mark	_	_
+5	«	«	PUNCT	``	_	12	punct	_	_
+6	l'	le	DET	DT	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	7	det	_	SpaceAfter=No
+7	existence	existence	NOUN	NN	Gender=Fem|Number=Sing	12	nsubj	_	_
+8	d'	de	ADP	IN	_	11	case	_	SpaceAfter=No
+9	un	un	DET	DT	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	11	det	_	_
+10	tel	tel	ADJ	JJ	Gender=Masc|Number=Sing	11	amod	_	_
+11	fichier	fichier	NOUN	NN	Gender=Masc|Number=Sing	7	nmod	_	_
+12	laisse	laisser	VERB	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	2	ccomp	_	_
+13	la	le	DET	DT	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	14	det	_	_
+14	porte	porte	NOUN	NN	Gender=Fem|Number=Sing	12	obj	_	_
+15	ouverte	ouvert	ADJ	VBN	Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part	14	amod	_	_
+16	à	à	ADP	IN	_	18	case	_	_
+17	des	un	DET	DT	Definite=Ind|Gender=Fem|Number=Plur|PronType=Art	18	det	_	_
+18	dérives	dérive	NOUN	NN	Gender=Fem|Number=Plur	12	obl	_	_
+19	aussi	aussi	ADV	RB	_	20	advmod	_	_
+20	probables	probable	ADJ	JJ	Gender=Fem|Number=Plur	18	amod	_	_
+21	qu'	que	ADP	IN	_	22	case	_	SpaceAfter=No
+22	inacceptables	inacceptable	ADJ	JJ	Gender=Fem|Number=Plur	20	obl	_	_
+23	»	»	PUNCT	''	_	12	punct	_	SpaceAfter=No
+24	.	.	PUNCT	.	_	2	punct	_	_
+
+# sent_id = n01051006
+# parallel_id = pud/n01051006
+# text = Le tératome sacro-coccygien est une tumeur qui se développe avant la naissance et qui progresse à partir du coccyx.
+# text_en = A sacrococcygeal teratoma is a tumour that develops before birth and grows from a baby's tailbone.
+1	Le	le	DET	DT	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	2	det	_	wordform=le
+2	tératome	tératome	NOUN	NN	Gender=Masc|Number=Sing	6	nsubj	_	_
+3	sacro-coccygien	sacro-coccygien	ADJ	JJ	Gender=Masc|Number=Sing	2	amod	_	_
+4	est	être	AUX	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	cop	_	_
+5	une	un	DET	DT	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	6	det	_	_
+6	tumeur	tumeur	NOUN	NN	Gender=Fem|Number=Sing	0	root	_	_
+7	qui	qui	PRON	WP	PronType=Rel	9	nsubj	_	_
+8	se	soi	PRON	PRP	Person=3|PronType=Prs|Reflex=Yes	9	expl:pass	_	_
+9	développe	développer	VERB	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	acl:relcl	_	_
+10	avant	avant	ADP	IN	_	12	case	_	_
+11	la	le	DET	DT	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	12	det	_	_
+12	naissance	naissance	NOUN	NN	Gender=Fem|Number=Sing	9	obl	_	_
+13	et	et	CCONJ	CC	_	15	cc	_	_
+14	qui	qui	PRON	WP	PronType=Rel	15	nsubj	_	_
+15	progresse	progresser	VERB	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	9	conj	_	_
+16	à	à	ADP	IN	ExtPos=ADV	15	advmod	_	_
+17	partir	partir	VERB	VB	VerbForm=Inf	16	fixed	_	_
+18-19	du	_	_	_	_	_	_	_	_
+18	de	de	ADP	INDT	_	20	case	_	_
+19	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	20	det	_	_
+20	coccyx	coccyx	NOUN	NN	Gender=Masc|Number=Sing	16	obl:arg	_	SpaceAfter=No
+21	.	.	PUNCT	.	_	6	punct	_	_
+
+# newdoc id = n01063
+# sent_id = n01063011
+# parallel_id = pud/n01063011
+# text = Les producteurs de Miami Bass étaient des professionnels dans l'art de remuer les popotins - leur intérêt principal.
+# text_en = Miami Bass producers were clinical in the art of moving butts—their main concern.
+1	Les	le	DET	DT	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	2	det	_	wordform=les
+2	producteurs	producteur	NOUN	NN	Gender=Masc|Number=Plur	8	nsubj	_	_
+3	de	de	ADP	IN	_	4	case	_	_
+4	Miami	Miami	PROPN	NNP	_	2	nmod	_	_
+5	Bass	Bass	PROPN	NNP	_	4	flat:name	_	Proper=True
+6	étaient	être	AUX	VBC	Mood=Ind|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin	8	cop	_	_
+7	des	un	DET	DT	Definite=Ind|Gender=Masc|Number=Plur|PronType=Art	8	det	_	_
+8	professionnels	professionnel	NOUN	NN	Gender=Masc|Number=Plur	0	root	_	_
+9	dans	dans	ADP	IN	_	11	case	_	_
+10	l'	le	DET	DT	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	11	det	_	SpaceAfter=No
+11	art	art	NOUN	NN	Gender=Masc|Number=Sing	8	nmod	_	_
+12	de	de	ADP	IN	_	13	mark	_	_
+13	remuer	remuer	VERB	VB	VerbForm=Inf	11	xcomp	_	_
+14	les	le	DET	DT	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	15	det	_	_
+15	popotins	popotin	NOUN	NN	Gender=Masc|Number=Plur	13	obj	_	_
+16	-	-	PUNCT	_	_	18	punct	_	_
+17	leur	son	DET	DTP$	Gender=Masc|Number=Sing|Number[psor]=Plur|Person=3|Person[psor]=3|Poss=Yes|PronType=Prs	18	det	_	_
+18	intérêt	intérêt	NOUN	NN	Gender=Masc|Number=Sing	11	appos	_	_
+19	principal	principal	ADJ	JJ	Gender=Masc|Number=Sing	18	amod	_	SpaceAfter=No
+20	.	.	PUNCT	.	_	8	punct	_	_
+
+# newdoc id = n01011
+# sent_id = n01011004
+# parallel_id = pud/n01011004
+# text = Elle a aussi été accusée de tentative de meurtre de sa fille de deux ans.
+# text_en = She has also been charged with trying to kill her two-year-old daughter.
+1	Elle	lui	PRON	PRP	Gender=Fem|Number=Sing|Person=3|PronType=Prs	5	nsubj	_	wordform=elle
+2	a	avoir	AUX	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	aux:tense	_	_
+3	aussi	aussi	ADV	RB	_	5	advmod	_	_
+4	été	être	AUX	VBN	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	5	aux:pass	_	_
+5	accusée	accuser	VERB	VBN	Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part	0	root	_	_
+6	de	de	ADP	IN	_	7	case	_	_
+7	tentative	tentative	NOUN	NN	Gender=Fem|Number=Sing	5	obl	_	_
+8	de	de	ADP	IN	_	9	case	_	_
+9	meurtre	meurtre	NOUN	NN	Gender=Masc|Number=Sing	7	nmod	_	_
+10	de	de	ADP	IN	_	12	case	_	_
+11	sa	son	DET	DTP$	Gender=Fem|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=3|Poss=Yes|PronType=Prs	12	det	_	_
+12	fille	fille	NOUN	NN	Gender=Fem|Number=Sing	9	nmod	_	_
+13	de	de	ADP	IN	_	15	case	_	_
+14	deux	deux	NUM	CD	_	15	nummod	_	_
+15	ans	an	NOUN	NN	Gender=Masc|Number=Plur	12	nmod	_	SpaceAfter=No
+16	.	.	PUNCT	.	_	5	punct	_	_
+
+# newdoc id = n01028
+# sent_id = n01028022
+# parallel_id = pud/n01028022
+# text = Heureusement, quelqu'un chez Sony en Australie a dit: « Tiens, à propos, vous avez vu ca ? » dit Pall.
+# text_en = "Luckily, someone in Sony Australia was like, 'Hey, by the way, did you guys notice this?'" says Pall.
+1	Heureusement	heureusement	ADV	RB	_	9	advmod	_	SpaceAfter=No|wordform=heureusement
+2	,	,	PUNCT	,	_	1	punct	_	_
+3	quelqu'un	quelqu'un	PRON	_	Gender=Masc|Number=Sing|PronType=Ind	9	nsubj	_	_
+4	chez	chez	ADP	IN	_	5	case	_	_
+5	Sony	Sony	PROPN	NNP	Number=Sing	9	obl	_	_
+6	en	en	ADP	IN	_	7	case	_	_
+7	Australie	Australie	PROPN	NNP	Gender=Fem|Number=Sing	9	obl	_	_
+8	a	avoir	AUX	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	9	aux:tense	_	_
+9	dit	dire	VERB	VBN	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	0	root	_	SpaceAfter=No
+10	:	:	PUNCT	:	_	19	punct	_	_
+11	«	«	PUNCT	``	_	19	punct	_	_
+12	Tiens	tenir	VERB	VBC	Mood=Imp|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	19	discourse	_	SpaceAfter=No|wordform=tiens
+13	,	,	PUNCT	,	_	14	punct	_	_
+14	à	à	ADP	IN	ExtPos=INTJ	19	discourse	_	_
+15	propos	propos	NOUN	NN	Gender=Masc|Number=Sing	14	fixed	_	SpaceAfter=No
+16	,	,	PUNCT	,	_	14	punct	_	_
+17	vous	vous	PRON	PRP	Number=Plur|Person=2|PronType=Prs	19	nsubj	_	_
+18	avez	avoir	AUX	VBC	Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	19	aux:tense	_	_
+19	vu	voir	VERB	VBN	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	9	parataxis	_	_
+20	ca	ça	PRON	PDEM	PronType=Dem	19	obj	_	_
+21	?	?	PUNCT	.	_	19	punct	_	_
+22	»	»	PUNCT	''	_	19	punct	_	_
+23	dit	dire	VERB	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	9	parataxis	_	_
+24	Pall	Pall	PROPN	NNP	Number=Sing	23	nsubj	_	SpaceAfter=No
+25	.	.	PUNCT	.	_	9	punct	_	_
+
+# sent_id = n01119019
+# parallel_id = pud/n01119019
+# text = En fin de compte, alors, nous sommes encore loin de la perfection !
+# text_en = The result, then, is hardly the cat's pyjamas.
+1	En	en	ADP	IN	_	2	case	_	wordform=en
+2	fin	fin	NOUN	NN	Gender=Fem|Number=Sing	11	obl	_	_
+3	de	de	ADP	IN	_	4	case	_	_
+4	compte	compte	NOUN	NN	Gender=Masc|Number=Sing	2	nmod	_	SpaceAfter=No
+5	,	,	PUNCT	,	_	2	punct	_	_
+6	alors	alors	ADV	RB	_	11	advmod	_	SpaceAfter=No
+7	,	,	PUNCT	,	_	6	punct	_	_
+8	nous	nous	PRON	PRP	Number=Plur|Person=1|PronType=Prs	11	nsubj	_	_
+9	sommes	être	AUX	VBC	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	11	cop	_	_
+10	encore	encore	ADV	RB	_	11	advmod	_	_
+11	loin	loin	ADV	RB	_	0	root	_	_
+12	de	de	ADP	IN	_	14	case	_	_
+13	la	le	DET	DT	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	14	det	_	_
+14	perfection	perfection	NOUN	NN	Gender=Fem|Number=Sing	11	nmod	_	_
+15	!	!	PUNCT	.	_	11	punct	_	_
+
+# sent_id = n01119017
+# parallel_id = pud/n01119017
+# text = Et bien sûr il y a Bob, toujours divertissant.
+# text_en = And, of course, there's Bob, a constant source of entertainment.
+1	Et	et	CCONJ	CC	_	6	cc	_	wordform=et
+2	bien	bien	ADV	RB	ExtPos=ADV	6	advmod	_	_
+3	sûr	sûr	ADJ	JJ	Gender=Masc|Number=Sing	2	fixed	_	_
+4	il	lui	PRON	PRP	Gender=Masc|Number=Sing|Person=3|PronType=Prs	6	expl:subj	_	_
+5	y	y	PRON	PRP	Person=3|PronType=Prs	6	expl:comp	_	_
+6	a	avoir	VERB	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+7	Bob	Bob	PROPN	NNP	Gender=Masc|Number=Sing	6	obj	_	SpaceAfter=No
+8	,	,	PUNCT	,	_	10	punct	_	_
+9	toujours	toujours	ADV	RB	_	10	advmod	_	_
+10	divertissant	divertissant	ADJ	JJ	Gender=Masc|Number=Sing	7	amod	_	SpaceAfter=No
+11	.	.	PUNCT	.	_	6	punct	_	_
+
+# sent_id = w01079077
+# parallel_id = pud/w01079077
+# text = L'Espagne avait expulsé sa population sépharade en 1492 ; beaucoup de ces Juifs espagnols ont quitté l'Espagne pour le Portugal où, finalement, ils ont également été ciblés.
+# text_en = Spain had expelled its Sephardic population in 1492; many of these Spanish Jews left Spain for Portugal but eventually were targeted there as well.
+1	L'	le	DET	DT	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	2	det	_	SpaceAfter=No|wordform=l'
+2	Espagne	Espagne	PROPN	NNP	Gender=Fem|Number=Sing	4	nsubj	_	_
+3	avait	avoir	AUX	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	4	aux:tense	_	_
+4	expulsé	expulser	VERB	VBN	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	0	root	_	_
+5	sa	son	DET	DTP$	Gender=Fem|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=3|Poss=Yes|PronType=Prs	6	det	_	_
+6	population	population	NOUN	NN	Gender=Fem|Number=Sing	4	obj	_	_
+7	sépharade	sépharade	ADJ	JJ	Gender=Fem|Number=Sing	6	amod	_	_
+8	en	en	ADP	IN	_	9	case	_	_
+9	1492	1492	NUM	CD	_	4	obl	_	_
+10	;	;	PUNCT	:	_	17	punct	_	_
+11	beaucoup	beaucoup	ADV	RB	ExtPos=PRON	17	nsubj	_	_
+12	de	de	ADP	IN	_	14	case	_	_
+13	ces	ce	DET	DT	Gender=Masc|Number=Plur|PronType=Dem	14	det	_	_
+14	Juifs	juif	NOUN	NN	Gender=Masc|Number=Plur	11	obl:arg	_	wordform=juifs
+15	espagnols	espagnol	ADJ	JJ	Gender=Masc|Number=Plur	14	amod	_	_
+16	ont	avoir	AUX	VBC	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	17	aux:tense	_	_
+17	quitté	quitter	VERB	VBN	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	4	parataxis	_	_
+18	l'	le	DET	DT	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	19	det	_	SpaceAfter=No
+19	Espagne	Espagne	PROPN	NNP	Gender=Fem|Number=Sing	17	obj	_	_
+20	pour	pour	ADP	IN	_	22	case	_	_
+21	le	le	DET	DT	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	22	det	_	_
+22	Portugal	Portugal	PROPN	NNP	Gender=Masc|Number=Sing	17	obl	_	_
+23	où	où	ADV	WP	PronType=Rel	31	obl:mod	_	SpaceAfter=No
+24	,	,	PUNCT	,	_	25	punct	_	_
+25	finalement	finalement	ADV	RB	_	31	advmod	_	SpaceAfter=No
+26	,	,	PUNCT	,	_	25	punct	_	_
+27	ils	lui	PRON	PRP	Gender=Masc|Number=Plur|Person=3|PronType=Prs	31	nsubj:pass	_	_
+28	ont	avoir	AUX	VBC	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	31	aux:tense	_	_
+29	également	également	ADV	RB	_	31	advmod	_	_
+30	été	être	AUX	VBN	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	31	aux:pass	_	_
+31	ciblés	cibler	VERB	VBN	Gender=Masc|Number=Plur|Tense=Past|VerbForm=Part	22	acl:relcl	_	SpaceAfter=No
+32	.	.	PUNCT	.	_	4	punct	_	_
+
+# newdoc id = n01004
+# sent_id = n01004009
+# parallel_id = pud/n01004009
+# text = Plutôt que d'enseigner la méthode scientifique en tant qu'unité séparée, par exemple, les étudiants apprennent le contenu scientifique en l'appliquant.
+# text_en = Rather than teaching the scientific method as a separate unit, for example, students learn science content by applying it.
+1	Plutôt	plutôt	ADV	RB	_	19	advmod	_	wordform=plutôt
+2	que	que	ADP	IN	_	4	mark	_	_
+3	d'	de	ADP	IN	_	4	mark	_	SpaceAfter=No
+4	enseigner	enseigner	VERB	VB	VerbForm=Inf	1	ccomp	_	_
+5	la	le	DET	DT	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	6	det	_	_
+6	méthode	méthode	NOUN	NN	Gender=Fem|Number=Sing	4	obj	_	_
+7	scientifique	scientifique	ADJ	JJ	Gender=Fem|Number=Sing	6	amod	_	_
+8	en	en	ADP	IN	ExtPos=ADP	11	case	_	_
+9	tant	tant	ADV	RB	_	8	fixed	_	_
+10	qu'	que	SCONJ	IN	_	8	fixed	_	SpaceAfter=No
+11	unité	unité	NOUN	NN	Gender=Fem|Number=Sing	4	obl	_	_
+12	séparée	séparer	VERB	VBN	Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part	11	acl	_	SpaceAfter=No
+13	,	,	PUNCT	,	_	15	punct	_	_
+14	par	par	ADP	IN	_	15	case	_	_
+15	exemple	exemple	NOUN	NN	Gender=Masc|Number=Sing	4	obl	_	SpaceAfter=No
+16	,	,	PUNCT	,	_	15	punct	_	_
+17	les	le	DET	DT	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	18	det	_	_
+18	étudiants	étudiant	NOUN	NN	Gender=Masc|Number=Plur	19	nsubj	_	_
+19	apprennent	apprendre	VERB	VBC	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+20	le	le	DET	DT	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	21	det	_	_
+21	contenu	contenu	NOUN	NN	Gender=Masc|Number=Sing	19	obj	_	_
+22	scientifique	scientifique	ADJ	JJ	Gender=Masc|Number=Sing	21	amod	_	_
+23	en	en	ADP	IN	_	25	mark	_	_
+24	l'	lui	PRON	PRP	Gender=Masc|Number=Sing|Person=3|PronType=Prs	25	obj	_	SpaceAfter=No
+25	appliquant	appliquer	VERB	VBG	Tense=Pres|VerbForm=Part	19	advcl	_	SpaceAfter=No
+26	.	.	PUNCT	.	_	19	punct	_	_
+
+# sent_id = n01038025
+# parallel_id = pud/n01038025
+# text = Il pourrait également attendre la fin de son premier mandat pour invoquer une disposition de l'Accord de Paris pour pouvoir s'en retirer.
+# text_en = He could also wait until the end of his first term to use a provision in the Paris agreement to pull out of the pact.
+1	Il	lui	PRON	PRP	Gender=Masc|Number=Sing|Person=3|PronType=Prs	2	nsubj	_	wordform=il
+2	pourrait	pouvoir	VERB	VBC	Mood=Cnd|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+3	également	également	ADV	RB	_	2	advmod	_	_
+4	attendre	attendre	VERB	VB	VerbForm=Inf	2	xcomp	_	_
+5	la	le	DET	DT	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	6	det	_	_
+6	fin	fin	NOUN	NN	Gender=Fem|Number=Sing	4	obj	_	_
+7	de	de	ADP	IN	_	10	case	_	_
+8	son	son	DET	DTP$	Gender=Masc|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=3|Poss=Yes|PronType=Prs	10	det	_	_
+9	premier	premier	ADJ	JJ	Gender=Masc|Number=Sing	10	amod	_	_
+10	mandat	mandat	NOUN	NN	Gender=Masc|Number=Sing	6	nmod	_	_
+11	pour	pour	ADP	IN	_	12	mark	_	_
+12	invoquer	invoquer	VERB	VB	VerbForm=Inf	2	advcl	_	_
+13	une	un	DET	DT	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	14	det	_	_
+14	disposition	disposition	NOUN	NN	Gender=Fem|Number=Sing	12	obj	_	_
+15	de	de	ADP	IN	_	17	case	_	_
+16	l'	le	DET	DT	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	17	det	_	SpaceAfter=No
+17	Accord	accord	NOUN	NN	Gender=Masc|Number=Sing	14	nmod	_	Proper=True|wordform=accord
+18	de	de	ADP	IN	_	19	case	_	Proper=True
+19	Paris	Paris	PROPN	NNP	Number=Sing	17	nmod	_	_
+20	pour	pour	ADP	IN	_	21	mark	_	_
+21	pouvoir	pouvoir	VERB	VB	VerbForm=Inf	2	advcl	_	_
+22	s'	soi	PRON	PRP	Person=3|PronType=Prs|Reflex=Yes	24	obj	_	SpaceAfter=No
+23	en	en	PRON	PRP	Gender=Masc|Number=Sing|Person=3|PronType=Prs	24	iobj	_	_
+24	retirer	retirer	VERB	VB	VerbForm=Inf	21	xcomp	_	SpaceAfter=No
+25	.	.	PUNCT	.	_	2	punct	_	_
+
+# sent_id = w01050069
+# parallel_id = pud/w01050069
+# text = Yuan Shikai, le président de la République de Chine, considérait la nouvelle république comme l'héritière de la dynastie Qing.
+# text_en = Yuan Shikai, the President of the Republic of China, considered the new republic to be the successor of the Qing.
+1	Yuan	Yuan	PROPN	NNP	Gender=Masc|Number=Sing	12	nsubj	_	_
+2	Shikai	Shikai	PROPN	NNP	Gender=Masc|Number=Sing	1	flat:name	_	SpaceAfter=No
+3	,	,	PUNCT	,	_	5	punct	_	_
+4	le	le	DET	DT	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	5	det	_	_
+5	président	président	NOUN	NN	Gender=Masc|Number=Sing	1	appos	_	_
+6	de	de	ADP	IN	_	8	case	_	_
+7	la	le	DET	DT	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	8	det	_	_
+8	République	république	NOUN	NN	Gender=Fem|Number=Sing	5	nmod	_	Proper=True|wordform=république
+9	de	de	ADP	IN	_	10	case	_	Proper=True
+10	Chine	Chine	PROPN	NNP	Gender=Fem|Number=Sing	8	nmod	_	SpaceAfter=No
+11	,	,	PUNCT	,	_	5	punct	_	_
+12	considérait	considérer	VERB	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	0	root	_	_
+13	la	le	DET	DT	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	15	det	_	_
+14	nouvelle	nouveau	ADJ	JJ	Gender=Fem|Number=Sing	15	amod	_	_
+15	république	république	NOUN	NN	Gender=Fem|Number=Sing	12	obj	_	_
+16	comme	comme	ADP	IN	_	18	case	_	_
+17	l'	le	DET	DT	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	18	det	_	SpaceAfter=No
+18	héritière	héritière	NOUN	NN	Gender=Fem|Number=Sing	12	obl	_	_
+19	de	de	ADP	IN	_	21	case	_	_
+20	la	le	DET	DT	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	21	det	_	_
+21	dynastie	dynastie	NOUN	NN	Gender=Fem|Number=Sing	18	nmod	_	_
+22	Qing	Qing	PROPN	NNP	Number=Sing	21	appos	_	SpaceAfter=No
+23	.	.	PUNCT	.	_	12	punct	_	_
+
+# newdoc id = w03001
+# sent_id = w03001037
+# parallel_id = pud/w03001037
+# text = Les quartiers du Viguier et de La Conte regroupent la grande partie des logements sociaux de la ville dont la population est majoritairement composée d'habitants immigrés ou d'origine immigrée.
+# text_en = The Viguier and La Conte districts contain the majority of the city's social housing, where the population is mainly made up of immigrants or those of immigrant origin.
+1	Les	le	DET	DT	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	2	det	_	wordform=les
+2	quartiers	quartier	NOUN	NN	Gender=Masc|Number=Plur	10	nsubj	_	_
+3-4	du	_	_	_	_	_	_	_	_
+3	de	de	ADP	INDT	_	5	case	_	_
+4	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	5	det	_	_
+5	Viguier	Viguier	PROPN	NNP	Gender=Masc|Number=Sing	2	nmod	_	_
+6	et	et	CCONJ	CC	_	9	cc	_	_
+7	de	de	ADP	IN	_	9	case	_	_
+8	La	le	DET	DT	Gender=Fem|Number=Sing|PronType=Art	9	det	_	wordform=la
+9	Conte	Conte	NOUN	NN	Gender=Fem|Number=Sing	5	conj	_	Proper=True|wordform=conte
+10	regroupent	regrouper	VERB	VBC	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+11	la	le	DET	DT	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	13	det	_	_
+12	grande	grand	ADJ	JJ	Gender=Fem|Number=Sing	13	amod	_	_
+13	partie	partie	NOUN	NN	Gender=Fem|Number=Sing	10	obj	_	_
+14-15	des	_	_	_	_	_	_	_	_
+14	de	de	ADP	INDT	_	16	case	_	_
+15	les	le	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	16	det	_	_
+16	logements	logement	NOUN	NN	Gender=Masc|Number=Plur	13	nmod	_	_
+17	sociaux	social	ADJ	JJ	Gender=Masc|Number=Plur	16	amod	_	_
+18	de	de	ADP	IN	_	20	case	_	_
+19	la	le	DET	DT	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	20	det	_	_
+20	ville	ville	NOUN	NN	Gender=Fem|Number=Sing	16	nmod	_	_
+21	dont	dont	PRON	INP	PronType=Rel	23	nmod	_	_
+22	la	le	DET	DT	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	23	det	_	_
+23	population	population	NOUN	NN	Gender=Fem|Number=Sing	26	nsubj:pass	_	_
+24	est	être	AUX	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	26	aux:pass	_	_
+25	majoritairement	majoritairement	ADV	RB	_	26	advmod	_	_
+26	composée	composer	VERB	VBN	Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part	20	acl:relcl	_	_
+27	d'	de	ADP	IN	_	28	case	_	SpaceAfter=No
+28	habitants	habitant	NOUN	NN	Gender=Masc|Number=Plur	26	obl	_	_
+29	immigrés	immigrer	VERB	VBN	Gender=Masc|Number=Plur|Tense=Past|VerbForm=Part	28	amod	_	_
+30	ou	ou	CCONJ	CC	_	32	cc	_	_
+31	d'	de	ADP	IN	_	32	case	_	SpaceAfter=No
+32	origine	origine	NOUN	NN	Gender=Fem|Number=Sing	29	conj	_	_
+33	immigrée	immigré	ADJ	JJ	Gender=Fem|Number=Sing	32	amod	_	SpaceAfter=No
+34	.	.	PUNCT	.	_	10	punct	_	_
+
+# sent_id = n03009011
+# parallel_id = pud/n03009011
+# text = Le Conseil national du numérique, qui rend des avis sur les projets de loi en lien avec des questions numériques, peut également s'autosaisir.
+# text_en = The French Digital Council, which advises on bills in line with questions of digital technology, could also scrutinise it.
+1	Le	le	DET	DT	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	2	det	_	wordform=le
+2	Conseil	conseil	NOUN	NN	Gender=Masc|Number=Sing	24	nsubj	_	Proper=True|wordform=conseil
+3	national	national	ADJ	JJ	Gender=Masc|Number=Sing	2	amod	_	Proper=True
+4-5	du	_	_	_	_	_	_	_	Proper=True
+4	de	de	ADP	INDT	_	6	case	_	_
+5	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	6	det	_	_
+6	numérique	numérique	NOUN	NN	Gender=Masc|Number=Sing	2	nmod	_	Proper=True|SpaceAfter=No
+7	,	,	PUNCT	,	_	9	punct	_	_
+8	qui	qui	PRON	WP	PronType=Rel	9	nsubj	_	_
+9	rend	rendre	VERB	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	2	acl:relcl	_	_
+10	des	un	DET	DT	Definite=Ind|Gender=Masc|Number=Plur|PronType=Art	11	det	_	_
+11	avis	avis	NOUN	NN	Gender=Masc|Number=Plur	9	obj	_	_
+12	sur	sur	ADP	IN	_	14	case	_	_
+13	les	le	DET	DT	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	14	det	_	_
+14	projets	projet	NOUN	NN	Gender=Masc|Number=Plur	11	nmod	_	_
+15	de	de	ADP	IN	_	16	case	_	_
+16	loi	loi	NOUN	NN	Gender=Fem|Number=Sing	14	nmod	_	_
+17	en	en	ADP	IN	_	18	case	_	_
+18	lien	lien	NOUN	NN	Gender=Masc|Number=Sing	14	nmod	_	_
+19	avec	avec	ADP	IN	_	21	case	_	_
+20	des	un	DET	DT	Definite=Ind|Gender=Fem|Number=Plur|PronType=Art	21	det	_	_
+21	questions	question	NOUN	NN	Gender=Fem|Number=Plur	18	nmod	_	_
+22	numériques	numérique	ADJ	JJ	Gender=Fem|Number=Plur	21	amod	_	SpaceAfter=No
+23	,	,	PUNCT	,	_	9	punct	_	_
+24	peut	pouvoir	VERB	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+25	également	également	ADV	RB	_	24	advmod	_	_
+26	s'	soi	PRON	PRP	Person=3|PronType=Prs|Reflex=Yes	27	obj	_	SpaceAfter=No
+27	autosaisir	autosaisir	VERB	VB	VerbForm=Inf	24	xcomp	_	SpaceAfter=No
+28	.	.	PUNCT	.	_	24	punct	_	_
+
+# newdoc id = n01121
+# sent_id = n01121032
+# parallel_id = pud/n01121032
+# text = Quand Millican est mort, nous pensions que ce serait la dernière fois que nous verrions Odi, ce Synthèt défectueux et nerveux.
+# text_en = When Millican died, we assumed that was the last we'd see of glitchy, twitchy Odi too.
+1	Quand	quand	ADV	WRB	_	4	mark	_	wordform=quand
+2	Millican	Millican	PROPN	NNP	Gender=Masc|Number=Sing	4	nsubj	_	_
+3	est	être	AUX	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	aux:tense	_	_
+4	mort	mourir	VERB	VBN	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	7	advcl	_	SpaceAfter=No
+5	,	,	PUNCT	,	_	4	punct	_	_
+6	nous	nous	PRON	PRP	Number=Plur|Person=1|PronType=Prs	7	nsubj	_	_
+7	pensions	penser	VERB	VBC	Mood=Ind|Number=Plur|Person=1|Tense=Imp|VerbForm=Fin	0	root	_	_
+8	que	que	SCONJ	IN	_	10	mark	_	_
+9	ce	ce	PRON	PDEM	PronType=Dem	10	expl:subj	_	_
+10	serait	être	VERB	VBC	Mood=Cnd|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	7	ccomp	_	_
+11	la	le	DET	DT	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	13	det	_	_
+12	dernière	dernier	ADJ	JJ	Gender=Fem|Number=Sing	13	amod	_	_
+13	fois	fois	NOUN	NN	Gender=Fem|Number=Sing	10	obl	_	_
+14	que	que	PRON	WP	PronType=Rel	16	obl	_	_
+15	nous	nous	PRON	PRP	Number=Plur|Person=1|PronType=Prs	16	nsubj	_	_
+16	verrions	voir	VERB	VBC	Mood=Cnd|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	13	acl:relcl	_	_
+17	Odi	Odi	PROPN	NNP	Gender=Masc|Number=Sing	16	obj	_	SpaceAfter=No
+18	,	,	PUNCT	,	_	20	punct	_	_
+19	ce	ce	DET	DT	Gender=Masc|Number=Sing|PronType=Dem	20	det	_	_
+20	Synthèt	Synthèt	NOUN	NN	Gender=Masc|Number=Sing	17	appos	_	wordform=synthèt
+21	défectueux	défectueux	ADJ	JJ	Gender=Masc|Number=Sing	20	amod	_	_
+22	et	et	CCONJ	CC	_	23	cc	_	_
+23	nerveux	nerveux	ADJ	JJ	Gender=Masc|Number=Sing	21	conj	_	SpaceAfter=No
+24	.	.	PUNCT	.	_	7	punct	_	_
+
+# newdoc id = n01066
+# sent_id = n01066045
+# parallel_id = pud/n01066045
+# text = En 2010, la fondation a publié une version dactylographiée de « Zettel's Traum, » éliminant l'obstacle à l'accès pour ceux qui renâclaient à l'aspect brouillon du document.
+# text_en = In 2010, the foundation released a typeset edition of “Zettel's Traum,” removing the bar to entry for those who balked at the draft-like feel of the photo-offset.
+1	En	en	ADP	IN	_	2	case	_	wordform=en
+2	2010	2010	NUM	CD	_	7	obl	_	SpaceAfter=No
+3	,	,	PUNCT	,	_	2	punct	_	_
+4	la	le	DET	DT	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	5	det	_	_
+5	fondation	fondation	NOUN	NN	Gender=Fem|Number=Sing	7	nsubj	_	_
+6	a	avoir	AUX	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	7	aux:tense	_	_
+7	publié	publier	VERB	VBN	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	0	root	_	_
+8	une	un	DET	DT	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	9	det	_	_
+9	version	version	NOUN	NN	Gender=Fem|Number=Sing	7	obj	_	_
+10	dactylographiée	dactylographier	VERB	VBN	Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part	9	acl	_	_
+11	de	de	ADP	IN	_	13	case	_	_
+12	«	«	PUNCT	``	_	13	punct	_	_
+13	Zettel's	Zettel's	X	FW	Foreign=Yes	9	nmod	_	Proper=True
+14	Traum	Traum	X	FW	Foreign=Yes	13	flat:foreign	_	Proper=True|SpaceAfter=No|wordform=traum
+15	,	,	PUNCT	,	_	13	punct	_	_
+16	»	»	PUNCT	''	_	13	punct	_	_
+17	éliminant	éliminer	VERB	VBG	Tense=Pres|VerbForm=Part	7	ccomp	_	_
+18	l'	le	DET	DT	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	19	det	_	SpaceAfter=No
+19	obstacle	obstacle	NOUN	NN	Gender=Masc|Number=Sing	17	obj	_	_
+20	à	à	ADP	IN	_	22	case	_	_
+21	l'	le	DET	DT	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	22	det	_	SpaceAfter=No
+22	accès	accès	NOUN	NN	Gender=Masc|Number=Sing	19	nmod	_	_
+23	pour	pour	ADP	IN	_	24	case	_	_
+24	ceux	celui	PRON	PDEM	Gender=Masc|Number=Plur|PronType=Dem	22	nmod	_	_
+25	qui	qui	PRON	WP	PronType=Rel	26	nsubj	_	_
+26	renâclaient	renâcler	VERB	VBC	Mood=Ind|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin	24	acl:relcl	_	_
+27	à	à	ADP	IN	_	29	case	_	_
+28	l'	le	DET	DT	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	29	det	_	SpaceAfter=No
+29	aspect	aspect	NOUN	NN	Gender=Masc|Number=Sing	26	obl	_	_
+30	brouillon	brouillon	ADJ	JJ	Gender=Masc|Number=Sing	29	amod	_	_
+31-32	du	_	_	_	_	_	_	_	_
+31	de	de	ADP	INDT	_	33	case	_	_
+32	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	33	det	_	_
+33	document	document	NOUN	NN	Gender=Masc|Number=Sing	29	nmod	_	SpaceAfter=No
+34	.	.	PUNCT	.	_	7	punct	_	_
+
+# newdoc id = w01027
+# sent_id = w01027007
+# parallel_id = pud/w01027007
+# text = Le climat y est si sec que ces plaines sont parfois confondues avec le Sahara.
+# text_en = The climate is so dry that these plains are sometimes thought of as part of the Sahara.
+1	Le	le	DET	DT	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	2	det	_	wordform=le
+2	climat	climat	NOUN	NN	Gender=Masc|Number=Sing	6	nsubj	_	_
+3	y	y	PRON	PRP	Person=3|PronType=Prs	6	obl	_	_
+4	est	être	AUX	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	cop	_	_
+5	si	si	ADV	RB	_	6	advmod	_	_
+6	sec	sec	ADJ	JJ	Gender=Masc|Number=Sing	0	root	_	_
+7	que	que	SCONJ	IN	_	12	mark	_	_
+8	ces	ce	DET	DT	Gender=Fem|Number=Plur|PronType=Dem	9	det	_	_
+9	plaines	plaine	NOUN	NN	Gender=Fem|Number=Plur	12	nsubj:pass	_	_
+10	sont	être	AUX	VBC	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	12	aux:pass	_	_
+11	parfois	parfois	ADV	RB	_	12	advmod	_	_
+12	confondues	confondre	VERB	VBN	Gender=Fem|Number=Plur|Tense=Past|VerbForm=Part	6	xcomp	_	_
+13	avec	avec	ADP	IN	_	15	case	_	_
+14	le	le	DET	DT	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	15	det	_	_
+15	Sahara	Sahara	PROPN	NNP	Gender=Masc|Number=Sing	12	obl	_	SpaceAfter=No
+16	.	.	PUNCT	.	_	6	punct	_	_
+
+# sent_id = n01052006
+# parallel_id = pud/n01052006
+# text = Il l'a décrite comme une femme « remarquable » et « tendre et merveilleuse » qui a laissé sa trace dans le monde littéraire avec ses histoires.
+# text_en = He described her as a "remarkable" and "loving and wonderful" woman who left her mark in the literary world with her stories.
+1	Il	lui	PRON	PRP	Gender=Masc|Number=Sing|Person=3|PronType=Prs	4	nsubj	_	wordform=il
+2	l'	lui	PRON	PRP	Gender=Fem|Number=Sing|Person=3|PronType=Prs	4	obj	_	SpaceAfter=No
+3	a	avoir	AUX	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	aux:tense	_	_
+4	décrite	décrire	VERB	VBN	Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part	0	root	_	_
+5	comme	comme	ADP	IN	_	7	case	_	_
+6	une	un	DET	DT	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	7	det	_	_
+7	femme	femme	NOUN	NN	Gender=Fem|Number=Sing	4	obl	_	_
+8	«	«	PUNCT	``	_	9	punct	_	_
+9	remarquable	remarquable	ADJ	JJ	Gender=Fem|Number=Sing	7	amod	_	_
+10	»	»	PUNCT	''	_	9	punct	_	_
+11	et	et	CCONJ	CC	_	13	cc	_	_
+12	«	«	PUNCT	``	_	13	punct	_	_
+13	tendre	tendre	ADJ	JJ	Gender=Fem|Number=Sing	9	conj	_	_
+14	et	et	CCONJ	CC	_	15	cc	_	_
+15	merveilleuse	merveilleux	ADJ	JJ	Gender=Fem|Number=Sing	13	conj	_	_
+16	»	»	PUNCT	''	_	13	punct	_	_
+17	qui	qui	PRON	WP	PronType=Rel	19	nsubj	_	_
+18	a	avoir	AUX	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	19	aux:tense	_	_
+19	laissé	laisser	VERB	VBN	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	7	acl:relcl	_	_
+20	sa	son	DET	DTP$	Gender=Fem|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=3|Poss=Yes|PronType=Prs	21	det	_	_
+21	trace	trace	NOUN	NN	Gender=Fem|Number=Sing	19	obj	_	_
+22	dans	dans	ADP	IN	_	24	case	_	_
+23	le	le	DET	DT	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	24	det	_	_
+24	monde	monde	NOUN	NN	Gender=Masc|Number=Sing	19	obl	_	_
+25	littéraire	littéraire	ADJ	JJ	Gender=Masc|Number=Sing	24	amod	_	_
+26	avec	avec	ADP	IN	_	28	case	_	_
+27	ses	son	DET	DTP$	Gender=Fem|Number=Plur|Number[psor]=Sing|Person=3|Person[psor]=3|Poss=Yes|PronType=Prs	28	det	_	_
+28	histoires	histoire	NOUN	NN	Gender=Fem|Number=Plur	19	obl	_	SpaceAfter=No
+29	.	.	PUNCT	.	_	4	punct	_	_
+
+# sent_id = n04010016
+# parallel_id = pud/n04010016
+# text = De plus en plus d'entreprises de technologie mènent la barque plus que jamais auparavant à Wall Street, encore plus que dans la Silicon Valley.
+# text_en = More and more tech companies are calling the shots more than ever before on Wall Street, even more than in Silicon Valley.
+1	De	de	ADP	IN	ExtPos=ADV	9	nsubj	_	wordform=de
+2	plus	plus	ADV	RBR	_	1	fixed	_	_
+3	en	en	ADP	IN	_	1	fixed	_	_
+4	plus	plus	ADV	RBR	_	1	fixed	_	_
+5	d'	de	ADP	IN	_	6	case	_	SpaceAfter=No
+6	entreprises	entreprise	NOUN	NN	Gender=Fem|Number=Plur	1	obl:arg	_	_
+7	de	de	ADP	IN	_	8	case	_	_
+8	technologie	technologie	NOUN	NN	Gender=Fem|Number=Sing	6	nmod	_	_
+9	mènent	mener	VERB	VBC	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+10	la	le	DET	DT	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	11	det	_	_
+11	barque	barque	NOUN	NN	Gender=Fem|Number=Sing	9	obj	_	_
+12	plus	plus	ADV	RBR	ExtPos=ADV	9	advmod	_	_
+13	que	que	SCONJ	IN	_	12	fixed	_	_
+14	jamais	jamais	ADV	RB	_	15	advmod	_	_
+15	auparavant	auparavant	ADV	RB	_	12	advmod	_	_
+16	à	à	ADP	IN	_	17	case	_	_
+17	Wall	Wall	PROPN	NNP	_	9	obl	_	Proper=True
+18	Street	Street	PROPN	NNP	_	17	flat:name	_	Proper=True|SpaceAfter=No
+19	,	,	PUNCT	,	_	21	punct	_	_
+20	encore	encore	ADV	RB	_	21	advmod	_	_
+21	plus	plus	ADV	RBR	_	9	conj	_	_
+22	que	que	SCONJ	IN	_	25	mark	_	_
+23	dans	dans	ADP	IN	_	25	case	_	_
+24	la	le	DET	DT	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	25	det	_	_
+25	Silicon	Silicon	PROPN	NNP	Number=Sing	21	advcl	_	Proper=True
+26	Valley	Valley	PROPN	NNP	Gender=Fem|Number=Sing	25	flat:name	_	Proper=True|SpaceAfter=No
+27	.	.	PUNCT	.	_	9	punct	_	_
+
+# sent_id = w02019085
+# parallel_id = pud/w02019085
+# text = L'année suivante, en 1977, il reçut la médaille de l'Amitié américaine, à cause de la position amicale de sa presse à l'égard des États-Unis.
+# text_en = In the following year, 1977, he received the distinction of the American Friendship Medal for the friendly position of his press toward the USA.
+1	L'	le	DET	DT	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	2	det	_	SpaceAfter=No|wordform=l'
+2	année	année	NOUN	NN	Gender=Fem|Number=Sing	9	obl:mod	_	_
+3	suivante	suivant	ADJ	JJ	Gender=Fem|Number=Sing	2	amod	_	SpaceAfter=No
+4	,	,	PUNCT	,	_	2	punct	_	_
+5	en	en	ADP	IN	_	6	case	_	_
+6	1977	1977	NUM	CD	_	9	obl	_	SpaceAfter=No
+7	,	,	PUNCT	,	_	6	punct	_	_
+8	il	lui	PRON	PRP	Gender=Masc|Number=Sing|Person=3|PronType=Prs	9	nsubj	_	_
+9	reçut	recevoir	VERB	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
+10	la	le	DET	DT	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	11	det	_	_
+11	médaille	médaille	NOUN	NN	Gender=Fem|Number=Sing	9	obj	_	_
+12	de	de	ADP	IN	_	14	case	_	_
+13	l'	le	DET	DT	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	14	det	_	SpaceAfter=No
+14	Amitié	amitié	NOUN	NN	Gender=Fem|Number=Sing	11	nmod	_	wordform=amitié
+15	américaine	américain	ADJ	JJ	Gender=Fem|Number=Sing	14	amod	_	SpaceAfter=No
+16	,	,	PUNCT	,	_	17	punct	_	_
+17	à	à	ADP	IN	ExtPos=ADV	9	advmod	_	_
+18	cause	cause	NOUN	NN	Gender=Fem|Number=Sing	17	fixed	_	_
+19	de	de	ADP	IN	_	21	case	_	_
+20	la	le	DET	DT	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	21	det	_	_
+21	position	position	NOUN	NN	Gender=Fem|Number=Sing	17	obl:arg	_	_
+22	amicale	amical	ADJ	JJ	Gender=Fem|Number=Sing	21	amod	_	_
+23	de	de	ADP	IN	_	25	case	_	_
+24	sa	son	DET	DTP$	Gender=Fem|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=3|Poss=Yes|PronType=Prs	25	det	_	_
+25	presse	presse	NOUN	NN	Gender=Fem|Number=Sing	21	nmod	_	_
+26	à	à	ADP	IN	_	28	case	_	_
+27	l'	le	DET	DT	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	28	det	_	SpaceAfter=No
+28	égard	égard	NOUN	NN	Gender=Masc|Number=Sing	21	nmod	_	_
+29-30	des	_	_	_	_	_	_	_	_
+29	de	de	ADP	INDT	_	31	case	_	_
+30	les	le	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	31	det	_	_
+31	États-Unis	États-Unis	PROPN	NN	Gender=Masc|Number=Plur	28	nmod	_	Proper=True|SpaceAfter=No
+32	.	.	PUNCT	.	_	9	punct	_	_
+
+# sent_id = w02007074
+# parallel_id = pud/w02007074
+# text = On a refusé l'autorisation aux flottes de l'Empire ottoman et de la Russie de rester en mer Noire.
+# text_en = The Ottoman Empire and Russia were denied permission to keep their war fleet in the Black Sea.
+1	On	on	PRON	PRP	Number=Sing|Person=3|PronType=Ind	3	nsubj	_	wordform=on
+2	a	avoir	AUX	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	aux:tense	_	_
+3	refusé	refuser	VERB	VBN	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	0	root	_	_
+4	l'	le	DET	DT	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	5	det	_	SpaceAfter=No
+5	autorisation	autorisation	NOUN	NN	Gender=Fem|Number=Sing	3	obj	_	_
+6-7	aux	_	_	_	_	_	_	_	_
+6	à	à	ADP	INDT	_	8	case	_	_
+7	les	le	DET	_	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	8	det	_	_
+8	flottes	flotte	NOUN	NN	Gender=Fem|Number=Plur	5	nmod	_	_
+9	de	de	ADP	IN	_	11	case	_	_
+10	l'	le	DET	DT	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	11	det	_	SpaceAfter=No
+11	Empire	empire	NOUN	NN	Gender=Masc|Number=Sing	8	nmod	_	Proper=True|wordform=empire
+12	ottoman	ottoman	ADJ	JJ	Gender=Masc|Number=Sing	11	amod	_	Proper=True
+13	et	et	CCONJ	CC	_	16	cc	_	_
+14	de	de	ADP	IN	_	16	case	_	_
+15	la	le	DET	DT	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	16	det	_	_
+16	Russie	Russie	PROPN	NNP	Gender=Fem|Number=Sing	11	conj	_	_
+17	de	de	ADP	IN	_	18	mark	_	_
+18	rester	rester	VERB	VB	VerbForm=Inf	5	xcomp	_	_
+19	en	en	ADP	IN	_	20	case	_	_
+20	mer	mer	NOUN	NN	Gender=Fem|Number=Sing	18	obl	_	Proper=True
+21	Noire	Noire	ADJ	JJ	Gender=Fem|Number=Sing	20	amod	_	Proper=True|SpaceAfter=No|wordform=noire
+22	.	.	PUNCT	.	_	3	punct	_	_
+
+# sent_id = w04002048
+# parallel_id = pud/w04002048
+# text = En 1928, un parcours de golf de 90 hectares a été construit dans la partie nord-est du parc, à côté de l'hippodrome.
+# text_en = In 1928, a 90-hectare golf course was built in the north-eastern part of the park, next to the racetrack.
+1	En	en	ADP	IN	_	2	case	_	wordform=en
+2	1928	1928	NUM	CD	_	13	obl	_	SpaceAfter=No
+3	,	,	PUNCT	,	_	2	punct	_	_
+4	un	un	DET	DT	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	5	det	_	_
+5	parcours	parcours	NOUN	NN	Gender=Masc|Number=Sing	13	nsubj:pass	_	_
+6	de	de	ADP	IN	_	7	case	_	_
+7	golf	golf	NOUN	NN	Gender=Masc|Number=Sing	5	nmod	_	_
+8	de	de	ADP	IN	_	10	case	_	_
+9	90	90	NUM	CD	_	10	nummod	_	_
+10	hectares	hectare	NOUN	NN	Gender=Masc|Number=Plur	5	nmod	_	_
+11	a	avoir	AUX	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	13	aux:tense	_	_
+12	été	être	AUX	VBN	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	13	aux:pass	_	_
+13	construit	construire	VERB	VBN	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	0	root	_	_
+14	dans	dans	ADP	IN	_	16	case	_	_
+15	la	le	DET	DT	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	16	det	_	_
+16	partie	partie	NOUN	NN	Gender=Fem|Number=Sing	13	obl	_	_
+17	nord-est	nord-est	NOUN	NN	Gender=Masc|Number=Sing	16	nmod	_	_
+18-19	du	_	_	_	_	_	_	_	_
+18	de	de	ADP	INDT	_	20	case	_	_
+19	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	20	det	_	_
+20	parc	parc	NOUN	NN	Gender=Masc|Number=Sing	16	nmod	_	SpaceAfter=No
+21	,	,	PUNCT	,	_	22	punct	_	_
+22	à	à	ADP	IN	ExtPos=ADV	13	obl	_	_
+23	côté	côté	NOUN	NN	Gender=Masc|Number=Sing	22	fixed	_	_
+24	de	de	ADP	IN	_	26	case	_	_
+25	l'	le	DET	DT	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	26	det	_	SpaceAfter=No
+26	hippodrome	hippodrome	NOUN	NN	Gender=Masc|Number=Sing	22	obl:arg	_	SpaceAfter=No
+27	.	.	PUNCT	.	_	13	punct	_	_
+
+# sent_id = n01046036
+# parallel_id = pud/n01046036
+# text = C'est impressionnant, a déclaré Lindsay Gay, cliente du forfait Internet illimité de SaskTel, le mois dernier.
+# text_en = "It is amazing," reported SaskTel unlimited data customer Lindsay Gay last month.
+1	C'	ce	PRON	PDEM	PronType=Dem	3	nsubj	_	SpaceAfter=No|wordform=c'
+2	est	être	AUX	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	cop	_	_
+3	impressionnant	impressionnant	ADJ	JJ	Gender=Masc|Number=Sing	6	parataxis	_	SpaceAfter=No
+4	,	,	PUNCT	,	_	3	punct	_	_
+5	a	avoir	AUX	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	aux:tense	_	_
+6	déclaré	déclarer	VERB	VBN	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	0	root	_	_
+7	Lindsay	Lindsay	PROPN	NNP	Gender=Fem|Number=Sing	6	nsubj	_	_
+8	Gay	Gay	PROPN	NNP	Gender=Fem|Number=Sing	7	flat:name	_	SpaceAfter=No
+9	,	,	PUNCT	,	_	10	punct	_	_
+10	cliente	client	NOUN	NN	Gender=Fem|Number=Sing	7	appos	_	_
+11-12	du	_	_	_	_	_	_	_	_
+11	de	de	ADP	INDT	_	13	case	_	_
+12	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	13	det	_	_
+13	forfait	forfait	NOUN	NN	Gender=Masc|Number=Sing	10	nmod	_	_
+14	Internet	internet	NOUN	NN	Gender=Masc|Number=Sing	13	nmod	_	Proper=True|wordform=internet
+15	illimité	illimité	ADJ	JJ	Gender=Masc|Number=Sing	14	amod	_	Proper=True
+16	de	de	ADP	IN	_	17	case	_	_
+17	SaskTel	SaskTel	PROPN	NNP	Number=Sing	13	nmod	_	SpaceAfter=No
+18	,	,	PUNCT	,	_	10	punct	_	_
+19	le	le	DET	DT	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	20	det	_	_
+20	mois	mois	NOUN	NN	Gender=Masc|Number=Sing	6	obl:mod	_	_
+21	dernier	dernier	ADJ	JJ	Gender=Masc|Number=Sing	20	amod	_	SpaceAfter=No
+22	.	.	PUNCT	.	_	6	punct	_	_
+
+# newdoc id = n01041
+# sent_id = n01041006
+# parallel_id = pud/n01041006
+# text = C'est un désastre pour les malades en souffrance, a déclaré Mailis dans un entretien avec CBS News jeudi.
+# text_en = "This is a disaster for pain patients," Mailis said in an interview Thursday with CBC News.
+1	C'	ce	PRON	PDEM	PronType=Dem	4	nsubj	_	SpaceAfter=No|wordform=c'
+2	est	être	AUX	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	cop	_	_
+3	un	un	DET	DT	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	4	det	_	_
+4	désastre	désastre	NOUN	NN	Gender=Masc|Number=Sing	12	parataxis	_	_
+5	pour	pour	ADP	IN	_	7	case	_	_
+6	les	le	DET	DT	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	7	det	_	_
+7	malades	malade	NOUN	NN	Gender=Masc|Number=Plur	4	obl	_	_
+8	en	en	ADP	IN	_	9	case	_	_
+9	souffrance	souffrance	NOUN	NN	Gender=Fem|Number=Sing	7	nmod	_	SpaceAfter=No
+10	,	,	PUNCT	,	_	4	punct	_	_
+11	a	avoir	AUX	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	12	aux:tense	_	_
+12	déclaré	déclarer	VERB	VBN	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	0	root	_	_
+13	Mailis	Mailis	PROPN	NNP	Number=Sing	12	nsubj	_	_
+14	dans	dans	ADP	IN	_	16	case	_	_
+15	un	un	DET	DT	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	16	det	_	_
+16	entretien	entretien	NOUN	NN	Gender=Masc|Number=Sing	12	obl	_	_
+17	avec	avec	ADP	IN	_	18	case	_	_
+18	CBS	CBS	PROPN	NNP	Number=Sing	16	nmod	_	_
+19	News	News	PROPN	NNP	Number=Plur	18	flat:name	_	_
+20	jeudi	jeudi	NOUN	NNP	Gender=Masc|Number=Sing	12	obl:mod	_	SpaceAfter=No
+21	.	.	PUNCT	.	_	12	punct	_	_
+
+# sent_id = w01142063
+# parallel_id = pud/w01142063
+# text = Le chevalier Lyvet fut relâché et son disciple fut jeté dans la Tour.
+# text_en = The knight Lyvet was released and his follower thrown into the Tower.
+1	Le	le	DET	DT	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	2	det	_	wordform=le
+2	chevalier	chevalier	NOUN	NN	Gender=Masc|Number=Sing	5	nsubj:pass	_	_
+3	Lyvet	Lyvet	PROPN	NNP	Gender=Masc|Number=Sing	2	appos	_	_
+4	fut	être	AUX	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	5	aux:pass	_	_
+5	relâché	relâcher	VERB	VBN	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	0	root	_	_
+6	et	et	CCONJ	CC	_	10	cc	_	_
+7	son	son	DET	DTP$	Gender=Masc|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=3|Poss=Yes|PronType=Prs	8	det	_	_
+8	disciple	disciple	NOUN	NN	Gender=Masc|Number=Sing	10	nsubj:pass	_	_
+9	fut	être	AUX	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	10	aux:pass	_	_
+10	jeté	jeter	VERB	VBN	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	5	conj	_	_
+11	dans	dans	ADP	IN	_	13	case	_	_
+12	la	le	DET	DT	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	13	det	_	_
+13	Tour	tour	NOUN	NN	Gender=Fem|Number=Sing	10	obl	_	SpaceAfter=No|wordform=tour
+14	.	.	PUNCT	.	_	5	punct	_	_
+
+# newdoc id = w01056
+# sent_id = w01056103
+# parallel_id = pud/w01056103
+# text = Il établit les bases de l'intégration, où les structures économiques et judiciaires de l'état pouvaient s'appliquer à toute la Méditerranée, comme cela avait été dans le cas, dans le passé, du Latium à l'Italie entière.
+# text_en = It set the basis for integration where the economic and judicial mechanisms of the state could be applied throughout the Mediterranean as was once done from Latium into all Italy.
+1	Il	lui	PRON	PRP	Gender=Masc|Number=Sing|Person=3|PronType=Prs	2	nsubj	_	wordform=il
+2	établit	établir	VERB	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+3	les	le	DET	DT	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	4	det	_	_
+4	bases	base	NOUN	NN	Gender=Fem|Number=Plur	2	obj	_	_
+5	de	de	ADP	IN	_	7	case	_	_
+6	l'	le	DET	DT	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	7	det	_	SpaceAfter=No
+7	intégration	intégration	NOUN	NN	Gender=Fem|Number=Sing	4	nmod	_	SpaceAfter=No
+8	,	,	PUNCT	,	_	18	punct	_	_
+9	où	où	ADV	WP	PronType=Rel	18	obl:mod	_	_
+10	les	le	DET	DT	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	11	det	_	_
+11	structures	structure	NOUN	NN	Gender=Fem|Number=Plur	18	nsubj	_	_
+12	économiques	économique	ADJ	JJ	Gender=Fem|Number=Plur	11	amod	_	_
+13	et	et	CCONJ	CC	_	14	cc	_	_
+14	judiciaires	judiciaire	ADJ	JJ	Gender=Fem|Number=Plur	12	conj	_	_
+15	de	de	ADP	IN	_	17	case	_	_
+16	l'	le	DET	DT	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	17	det	_	SpaceAfter=No
+17	état	état	NOUN	NN	Gender=Masc|Number=Sing	11	nmod	_	_
+18	pouvaient	pouvoir	VERB	VBC	Mood=Ind|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin	4	acl:relcl	_	_
+19	s'	soi	PRON	PRP	Person=3|PronType=Prs|Reflex=Yes	20	expl:pv	_	SpaceAfter=No
+20	appliquer	appliquer	VERB	VB	VerbForm=Inf	18	xcomp	_	_
+21	à	à	ADP	IN	_	24	case	_	_
+22	toute	tout	ADJ	PDT	Gender=Fem|Number=Sing	24	amod	_	_
+23	la	le	DET	DT	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	24	det	_	_
+24	Méditerranée	Méditerranée	PROPN	NNP	Gender=Fem|Number=Sing	20	obl	_	SpaceAfter=No
+25	,	,	PUNCT	,	_	29	punct	_	_
+26	comme	comme	ADP	IN	_	29	mark	_	_
+27	cela	cela	PRON	PDEM	PronType=Dem	29	nsubj	_	_
+28	avait	avoir	AUX	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	29	aux:tense	_	_
+29	été	être	VERB	VBN	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	20	advcl	_	_
+30	dans	dans	ADP	IN	_	32	case	_	_
+31	le	le	DET	DT	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	32	det	_	_
+32	cas	cas	NOUN	NN	Gender=Masc|Number=Sing	29	obl	_	SpaceAfter=No
+33	,	,	PUNCT	,	_	36	punct	_	_
+34	dans	dans	ADP	IN	_	36	case	_	_
+35	le	le	DET	DT	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	36	det	_	_
+36	passé	passé	NOUN	NN	Gender=Masc|Number=Sing	29	obl	_	SpaceAfter=No
+37	,	,	PUNCT	,	_	36	punct	_	_
+38-39	du	_	_	_	_	_	_	_	_
+38	de	de	ADP	INDT	_	40	case	_	_
+39	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	40	det	_	_
+40	Latium	Latium	PROPN	NNP	Gender=Masc|Number=Sing	20	obl	_	_
+41	à	à	ADP	IN	_	43	case	_	_
+42	l'	le	DET	DT	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	43	det	_	SpaceAfter=No
+43	Italie	Italie	PROPN	NNP	Gender=Fem|Number=Sing	40	nmod	_	_
+44	entière	entier	ADJ	JJ	Gender=Fem|Number=Sing	43	amod	_	SpaceAfter=No
+45	.	.	PUNCT	.	_	2	punct	_	_
+
+# sent_id = w01125035
+# parallel_id = pud/w01125035
+# text = Le gouvernement sous le règne du duc Grafton s'est désintégré en 1770, permettant aux Tories dirigés par Lord North, le deuxième comte de Guilford, de revenir au pouvoir.
+# text_en = Grafton's government disintegrated in 1770, allowing the Tories led by Lord North to return to power.
+1	Le	le	DET	DT	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	2	det	_	wordform=le
+2	gouvernement	gouvernement	NOUN	NN	Gender=Masc|Number=Sing	12	nsubj	_	_
+3	sous	sous	ADP	IN	_	5	case	_	_
+4	le	le	DET	DT	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	5	det	_	_
+5	règne	règne	NOUN	NN	Gender=Masc|Number=Sing	2	nmod	_	_
+6-7	du	_	_	_	_	_	_	_	_
+6	de	de	ADP	INDT	_	8	case	_	_
+7	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	8	det	_	_
+8	duc	duc	NOUN	NN	Gender=Masc|Number=Sing	5	nmod	_	_
+9	Grafton	Grafton	PROPN	NNP	Gender=Masc|Number=Sing	8	appos	_	_
+10	s'	soi	PRON	PRP	Person=3|PronType=Prs|Reflex=Yes	12	expl:pv	_	SpaceAfter=No
+11	est	être	AUX	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	12	aux:tense	_	_
+12	désintégré	désintégrer	VERB	VBN	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	0	root	_	_
+13	en	en	ADP	IN	_	14	case	_	_
+14	1770	1770	NUM	CD	_	12	obl	_	SpaceAfter=No
+15	,	,	PUNCT	,	_	16	punct	_	_
+16	permettant	permettre	VERB	VBG	Tense=Pres|VerbForm=Part	12	ccomp	_	_
+17-18	aux	_	_	_	_	_	_	_	_
+17	à	à	ADP	INDT	_	19	case	_	_
+18	les	le	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	19	det	_	_
+19	Tories	Tories	NOUN	NN	Gender=Masc|Number=Plur	16	obl	_	wordform=tories
+20	dirigés	diriger	VERB	VBN	Gender=Masc|Number=Plur|Tense=Past|VerbForm=Part	19	acl	_	_
+21	par	par	ADP	IN	_	22	case	_	_
+22	Lord	lord	NOUN	NN	Gender=Masc|Number=Sing	20	obl	_	wordform=lord
+23	North	North	PROPN	NNP	Gender=Masc|Number=Sing	22	appos	_	SpaceAfter=No
+24	,	,	PUNCT	,	_	27	punct	_	_
+25	le	le	DET	DT	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	27	det	_	_
+26	deuxième	deuxième	ADJ	JJ	Gender=Masc|Number=Sing	27	amod	_	_
+27	comte	comte	NOUN	NN	Gender=Masc|Number=Sing	22	appos	_	_
+28	de	de	ADP	IN	_	29	case	_	_
+29	Guilford	Guilford	PROPN	NNP	Number=Sing	27	nmod	_	SpaceAfter=No
+30	,	,	PUNCT	,	_	27	punct	_	_
+31	de	de	ADP	IN	_	32	mark	_	_
+32	revenir	revenir	VERB	VB	VerbForm=Inf	16	xcomp	_	_
+33-34	au	_	_	_	_	_	_	_	_
+33	à	à	ADP	INDT	_	35	case	_	_
+34	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	35	det	_	_
+35	pouvoir	pouvoir	NOUN	NN	Gender=Masc|Number=Sing	32	obl	_	SpaceAfter=No
+36	.	.	PUNCT	.	_	12	punct	_	_
+
+# sent_id = w02017061
+# parallel_id = pud/w02017061
+# text = Les traces de sang sur les vêtements étaient telles qu'elles avaient été décrites dans les bulletins d'information du jour du meurtre.
+# text_en = The traces of blood on the clothes were in the shape that they were reported to have by the news reports on the day of the murder.
+1	Les	le	DET	DT	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	2	det	_	wordform=les
+2	traces	trace	NOUN	NN	Gender=Fem|Number=Plur	9	nsubj	_	_
+3	de	de	ADP	IN	_	4	case	_	_
+4	sang	sang	NOUN	NN	Gender=Masc|Number=Sing	2	nmod	_	_
+5	sur	sur	ADP	IN	_	7	case	_	_
+6	les	le	DET	DT	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	7	det	_	_
+7	vêtements	vêtement	NOUN	NN	Gender=Masc|Number=Plur	2	nmod	_	_
+8	étaient	être	AUX	VBC	Mood=Ind|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin	9	cop	_	_
+9	telles	tel	ADJ	JJ	Gender=Fem|Number=Plur	0	root	_	_
+10	qu'	que	ADP	IN	_	14	mark	_	SpaceAfter=No
+11	elles	lui	PRON	PRP	Gender=Fem|Number=Plur|Person=3|PronType=Prs	14	nsubj:pass	_	_
+12	avaient	avoir	AUX	VBC	Mood=Ind|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin	14	aux:tense	_	_
+13	été	être	AUX	VBN	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	14	aux:pass	_	_
+14	décrites	décrire	VERB	VBN	Gender=Fem|Number=Plur|Tense=Past|VerbForm=Part	9	ccomp	_	_
+15	dans	dans	ADP	IN	_	17	case	_	_
+16	les	le	DET	DT	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	17	det	_	_
+17	bulletins	bulletin	NOUN	NN	Gender=Masc|Number=Plur	14	obl	_	_
+18	d'	de	ADP	IN	_	19	case	_	SpaceAfter=No
+19	information	information	NOUN	NN	Gender=Fem|Number=Sing	17	nmod	_	_
+20-21	du	_	_	_	_	_	_	_	_
+20	de	de	ADP	INDT	_	22	case	_	_
+21	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	22	det	_	_
+22	jour	jour	NOUN	NN	Gender=Masc|Number=Sing	17	nmod	_	_
+23-24	du	_	_	_	_	_	_	_	_
+23	de	de	ADP	INDT	_	25	case	_	_
+24	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	25	det	_	_
+25	meurtre	meurtre	NOUN	NN	Gender=Masc|Number=Sing	22	nmod	_	SpaceAfter=No
+26	.	.	PUNCT	.	_	9	punct	_	_
+
+# sent_id = w02002093
+# parallel_id = pud/w02002093
+# text = En 1992, des acteurs et des employés ont pris possession du terrain de l'ancien théâtre de marionnettes, qui avait été hérité par la commune.
+# text_en = In 1992, grounds of the former puppet theater, which had been left to the commune, were taken over by players and employees.
+1	En	en	ADP	IN	_	2	case	_	wordform=en
+2	1992	1992	NUM	CD	_	10	obl	_	SpaceAfter=No
+3	,	,	PUNCT	,	_	2	punct	_	_
+4	des	un	DET	DT	Definite=Ind|Gender=Masc|Number=Plur|PronType=Art	5	det	_	_
+5	acteurs	acteur	NOUN	NN	Gender=Masc|Number=Plur	10	nsubj	_	_
+6	et	et	CCONJ	CC	_	8	cc	_	_
+7	des	un	DET	DT	Definite=Ind|Gender=Masc|Number=Plur|PronType=Art	8	det	_	_
+8	employés	employé	NOUN	NN	Gender=Masc|Number=Plur	5	conj	_	_
+9	ont	avoir	AUX	VBC	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	10	aux:tense	_	_
+10	pris	prendre	VERB	VBN	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	0	root	_	_
+11	possession	possession	NOUN	NN	Gender=Fem|Number=Sing	10	obj	_	_
+12-13	du	_	_	_	_	_	_	_	_
+12	de	de	ADP	INDT	_	14	case	_	_
+13	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	14	det	_	_
+14	terrain	terrain	NOUN	NN	Gender=Masc|Number=Sing	10	obl	_	_
+15	de	de	ADP	IN	_	18	case	_	_
+16	l'	le	DET	DT	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	18	det	_	SpaceAfter=No
+17	ancien	ancien	ADJ	JJ	Gender=Masc|Number=Sing	18	amod	_	_
+18	théâtre	théâtre	NOUN	NN	Gender=Masc|Number=Sing	14	nmod	_	_
+19	de	de	ADP	IN	_	20	case	_	_
+20	marionnettes	marionnette	NOUN	NN	Gender=Fem|Number=Plur	18	nmod	_	SpaceAfter=No
+21	,	,	PUNCT	,	_	25	punct	_	_
+22	qui	qui	PRON	WP	PronType=Rel	25	nsubj:pass	_	_
+23	avait	avoir	AUX	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	25	aux:tense	_	_
+24	été	être	AUX	VBN	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	25	aux:pass	_	_
+25	hérité	hériter	VERB	VBN	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	14	acl:relcl	_	_
+26	par	par	ADP	IN	_	28	case	_	_
+27	la	le	DET	DT	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	28	det	_	_
+28	commune	commune	NOUN	NN	Gender=Fem|Number=Sing	25	obl	_	SpaceAfter=No
+29	.	.	PUNCT	.	_	10	punct	_	_
+
+# sent_id = w01045005
+# parallel_id = pud/w01045005
+# text = A partir du seizième siècle, les Européens de passage dans la région des Caraïbes distinguèrent la « mer du Sud » (l'océan Pacifique, jusqu'au sud de l'isthme de Panama) et la « mer du Nord » (la mer des Caraïbes, jusqu'au nord du même isthme).
+# text_en = From the 16th century, Europeans visiting the Caribbean region identified the "South Sea" (the Pacific Ocean, to the south of the isthmus of Panama) as opposed to the "North Sea" (the Caribbean Sea, to the north of the same isthmus).
+1	A	à	ADP	IN	ExtPos=ADV	18	advmod	_	wordform=à
+2	partir	partir	VERB	VB	VerbForm=Inf	1	fixed	_	_
+3-4	du	_	_	_	_	_	_	_	_
+3	de	de	ADP	INDT	_	6	case	_	_
+4	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	6	det	_	_
+5	seizième	seizième	ADJ	JJ	Gender=Masc|Number=Sing	6	amod	_	_
+6	siècle	siècle	NOUN	NN	Gender=Masc|Number=Sing	1	obl:arg	_	SpaceAfter=No
+7	,	,	PUNCT	,	_	1	punct	_	_
+8	les	le	DET	DT	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	9	det	_	_
+9	Européens	européen	NOUN	NN	Gender=Masc|Number=Plur	18	nsubj	_	wordform=européens
+10	de	de	ADP	IN	_	11	case	_	_
+11	passage	passage	NOUN	NN	Gender=Masc|Number=Sing	9	nmod	_	_
+12	dans	dans	ADP	IN	_	14	case	_	_
+13	la	le	DET	DT	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	14	det	_	_
+14	région	région	NOUN	NN	Gender=Fem|Number=Sing	11	nmod	_	_
+15-16	des	_	_	_	_	_	_	_	_
+15	de	de	ADP	INDT	_	17	case	_	_
+16	les	le	DET	_	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	17	det	_	_
+17	Caraïbes	Caraïbes	PROPN	NNP	Gender=Fem|Number=Plur	14	nmod	_	_
+18	distinguèrent	distinguer	VERB	VBC	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
+19	la	le	DET	DT	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	21	det	_	_
+20	«	«	PUNCT	``	_	21	punct	_	_
+21	mer	mer	NOUN	NN	Gender=Fem|Number=Sing	18	obj	_	Proper=True
+22-23	du	_	_	_	_	_	_	_	Proper=True
+22	de	de	ADP	INDT	_	24	case	_	_
+23	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	24	det	_	_
+24	Sud	sud	NOUN	NN	Gender=Masc|Number=Sing	21	nmod	_	Proper=True|wordform=sud
+25	»	»	PUNCT	''	_	21	punct	_	_
+26	(	(	PUNCT	(	_	28	punct	_	SpaceAfter=No
+27	l'	le	DET	DT	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	28	det	_	SpaceAfter=No
+28	océan	océan	NOUN	NN	Gender=Masc|Number=Sing	21	appos	_	Proper=True
+29	Pacifique	Pacifique	PROPN	NNP	Gender=Masc|Number=Sing	28	appos	_	SpaceAfter=No
+30	,	,	PUNCT	,	_	31	punct	_	_
+31	jusqu'	jusqu'	ADP	IN	_	34	case	_	SpaceAfter=No
+32-33	au	_	_	_	_	_	_	_	_
+32	à	à	ADP	INDT	_	34	case	_	_
+33	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	34	det	_	_
+34	sud	sud	NOUN	NN	Gender=Masc|Number=Sing	28	nmod	_	_
+35	de	de	ADP	IN	_	37	case	_	_
+36	l'	le	DET	DT	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	37	det	_	SpaceAfter=No
+37	isthme	isthme	NOUN	NN	Gender=Masc|Number=Sing	34	nmod	_	Proper=True
+38	de	de	ADP	IN	_	39	case	_	Proper=True
+39	Panama	Panama	PROPN	NNP	Gender=Masc|Number=Sing	37	nmod	_	SpaceAfter=No
+40	)	)	PUNCT	)	_	28	punct	_	_
+41	et	et	CCONJ	CC	_	44	cc	_	_
+42	la	le	DET	DT	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	44	det	_	_
+43	«	«	PUNCT	``	_	44	punct	_	_
+44	mer	mer	NOUN	NN	Gender=Fem|Number=Sing	21	conj	_	Proper=True
+45-46	du	_	_	_	_	_	_	_	Proper=True
+45	de	de	ADP	INDT	_	47	case	_	_
+46	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	47	det	_	_
+47	Nord	nord	NOUN	NN	Gender=Masc|Number=Sing	44	nmod	_	Proper=True|wordform=nord
+48	»	»	PUNCT	''	_	44	punct	_	_
+49	(	(	PUNCT	(	_	51	punct	_	SpaceAfter=No
+50	la	le	DET	DT	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	51	det	_	_
+51	mer	mer	NOUN	NN	Gender=Fem|Number=Sing	44	appos	_	Proper=True
+52-53	des	_	_	_	_	_	_	_	Proper=True
+52	de	de	ADP	INDT	_	54	case	_	_
+53	les	le	DET	_	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	54	det	_	_
+54	Caraïbes	Caraïbes	PROPN	NNP	Gender=Fem|Number=Plur	51	nmod	_	Proper=True|SpaceAfter=No|wordform=caraïbes
+55	,	,	PUNCT	,	_	56	punct	_	_
+56	jusqu'	jusqu'	ADP	IN	_	59	case	_	SpaceAfter=No
+57-58	au	_	_	_	_	_	_	_	_
+57	à	à	ADP	INDT	_	59	case	_	_
+58	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	59	det	_	_
+59	nord	nord	NOUN	NN	Gender=Masc|Number=Sing	51	nmod	_	_
+60-61	du	_	_	_	_	_	_	_	_
+60	de	de	ADP	INDT	_	63	case	_	_
+61	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	63	det	_	_
+62	même	même	ADJ	JJ	Gender=Masc|Number=Sing	63	amod	_	_
+63	isthme	isthme	NOUN	NN	Gender=Masc|Number=Sing	59	nmod	_	SpaceAfter=No
+64	)	)	PUNCT	)	_	51	punct	_	SpaceAfter=No
+65	.	.	PUNCT	.	_	18	punct	_	_
+
+# sent_id = n04006016
+# parallel_id = pud/n04006016
+# text = Un coût sensiblement plus élevé qui dépasse nettement la moyenne des pays qui adoptent la monnaie unique, soit 1,365 euros par litre.
+# text_en = A significantly higher cost which clearly exceeds the average of the countries that adopt the single currency, which is equal to 1,365 euros per litre.
+1	Un	un	DET	DT	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	2	det	_	wordform=un
+2	coût	coût	NOUN	NN	Gender=Masc|Number=Sing	0	root	_	_
+3	sensiblement	sensiblement	ADV	RB	_	4	advmod	_	_
+4	plus	plus	ADV	RBR	_	5	advmod	_	_
+5	élevé	élevé	ADJ	JJ	Gender=Masc|Number=Sing	2	amod	_	_
+6	qui	qui	PRON	WP	PronType=Rel	7	nsubj	_	_
+7	dépasse	dépasser	VERB	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	2	acl:relcl	_	_
+8	nettement	nettement	ADV	RB	_	7	advmod	_	_
+9	la	le	DET	DT	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	10	det	_	_
+10	moyenne	moyenne	NOUN	NN	Gender=Fem|Number=Sing	7	obj	_	_
+11-12	des	_	_	_	_	_	_	_	_
+11	de	de	ADP	INDT	_	13	case	_	_
+12	les	le	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	13	det	_	_
+13	pays	pays	NOUN	NN	Gender=Masc|Number=Plur	10	nmod	_	_
+14	qui	qui	PRON	WP	PronType=Rel	15	nsubj	_	_
+15	adoptent	adopter	VERB	VBC	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	13	acl:relcl	_	_
+16	la	le	DET	DT	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	17	det	_	_
+17	monnaie	monnaie	NOUN	NN	Gender=Fem|Number=Sing	15	obj	_	_
+18	unique	unique	ADJ	JJ	Gender=Fem|Number=Sing	17	amod	_	SpaceAfter=No
+19	,	,	PUNCT	,	_	22	punct	_	_
+20	soit	soit	ADV	RB	_	22	advmod	_	_
+21	1,365	1,365	NUM	CD	_	22	nummod	_	_
+22	euros	euro	NOUN	NN	Gender=Masc|Number=Plur	10	appos	_	_
+23	par	par	ADP	IN	_	24	case	_	_
+24	litre	litre	NOUN	NN	Gender=Masc|Number=Sing	22	nmod	_	SpaceAfter=No
+25	.	.	PUNCT	.	_	2	punct	_	_
+
+# sent_id = w01105057
+# parallel_id = pud/w01105057
+# text = Il a connu un tel succès que l'armée a continué de l'utiliser pendant de nombreuses années après la guerre et il fut encore utilisé dans certains pays dans les années 1980.
+# text_en = It was so successful that the military continued to use it for many years after the war, and it was still in use in some countries in the 1980s.
+1	Il	lui	PRON	PRP	Gender=Masc|Number=Sing|Person=3|PronType=Prs	3	nsubj	_	wordform=il
+2	a	avoir	AUX	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	aux:tense	_	_
+3	connu	connaître	VERB	VBN	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	0	root	_	_
+4	un	un	DET	DT	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	6	det	_	_
+5	tel	tel	ADJ	JJ	Gender=Masc|Number=Sing	6	amod	_	_
+6	succès	succès	NOUN	NN	Gender=Masc|Number=Sing	3	obj	_	_
+7	que	que	SCONJ	IN	_	11	mark	_	_
+8	l'	le	DET	DT	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	9	det	_	SpaceAfter=No
+9	armée	armée	NOUN	NN	Gender=Fem|Number=Sing	11	nsubj	_	_
+10	a	avoir	AUX	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	11	aux:tense	_	_
+11	continué	continuer	VERB	VBN	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	3	ccomp	_	_
+12	de	de	ADP	IN	_	14	mark	_	_
+13	l'	lui	PRON	PRP	Gender=Masc|Number=Sing|Person=3|PronType=Prs	14	obj	_	SpaceAfter=No
+14	utiliser	utiliser	VERB	VB	VerbForm=Inf	11	xcomp	_	_
+15	pendant	pendant	ADP	IN	_	18	case	_	_
+16	de	un	DET	DT	Definite=Ind|Gender=Fem|Number=Plur|PronType=Art	18	det	_	_
+17	nombreuses	nombreux	ADJ	JJ	Gender=Fem|Number=Plur	18	amod	_	_
+18	années	année	NOUN	NN	Gender=Fem|Number=Plur	14	obl	_	_
+19	après	après	ADP	IN	_	21	case	_	_
+20	la	le	DET	DT	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	21	det	_	_
+21	guerre	guerre	NOUN	NN	Gender=Fem|Number=Sing	18	nmod	_	_
+22	et	et	CCONJ	CC	_	26	cc	_	_
+23	il	lui	PRON	PRP	Gender=Masc|Number=Sing|Person=3|PronType=Prs	26	nsubj:pass	_	_
+24	fut	être	AUX	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	26	aux:pass	_	_
+25	encore	encore	ADV	RB	_	26	advmod	_	_
+26	utilisé	utiliser	VERB	VBN	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	3	conj	_	_
+27	dans	dans	ADP	IN	_	29	case	_	_
+28	certains	certain	ADJ	JJ	Gender=Masc|Number=Plur	29	amod	_	_
+29	pays	pays	NOUN	NN	Gender=Masc|Number=Plur	26	obl	_	_
+30	dans	dans	ADP	IN	_	32	case	_	_
+31	les	le	DET	DT	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	32	det	_	_
+32	années	année	NOUN	NN	Gender=Fem|Number=Plur	26	obl	_	_
+33	1980	1980	NUM	CD	_	32	appos	_	SpaceAfter=No
+34	.	.	PUNCT	.	_	3	punct	_	_
+
+# sent_id = w04002055
+# parallel_id = pud/w04002055
+# text = En 1976, l'hippodrome n'était plus utilisé ; en 1990, un incendie a détruit ce qui restait des tribunes en bois, qui ont été démolies plus tard avec les écuries.
+# text_en = In 1976, the racecourse was no longer used; in 1990, a fire destroyed what remained of the wooden grandstands, which were later demolished along with the stables.
+1	En	en	ADP	IN	_	2	case	_	wordform=en
+2	1976	1976	NUM	CD	_	9	obl	_	SpaceAfter=No
+3	,	,	PUNCT	,	_	2	punct	_	_
+4	l'	le	DET	DT	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	5	det	_	SpaceAfter=No
+5	hippodrome	hippodrome	NOUN	NN	Gender=Masc|Number=Sing	9	nsubj:pass	_	_
+6	n'	ne	ADV	RB	Polarity=Neg	9	advmod	_	SpaceAfter=No
+7	était	être	AUX	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	9	aux:pass	_	_
+8	plus	plus	ADV	RB	_	9	advmod	_	_
+9	utilisé	utiliser	VERB	VBN	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	0	root	_	_
+10	;	;	PUNCT	:	_	17	punct	_	_
+11	en	en	ADP	IN	_	12	case	_	_
+12	1990	1990	NUM	CD	_	17	obl	_	SpaceAfter=No
+13	,	,	PUNCT	,	_	12	punct	_	_
+14	un	un	DET	DT	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	15	det	_	_
+15	incendie	incendie	NOUN	NN	Gender=Masc|Number=Sing	17	nsubj	_	_
+16	a	avoir	AUX	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	17	aux:tense	_	_
+17	détruit	détruire	VERB	VBN	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	9	parataxis	_	_
+18	ce	ce	PRON	PDEM	PronType=Dem	17	obj	_	_
+19	qui	qui	PRON	WP	PronType=Rel	20	nsubj	_	_
+20	restait	rester	VERB	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	18	acl:relcl	_	_
+21-22	des	_	_	_	_	_	_	_	_
+21	de	de	ADP	INDT	_	23	case	_	_
+22	les	le	DET	_	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	23	det	_	_
+23	tribunes	tribune	NOUN	NN	Gender=Fem|Number=Plur	20	obl	_	_
+24	en	en	ADP	IN	_	25	case	_	_
+25	bois	bois	NOUN	NN	Gender=Masc|Number=Sing	23	nmod	_	SpaceAfter=No
+26	,	,	PUNCT	,	_	30	punct	_	_
+27	qui	qui	PRON	WP	PronType=Rel	30	nsubj:pass	_	_
+28	ont	avoir	AUX	VBC	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	30	aux:tense	_	_
+29	été	être	AUX	VBN	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	30	aux:pass	_	_
+30	démolies	démolir	VERB	VBN	Gender=Fem|Number=Plur|Tense=Past|VerbForm=Part	23	acl:relcl	_	_
+31	plus	plus	ADV	RBR	_	32	advmod	_	_
+32	tard	tard	ADV	RB	_	30	advmod	_	_
+33	avec	avec	ADP	IN	_	35	case	_	_
+34	les	le	DET	DT	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	35	det	_	_
+35	écuries	écurie	NOUN	NN	Gender=Fem|Number=Plur	30	obl	_	SpaceAfter=No
+36	.	.	PUNCT	.	_	9	punct	_	_
+
+# sent_id = w04010028
+# parallel_id = pud/w04010028
+# text = Entre eux s'est développée une longue relation professionnelle et amicale qui a duré pendant des années.
+# text_en = Between them bloomed a long professional and amicable relationship that lasted for years.
+1	Entre	entre	ADP	IN	_	2	case	_	wordform=entre
+2	eux	lui	PRON	PRP	Gender=Masc|Number=Plur|Person=3|PronType=Prs	5	obl	_	_
+3	s'	soi	PRON	PRP	Gender=Fem|Number=Sing|Person=3|PronType=Prs	5	obj	_	SpaceAfter=No
+4	est	être	AUX	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	aux:tense	_	_
+5	développée	développer	VERB	VBN	Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part	0	root	_	_
+6	une	un	DET	DT	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	8	det	_	_
+7	longue	long	ADJ	JJ	Gender=Fem|Number=Sing	8	amod	_	_
+8	relation	relation	NOUN	NN	Gender=Fem|Number=Sing	5	nsubj	_	_
+9	professionnelle	professionnel	ADJ	JJ	Gender=Fem|Number=Sing	8	amod	_	_
+10	et	et	CCONJ	CC	_	11	cc	_	_
+11	amicale	amical	ADJ	JJ	Gender=Fem|Number=Sing	9	conj	_	_
+12	qui	qui	PRON	WP	PronType=Rel	14	nsubj	_	_
+13	a	avoir	AUX	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	14	aux:tense	_	_
+14	duré	durer	VERB	VBN	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	8	acl:relcl	_	_
+15	pendant	pendant	ADP	IN	_	17	case	_	_
+16	des	un	DET	DT	Definite=Ind|Gender=Fem|Number=Plur|PronType=Art	17	det	_	_
+17	années	année	NOUN	NN	Gender=Fem|Number=Plur	14	obl	_	SpaceAfter=No
+18	.	.	PUNCT	.	_	5	punct	_	_
+
+# sent_id = w01095093
+# parallel_id = pud/w01095093
+# text = En dehors du Japon, avec le début du règne de l'empereur Shōwa, les empereurs sont souvent désignés par leurs prénoms, quand ils sont en vie et à titre posthume.
+# text_en = Outside Japan, beginning with Emperor Shōwa, the Emperors are often referred to by their given names, both whilst alive and posthumously.
+1	En	en	ADP	IN	_	2	case	_	wordform=en
+2	dehors	dehors	ADV	NN	_	22	advmod	_	_
+3-4	du	_	_	_	_	_	_	_	_
+3	de	de	ADP	INDT	_	5	case	_	_
+4	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	5	det	_	_
+5	Japon	Japon	PROPN	NNP	Gender=Masc|Number=Sing	2	obl:arg	_	SpaceAfter=No
+6	,	,	PUNCT	,	_	2	punct	_	_
+7	avec	avec	ADP	IN	_	9	case	_	_
+8	le	le	DET	DT	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	9	det	_	_
+9	début	début	NOUN	NN	Gender=Masc|Number=Sing	22	obl	_	_
+10-11	du	_	_	_	_	_	_	_	_
+10	de	de	ADP	INDT	_	12	case	_	_
+11	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	12	det	_	_
+12	règne	règne	NOUN	NN	Gender=Masc|Number=Sing	9	nmod	_	_
+13	de	de	ADP	IN	_	15	case	_	_
+14	l'	le	DET	DT	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	15	det	_	SpaceAfter=No
+15	empereur	empereur	NOUN	NN	Gender=Masc|Number=Sing	12	nmod	_	_
+16	Shōwa	Shōwa	PROPN	NNP	Gender=Masc|Number=Sing	15	appos	_	SpaceAfter=No
+17	,	,	PUNCT	,	_	9	punct	_	_
+18	les	le	DET	DT	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	19	det	_	_
+19	empereurs	empereur	NOUN	NN	Gender=Masc|Number=Plur	22	nsubj:pass	_	_
+20	sont	être	AUX	VBC	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	22	aux:pass	_	_
+21	souvent	souvent	ADV	RB	_	22	advmod	_	_
+22	désignés	désigner	VERB	VBN	Gender=Masc|Number=Plur|Tense=Past|VerbForm=Part	0	root	_	_
+23	par	par	ADP	IN	_	25	case	_	_
+24	leurs	son	DET	DTP$	Gender=Masc|Number=Plur|Number[psor]=Plur|Person=3|Person[psor]=3|Poss=Yes|PronType=Prs	25	det	_	_
+25	prénoms	prénom	NOUN	NN	Gender=Masc|Number=Plur	22	obl	_	SpaceAfter=No
+26	,	,	PUNCT	,	_	29	punct	_	_
+27	quand	quand	SCONJ	WRB	_	29	mark	_	_
+28	ils	lui	PRON	PRP	Gender=Masc|Number=Plur|Person=3|PronType=Prs	29	nsubj	_	_
+29	sont	être	VERB	VBC	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	22	advcl	_	_
+30	en	en	ADP	IN	_	31	case	_	_
+31	vie	vie	NOUN	NN	Gender=Fem|Number=Sing	29	obl	_	_
+32	et	et	CCONJ	CC	_	34	cc	_	_
+33	à	à	ADP	IN	_	34	case	_	_
+34	titre	titre	NOUN	NN	Gender=Masc|Number=Sing	31	conj	_	_
+35	posthume	posthume	ADJ	JJ	Gender=Masc|Number=Sing	34	amod	_	SpaceAfter=No
+36	.	.	PUNCT	.	_	22	punct	_	_
+
+# sent_id = n01039018
+# parallel_id = pud/n01039018
+# text = Notre pays n'a pas besoin de ça, mes amis.
+# text_en = That's not what we need in our country, folks.
+1	Notre	son	DET	DTP$	Gender=Masc|Number=Sing|Number[psor]=Plur|Person=1|Person[psor]=1|Poss=Yes|PronType=Prs	2	det	_	wordform=notre
+2	pays	pays	NOUN	NN	Gender=Masc|Number=Sing	4	nsubj	_	_
+3	n'	ne	ADV	RB	Polarity=Neg	4	advmod	_	SpaceAfter=No
+4	a	avoir	VERB	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+5	pas	pas	ADV	RB	Polarity=Neg	4	advmod	_	_
+6	besoin	besoin	NOUN	NN	Gender=Masc|Number=Sing	4	obj	_	_
+7	de	de	ADP	IN	_	8	case	_	_
+8	ça	ça	PRON	PDEM	PronType=Dem	4	obl	_	SpaceAfter=No
+9	,	,	PUNCT	,	_	11	punct	_	_
+10	mes	son	DET	DTP$	Gender=Masc|Number=Plur|Number[psor]=Sing|Person=1|Person[psor]=1|Poss=Yes|PronType=Prs	11	det	_	_
+11	amis	ami	NOUN	NN	Gender=Masc|Number=Plur	4	vocative	_	SpaceAfter=No
+12	.	.	PUNCT	.	_	4	punct	_	_
+
+# sent_id = n04006004
+# parallel_id = pud/n04006004
+# text = Le CGI Mestre a déclaré dans une note qu'il n'y aurait pas de hausse de la TVA, au moins pour 2017.
+# text_en = The CGI Mestre have stated in a note, that there will be no rise in VAT, for 2017 at least.
+1	Le	le	DET	DT	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	2	det	_	wordform=le
+2	CGI	CGI	PROPN	NNP	Gender=Masc|Number=Sing	5	nsubj	_	_
+3	Mestre	Mestre	PROPN	NNP	Number=Sing	2	flat:name	_	_
+4	a	avoir	AUX	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	aux:tense	_	_
+5	déclaré	déclarer	VERB	VBN	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	0	root	_	_
+6	dans	dans	ADP	IN	_	8	case	_	_
+7	une	un	DET	DT	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	8	det	_	_
+8	note	note	NOUN	NN	Gender=Fem|Number=Sing	5	obl	_	_
+9	qu'	que	SCONJ	IN	_	13	mark	_	SpaceAfter=No
+10	il	lui	PRON	PRP	Gender=Masc|Number=Sing|Person=3|PronType=Prs	13	expl:subj	_	_
+11	n'	ne	ADV	RB	Polarity=Neg	13	advmod	_	SpaceAfter=No
+12	y	y	PRON	PRP	Person=3|PronType=Prs	13	expl:comp	_	_
+13	aurait	avoir	VERB	VBC	Mood=Cnd|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	ccomp	_	_
+14	pas	pas	ADV	RB	Polarity=Neg	13	advmod	_	_
+15	de	un	DET	DT	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	16	det	_	_
+16	hausse	hausse	NOUN	NN	Gender=Fem|Number=Sing	13	obj	_	_
+17	de	de	ADP	IN	_	19	case	_	_
+18	la	le	DET	DT	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	19	det	_	_
+19	TVA	TVA	PROPN	NNP	Gender=Fem|Number=Sing	16	nmod	_	SpaceAfter=No
+20	,	,	PUNCT	,	_	25	punct	_	_
+21-22	au	_	_	_	_	_	_	_	_
+21	à	à	ADP	INDT	_	23	case	_	_
+22	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	23	det	_	_
+23	moins	moins	ADV	RBR	_	25	advmod	_	_
+24	pour	pour	ADP	IN	_	25	case	_	_
+25	2017	2017	NUM	CD	_	13	obl	_	SpaceAfter=No
+26	.	.	PUNCT	.	_	5	punct	_	_
+
+# newdoc id = w04008
+# sent_id = w04008006
+# parallel_id = pud/w04008006
+# text = En ce qui concerne les pratiques religieuses, Fiorello a été instruit au sein de l'Église épiscopale, et il est resté un membre de l'Église protestante toute sa vie.
+# text_en = With regards to religious practices, Fiorello was educated within the Episcopal Church, and remained a member of the Protestant Church throughout his life.
+1	En	en	ADP	IN	_	2	case	_	wordform=en
+2	ce	ce	PRON	PDEM	PronType=Dem	12	obl	_	_
+3	qui	qui	PRON	WP	PronType=Rel	4	nsubj	_	_
+4	concerne	concerner	VERB	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	2	acl:relcl	_	_
+5	les	le	DET	DT	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	6	det	_	_
+6	pratiques	pratique	NOUN	NN	Gender=Fem|Number=Plur	4	obj	_	_
+7	religieuses	religieux	ADJ	JJ	Gender=Fem|Number=Plur	6	amod	_	SpaceAfter=No
+8	,	,	PUNCT	,	_	2	punct	_	_
+9	Fiorello	Fiorello	PROPN	NNP	Gender=Masc|Number=Sing	12	nsubj:pass	_	_
+10	a	avoir	AUX	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	12	aux:tense	_	_
+11	été	être	AUX	VBN	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	12	aux:pass	_	_
+12	instruit	instruire	VERB	VBN	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	0	root	_	_
+13-14	au	_	_	_	_	_	_	_	_
+13	à	à	ADP	INDT	_	15	case	_	_
+14	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	15	dep	_	_
+15	sein	sein	NOUN	NN	Gender=Masc|Number=Sing	12	obl	_	_
+16	de	de	ADP	IN	_	18	case	_	_
+17	l'	le	DET	DT	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	18	det	_	SpaceAfter=No
+18	Église	église	NOUN	NN	Gender=Fem|Number=Sing	15	nmod	_	wordform=église
+19	épiscopale	épiscopal	ADJ	JJ	Gender=Fem|Number=Sing	18	amod	_	SpaceAfter=No
+20	,	,	PUNCT	,	_	24	punct	_	_
+21	et	et	CCONJ	CC	_	24	cc	_	_
+22	il	lui	PRON	PRP	Gender=Masc|Number=Sing|Person=3|PronType=Prs	24	nsubj	_	_
+23	est	être	AUX	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	24	aux:tense	_	_
+24	resté	rester	VERB	VBN	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	12	conj	_	_
+25	un	un	DET	DT	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	26	det	_	_
+26	membre	membre	NOUN	NN	Gender=Masc|Number=Sing	24	xcomp	_	_
+27	de	de	ADP	IN	_	29	case	_	_
+28	l'	le	DET	DT	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	29	det	_	SpaceAfter=No
+29	Église	église	NOUN	NN	Gender=Fem|Number=Sing	26	nmod	_	wordform=église
+30	protestante	protestant	ADJ	JJ	Gender=Fem|Number=Sing	29	amod	_	_
+31	toute	tout	ADJ	PDT	Gender=Fem|Number=Sing	33	amod	_	_
+32	sa	son	DET	DTP$	Gender=Fem|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=3|Poss=Yes|PronType=Prs	33	det	_	_
+33	vie	vie	NOUN	NN	Gender=Fem|Number=Sing	24	obl	_	SpaceAfter=No
+34	.	.	PUNCT	.	_	12	punct	_	_
+
+# newdoc id = w01102
+# sent_id = w01102020
+# parallel_id = pud/w01102020
+# text = Joseph Darnand, officier honoraire de la SS et dirigeant des milices paramilitaires qui ont chassé les membres de la Résistance, a été exécuté en octobre 1945.
+# text_en = Joseph Darnand, who became an SS officer and led the Milice paramilitaries who hunted down members of the Resistance, was executed in October 1945.
+1	Joseph	Joseph	PROPN	NNP	Gender=Masc|Number=Sing	26	nsubj:pass	_	_
+2	Darnand	Darnand	PROPN	NNP	Gender=Masc|Number=Sing	1	flat:name	_	SpaceAfter=No
+3	,	,	PUNCT	,	_	4	punct	_	_
+4	officier	officier	NOUN	NN	Gender=Masc|Number=Sing	1	appos	_	_
+5	honoraire	honoraire	ADJ	JJ	Gender=Masc|Number=Sing	4	amod	_	_
+6	de	de	ADP	IN	_	8	case	_	_
+7	la	le	DET	DT	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	8	det	_	_
+8	SS	SS	PROPN	NNP	Gender=Fem|Number=Sing	4	nmod	_	_
+9	et	et	CCONJ	CC	_	10	cc	_	_
+10	dirigeant	dirigeant	NOUN	NN	Gender=Masc|Number=Sing	4	conj	_	_
+11-12	des	_	_	_	_	_	_	_	_
+11	de	de	ADP	INDT	_	13	case	_	_
+12	les	le	DET	_	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	13	det	_	_
+13	milices	milice	NOUN	NN	Gender=Fem|Number=Plur	10	nmod	_	_
+14	paramilitaires	paramilitaire	ADJ	JJ	Gender=Fem|Number=Plur	13	amod	_	_
+15	qui	qui	PRON	WP	PronType=Rel	17	nsubj	_	_
+16	ont	avoir	AUX	VBC	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	17	aux:tense	_	_
+17	chassé	chasser	VERB	VBN	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	13	acl:relcl	_	_
+18	les	le	DET	DT	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	19	det	_	_
+19	membres	membre	NOUN	NN	Gender=Masc|Number=Plur	17	obj	_	_
+20	de	de	ADP	IN	_	22	case	_	_
+21	la	le	DET	DT	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	22	det	_	_
+22	Résistance	résistance	NOUN	NN	Gender=Fem|Number=Sing	19	nmod	_	Proper=True|SpaceAfter=No|wordform=résistance
+23	,	,	PUNCT	,	_	4	punct	_	_
+24	a	avoir	AUX	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	26	aux:tense	_	_
+25	été	être	AUX	VBN	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	26	aux:pass	_	_
+26	exécuté	exécuter	VERB	VBN	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	0	root	_	_
+27	en	en	ADP	IN	_	28	case	_	_
+28	octobre	octobre	NOUN	NNP	Gender=Masc|Number=Sing	26	obl	_	_
+29	1945	1945	NUM	CD	_	28	nmod	_	SpaceAfter=No
+30	.	.	PUNCT	.	_	26	punct	_	_
+
+# newdoc id = n01024
+# sent_id = n01024010
+# parallel_id = pud/n01024010
+# text = Un peu plus de 70% des plantes dont les graines provenaient de la Terre étaient encore vivantes après 17 jours, à peine plus que les plantes provenant de graines de l'espace (un peu plus de 66%).
+# text_en = Just over 70% of the plants grown from Earth seeds were alive after 17 days - just slightly more than the plants grown from space seeds - just over 66%.
+1	Un	un	DET	DT	Definite=Ind|ExtPos=ADV|Gender=Masc|Number=Sing|PronType=Art	3	advmod	_	wordform=un
+2	peu	peu	ADV	RB	_	1	fixed	_	_
+3	plus	plus	ADV	RBR	ExtPos=PRON	19	nsubj	_	_
+4	de	de	ADP	IN	_	6	case	_	_
+5	70	70	NUM	CD	_	6	nummod	_	SpaceAfter=No
+6	%	%	SYM	SYM	_	3	obl:arg	_	_
+7-8	des	_	_	_	_	_	_	_	_
+7	de	de	ADP	INDT	_	9	case	_	_
+8	les	le	DET	_	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	9	det	_	_
+9	plantes	plante	NOUN	NN	Gender=Fem|Number=Plur	6	nmod	_	_
+10	dont	dont	PRON	INP	PronType=Rel	12	nmod	_	_
+11	les	le	DET	DT	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	12	det	_	_
+12	graines	graine	NOUN	NN	Gender=Fem|Number=Plur	13	nsubj	_	_
+13	provenaient	provenir	VERB	VBC	Mood=Ind|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin	9	acl:relcl	_	_
+14	de	de	ADP	IN	_	16	case	_	_
+15	la	le	DET	DT	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	16	det	_	_
+16	Terre	terre	NOUN	NNP	Gender=Fem|Number=Sing	13	obl	_	wordform=terre
+17	étaient	être	AUX	VBC	Mood=Ind|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin	19	cop	_	_
+18	encore	encore	ADV	RB	_	19	advmod	_	_
+19	vivantes	vivant	ADJ	JJ	Gender=Fem|Number=Plur	0	root	_	_
+20	après	après	ADP	IN	_	22	case	_	_
+21	17	17	NUM	CD	_	22	nummod	_	_
+22	jours	jour	NOUN	NN	Gender=Masc|Number=Plur	19	obl	_	SpaceAfter=No
+23	,	,	PUNCT	,	_	26	punct	_	_
+24	à	à	ADP	IN	ExtPos=ADV	26	advmod	_	_
+25	peine	peine	NOUN	NN	Gender=Fem|Number=Sing	24	fixed	_	_
+26	plus	plus	ADV	RBR	_	19	advmod	_	_
+27	que	que	ADP	IN	_	29	case	_	_
+28	les	le	DET	DT	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	29	det	_	_
+29	plantes	plante	NOUN	NN	Gender=Fem|Number=Plur	26	obl	_	_
+30	provenant	provenir	VERB	VBG	Tense=Pres|VerbForm=Part	29	acl	_	_
+31	de	de	ADP	IN	_	32	case	_	_
+32	graines	graine	NOUN	NN	Gender=Fem|Number=Plur	30	obl	_	_
+33	de	de	ADP	IN	_	35	case	_	_
+34	l'	le	DET	DT	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	35	det	_	SpaceAfter=No
+35	espace	espace	NOUN	NN	Gender=Masc|Number=Sing	32	nmod	_	_
+36	(	(	PUNCT	(	_	39	punct	_	SpaceAfter=No
+37	un	un	DET	DT	Definite=Ind|ExtPos=ADV|Gender=Masc|Number=Sing|PronType=Art	39	advmod	_	_
+38	peu	peu	NOUN	NN	Gender=Masc|Number=Sing	37	fixed	_	_
+39	plus	plus	ADV	RBR	ExtPos=PRON	30	appos	_	_
+40	de	de	ADP	IN	_	42	case	_	_
+41	66	66	NUM	CD	_	42	nummod	_	SpaceAfter=No
+42	%	%	SYM	SYM	_	39	obl:arg	_	SpaceAfter=No
+43	)	)	PUNCT	)	_	39	punct	_	SpaceAfter=No
+44	.	.	PUNCT	.	_	19	punct	_	_
+
+# sent_id = w01095091
+# parallel_id = pud/w01095091
+# text = Depuis l'empereur Meiji, il était coutume d'avoir un empereur par époque et de renommer chaque empereur après sa mort en utilisant le nom de l'époque pendant laquelle il a régné.
+# text_en = Since Emperor Meiji, it has been customary to have one era per Emperor and to rename each Emperor after his death using the name of the era over which he presided.
+1	Depuis	depuis	ADP	IN	_	3	case	_	wordform=depuis
+2	l'	le	DET	DT	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	3	det	_	SpaceAfter=No
+3	empereur	empereur	NOUN	NN	Gender=Masc|Number=Sing	8	obl	_	_
+4	Meiji	Meiji	PROPN	NNP	Gender=Masc|Number=Sing	3	appos	_	SpaceAfter=No
+5	,	,	PUNCT	,	_	3	punct	_	_
+6	il	lui	PRON	PRP	Gender=Masc|Number=Sing|Person=3|PronType=Prs	8	expl:subj	_	_
+7	était	être	AUX	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	8	cop	_	_
+8	coutume	coutume	NOUN	NN	Gender=Fem|Number=Sing	0	root	_	_
+9	d'	de	ADP	IN	_	10	mark	_	SpaceAfter=No
+10	avoir	avoir	VERB	VB	VerbForm=Inf	8	xcomp	_	_
+11	un	un	DET	DT	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	12	det	_	_
+12	empereur	empereur	NOUN	NN	Gender=Masc|Number=Sing	10	obj	_	_
+13	par	par	ADP	IN	_	14	case	_	_
+14	époque	époque	NOUN	NN	Gender=Fem|Number=Sing	10	obl	_	_
+15	et	et	CCONJ	CC	_	17	cc	_	_
+16	de	de	ADP	IN	_	17	mark	_	_
+17	renommer	renommer	VERB	VB	VerbForm=Inf	10	conj	_	_
+18	chaque	chaque	ADJ	JJ	Gender=Masc|Number=Sing	19	amod	_	_
+19	empereur	empereur	NOUN	NN	Gender=Masc|Number=Sing	17	obj	_	_
+20	après	après	ADP	IN	_	22	case	_	_
+21	sa	son	DET	DTP$	Gender=Fem|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=3|Poss=Yes|PronType=Prs	22	det	_	_
+22	mort	mort	NOUN	NN	Gender=Fem|Number=Sing	17	obl	_	_
+23	en	en	ADP	IN	_	24	mark	_	_
+24	utilisant	utiliser	VERB	VBG	Tense=Pres|VerbForm=Part	17	advcl	_	_
+25	le	le	DET	DT	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	26	det	_	_
+26	nom	nom	NOUN	NN	Gender=Masc|Number=Sing	24	obj	_	_
+27	de	de	ADP	IN	_	29	case	_	_
+28	l'	le	DET	DT	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	29	det	_	SpaceAfter=No
+29	époque	époque	NOUN	NN	Gender=Fem|Number=Sing	26	nmod	_	_
+30	pendant	pendant	ADP	IN	_	31	case	_	_
+31	laquelle	lequel	PRON	WP	Gender=Fem|Number=Sing|PronType=Rel	34	obl	_	_
+32	il	lui	PRON	PRP	Gender=Masc|Number=Sing|Person=3|PronType=Prs	34	nsubj	_	_
+33	a	avoir	AUX	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	34	aux:tense	_	_
+34	régné	régner	VERB	VBN	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	29	acl:relcl	_	SpaceAfter=No
+35	.	.	PUNCT	.	_	8	punct	_	_
+
+# sent_id = w04007021
+# parallel_id = pud/w04007021
+# text = Bien que cela n'ait pas résolu le conflit, la victoire française à la bataille de Marengo a forcé les Autrichiens à abandonner l'Italie pour la deuxième fois.
+# text_en = Although not a resolver of the conflict, the French victory at the Battle of Marengo forced the Austrians to give Italy up for the second time.
+1	Bien	bien	ADV	RB	ExtPos=SCONJ	7	mark	_	wordform=bien
+2	que	que	SCONJ	IN	_	1	fixed	_	_
+3	cela	cela	PRON	PDEM	PronType=Dem	7	nsubj	_	_
+4	n'	ne	ADV	RB	Polarity=Neg	7	advmod	_	SpaceAfter=No
+5	ait	avoir	AUX	VBC	Mood=Sub|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	7	aux:tense	_	_
+6	pas	pas	ADV	RB	Polarity=Neg	7	advmod	_	_
+7	résolu	résoudre	VERB	VBN	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	20	advcl	_	_
+8	le	le	DET	DT	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	9	det	_	_
+9	conflit	conflit	NOUN	NN	Gender=Masc|Number=Sing	7	obj	_	SpaceAfter=No
+10	,	,	PUNCT	,	_	7	punct	_	_
+11	la	le	DET	DT	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	12	det	_	_
+12	victoire	victoire	NOUN	NN	Gender=Fem|Number=Sing	20	nsubj	_	_
+13	française	français	ADJ	JJ	Gender=Fem|Number=Sing	12	amod	_	_
+14	à	à	ADP	IN	_	16	case	_	_
+15	la	le	DET	DT	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	16	det	_	_
+16	bataille	bataille	NOUN	NN	Gender=Fem|Number=Sing	12	nmod	_	_
+17	de	de	ADP	IN	_	18	case	_	_
+18	Marengo	Marengo	PROPN	NNP	Number=Sing	16	nmod	_	_
+19	a	avoir	AUX	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	20	aux:tense	_	_
+20	forcé	forcer	VERB	VBN	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	0	root	_	_
+21	les	le	DET	DT	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	22	det	_	_
+22	Autrichiens	autrichien	NOUN	NN	Gender=Masc|Number=Plur	20	obj	_	wordform=autrichiens
+23	à	à	ADP	IN	_	24	mark	_	_
+24	abandonner	abandonner	VERB	VB	VerbForm=Inf	20	xcomp	_	_
+25	l'	le	DET	DT	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	26	det	_	SpaceAfter=No
+26	Italie	Italie	PROPN	NNP	Gender=Fem|Number=Sing	24	obj	_	_
+27	pour	pour	ADP	IN	_	30	case	_	_
+28	la	le	DET	DT	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	30	det	_	_
+29	deuxième	deuxième	ADJ	JJ	Gender=Fem|Number=Sing	30	amod	_	_
+30	fois	fois	NOUN	NN	Gender=Fem|Number=Sing	24	obl	_	SpaceAfter=No
+31	.	.	PUNCT	.	_	20	punct	_	_
+
+# newdoc id = w03006
+# sent_id = w03006024
+# parallel_id = pud/w03006024
+# text = Au Moyen Âge, la plupart des fidèles n'avaient pas accès à la Bible dans leur langue maternelle.
+# text_en = In the Middle Ages, most Christians did not have access to the Bible in their mother tongue.
+1-2	Au	_	_	_	_	_	_	_	_
+1	À	à	ADP	INDT	_	4	case	_	wordform=à
+2	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	4	det	_	_
+3	Moyen	moyen	ADJ	JJ	Gender=Masc|Number=Sing	4	amod	_	Proper=True|wordform=moyen
+4	Âge	âge	NOUN	NN	Gender=Masc|Number=Sing	12	obl	_	Proper=True|SpaceAfter=No|wordform=âge
+5	,	,	PUNCT	,	_	4	punct	_	_
+6	la	le	DET	DT	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	7	det	_	_
+7	plupart	plupart	NOUN	NN	Gender=Fem|Number=Sing	12	nsubj	_	_
+8-9	des	_	_	_	_	_	_	_	_
+8	de	de	ADP	INDT	_	10	case	_	_
+9	les	le	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	10	det	_	_
+10	fidèles	fidèle	NOUN	NN	Gender=Masc|Number=Plur	7	nmod	_	_
+11	n'	ne	ADV	RB	Polarity=Neg	12	advmod	_	SpaceAfter=No
+12	avaient	avoir	VERB	VBC	Mood=Ind|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin	0	root	_	_
+13	pas	pas	ADV	RB	Polarity=Neg	12	advmod	_	_
+14	accès	accès	NOUN	NN	Gender=Masc|Number=Sing	12	obj	_	_
+15	à	à	ADP	IN	_	17	case	_	_
+16	la	le	DET	DT	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	17	det	_	_
+17	Bible	bible	NOUN	NN	Gender=Fem|Number=Sing	14	nmod	_	Proper=True|wordform=bible
+18	dans	dans	ADP	IN	_	20	case	_	_
+19	leur	son	DET	DTP$	Gender=Fem|Number=Sing|Number[psor]=Plur|Person=3|Person[psor]=3|Poss=Yes|PronType=Prs	20	det	_	_
+20	langue	langue	NOUN	NN	Gender=Fem|Number=Sing	12	obl	_	_
+21	maternelle	maternel	ADJ	JJ	Gender=Fem|Number=Sing	20	amod	_	SpaceAfter=No
+22	.	.	PUNCT	.	_	12	punct	_	_
+
+# newdoc id = n01110
+# sent_id = n01110006
+# parallel_id = pud/n01110006
+# text = Un investisseur qui a acheté £10 000 d'obligations, et qui a un peu de chance, pourrait espérer recevoir £125 de rendements par an.
+# text_en = An investor with average luck and £10,000 in bonds could expect to receive £125 in prizes per year.
+1	Un	un	DET	DT	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	2	det	_	wordform=un
+2	investisseur	investisseur	NOUN	NN	Gender=Masc|Number=Sing	19	nsubj	_	_
+3	qui	qui	PRON	WP	PronType=Rel	5	nsubj	_	_
+4	a	avoir	AUX	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	aux:tense	_	_
+5	acheté	acheter	VERB	VBN	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	2	acl:relcl	_	_
+6	£	£	SYM	SYM	_	5	obj	_	SpaceAfter=No
+7	10 000	10 000	NUM	CD	_	6	nummod	_	_
+8	d'	de	ADP	IN	_	9	case	_	SpaceAfter=No
+9	obligations	obligation	NOUN	NN	Gender=Fem|Number=Plur	6	nmod	_	SpaceAfter=No
+10	,	,	PUNCT	,	_	13	punct	_	_
+11	et	et	CCONJ	CC	_	13	cc	_	_
+12	qui	qui	PRON	WP	PronType=Rel	13	nsubj	_	_
+13	a	avoir	VERB	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	conj	_	_
+14	un	un	DET	DT	Definite=Ind|ExtPos=PRON|Gender=Masc|Number=Sing|PronType=Art	13	obj	_	_
+15	peu	peu	NOUN	NN	Gender=Masc|Number=Sing	14	fixed	_	_
+16	de	de	ADP	IN	_	17	case	_	_
+17	chance	chance	NOUN	NN	Gender=Fem|Number=Sing	14	obl:arg	_	SpaceAfter=No
+18	,	,	PUNCT	,	_	13	punct	_	_
+19	pourrait	pouvoir	VERB	VBC	Mood=Cnd|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+20	espérer	espérer	VERB	VB	VerbForm=Inf	19	xcomp	_	_
+21	recevoir	recevoir	VERB	VB	VerbForm=Inf	20	xcomp	_	_
+22	£	£	SYM	SYM	_	21	obj	_	SpaceAfter=No
+23	125	125	NUM	CD	_	22	nummod	_	_
+24	de	de	ADP	IN	_	25	case	_	_
+25	rendements	rendement	NOUN	NN	Gender=Masc|Number=Plur	22	nmod	_	_
+26	par	par	ADP	IN	_	27	case	_	_
+27	an	an	NOUN	NN	Gender=Masc|Number=Sing	21	obl	_	SpaceAfter=No
+28	.	.	PUNCT	.	_	19	punct	_	_
+
+# sent_id = w01065021
+# parallel_id = pud/w01065021
+# text = La première mention historique de la ville se trouve sur une inscription, située sur des territoires conquis, dans le temple de Thoutmôsis à Karnak.
+# text_en = The oldest known historical reference to the city is to be found on an inscription of conquered sites at Thutmose's temple at Karnak.
+1	La	le	DET	DT	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	3	det	_	wordform=la
+2	première	premier	ADJ	JJ	Gender=Fem|Number=Sing	3	amod	_	_
+3	mention	mention	NOUN	NN	Gender=Fem|Number=Sing	9	nsubj	_	_
+4	historique	historique	ADJ	JJ	Gender=Fem|Number=Sing	3	amod	_	_
+5	de	de	ADP	IN	_	7	case	_	_
+6	la	le	DET	DT	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	7	det	_	_
+7	ville	ville	NOUN	NN	Gender=Fem|Number=Sing	3	nmod	_	_
+8	se	soi	PRON	PRP	Person=3|PronType=Prs|Reflex=Yes	9	expl:pv	_	_
+9	trouve	trouver	VERB	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+10	sur	sur	ADP	IN	_	12	case	_	_
+11	une	un	DET	DT	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	12	det	_	_
+12	inscription	inscription	NOUN	NN	Gender=Fem|Number=Sing	9	obl	_	SpaceAfter=No
+13	,	,	PUNCT	,	_	14	punct	_	_
+14	située	situer	VERB	VBN	Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part	12	acl	_	_
+15	sur	sur	ADP	IN	_	17	case	_	_
+16	des	un	DET	DT	Definite=Ind|Gender=Masc|Number=Plur|PronType=Art	17	det	_	_
+17	territoires	territoire	NOUN	NN	Gender=Masc|Number=Plur	14	obl	_	_
+18	conquis	conquis	ADJ	JJ	Gender=Masc|Number=Plur	17	amod	_	SpaceAfter=No
+19	,	,	PUNCT	,	_	22	punct	_	_
+20	dans	dans	ADP	IN	_	22	case	_	_
+21	le	le	DET	DT	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	22	det	_	_
+22	temple	temple	NOUN	NN	Gender=Masc|Number=Sing	14	obl	_	_
+23	de	de	ADP	IN	_	24	case	_	_
+24	Thoutmôsis	Thoutmôsis	PROPN	NNP	Gender=Masc|Number=Sing	22	nmod	_	_
+25	à	à	ADP	IN	_	26	case	_	_
+26	Karnak	Karnak	PROPN	NNP	Number=Sing	22	nmod	_	SpaceAfter=No
+27	.	.	PUNCT	.	_	9	punct	_	_
+
+# sent_id = n01118017
+# parallel_id = pud/n01118017
+# text = Le cinéma avait changé si radicalement que Hollywood a aliéné le public familial.
+# text_en = "Cinema had changed so drastically that Hollywood had alienated the family audience."
+1	Le	le	DET	DT	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	2	det	_	wordform=le
+2	cinéma	cinéma	NOUN	NN	Gender=Masc|Number=Sing	4	nsubj	_	_
+3	avait	avoir	AUX	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	4	aux:tense	_	_
+4	changé	changer	VERB	VBN	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	0	root	_	_
+5	si	si	ADV	RB	_	6	advmod	_	_
+6	radicalement	radicalement	ADV	RB	_	4	advmod	_	_
+7	que	que	SCONJ	IN	_	10	mark	_	_
+8	Hollywood	Hollywood	PROPN	NNP	Number=Sing	10	nsubj	_	_
+9	a	avoir	AUX	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	10	aux:tense	_	_
+10	aliéné	aliéner	VERB	VBN	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	4	xcomp	_	_
+11	le	le	DET	DT	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	12	det	_	_
+12	public	public	NOUN	NN	Gender=Masc|Number=Sing	10	obj	_	_
+13	familial	familial	ADJ	JJ	Gender=Masc|Number=Sing	12	amod	_	SpaceAfter=No
+14	.	.	PUNCT	.	_	4	punct	_	_
+
+# sent_id = n01109022
+# parallel_id = pud/n01109022
+# text = Sinon, ce tarif normal ou prépayé est-il cher ?
+# text_en = Or is it an expensive standard or prepayment tariff?
+1	Sinon	sinon	ADV	RB	_	10	discourse	_	SpaceAfter=No|wordform=sinon
+2	,	,	PUNCT	,	_	1	punct	_	_
+3	ce	ce	DET	DT	Gender=Masc|Number=Sing|PronType=Dem	4	det	_	_
+4	tarif	tarif	NOUN	NN	Gender=Masc|Number=Sing	10	nsubj	_	_
+5	normal	normal	ADJ	JJ	Gender=Masc|Number=Sing	4	amod	_	_
+6	ou	ou	CCONJ	CC	_	7	cc	_	_
+7	prépayé	prépayé	ADJ	JJ	Gender=Masc|Number=Sing	5	conj	_	_
+8	est	être	AUX	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	10	cop	_	SpaceAfter=No
+9	-il	lui	PRON	PRP	Gender=Masc|Number=Sing|Person=3|PronType=Prs	10	expl:subj	_	_
+10	cher	cher	ADJ	JJ	Gender=Masc|Number=Sing	0	root	_	_
+11	?	?	PUNCT	.	_	10	punct	_	_
+
+# sent_id = w03004107
+# parallel_id = pud/w03004107
+# text = Cependant, Pyrrhus se voit contraint de partir de Sicile pour s'occuper d'autres affaires en Italie méridionale.
+# text_en = However, Pyrrhus was forced to leave Sicily in order to attend to business in southern Italy.
+1	Cependant	cependant	ADV	RB	_	5	advmod	_	SpaceAfter=No|wordform=cependant
+2	,	,	PUNCT	,	_	1	punct	_	_
+3	Pyrrhus	Pyrrhus	PROPN	NNP	Gender=Masc|Number=Sing	5	nsubj	_	_
+4	se	soi	PRON	PRP	Person=3|PronType=Prs|Reflex=Yes	5	obj	_	_
+5	voit	voir	VERB	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+6	contraint	contraint	ADJ	JJ	Gender=Masc|Number=Sing	5	xcomp	_	_
+7	de	de	ADP	IN	_	8	mark	_	_
+8	partir	partir	VERB	VB	VerbForm=Inf	6	xcomp	_	_
+9	de	de	ADP	IN	_	10	case	_	_
+10	Sicile	Sicile	PROPN	NNP	Gender=Fem|Number=Sing	8	obl	_	_
+11	pour	pour	ADP	IN	_	13	mark	_	_
+12	s'	soi	PRON	PRP	Person=3|PronType=Prs|Reflex=Yes	13	expl:pv	_	SpaceAfter=No
+13	occuper	occuper	VERB	VB	VerbForm=Inf	6	advcl	_	_
+14	d'	de	ADP	IN	_	16	case	_	SpaceAfter=No
+15	autres	autre	ADJ	JJ	Gender=Fem|Number=Plur	16	amod	_	_
+16	affaires	affaire	NOUN	NN	Gender=Fem|Number=Plur	13	obl	_	_
+17	en	en	ADP	IN	_	18	case	_	_
+18	Italie	Italie	PROPN	NNP	Gender=Fem|Number=Sing	13	obl	_	_
+19	méridionale	méridional	ADJ	JJ	Gender=Fem|Number=Sing	18	amod	_	SpaceAfter=No
+20	.	.	PUNCT	.	_	5	punct	_	_
+
+# newdoc id = w03010
+# sent_id = w03010096
+# parallel_id = pud/w03010096
+# text = Pour se changer les idées, le couple Remi part en Suisse durant une grande partie de l'été 1947.
+# text_en = To get away from it all, the Remis resided in Switzerland for most of summer 1947.
+1	Pour	pour	ADP	IN	_	3	mark	_	wordform=pour
+2	se	soi	PRON	PRP	Person=3|PronType=Prs|Reflex=Yes	3	iobj	_	_
+3	changer	changer	VERB	VB	VerbForm=Inf	10	advcl	_	_
+4	les	le	DET	DT	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	5	det	_	_
+5	idées	idée	NOUN	NN	Gender=Fem|Number=Plur	3	obj	_	SpaceAfter=No
+6	,	,	PUNCT	,	_	3	punct	_	_
+7	le	le	DET	DT	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	8	det	_	_
+8	couple	couple	NOUN	NN	Gender=Masc|Number=Sing	10	nsubj	_	_
+9	Remi	Remi	PROPN	NNP	Number=Sing	8	appos	_	_
+10	part	partir	VERB	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+11	en	en	ADP	IN	_	12	case	_	_
+12	Suisse	Suisse	PROPN	NNP	Gender=Fem|Number=Sing	10	obl	_	_
+13	durant	durant	ADP	IN	_	16	case	_	_
+14	une	un	DET	DT	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	16	det	_	_
+15	grande	grand	ADJ	JJ	Gender=Fem|Number=Sing	16	amod	_	_
+16	partie	partie	NOUN	NN	Gender=Fem|Number=Sing	10	obl	_	_
+17	de	de	ADP	IN	_	19	case	_	_
+18	l'	le	DET	DT	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	19	det	_	SpaceAfter=No
+19	été	été	NOUN	NN	Gender=Masc|Number=Sing	16	nmod	_	_
+20	1947	1947	NUM	CD	_	19	nmod	_	SpaceAfter=No
+21	.	.	PUNCT	.	_	10	punct	_	_
+
+# newdoc id = n03006
+# sent_id = n03006003
+# parallel_id = pud/n03006003
+# text = Quelles sont les limites qui peuvent être opposées à l'expression de convictions religieuses dans les entreprises privées ?
+# text_en = What are the limits that could inhibit the expression of religious beliefs in private companies?
+1	Quelles	quel	ADJ	_	Gender=Fem|Number=Plur	0	root	_	wordform=quelles
+2	sont	être	AUX	VBC	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	1	cop	_	_
+3	les	le	DET	DT	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	4	det	_	_
+4	limites	limite	NOUN	NN	Gender=Fem|Number=Plur	1	nsubj	_	_
+5	qui	qui	PRON	WP	PronType=Rel	6	nsubj	_	_
+6	peuvent	pouvoir	VERB	VBC	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	4	acl:relcl	_	_
+7	être	être	AUX	VB	VerbForm=Inf	8	aux:pass	_	_
+8	opposées	opposer	VERB	VBN	Gender=Fem|Number=Plur|Tense=Past|VerbForm=Part	6	xcomp	_	_
+9	à	à	ADP	IN	_	11	case	_	_
+10	l'	le	DET	DT	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	11	det	_	SpaceAfter=No
+11	expression	expression	NOUN	NN	Gender=Fem|Number=Sing	8	obl	_	_
+12	de	de	ADP	IN	_	13	case	_	_
+13	convictions	conviction	NOUN	NN	Gender=Fem|Number=Plur	11	nmod	_	_
+14	religieuses	religieux	ADJ	JJ	Gender=Fem|Number=Plur	13	amod	_	_
+15	dans	dans	ADP	IN	_	17	case	_	_
+16	les	le	DET	DT	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	17	det	_	_
+17	entreprises	entreprise	NOUN	NN	Gender=Fem|Number=Plur	1	nmod	_	_
+18	privées	privé	ADJ	JJ	Gender=Fem|Number=Plur	17	amod	_	_
+19	?	?	PUNCT	.	_	1	punct	_	_
+
+# newdoc id = n04008
+# sent_id = n04008007
+# parallel_id = pud/n04008007
+# text = Les étudiants de l'université LUISS ont été informés au cours d'une réunion qui a eu lieu à Rome.
+# text_en = Students at LUISS University were told during the course of a meeting which took place in Rome.
+1	Les	le	DET	DT	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	2	det	_	wordform=les
+2	étudiants	étudiant	NOUN	NN	Gender=Masc|Number=Plur	9	nsubj:pass	_	_
+3	de	de	ADP	IN	_	5	case	_	_
+4	l'	le	DET	DT	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	5	det	_	SpaceAfter=No
+5	université	université	NOUN	NN	Gender=Fem|Number=Sing	2	nmod	_	_
+6	LUISS	LUISS	PROPN	NNP	Number=Sing	5	appos	_	_
+7	ont	avoir	AUX	VBC	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	9	aux:tense	_	_
+8	été	être	AUX	VBN	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	9	aux:pass	_	_
+9	informés	informer	VERB	VBN	Gender=Masc|Number=Plur|Tense=Past|VerbForm=Part	0	root	_	_
+10-11	au	_	_	_	_	_	_	_	_
+10	à	à	ADP	INDT	_	12	case	_	_
+11	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	12	det	_	_
+12	cours	cours	NOUN	NN	Gender=Masc|Number=Sing	9	obl	_	_
+13	d'	de	ADP	IN	_	15	case	_	SpaceAfter=No
+14	une	un	DET	DT	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	15	det	_	_
+15	réunion	réunion	NOUN	NN	Gender=Fem|Number=Sing	12	nmod	_	_
+16	qui	qui	PRON	WP	PronType=Rel	18	nsubj	_	_
+17	a	avoir	AUX	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	18	aux:tense	_	_
+18	eu	avoir	VERB	VBN	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	15	acl:relcl	_	_
+19	lieu	lieu	NOUN	NN	Gender=Masc|Number=Sing	18	obj	_	_
+20	à	à	ADP	IN	_	21	case	_	_
+21	Rome	Rome	PROPN	NNP	Number=Sing	18	obl	_	SpaceAfter=No
+22	.	.	PUNCT	.	_	9	punct	_	_
+
+# sent_id = w01073054
+# parallel_id = pud/w01073054
+# text = Stephen Wheeler, son éditeur, était exigeant mais le besoin d'écrire de Kipling était irrépressible.
+# text_en = Stephen Wheeler, the editor, worked Kipling hard, but Kipling's need to write was unstoppable.
+1	Stephen	Stephen	PROPN	NNP	Gender=Masc|Number=Sing	8	nsubj	_	_
+2	Wheeler	Wheeler	PROPN	NNP	Gender=Masc|Number=Sing	1	flat:name	_	SpaceAfter=No
+3	,	,	PUNCT	,	_	5	punct	_	_
+4	son	son	DET	DTP$	Gender=Masc|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=3|Poss=Yes|PronType=Prs	5	det	_	_
+5	éditeur	éditeur	NOUN	NN	Gender=Masc|Number=Sing	1	appos	_	SpaceAfter=No
+6	,	,	PUNCT	,	_	5	punct	_	_
+7	était	être	AUX	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	8	cop	_	_
+8	exigeant	exigeant	ADJ	JJ	Gender=Masc|Number=Sing	0	root	_	_
+9	mais	mais	CCONJ	CC	_	17	cc	_	_
+10	le	le	DET	DT	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	11	det	_	_
+11	besoin	besoin	NOUN	NN	Gender=Masc|Number=Sing	17	nsubj	_	_
+12	d'	de	ADP	IN	_	13	mark	_	SpaceAfter=No
+13	écrire	écrire	VERB	VB	VerbForm=Inf	11	xcomp	_	_
+14	de	de	ADP	IN	_	15	case	_	_
+15	Kipling	Kipling	PROPN	NNP	Gender=Masc|Number=Sing	11	nmod	_	_
+16	était	être	AUX	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	17	cop	_	_
+17	irrépressible	irrépressible	ADJ	JJ	Gender=Masc|Number=Sing	8	conj	_	SpaceAfter=No
+18	.	.	PUNCT	.	_	8	punct	_	_
+
+# sent_id = w01022055
+# parallel_id = pud/w01022055
+# text = En danois, le mot peut aussi désigner des lagons peu profonds.
+# text_en = In Danish, the word may even apply to shallow lagoons.
+1	En	en	ADP	IN	_	2	case	_	wordform=en
+2	danois	danois	NOUN	NN	Gender=Masc|Number=Sing	6	obl	_	SpaceAfter=No
+3	,	,	PUNCT	,	_	2	punct	_	_
+4	le	le	DET	DT	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	5	det	_	_
+5	mot	mot	NOUN	NN	Gender=Masc|Number=Sing	6	nsubj	_	_
+6	peut	pouvoir	VERB	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+7	aussi	aussi	ADV	RB	_	6	advmod	_	_
+8	désigner	désigner	VERB	VB	VerbForm=Inf	6	xcomp	_	_
+9	des	un	DET	DT	Definite=Ind|Gender=Masc|Number=Plur|PronType=Art	10	det	_	_
+10	lagons	lagon	NOUN	NN	Gender=Masc|Number=Plur	8	obj	_	_
+11	peu	peu	ADV	RB	_	12	advmod	_	_
+12	profonds	profond	ADJ	JJ	Gender=Masc|Number=Plur	10	amod	_	SpaceAfter=No
+13	.	.	PUNCT	.	_	6	punct	_	_
+
+# newdoc id = w03003
+# sent_id = w03003023
+# parallel_id = pud/w03003023
+# text = Von Bellingshausen voit l'Antarctique le 27 janvier 1820, trois jours avant que Bransfield aperçoive la terre, et dix mois avant que ne le fasse Palmer, en novembre 1820.
+# text_en = Von Bellingshausen sighted Antarctica on the 27th of January 1820, three days before Bransfield sighted land, and ten months before Palmer did so in November 1820.
+1	Von	Von	PROPN	NNP	_	3	nsubj	_	Proper=True
+2	Bellingshausen	Bellingshausen	PROPN	NNP	Gender=Masc|Number=Sing	1	flat:name	_	_
+3	voit	voir	VERB	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+4	l'	le	DET	DT	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	5	det	_	SpaceAfter=No
+5	Antarctique	Antarctique	PROPN	NNP	Gender=Masc|Number=Sing	3	obj	_	_
+6	le	le	DET	DT	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	7	det	_	_
+7	27	27	NUM	CD	_	3	obl:mod	_	_
+8	janvier	janvier	NOUN	NNP	Gender=Masc|Number=Sing	7	nmod	_	_
+9	1820	1820	NUM	CD	_	8	nmod	_	SpaceAfter=No
+10	,	,	PUNCT	,	_	16	punct	_	_
+11	trois	trois	NUM	CD	_	12	nummod	_	_
+12	jours	jour	NOUN	NN	Gender=Masc|Number=Plur	13	obl:mod	_	_
+13	avant	avant	ADV	RB	_	16	mark	_	_
+14	que	que	SCONJ	IN	_	16	mark	_	_
+15	Bransfield	Bransfield	PROPN	NNP	Gender=Masc|Number=Sing	16	nsubj	_	_
+16	aperçoive	apercevoir	VERB	VBC	Mood=Sub|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	advcl	_	_
+17	la	le	DET	DT	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	18	det	_	_
+18	terre	terre	NOUN	NN	Gender=Fem|Number=Sing	16	obj	_	SpaceAfter=No
+19	,	,	PUNCT	,	_	27	punct	_	_
+20	et	et	CCONJ	CC	_	27	cc	_	_
+21	dix	dix	NUM	CD	_	22	nummod	_	_
+22	mois	mois	NOUN	NN	Gender=Masc|Number=Plur	23	obl:mod	_	_
+23	avant	avant	ADV	RB	_	27	mark	_	_
+24	que	que	SCONJ	IN	_	27	mark	_	_
+25	ne	ne	ADV	RB	Polarity=Neg	27	advmod	_	_
+26	le	lui	PRON	PRP	Gender=Masc|Number=Sing|Person=3|PronType=Prs	27	obj	_	_
+27	fasse	faire	VERB	VBC	Mood=Sub|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	16	conj	_	_
+28	Palmer	Palmer	PROPN	NNP	Gender=Masc|Number=Sing	27	nsubj	_	SpaceAfter=No
+29	,	,	PUNCT	,	_	31	punct	_	_
+30	en	en	ADP	IN	_	31	case	_	_
+31	novembre	novembre	NOUN	NNP	Gender=Masc|Number=Sing	27	obl	_	_
+32	1820	1820	NUM	CD	_	31	nmod	_	SpaceAfter=No
+33	.	.	PUNCT	.	_	3	punct	_	_
+
+# sent_id = n01025045
+# parallel_id = pud/n01025045
+# text = A travers l'histoire, le marché international du cheveu a toujours eu une connotation politique, déclare Tarlo.
+# text_en = Throughout history, the international hair market has always had a political dimension, says Tarlo.
+1	A	à	ADP	IN	ExtPos=ADP	4	case	_	wordform=à
+2	travers	travers	NOUN	NN	Gender=Masc|Number=Sing	1	fixed	_	_
+3	l'	le	DET	DT	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	4	det	_	SpaceAfter=No
+4	histoire	histoire	NOUN	NN	Gender=Fem|Number=Sing	14	obl	_	SpaceAfter=No
+5	,	,	PUNCT	,	_	4	punct	_	_
+6	le	le	DET	DT	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	7	det	_	_
+7	marché	marché	NOUN	NN	Gender=Masc|Number=Sing	14	nsubj	_	_
+8	international	international	ADJ	JJ	Gender=Masc|Number=Sing	7	amod	_	_
+9-10	du	_	_	_	_	_	_	_	_
+9	de	de	ADP	INDT	_	11	case	_	_
+10	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	11	det	_	_
+11	cheveu	cheveu	NOUN	NN	Gender=Masc|Number=Sing	7	nmod	_	_
+12	a	avoir	AUX	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	14	aux:tense	_	_
+13	toujours	toujours	ADV	RB	_	14	advmod	_	_
+14	eu	avoir	VERB	VBN	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	19	parataxis	_	_
+15	une	un	DET	DT	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	16	det	_	_
+16	connotation	connotation	NOUN	NN	Gender=Fem|Number=Sing	14	obj	_	_
+17	politique	politique	ADJ	JJ	Gender=Fem|Number=Sing	16	amod	_	SpaceAfter=No
+18	,	,	PUNCT	,	_	14	punct	_	_
+19	déclare	déclarer	VERB	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+20	Tarlo	Tarlo	PROPN	NNP	Number=Sing	19	nsubj	_	SpaceAfter=No
+21	.	.	PUNCT	.	_	19	punct	_	_
+
+# sent_id = n01134020
+# parallel_id = pud/n01134020
+# text = Mais ce n'est que lorsque l'Agence américaine de protection de l'environnement a alerté le monde que cette question a été abordée.
+# text_en = But it only came forward after the U.S. Environmental Protection Agency alerted the world to the issue.
+1	Mais	mais	CCONJ	CC	_	4	discourse	_	wordform=mais
+2	ce	ce	PRON	PDEM	PronType=Dem	4	expl:subj	_	_
+3	n'	ne	ADV	RB	Polarity=Neg	4	advmod	_	SpaceAfter=No
+4	est	être	VERB	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+5	que	que	ADV	RB	_	4	advmod	_	_
+6	lorsque	lorsque	SCONJ	IN	_	16	mark	_	_
+7	l'	le	DET	DT	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	8	det	_	SpaceAfter=No
+8	Agence	agence	NOUN	NN	Gender=Fem|Number=Sing	16	nsubj	_	Proper=True|wordform=agence
+9	américaine	américain	ADJ	JJ	Gender=Fem|Number=Sing	8	amod	_	Proper=True
+10	de	de	ADP	IN	_	11	case	_	Proper=True
+11	protection	protection	NOUN	NN	Gender=Fem|Number=Sing	8	nmod	_	Proper=True
+12	de	de	ADP	IN	_	14	case	_	Proper=True
+13	l'	le	DET	DT	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	14	det	_	Proper=True|SpaceAfter=No
+14	environnement	environnement	NOUN	NN	Gender=Masc|Number=Sing	11	nmod	_	Proper=True
+15	a	avoir	AUX	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	16	aux:tense	_	_
+16	alerté	alerter	VERB	VBN	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	4	advcl	_	_
+17	le	le	DET	DT	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	18	det	_	_
+18	monde	monde	NOUN	NN	Gender=Masc|Number=Sing	16	obj	_	_
+19	que	que	ADP	IN	_	24	mark	_	_
+20	cette	ce	DET	DT	Gender=Fem|Number=Sing|PronType=Dem	21	det	_	_
+21	question	question	NOUN	NN	Gender=Fem|Number=Sing	24	nsubj:pass	_	_
+22	a	avoir	AUX	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	24	aux:tense	_	_
+23	été	être	AUX	VBN	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	24	aux:pass	_	_
+24	abordée	aborder	VERB	VBN	Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part	4	acl:relcl	_	SpaceAfter=No
+25	.	.	PUNCT	.	_	4	punct	_	_
+
+# newdoc id = w01127
+# sent_id = w01127071
+# parallel_id = pud/w01127071
+# text = Son album Wild West (1981) a été l'une de ses meilleures ventes
+# text_en = Her 1981 album Wild West was one of her biggest sellers.
+1	Son	son	DET	DTP$	Gender=Masc|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=3|Poss=Yes|PronType=Prs	2	det	_	wordform=son
+2	album	album	NOUN	NN	Gender=Masc|Number=Sing	11	nsubj	_	_
+3	Wild	Wild	X	FW	Foreign=Yes	2	appos	_	Proper=True
+4	West	West	X	FW	Foreign=Yes	3	flat:foreign	_	Proper=True
+5	(	(	PUNCT	(	_	6	punct	_	SpaceAfter=No
+6	1981	1981	NUM	CD	_	2	nmod	_	SpaceAfter=No
+7	)	)	PUNCT	)	_	6	punct	_	_
+8	a	avoir	AUX	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	11	aux:tense	_	_
+9	été	être	AUX	VBN	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	11	cop	_	_
+10	l'	le	DET	DT	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	11	det	_	SpaceAfter=No
+11	une	une	NOUN	NN	Gender=Fem|Number=Sing	0	root	_	_
+12	de	de	ADP	IN	_	15	case	_	_
+13	ses	son	DET	DTP$	Gender=Fem|Number=Plur|Number[psor]=Sing|Person=3|Person[psor]=3|Poss=Yes|PronType=Prs	15	det	_	_
+14	meilleures	meilleur	ADJ	JJR	Gender=Fem|Number=Plur	15	amod	_	_
+15	ventes	vente	NOUN	NN	Gender=Fem|Number=Plur	11	nmod	_	_
+
+# newdoc id = w01036
+# sent_id = w01036044
+# parallel_id = pud/w01036044
+# text = La Papouasie-Nouvelle-Guinée est souvent considérée comme le pays où les femmes subissent le plus de violences.
+# text_en = Papua New Guinea is often labelled as potentially the worst place in the world for gender violence.
+1	La	le	DET	DT	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	2	det	_	wordform=la
+2	Papouasie-Nouvelle-Guinée	Papouasie-Nouvelle-Guinée	PROPN	NNP	Gender=Fem|Number=Sing	5	nsubj:pass	_	_
+3	est	être	AUX	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	aux:pass	_	_
+4	souvent	souvent	ADV	RB	_	5	advmod	_	_
+5	considérée	considérer	VERB	VBN	Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part	0	root	_	_
+6	comme	comme	ADP	IN	_	8	case	_	_
+7	le	le	DET	DT	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	8	det	_	_
+8	pays	pays	NOUN	NN	Gender=Masc|Number=Sing	5	obl	_	_
+9	où	où	ADV	WP	PronType=Rel	12	obl:mod	_	_
+10	les	le	DET	DT	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	11	det	_	_
+11	femmes	femme	NOUN	NN	Gender=Fem|Number=Plur	12	nsubj	_	_
+12	subissent	subir	VERB	VBC	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	8	acl:relcl	_	_
+13	le	le	DET	DT	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	14	det	_	_
+14	plus	plus	ADV	RBR	_	12	obj	_	_
+15	de	de	ADP	IN	_	16	case	_	_
+16	violences	violence	NOUN	NN	Gender=Fem|Number=Plur	14	nmod	_	SpaceAfter=No
+17	.	.	PUNCT	.	_	5	punct	_	_
+
+# sent_id = w01007035
+# parallel_id = pud/w01007035
+# text = La branche exécutive est composée d'un ministre d'état comme chef du gouvernement et qui préside un conseil de gouvernement de cinq membres.
+# text_en = The executive branch consists of a Minister of State as the head of government, who presides over a five-member Council of Government.
+1	La	le	DET	DT	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	2	det	_	wordform=la
+2	branche	branche	NOUN	NN	Gender=Fem|Number=Sing	5	nsubj:pass	_	_
+3	exécutive	exécutif	ADJ	JJ	Gender=Fem|Number=Sing	2	amod	_	_
+4	est	être	AUX	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	aux:pass	_	_
+5	composée	composer	VERB	VBN	Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part	0	root	_	_
+6	d'	de	ADP	IN	_	8	case	_	SpaceAfter=No
+7	un	un	DET	DT	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	8	det	_	_
+8	ministre	ministre	NOUN	NN	Gender=Masc|Number=Sing	5	obl	_	_
+9	d'	de	ADP	IN	_	10	case	_	SpaceAfter=No
+10	état	état	NOUN	NN	Gender=Masc|Number=Sing	8	nmod	_	_
+11	comme	comme	ADP	IN	_	12	case	_	_
+12	chef	chef	NOUN	NN	Gender=Masc|Number=Sing	8	nmod	_	_
+13-14	du	_	_	_	_	_	_	_	_
+13	de	de	ADP	INDT	_	15	case	_	_
+14	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	15	det	_	_
+15	gouvernement	gouvernement	NOUN	NN	Gender=Masc|Number=Sing	12	nmod	_	_
+16	et	et	CCONJ	CC	_	18	cc	_	_
+17	qui	qui	PRON	WP	PronType=Rel	18	nsubj	_	_
+18	préside	présider	VERB	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	12	conj	_	_
+19	un	un	DET	DT	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	20	det	_	_
+20	conseil	conseil	NOUN	NN	Gender=Masc|Number=Sing	18	obj	_	_
+21	de	de	ADP	IN	_	22	case	_	_
+22	gouvernement	gouvernement	NOUN	NN	Gender=Masc|Number=Sing	20	nmod	_	_
+23	de	de	ADP	IN	_	25	case	_	_
+24	cinq	cinq	NUM	CD	_	25	nummod	_	_
+25	membres	membre	NOUN	NN	Gender=Masc|Number=Plur	20	nmod	_	SpaceAfter=No
+26	.	.	PUNCT	.	_	5	punct	_	_
+
+# sent_id = w01115023
+# parallel_id = pud/w01115023
+# text = Barrie s'est inscrit à l'université d'Édimbourg où il a écrit des critiques de théâtre pour le journal Edinburgh Evening Courant.
+# text_en = Barrie enrolled at the University of Edinburgh where he wrote drama reviews for the Edinburgh Evening Courant.
+1	Barrie	Barrie	PROPN	NNP	Gender=Masc|Number=Sing	4	nsubj	_	_
+2	s'	soi	PRON	PRP	Person=3|PronType=Prs|Reflex=Yes	4	obj	_	SpaceAfter=No
+3	est	être	AUX	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	aux:tense	_	_
+4	inscrit	inscrire	VERB	VBN	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	0	root	_	_
+5	à	à	ADP	IN	_	7	case	_	_
+6	l'	le	DET	DT	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	7	det	_	SpaceAfter=No
+7	université	université	NOUN	NN	Gender=Fem|Number=Sing	4	obl	_	Proper=True
+8	d'	de	ADP	IN	_	9	case	_	Proper=True|SpaceAfter=No
+9	Édimbourg	Édimbourg	PROPN	NNP	Number=Sing	7	nmod	_	_
+10	où	où	ADV	WP	PronType=Rel	13	obl:mod	_	_
+11	il	lui	PRON	PRP	Gender=Masc|Number=Sing|Person=3|PronType=Prs	13	nsubj	_	_
+12	a	avoir	AUX	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	13	aux:tense	_	_
+13	écrit	écrire	VERB	VBN	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	7	acl:relcl	_	_
+14	des	un	DET	DT	Definite=Ind|Gender=Fem|Number=Plur|PronType=Art	15	det	_	_
+15	critiques	critique	NOUN	NN	Gender=Fem|Number=Plur	13	obj	_	_
+16	de	de	ADP	IN	_	17	case	_	_
+17	théâtre	théâtre	NOUN	NN	Gender=Masc|Number=Sing	15	nmod	_	_
+18	pour	pour	ADP	IN	_	20	case	_	_
+19	le	le	DET	DT	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	20	det	_	_
+20	journal	journal	NOUN	NN	Gender=Masc|Number=Sing	13	obl	_	_
+21	Edinburgh	Edinburgh	PROPN	NNP	_	20	appos	_	_
+22	Evening	Evening	PROPN	NNP	_	21	flat:name	_	Proper=True
+23	Courant	Courant	PROPN	NNP	_	21	flat:name	_	Proper=True|SpaceAfter=No
+24	.	.	PUNCT	.	_	4	punct	_	_
+
+# sent_id = w01049066
+# parallel_id = pud/w01049066
+# text = Le Royal National Park d'Australie, ouvert en 1879, fut le deuxième du monde à officiellement voir le jour.
+# text_en = Australia's Royal National Park, established in 1879, was the world's second officially established national park.
+1	Le	le	DET	DT	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	2	det	_	wordform=le
+2	Royal	royal	X	FW	Foreign=Yes	14	nsubj	_	Proper=True
+3	National	national	X	FW	Foreign=Yes	2	flat:foreign	_	Proper=True
+4	Park	Park	X	FW	Foreign=Yes	2	flat:foreign	_	Proper=True
+5	d'	de	ADP	IN	_	6	case	_	SpaceAfter=No
+6	Australie	Australie	PROPN	NNP	Gender=Fem|Number=Sing	2	nmod	_	SpaceAfter=No
+7	,	,	PUNCT	,	_	8	punct	_	_
+8	ouvert	ouvrir	VERB	VBN	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	2	acl	_	_
+9	en	en	ADP	IN	_	10	case	_	_
+10	1879	1879	NUM	CD	_	8	obl	_	SpaceAfter=No
+11	,	,	PUNCT	,	_	8	punct	_	_
+12	fut	être	AUX	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	14	cop	_	_
+13	le	le	DET	DT	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	14	det	_	_
+14	deuxième	deuxième	ADJ	JJ	Gender=Masc|Number=Sing	0	root	_	_
+15-16	du	_	_	_	_	_	_	_	_
+15	de	de	ADP	INDT	_	17	case	_	_
+16	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	17	det	_	_
+17	monde	monde	NOUN	NN	Gender=Masc|Number=Sing	14	nmod	_	_
+18	à	à	ADP	IN	_	20	mark	_	_
+19	officiellement	officiellement	ADV	RB	_	20	advmod	_	_
+20	voir	voir	VERB	VB	VerbForm=Inf	14	xcomp	_	_
+21	le	le	DET	DT	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	22	det	_	_
+22	jour	jour	NOUN	NN	Gender=Masc|Number=Sing	20	obj	_	SpaceAfter=No
+23	.	.	PUNCT	.	_	14	punct	_	_
+
+# newdoc id = n01144
+# sent_id = n01144021
+# parallel_id = pud/n01144021
+# text = Snowman sauterait au-dessus de la haute clôture qui séparait les deux propriétés et retournerait là où il se trouvait vraiment chez lui.
+# text_en = Snowman would jump the high fencing that separated the two properties and always return to where he felt was home.
+1	Snowman	Snowman	PROPN	NNP	Gender=Masc|Number=Sing	2	nsubj	_	_
+2	sauterait	sauter	VERB	VBC	Mood=Cnd|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+3	au-dessus	au-dessus	ADV	RB	_	2	obl	_	_
+4	de	de	ADP	IN	_	7	case	_	_
+5	la	le	DET	DT	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	7	det	_	_
+6	haute	haut	ADJ	JJ	Gender=Fem|Number=Sing	7	amod	_	_
+7	clôture	clôture	NOUN	NN	Gender=Fem|Number=Sing	3	obl:arg	_	_
+8	qui	qui	PRON	WP	PronType=Rel	9	nsubj	_	_
+9	séparait	séparer	VERB	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	7	acl:relcl	_	_
+10	les	le	DET	DT	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	12	det	_	_
+11	deux	deux	NUM	CD	_	12	nummod	_	_
+12	propriétés	propriété	NOUN	NN	Gender=Fem|Number=Plur	9	obj	_	_
+13	et	et	CCONJ	CC	_	14	cc	_	_
+14	retournerait	retourner	VERB	VBC	Mood=Cnd|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	2	conj	_	_
+15	là	là	ADV	RB	_	14	advmod	_	_
+16	où	où	ADV	WP	PronType=Rel	19	iobj	_	_
+17	il	lui	PRON	PRP	Gender=Masc|Number=Sing|Person=3|PronType=Prs	19	nsubj	_	_
+18	se	soi	PRON	PRP	Person=3|PronType=Prs|Reflex=Yes	19	expl:pv	_	_
+19	trouvait	trouver	VERB	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	15	acl:relcl	_	_
+20	vraiment	vraiment	ADV	RB	_	19	advmod	_	_
+21	chez	chez	ADP	IN	_	22	case	_	_
+22	lui	lui	PRON	PRP	Gender=Masc|Number=Sing|Person=3|PronType=Prs	19	obl	_	SpaceAfter=No
+23	.	.	PUNCT	.	_	2	punct	_	_
+
+# newdoc id = n02044
+# sent_id = n02044008
+# parallel_id = pud/n02044008
+# text = Cependant, la finale de la saison marque la fin d'une année incroyable.
+# text_en = For Kerber, the season finale nevertheless marks the end of an unbelievable year.
+1	Cependant	cependant	ADV	RB	_	8	advmod	_	SpaceAfter=No|wordform=cependant
+2	,	,	PUNCT	,	_	1	punct	_	_
+3	la	le	DET	DT	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	4	det	_	_
+4	finale	finale	NOUN	NN	Gender=Fem|Number=Sing	8	nsubj	_	_
+5	de	de	ADP	IN	_	7	case	_	_
+6	la	le	DET	DT	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	7	det	_	_
+7	saison	saison	NOUN	NN	Gender=Fem|Number=Sing	4	nmod	_	_
+8	marque	marquer	VERB	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+9	la	le	DET	DT	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	10	det	_	_
+10	fin	fin	NOUN	NN	Gender=Fem|Number=Sing	8	obj	_	_
+11	d'	de	ADP	IN	_	13	case	_	SpaceAfter=No
+12	une	un	DET	DT	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	13	det	_	_
+13	année	année	NOUN	NN	Gender=Fem|Number=Sing	10	nmod	_	_
+14	incroyable	incroyable	ADJ	JJ	Gender=Fem|Number=Sing	13	amod	_	SpaceAfter=No
+15	.	.	PUNCT	.	_	8	punct	_	_
+
+# newdoc id = w01088
+# sent_id = w01088099
+# parallel_id = pud/w01088099
+# text = Cependant, il y a eu une statistique approfondie des données démographiques qui inclut les femmes, en particulier dans leur rôle de mère.
+# text_en = There has, however, been extensive statistical analysis of demographic and population data which includes women, especially in their childbearing roles.
+1	Cependant	cependant	ADV	RB	_	6	advmod	_	SpaceAfter=No|wordform=cependant
+2	,	,	PUNCT	,	_	1	punct	_	_
+3	il	lui	PRON	PRP	Gender=Masc|Number=Sing|Person=3|PronType=Prs	6	expl:subj	_	_
+4	y	y	PRON	PRP	Person=3|PronType=Prs	6	expl:comp	_	_
+5	a	avoir	AUX	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	aux:tense	_	_
+6	eu	avoir	VERB	VBN	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	0	root	_	_
+7	une	un	DET	DT	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	8	det	_	_
+8	statistique	statistique	NOUN	NN	Gender=Fem|Number=Sing	6	obj	_	_
+9	approfondie	approfondi	ADJ	JJ	Gender=Fem|Number=Sing	8	amod	_	_
+10-11	des	_	_	_	_	_	_	_	_
+10	de	de	ADP	INDT	_	12	case	_	_
+11	les	le	DET	_	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	12	det	_	_
+12	données	donnée	NOUN	NN	Gender=Fem|Number=Plur	8	nmod	_	_
+13	démographiques	démographique	ADJ	JJ	Gender=Fem|Number=Plur	12	amod	_	_
+14	qui	qui	PRON	WP	PronType=Rel	15	nsubj	_	_
+15	inclut	inclure	VERB	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	8	acl:relcl	_	_
+16	les	le	DET	DT	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	17	det	_	_
+17	femmes	femme	NOUN	NN	Gender=Fem|Number=Plur	15	obj	_	SpaceAfter=No
+18	,	,	PUNCT	,	_	23	punct	_	_
+19	en	en	ADP	IN	ExtPos=ADV	23	advmod	_	_
+20	particulier	particulier	ADJ	JJ	Gender=Masc|Number=Sing	19	fixed	_	_
+21	dans	dans	ADP	IN	_	23	case	_	_
+22	leur	son	DET	DTP$	Gender=Masc|Number=Sing|Number[psor]=Plur|Person=3|Person[psor]=3|Poss=Yes|PronType=Prs	23	det	_	_
+23	rôle	rôle	NOUN	NN	Gender=Masc|Number=Sing	15	obl	_	_
+24	de	de	ADP	IN	_	25	case	_	_
+25	mère	mère	NOUN	NN	Gender=Fem|Number=Sing	23	nmod	_	SpaceAfter=No
+26	.	.	PUNCT	.	_	6	punct	_	_
+
+# newdoc id = n02082
+# sent_id = n02082017
+# parallel_id = pud/n02082017
+# text = Les contaminants s'attaquent non seulement aux poumons insuffisamment développés des plus jeunes, mais ils peuvent provoquer des déficiences à long terme du développement du cerveau des adolescents.
+# text_en = The contaminants not only attack the undeveloped lungs of the little ones; they can also lead to long-term impairment in the development of the adolescent brain.
+1	Les	le	DET	DT	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	2	det	_	wordform=les
+2	contaminants	contaminant	NOUN	NN	Gender=Masc|Number=Plur	4	nsubj	_	_
+3	s'	soi	PRON	PRP	Gender=Masc|Number=Plur|Person=3|PronType=Prs	4	obj	_	SpaceAfter=No
+4	attaquent	attaquer	VERB	VBC	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+5	non	non	ADV	RB	ExtPos=ADV	4	advmod	_	_
+6	seulement	seulement	ADV	RB	_	5	fixed	_	_
+7-8	aux	_	_	_	_	_	_	_	_
+7	à	à	ADP	INDT	_	9	case	_	_
+8	les	le	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	9	det	_	_
+9	poumons	poumon	NOUN	NN	Gender=Masc|Number=Plur	4	obl	_	_
+10	insuffisamment	insuffisamment	ADV	RB	_	11	advmod	_	_
+11	développés	développer	VERB	VBN	Gender=Masc|Number=Plur|Tense=Past|VerbForm=Part	9	acl	_	_
+12-13	des	_	_	_	_	_	_	_	_
+12	de	de	ADP	INDT	_	15	case	_	_
+13	les	le	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	15	det	_	_
+14	plus	plus	ADV	RBR	_	15	advmod	_	_
+15	jeunes	jeune	ADJ	JJ	Gender=Masc|Number=Plur	11	obl	_	SpaceAfter=No
+16	,	,	PUNCT	,	_	19	punct	_	_
+17	mais	mais	CCONJ	CC	_	19	cc	_	_
+18	ils	lui	PRON	PRP	Gender=Masc|Number=Plur|Person=3|PronType=Prs	19	nsubj	_	_
+19	peuvent	pouvoir	VERB	VBC	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	4	conj	_	_
+20	provoquer	provoquer	VERB	VB	VerbForm=Inf	19	xcomp	_	_
+21	des	un	DET	DT	Definite=Ind|Gender=Fem|Number=Plur|PronType=Art	22	det	_	_
+22	déficiences	déficience	NOUN	NN	Gender=Fem|Number=Plur	20	obj	_	_
+23	à	à	ADP	IN	_	25	case	_	_
+24	long	long	ADJ	JJ	Gender=Masc|Number=Sing	25	amod	_	_
+25	terme	terme	NOUN	NN	Gender=Masc|Number=Sing	19	obl	_	_
+26-27	du	_	_	_	_	_	_	_	_
+26	de	de	ADP	INDT	_	28	case	_	_
+27	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	28	det	_	_
+28	développement	développement	NOUN	NN	Gender=Masc|Number=Sing	22	nmod	_	_
+29-30	du	_	_	_	_	_	_	_	_
+29	de	de	ADP	INDT	_	31	case	_	_
+30	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	31	det	_	_
+31	cerveau	cerveau	NOUN	NN	Gender=Masc|Number=Sing	28	nmod	_	_
+32-33	des	_	_	_	_	_	_	_	_
+32	de	de	ADP	INDT	_	34	case	_	_
+33	les	le	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	34	det	_	_
+34	adolescents	adolescent	NOUN	NN	Gender=Masc|Number=Plur	31	nmod	_	SpaceAfter=No
+35	.	.	PUNCT	.	_	4	punct	_	_
+
+# sent_id = n01144038
+# parallel_id = pud/n01144038
+# text = Snowman n'a pas été étonné quand Johnny Carson est allé chercher un escabeau et s'est assis le dos tourné, dit-il.
+# text_en = "Snowman didn't think anything of Johnny Carson getting a step ladder and sitting back to front on him," he adds.
+1	Snowman	Snowman	PROPN	NNP	Gender=Masc|Number=Sing	6	nsubj	_	_
+2	n'	ne	ADV	RB	Polarity=Neg	6	advmod	_	SpaceAfter=No
+3	a	avoir	AUX	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	aux:tense	_	_
+4	pas	pas	ADV	RB	Polarity=Neg	6	advmod	_	_
+5	été	être	AUX	VBN	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	6	cop	_	_
+6	étonné	étonné	ADJ	JJ	Gender=Masc|Number=Sing	23	parataxis	_	_
+7	quand	quand	SCONJ	WRB	_	11	mark	_	_
+8	Johnny	Johnny	PROPN	NNP	Gender=Masc|Number=Sing	11	nsubj	_	_
+9	Carson	Carson	PROPN	NNP	Gender=Masc|Number=Sing	8	flat:name	_	_
+10	est	être	AUX	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	11	aux:tense	_	_
+11	allé	aller	VERB	VBN	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	6	advcl	_	_
+12	chercher	chercher	VERB	VB	VerbForm=Inf	11	xcomp	_	_
+13	un	un	DET	DT	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	14	det	_	_
+14	escabeau	escabeau	NOUN	NN	Gender=Masc|Number=Sing	12	obj	_	_
+15	et	et	CCONJ	CC	_	18	cc	_	_
+16	s'	soi	PRON	PRP	Gender=Masc|Number=Sing|Person=3|PronType=Prs	18	obj	_	SpaceAfter=No
+17	est	être	AUX	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	18	aux:tense	_	_
+18	assis	asseoir	VERB	VBN	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	11	conj	_	_
+19	le	le	DET	DT	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	20	det	_	_
+20	dos	dos	NOUN	NN	Gender=Masc|Number=Sing	18	obl	_	_
+21	tourné	tourner	VERB	VBN	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	20	acl	_	SpaceAfter=No
+22	,	,	PUNCT	,	_	6	punct	_	_
+23	dit	dire	VERB	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	SpaceAfter=No
+24	-il	lui	PRON	PRP	Gender=Masc|Number=Sing|Person=3|PronType=Prs	23	nsubj	_	SpaceAfter=No
+25	.	.	PUNCT	.	_	23	punct	_	_
+
+# sent_id = w01095090
+# parallel_id = pud/w01095090
+# text = La famille impériale considère l'utilisation du prénom comme étant extrêmement inappropriée.
+# text_en = In the case of the imperial family, it is considered extremely inappropriate to use the given name.
+1	La	le	DET	DT	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	2	det	_	wordform=la
+2	famille	famille	NOUN	NN	Gender=Fem|Number=Sing	4	nsubj	_	_
+3	impériale	impérial	ADJ	JJ	Gender=Fem|Number=Sing	2	amod	_	_
+4	considère	considérer	VERB	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+5	l'	le	DET	DT	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	6	det	_	SpaceAfter=No
+6	utilisation	utilisation	NOUN	NN	Gender=Fem|Number=Sing	4	obj	_	_
+7-8	du	_	_	_	_	_	_	_	_
+7	de	de	ADP	INDT	_	9	case	_	_
+8	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	9	det	_	_
+9	prénom	prénom	NOUN	NN	Gender=Masc|Number=Sing	6	nmod	_	_
+10	comme	comme	ADP	IN	_	13	mark	_	_
+11	étant	être	AUX	VBG	Tense=Pres|VerbForm=Part	13	cop	_	_
+12	extrêmement	extrêmement	ADV	RB	_	13	advmod	_	_
+13	inappropriée	inapproprié	ADJ	JJ	Gender=Fem|Number=Sing	6	advcl	_	SpaceAfter=No
+14	.	.	PUNCT	.	_	4	punct	_	_
+

@@ -1,0 +1,162 @@
+Parameter_ID	Name	EN	FR	RU	PL	FI	ZH	AR	TR	KO	varies_among_9	DE_current	DE_current_source	DE_verified	note
+GB020	Are there definite or specific articles?	1	1	0	0	0	0	1	0	0	True	1	dutch_template		
+GB021	Do indefinite nominals commonly have indefinite articles?	1	1	0	0	0	0	1	0	0	True	1	dutch_template		
+GB022	Are there prenominal articles?	1	1	0	0	0	0	1	1	0	True	1	dutch_template		
+GB023	Are there postnominal articles?	0	0	0	0	0	0	1	0	0	True	0	dutch_template		
+GB024	What is the order of numeral and noun in the NP?	1	1	1	1	1	1	3	1	2	True	1	dutch_template		
+GB025	What is the order of adnominal demonstrative and noun?	1	3	1	1	1	1	1	1	1	True	1	dutch_template		
+GB027	Are nominal conjunction and comitative expressed by different elements?	1	0	1	1	1	1	1	0	1	True	1	dutch_template		
+GB028	Is there a distinction between inclusive and exclusive?	0	0	0	0	0	1	0	0	0	True	0	dutch_template		
+GB030	Is there a gender distinction in independent 3rd person pronouns?	1	1	1	1	0	0	1	0	0	True	1	dutch_template		
+GB031	Is there a dual or unit augmented form (in addition to plural or augmented) for all person categories in the pronoun system?	0	0	0	0	0	0	1	0	0	True	0	dutch_template		
+GB035	Are there three or more distance contrasts in demonstratives?	0	0	0	0	0	0	0	1	1	True	0	dutch_template		
+GB036	Do demonstratives show an elevation distinction?	0	0	0	0	0	0	0	0	0	False	0	dutch_template		
+GB037	Do demonstratives show a visible-nonvisible distinction?	0	0	0	0	0	0	0	0	0	False	0	dutch_template		
+GB038	Are there demonstrative classifiers?	0	0	0	0	0	1	0	0	0	True	0	dutch_template		
+GB041	Are there several nouns (more than three) which are suppletive for number?	0	0	1	0	0	0	0	0	0	True	0	dutch_template		
+GB042	Is there productive overt morphological singular marking on nouns?	0	0	1	1	0	0	0	0	0	True	0	dutch_template		
+GB043	Is there productive morphological dual marking on nouns?	0	0	0	0	0	0	1	0	0	True	0	dutch_template		
+GB044	Is there productive morphological plural marking on nouns?	1	1	1	1	1	0	1	1	1	True	1	dutch_template		
+GB046	Is there an associative plural marker for nouns?	0	0	0	0	0	0	0	1	1	True	0	dutch_template		
+GB047	Is there a productive morphological pattern for deriving an action/state noun from a verb?	1	1	1	1	1	0	1	1	1	True	1	dutch_template		
+GB048	Is there a productive morphological pattern for deriving an agent noun from a verb?	1	1	1	1	1	0	1	1	1	True	1	dutch_template		
+GB049	Is there a productive morphological pattern for deriving an object noun from a verb?	1	1	1	1	1	0	1	1	1	True	1	dutch_template		
+GB051	Is there a gender/noun class system where sex is a factor in class assignment?	0	1	1	1	0	0	1	0	0	True	1	override		
+GB052	Is there a gender/noun class system where shape is a factor in class assignment?	0	0	0	0	0	0	0	0	0	False	0	dutch_template		
+GB053	Is there a gender/noun class system where animacy is a factor in class assignment?	0	0	1	1	0	0	0	0	0	True	?	override		
+GB054	Is there a gender/noun class system where plant status is a factor in class assignment?	0	0	0	0	0	0	0	0	0	False	0	dutch_template		
+GB057	Are there numeral classifiers?	0	0	0	1	0	1	0	0	1	True	0	dutch_template		
+GB058	Are there possessive classifiers?	0	0	0	0	0	0	0	0	0	False	0	dutch_template		
+GB059	Is the adnominal possessive construction different for alienable and inalienable nouns?	0	0	0	1	0	0	0	0	0	True	0	dutch_template		
+GB065	What is the pragmatically unmarked order of adnominal possessor noun and possessed noun?	1	2	1	1	1	1	2	1	1	True	3	dutch_template		
+GB069	Do core adjectives (defined semantically as property concepts; value, shape, age, dimension) used attributively require the same morphological treatment as verbs?	0	0	0	0	0	0	1	0	1	True	0	dutch_template		
+GB070	Are there morphological cases for non-pronominal core arguments (i.e. S/A/P)?	0	0	1	1	1	0	1	1	1	True	1	override		
+GB071	Are there morphological cases for pronominal core arguments (i.e. S/A/P)?	1	1	1	1	1	0	1	1	0	True	1	dutch_template		
+GB072	Are there morphological cases for oblique non-pronominal NPs (i.e. not S/A/P)?	0	0	1	0	1	0	1	1	1	True	1	override		
+GB074	Are there prepositions?	1	1	1	1	1	1	1	0	0	True	1	dutch_template		
+GB075	Are there postpositions?	0	0	0	0	1	0	0	1	1	True	1	dutch_template		
+GB079	Do verbs have prefixes/proclitics, other than those that only mark A, S or P (do include portmanteau: A & S + TAM)?	0	0	1	1	0	0	1	0	0	True	1	dutch_template		
+GB080	Do verbs have suffixes/enclitics, other than those that only mark A, S or P (do include portmanteau: A & S + TAM)?	1	1	1	1	1	0	1	1	1	True	1	dutch_template		
+GB081	Is there productive infixation in verbs?	0	0	0	1	0	0	0	0	0	True	0	dutch_template		
+GB082	Is there overt morphological marking of present tense on verbs?	0	1	1	1	0	0	1	1	0	True	1	dutch_template		
+GB083	Is there overt morphological marking on the verb dedicated to past tense?	1	1	1	1	1	0	1	1	1	True	1	dutch_template		
+GB084	Is there overt morphological marking on the verb dedicated to future tense?	0	1	1	1	0	0	1	1	1	True	0	dutch_template		
+GB089	Can the S argument be indexed by a suffix/enclitic on the verb in the simple main clause?	1	1	1	1	1	0	1	1	0	True	1	dutch_template		
+GB090	Can the S argument be indexed by a prefix/proclitic on the verb in the simple main clause?	0	0	0	0	0	0	1	0	0	True	0	dutch_template		
+GB091	Can the A argument be indexed by a suffix/enclitic on the verb in the simple main clause?	1	1	1	1	1	0	1	1	0	True	1	dutch_template		
+GB092	Can the A argument be indexed by a prefix/proclitic on the verb in the simple main clause?	0	0	0	0	0	0	1	0	0	True	0	dutch_template		
+GB093	Can the P argument be indexed by a suffix/enclitic on the verb in the simple main clause?	0	0	0	0	0	0	1	0	0	True	0	dutch_template		
+GB094	Can the P argument be indexed by a prefix/proclitic on the verb in the simple main clause?	0	1	0	0	0	0	0	0	0	True	0	dutch_template		
+GB095	Are variations in marking strategies of core participants based on TAM distinctions?	1	0	0	1	0	0	1	0	0	True	0	dutch_template		
+GB096	Are variations in marking strategies of core participants based on verb classes?	0	0	0	1	0	0	0	0	0	True	0	dutch_template		
+GB098	Are variations in marking strategies of core participants based on person distinctions?	1	0	1	1	0	0	0	0	0	True	1	dutch_template		
+GB099	Can verb stems alter according to the person of a core participant?	0	1	1	0	0	0	1	0	0	True	0	dutch_template		
+GB103	Is there a benefactive applicative marker on the verb (including indexing)?	0	0	0	0	0	0	0	0	0	False	0	dutch_template		
+GB104	Is there an instrumental applicative marker on the verb (including indexing)?	0	0	0	0	0	0	0	0	0	False	0	dutch_template		
+GB107	Can standard negation be marked by an affix, clitic or modification of the verb?	1	1	0	0	0	0	0	1	1	True	0	dutch_template		
+GB108	Is there directional or locative morphological marking on verbs?	0	0	0	1	0	0	0	0	0	True	0	dutch_template		
+GB111	Are there conjugation classes?	1	1	1	1	1	0	1	0	1	True	1	dutch_template		
+GB113	Are there verbal affixes or clitics that turn intransitive verbs into transitive ones?	1	0	1	1	1	0	0	1	1	True	0	dutch_template		
+GB114	Is there a phonologically bound reflexive marker on the verb?	0	1	1	0	1	0	1	1	1	True	0	dutch_template		
+GB115	Is there a phonologically bound reciprocal marker on the verb?	0	1	0	0	0	0	1	1	1	True	0	dutch_template		
+GB116	Do verbs classify the shape, size or consistency of absolutive arguments by means of incorporated nouns, verbal affixes or suppletive verb stems?	0	0	0	0	0	0	0	0	0	False	0	dutch_template		
+GB118	Are there serial verb constructions?	1	0	0	1	0	1	1	1	0	True	?	dutch_template		
+GB122	Is verb compounding a regular process?	0	0	0	0	0	1	0	0	1	True	0	dutch_template		
+GB123	Are there verb-adjunct (aka light-verb) constructions?	0	0	0	1	0	1	0	1	1	True	?	dutch_template		
+GB124	Is incorporation of nouns into verbs a productive intransitivizing process?	0	0	0	1	0	0	0	0	1	True	0	dutch_template		
+GB126	Is there an existential verb?	1	1	1	1	0	1	0	1	1	True	0	dutch_template		
+GB129	Is there a notably small number, i.e. about 100 or less, of verb roots in the language?	0	0	0	0	0	0	0	0	0	False	0	dutch_template		
+GB130	What is the pragmatically unmarked order of S and V in intransitive clauses?	1	1	1	1	1	1	2	1	1	True	1	dutch_template		
+GB131	Is a pragmatically unmarked constituent order verb-initial for transitive clauses?	0	0	0	0	0	0	1	0	0	True	0	dutch_template		
+GB132	Is a pragmatically unmarked constituent order verb-medial for transitive clauses?	1	1	1	1	1	1	0	0	0	True	1	dutch_template		
+GB133	Is a pragmatically unmarked constituent order verb-final for transitive clauses?	0	0	1	0	0	0	0	1	1	True	0	dutch_template		
+GB134	Is the order of constituents the same in main and subordinate clauses?	1	0	1	1	1	1	0	1	1	True	0	dutch_template		
+GB135	Do clausal objects usually occur in the same position as nominal objects?	1	1	1	1	1	1	0	1	1	True	1	dutch_template		
+GB136	Is the order of core argument (i.e. S/A/P) constituents fixed?	1	1	0	0	1	0	1	1	0	True	1	dutch_template		
+GB137	Can standard negation be marked clause-finally?	0	1	1	0	0	0	0	1	0	True	1	dutch_template		
+GB138	Can standard negation be marked clause-initially?	1	0	1	1	1	0	1	0	0	True	0	dutch_template		
+GB139	Is there a difference between imperative (prohibitive) and declarative negation constructions?	1	0	1	1	1	1	1	0	1	True	1	dutch_template		
+GB140	Is verbal predication marked by the same negator as all of the following types of predication: locational, existential and nominal?	1	1	1	0	0	1	0	0	0	True	1	dutch_template		
+GB146	Is there a morpho-syntactic distinction between predicates expressing controlled versus uncontrolled events or states?	0	0	0	1	0	0	0	0	0	True	1	dutch_template		
+GB147	Is there a morphological passive marked on the lexical verb?	0	1	1	1	1	0	1	1	1	True	1	dutch_template		
+GB148	Is there a morphological antipassive marked on the lexical verb?	0	0	0	0	0	0	0	0	0	False	0	dutch_template		
+GB149	Is there a morphologically marked inverse on verbs?	0	0	0	1	0	0	0	0	0	True	0	dutch_template		
+GB150	Is there clause chaining?	0	0	0	0	0	1	0	1	1	True	0	dutch_template		
+GB151	"Is there an overt verb marker dedicated to signalling coreference or noncoreference between the subject of one clause and an argument of an adjacent clause (""switch reference"")?"	0	0	0	1	0	0	0	0	0	True	0	dutch_template		
+GB152	Is there a morphologically marked distinction between simultaneous and sequential clauses?	0	0	0	1	0	0	0	1	1	True	0	dutch_template		
+GB155	Are causatives formed by affixes or clitics on verbs?	0	0	0	1	1	0	0	1	1	True	0	dutch_template		
+GB156	Is there a causative construction involving an element that is unmistakably grammaticalized from a verb for 'to say'?	0	0	0	0	0	1	0	0	0	True	0	dutch_template		
+GB158	Are verbs reduplicated?	0	0	0	0	0	1	1	0	1	True	?	dutch_template		
+GB159	Are nouns reduplicated?	0	0	0	0	1	0	0	0	1	True	?	dutch_template		
+GB160	Are elements apart from verbs or nouns reduplicated?	0	0	0	1	0	1	0	1	1	True	?	dutch_template		
+GB165	Is there productive morphological trial marking on nouns?	0	0	0	0	0	0	0	0	0	False	0	dutch_template		
+GB166	Is there productive morphological paucal marking on nouns?	0	0	0	0	0	0	1	0	0	True	0	dutch_template		
+GB167	Is there a logophoric pronoun?	0	0	0	1	1	0	0	0	0	True	0	dutch_template		
+GB170	Can an adnominal property word agree with the noun in gender/noun class?	0	1	1	1	0	0	1	0	0	True	1	override		
+GB171	Can an adnominal demonstrative agree with the noun in gender/noun class?	0	1	1	1	0	0	1	0	0	True	1	dutch_template		
+GB172	Can an article agree with the noun in gender/noun class?	0	1	0	0	0	0	0	0	0	True	1	dutch_template		
+GB177	Can the verb carry a marker of animacy of argument, unrelated to any gender/noun class of the argument visible in the NP domain?	0	0	0	0	0	0	0	0	0	False	0	dutch_template		
+GB184	Can an adnominal property word agree with the noun in number?	1	1	1	1	1	0	1	0	0	True	1	override		
+GB185	Can an adnominal demonstrative agree with the noun in number?	1	1	1	1	1	0	1	0	0	True	1	dutch_template		
+GB186	Can an article agree with the noun in number?	0	1	0	0	0	0	0	0	0	True	1	dutch_template		
+GB187	Is there any productive diminutive marking on the noun (exclude marking by system of nominal classification only)?	1	1	1	1	1	1	1	1	1	False	1	dutch_template		
+GB188	Is there any productive augmentative marking on the noun (exclude marking by system of nominal classification only)?	1	0	1	1	0	1	0	0	0	True	0	dutch_template		
+GB192	Is there a gender system where a noun's phonological properties are a factor in class assignment?	0	1	0	1	0	0	1	0	0	True	0	dutch_template		
+GB193	What is the order of adnominal property word and noun?	1	3	1	2	1	1	2	1	1	True	1	dutch_template		
+GB196	Is there a male/female distinction in 2nd person independent pronouns?	0	0	0	0	0	0	1	0	0	True	0	dutch_template		
+GB197	Is there a male/female distinction in 1st person independent pronouns?	0	0	0	0	0	0	0	0	0	False	0	dutch_template		
+GB198	Can an adnominal numeral agree with the noun in gender/noun class?	0	1	1	1	0	0	1	0	0	True	1	override		
+GB203	What is the order of the adnominal collective universal quantifier ('all') and the noun?	3	1	3	1	1	2	1	1	2	True	1	dutch_template		
+GB204	Do collective ('all') and distributive ('every') universal quantifiers differ in their forms or their syntactic positions?	1	0	0	1	1	1	0	1	1	True	1	dutch_template		
+GB250	Can predicative possession be expressed with a transitive 'habeo' verb?	1	1	0	1	0	1	0	0	1	True	1	dutch_template		
+GB252	Can predicative possession be expressed with an S-like possessum and a locative-coded possessor?	0	0	1	0	1	0	1	0	1	True	0	dutch_template		
+GB253	Can predicative possession be expressed with an S-like possessum and a dative-coded possessor?	0	0	1	1	0	0	0	0	0	True	0	dutch_template		
+GB254	Can predicative possession be expressed with an S-like possessum and a possessor that is coded like an adnominal possessor?	0	0	1	1	0	0	0	1	1	True	0	dutch_template		
+GB256	Can predicative possession be expressed with an S-like possessor and a possessum that is coded like a comitative argument?	0	0	0	0	0	0	0	0	0	False	0	dutch_template		
+GB257	Can polar interrogation be marked by intonation only?	1	1	1	0	0	1	0	0	0	True	0	dutch_template		
+GB260	Can polar interrogation be indicated by a special word order?	1	1	0	1	0	0	0	0	0	True	1	dutch_template		
+GB262	Is there a clause-initial polar interrogative particle?	0	0	1	1	0	0	1	0	0	True	0	dutch_template		
+GB263	Is there a clause-final polar interrogative particle?	0	0	0	0	0	1	0	1	1	True	0	dutch_template		
+GB264	Is there a polar interrogative particle that most commonly occurs neither clause-initially nor clause-finally?	0	0	0	0	1	0	0	0	0	True	0	dutch_template		
+GB265	Is there a comparative construction that includes a form that elsewhere means 'surpass, exceed'?	1	0	0	1	0	1	0	0	0	True	0	dutch_template		
+GB266	Is there a comparative construction that employs a marker of the standard which elsewhere has a locational meaning?	0	0	0	1	0	0	1	1	0	True	0	dutch_template		
+GB270	Can comparatives be expressed using two conjoined clauses?	0	0	1	0	0	0	0	0	0	True	0	dutch_template		
+GB273	Is there a comparative construction with a standard marker that elsewhere has neither a locational meaning nor a 'surpass/exceed' meaning?	1	0	1	0	1	1	1	0	1	True	1	dutch_template		
+GB275	Is there a bound comparative degree marker on the property word in a comparative construction?	1	0	1	1	1	0	0	0	0	True	1	dutch_template		
+GB276	Is there a non-bound comparative degree marker modifying the property word in a comparative construction?	0	1	0	1	0	1	1	1	1	True	1	dutch_template		
+GB285	Can polar interrogation be marked by a question particle and verbal morphology?	0	0	0	0	0	0	0	0	0	False	0	dutch_template		
+GB286	Can polar interrogation be indicated by overt verbal morphology only?	0	1	1	0	0	0	0	0	1	True	0	dutch_template		
+GB291	Can polar interrogation be marked by tone?	0	0	0	0	0	0	0	0	0	False	0	dutch_template		
+GB297	Can polar interrogation be indicated by a V-not-V construction?	0	0	0	1	0	1	0	0	0	True	0	dutch_template		
+GB298	"Can standard negation be marked by an inflecting word (""auxiliary verb"")?"	0	0	0	0	1	0	0	0	0	True	0	dutch_template		
+GB299	"Can standard negation be marked by a non-inflecting word (""auxiliary particle"")?"	1	1	1	1	0	1	1	0	1	True	1	dutch_template		
+GB302	"Is there a phonologically free passive marker (""particle"" or ""auxiliary"")?"	1	0	0	1	0	1	0	0	0	True	1	dutch_template		
+GB303	"Is there a phonologically free antipassive marker (""particle"" or ""auxiliary"")?"	0	0	0	0	0	0	0	0	0	False	0	dutch_template		
+GB304	Can the agent be expressed overtly in a passive clause?	1	1	1	1	0	1	0	1	1	True	1	dutch_template		
+GB305	Is there a phonologically independent reflexive pronoun?	1	0	1	1	1	1	0	1	1	True	1	dutch_template		
+GB306	Is there a phonologically independent non-bipartite reciprocal pronoun?	0	0	1	1	1	1	0	0	1	True	1	dutch_template		
+GB309	Are there multiple past or multiple future tenses, distinguishing distance from Time of Reference?	0	1	0	1	0	0	1	0	1	True	0	dutch_template		
+GB312	Is there overt morphological marking on the verb dedicated to mood?	0	1	1	1	1	0	1	1	1	True	1	dutch_template		
+GB313	Are there special adnominal possessive pronouns that are not formed by an otherwise regular process?	1	1	0	1	0	0	1	0	0	True	1	dutch_template		
+GB314	Can augmentative meaning be expressed productively by a shift of gender/noun class?	0	0	1	1	0	0	0	0	0	True	0	dutch_template		
+GB315	Can diminutive meaning be expressed productively by a shift of gender/noun class?	0	0	1	1	0	0	0	0	0	True	1	dutch_template		
+GB316	Is singular number regularly marked in the noun phrase by a dedicated phonologically free element?	0	0	0	0	0	0	0	0	0	False	1	dutch_template		
+GB317	Is dual number regularly marked in the noun phrase by a dedicated phonologically free element?	0	0	0	0	0	0	0	0	0	False	0	dutch_template		
+GB318	Is plural number regularly marked in the noun phrase by a dedicated phonologically free element?	0	0	1	0	0	0	0	0	0	True	1	dutch_template		
+GB319	Is trial number regularly marked in the noun phrase by a dedicated phonologically free element?	0	0	0	0	0	0	0	0	0	False	0	dutch_template		
+GB320	Is paucal number regularly marked in the noun phrase by a dedicated phonologically free element?	0	0	0	0	0	0	0	0	0	False	0	dutch_template		
+GB321	Is there a large class of nouns whose gender/noun class is not phonologically or semantically predictable?	0	0	1	0	0	0	0	0	0	True	1	dutch_template		
+GB322	Is there grammatical marking of direct evidence (perceived with the senses)?	0	0	0	1	0	0	0	0	1	True	0	dutch_template		
+GB323	Is there grammatical marking of indirect evidence (hearsay, inference, etc.)?	0	0	0	1	0	0	0	0	0	True	?	dutch_template		
+GB324	Is there an interrogative verb for content interrogatives (who?, what?, etc.)?	0	0	0	0	0	0	0	0	0	False	0	dutch_template		
+GB325	Is there a count/mass distinction in interrogative quantifiers?	1	0	0	1	1	1	0	1	1	True	0	dutch_template		
+GB326	Do (nominal) content interrogatives normally or frequently occur in situ?	0	0	0	1	0	1	0	1	1	True	0	dutch_template		
+GB327	Can the relative clause follow the noun?	1	1	1	1	1	0	1	0	0	True	1	dutch_template		
+GB328	Can the relative clause precede the noun?	0	0	0	0	0	1	0	1	1	True	0	dutch_template		
+GB329	Are there internally-headed relative clauses?	0	0	0	0	0	0	0	0	1	True	0	dutch_template		
+GB330	Are there correlative relative clauses?	0	0	0	1	0	0	0	0	0	True	0	dutch_template		
+GB331	Are there non-adjacent relative clauses?	1	0	0	0	0	0	0	0	0	True	0	dutch_template		
+GB333	Is there a decimal numeral system?	1	1	1	1	1	1	1	1	1	False	1	dutch_template		
+GB334	Is there synchronic evidence for any element of a quinary numeral system?	0	0	0	0	0	0	0	0	0	False	0	dutch_template		
+GB335	Is there synchronic evidence for any element of a vigesimal numeral system?	0	1	0	0	0	0	0	0	0	True	0	dutch_template		
+GB336	Is there a body-part tallying system?	0	0	0	0	0	0	0	0	0	False	0	dutch_template		

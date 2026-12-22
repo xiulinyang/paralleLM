@@ -1,0 +1,2168 @@
+# sent_id = n01113021
+# parallel_id = pud/n01113021
+# text = 나는 천재적인 솜씨의 수술을 받고 여러 차례 혹독한 재활 치료를 받은 후 완전히 회복했다.
+# translit = .na.neun .cheon.jae.jeog.in .som.ssi.yi .su.sul.eul .bad.go .yeo.reo .cha.rye .hog.dog.han .jae.hwal .chi.ryo.reul .bad.eun .hu .wan.jeon.hi .hoe.bog.haess.da.
+# text_en = After some genius surgery and a lot of very tough rehab, I have made a full recovery.
+1	나는	나	PRON	PRP+CM	Case=Nom|Person=1|Polite=Form	15	nsubj	_	MSeg=나-는|Translit=.na.neun|LTranslit=.na
+2	천재적	_	NOUN	NN	_	4	acl:relcl	_	SpaceAfter=No|Translit=.cheon.jae.jeog
+3	인	이	AUX	VC	Form=Adn	2	cop	_	Translit=.in|LTranslit=.i
+4	솜씨의	솜씨	NOUN	NN+CM	Case=Gen|Polite=Form	5	nmod:poss	_	MSeg=솜씨-의|Translit=.som.ssi.yi|LTranslit=.som.ssi
+5	수술을	수술	NOUN	NN+CM	Case=Acc|Polite=Form	6	obj	_	MSeg=수술-을|Translit=.su.sul.eul|LTranslit=.su.sul
+6	받고	_	VERB	VV	Form=Compl	12	advcl	_	Translit=.bad.go
+7	여러	_	DET	DT	_	8	det	_	Translit=.yeo.reo
+8	차례	_	NOUN	NN	_	12	obl	_	Translit=.cha.rye
+9	혹독한	_	ADJ	JJ	Form=Adn	11	amod	_	Translit=.hog.dog.han
+10	재활	_	NOUN	NN	_	11	compound	_	Translit=.jae.hwal
+11	치료를	치료	NOUN	NN+CM	Case=Acc|Polite=Form	12	obj	_	MSeg=치료-를|Translit=.chi.ryo.reul|LTranslit=.chi.ryo
+12	받은	_	VERB	VV	Form=Adn	13	acl:relcl	_	Translit=.bad.eun
+13	후	_	NOUN	NN	_	15	obl	_	Translit=.hu
+14	완전히	_	ADV	RB	_	15	advmod	_	Translit=.wan.jeon.hi
+15	회복했다	_	NOUN	NN	_	0	root	_	SpaceAfter=No|Translit=.hoe.bog.haess.da
+16	.	.	PUNCT	.	_	15	punct	_	Translit=.|LTranslit=.
+
+# sent_id = w01039032
+# parallel_id = pud/w01039032
+# text = 이곳은 그들이 그 지역의 호주 원주민들이 남겨놓은 작은 카누 하나를 훔친 곳이다.
+# translit = .i.gos.eun .geu.deul.i .geu .ji.yeog.yi .ho.ju .weon.ju.min.deul.i .nam.gyeo.noh.eun .jag.eun .ka.nu .ha.na.reul .hum.chin .gos.i.da.
+# text_en = It was here they stole a small canoe left by the Australian Aborigines of the region.
+1	이곳은	이곳	PRON	PRD+CM	Case=Nom|Polite=Form	13	nsubj	_	MSeg=이곳-은|Translit=.i.gos.eun|LTranslit=.i.gos
+2	그들이	그들	PRON	PRP+CM	Case=Nom|Number=Plur|Person=3|Polite=Form	12	nsubj	_	MSeg=그들-이|Translit=.geu.deul.i|LTranslit=.geu.deul
+3	그	_	DET	DT	_	4	det	_	Translit=.geu
+4	지역의	지역	NOUN	NN+CM	Case=Gen|Polite=Form	6	nmod:poss	_	MSeg=지역-의|Translit=.ji.yeog.yi|LTranslit=.ji.yeog
+5	호주	_	PROPN	NNP	_	6	compound	_	Translit=.ho.ju
+6	원주민들이	원주민들	NOUN	NN+CM	Case=Nom|Number=Plur|Polite=Form	7	nsubj	_	MSeg=원주민들-이|Translit=.weon.ju.min.deul.i|LTranslit=.weon.ju.min.deul
+7	남겨	_	VERB	VV	Form=Aux|Voice=Cau	10	acl:relcl	_	SpaceAfter=No|Translit=.nam.gyeo
+8	놓은	_	AUX	VX	Form=Adn|Tense=Past	7	aux	_	Translit=.noh.eun
+9	작은	_	ADJ	JJ	Form=Adn	10	amod	_	Translit=.jag.eun
+10	카누	_	NOUN	NN	_	11	compound	_	Translit=.ka.nu
+11	하나를	하나	NUM	CD+CM	Case=Acc|NumType=Card|Polite=Form	12	obj	_	MSeg=하나-를|Translit=.ha.na.reul|LTranslit=.ha.na
+12	훔친	_	VERB	VV	Form=Adn|Tense=Past	13	acl:relcl	_	Translit=.hum.chin
+13	곳	_	NOUN	NN	_	0	root	_	SpaceAfter=No|Translit=.gos
+14	이다	이	AUX	VC	Mood=Ind|VerbForm=Fin	13	cop	_	SpaceAfter=No|Translit=.i.da|LTranslit=.i
+15	.	.	PUNCT	.	_	13	punct	_	Translit=.|LTranslit=.
+
+# sent_id = n01016032
+# parallel_id = pud/n01016032
+# text = Mate 9 폰에는 구글 어시스턴트 또는 애플 시리와 같은 인공 지능 인터페이스가 없다.
+# translit = Mate 9 .pon.e.neun .gu.geul .eo.si.seu.teon.teu .ddo.neun .ae.peul .si.ri.wa .gat.eun .in.gong .ji.neung .in.teo.pe.i.seu.ga .eobs.da.
+# text_en = The Mate 9 phones lack an artificial intelligence interface, like the Google Assistant or Apple's Siri.
+1	Mate	_	PROPN	NNP	_	2	compound	_	Translit=Mate
+2	9	9	NUM	CD	NumType=Card	3	compound	_	Proper=True|Translit=9|LTranslit=9
+3	폰에는	폰	NOUN	NN+CM	Polite=Form	13	obl	_	MSeg=폰-에는|Translit=.pon.e.neun|LTranslit=.pon
+4	구글	_	PROPN	NNP	_	5	compound	_	Translit=.gu.geul
+5	어시스턴트	_	NOUN	NN	_	9	obl	_	Proper=True|Translit=.eo.si.seu.teon.teu
+6	또는	_	CCONJ	CC	_	8	cc	_	ToDo=cc-after-conj|Translit=.ddo.neun
+7	애플	_	NOUN	NN	_	8	compound	_	Proper=True|Translit=.ae.peul
+8	시리와	시리	PROPN	NNP+CM	Polite=Form	5	conj	_	MSeg=시리-와|Translit=.si.ri.wa|LTranslit=.si.ri
+9	같은	_	ADJ	JJ	Form=Adn	12	acl:relcl	_	Translit=.gat.eun
+10	인공	_	NOUN	NN	_	11	compound	_	Translit=.in.gong
+11	지능	_	NOUN	NN	_	12	compound	_	Translit=.ji.neung
+12	인터페이스가	인터페이스	NOUN	NN+CM	Case=Nom|Polite=Form	13	nsubj	_	MSeg=인터페이스-가|Translit=.in.teo.pe.i.seu.ga|LTranslit=.in.teo.pe.i.seu
+13	없다	_	ADJ	JJ	Mood=Ind|VerbForm=Fin	0	root	_	SpaceAfter=No|Translit=.eobs.da
+14	.	.	PUNCT	.	_	13	punct	_	Translit=.|LTranslit=.
+
+# sent_id = n01070020
+# parallel_id = pud/n01070020
+# text = 사람들이 그곳에서 살해당했다.
+# translit = .sa.ram.deul.i .geu.gos.e.seo .sal.hae.dang.haess.da.
+# text_en = People got killed there.
+1	사람들이	사람들	NOUN	NN+CM	Case=Nom|Number=Plur|Polite=Form	3	nsubj:pass	_	MSeg=사람들-이|Translit=.sa.ram.deul.i|LTranslit=.sa.ram.deul
+2	그곳에서	그곳	PRON	PRD+CM	Polite=Form	3	obl	_	MSeg=그곳-에서|Translit=.geu.gos.e.seo|LTranslit=.geu.gos
+3	살해당했다	_	NOUN	NN	_	0	root	_	SpaceAfter=No|Translit=.sal.hae.dang.haess.da
+4	.	.	PUNCT	.	_	3	punct	_	Translit=.|LTranslit=.
+
+# sent_id = w01009027
+# parallel_id = pud/w01009027
+# text = 몬순은 계절풍으로 수개월간 지속되며해당 지역의 우기를 관장한다.
+# translit = .mon.sun.eun .gye.jeol.pung.eu.ro .su.gae.weol.gan .ji.sog.doe.myeo.hae.dang .ji.yeog.yi .u.gi.reul .gwan.jang.han.da.
+# text_en = A monsoon is a seasonal prevailing wind which lasts for several months, ushering in a region's rainy season.
+# ToDoOrigText = 몬순은 계절풍으로 수개월간 지속되며 해당 지역의 우기를 관장한다.
+1	몬순은	몬순	NOUN	NN+CM	Case=Nom|Polite=Form	9	nsubj	_	MSeg=몬순-은|Translit=.mon.sun.eun|LTranslit=.mon.sun
+2	계절풍으로	계절풍	NOUN	NN+CM	Polite=Form	9	obl	_	MSeg=계절풍-으로|Translit=.gye.jeol.pung.eu.ro|LTranslit=.gye.jeol.pung
+3	수	_	DET	DT	_	4	det	_	SpaceAfter=No|Translit=.su
+4	개월간	_	NOUN	NNB	_	5	obl	_	Translit=.gae.weol.gan
+5	지속되며	_	NOUN	NN	_	9	advcl	_	SpaceAfter=No|Translit=.ji.sog.doe.myeo
+6	해당	_	NOUN	NN	_	7	compound	_	Translit=.hae.dang
+7	지역의	지역	NOUN	NN+CM	Case=Gen|Polite=Form	8	nmod:poss	_	MSeg=지역-의|Translit=.ji.yeog.yi|LTranslit=.ji.yeog
+8	우기를	우기	NOUN	NN+CM	Case=Acc|Polite=Form	9	obj	_	MSeg=우기-를|Translit=.u.gi.reul|LTranslit=.u.gi
+9	관장한다	_	NOUN	NN	_	0	root	_	SpaceAfter=No|Translit=.gwan.jang.han.da
+10	.	.	PUNCT	.	_	9	punct	_	Translit=.|LTranslit=.
+
+# sent_id = w01079057
+# parallel_id = pud/w01079057
+# text = 강제 세례는 천주교 교리에 반대되는것으로 이론적으로는 강제로 세례를 받은 그 누구든 법적으로 유대교로 돌아갈 수 있었다.
+# translit = .gang.je .se.rye.neun .cheon.ju.gyo .gyo.ri.e .ban.dae.doe.neun.geos.eu.ro .i.ron.jeog.eu.ro.neun .gang.je.ro .se.rye.reul .bad.eun .geu .nu.gu.deun .beob.jeog.eu.ro .yu.dae.gyo.ro .dol.a.gal .su .iss.eoss.da.
+# text_en = Forced baptism was contrary to the law of the Catholic Church, and theoretically anybody who had been forcibly baptized could legally return to Judaism.
+# ToDoOrigText = 강제 세례는 천주교 교리에 반대되는 것으로 이론적으로는 강제로 세례를 받은 그 누구든 법적으로 유대교로 돌아갈 수 있었다.
+1	강제	_	NOUN	NN	_	2	compound	_	Translit=.gang.je
+2	세례는	세례	NOUN	NN+CM	Case=Nom|Polite=Form	5	nsubj	_	MSeg=세례-는|Translit=.se.rye.neun|LTranslit=.se.rye
+3	천주교	_	PROPN	NNP	_	4	compound	_	Translit=.cheon.ju.gyo
+4	교리에	교리	NOUN	NN+CM	Polite=Form	5	obl	_	MSeg=교리-에|Translit=.gyo.ri.e|LTranslit=.gyo.ri
+5	반대되는	_	NOUN	NN	_	6	dep	_	SpaceAfter=No|Translit=.ban.dae.doe.neun
+6	것으로	것	NOUN	NNB+CM	Polite=Form	18	obl	_	MSeg=것-으로|Translit=.geos.eu.ro|LTranslit=.geos
+7	이론적으로	이론적	NOUN	NN+CM	Polite=Form	18	obl	_	SpaceAfter=No|MSeg=이론적-으로|Translit=.i.ron.jeog.eu.ro|LTranslit=.i.ron.jeog
+8	는	는	PART	AP	_	7	case	_	Translit=.neun|LTranslit=.neun
+9	강제로	강제	NOUN	NN+CM	Polite=Form	11	obl	_	MSeg=강제-로|Translit=.gang.je.ro|LTranslit=.gang.je
+10	세례를	세례	NOUN	NN+CM	Case=Acc|Polite=Form	11	obj	_	MSeg=세례-를|Translit=.se.rye.reul|LTranslit=.se.rye
+11	받은	_	VERB	VV	Form=Adn|Tense=Past	13	acl:relcl	_	Translit=.bad.eun
+12	그	_	DET	DT	_	13	det	_	Translit=.geu
+13	누구든	누구	PRON	WP+AP	_	16	nsubj	_	MSeg=누구-든|Translit=.nu.gu.deun|LTranslit=.nu.gu
+14	법적으로	법적	NOUN	NN+CM	Polite=Form	16	obl	_	MSeg=법적-으로|Translit=.beob.jeog.eu.ro|LTranslit=.beob.jeog
+15	유대교로	유대교	PROPN	NNP+CM	Polite=Form	16	obl	_	MSeg=유대교-로|Translit=.yu.dae.gyo.ro|LTranslit=.yu.dae.gyo
+16	돌아갈	_	VERB	VV	Form=Adn	17	acl:relcl	_	Translit=.dol.a.gal
+17	수	_	NOUN	NNB	_	18	nsubj	_	Translit=.su
+18	있었다	_	ADJ	JJ	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	SpaceAfter=No|Translit=.iss.eoss.da
+19	.	.	PUNCT	.	_	18	punct	_	Translit=.|LTranslit=.
+
+# sent_id = n01125009
+# parallel_id = pud/n01125009
+# text = 70년대 디자인과는 다른 솜털무늬(표면을 덮는 것이 포인트)가 다시 비상하고있다.
+# translit = 70.nyeon.dae .di.ja.in.gwa.neun .da.reun .som.teol.mu.nyi(.pyo.myeon.eul .deop.neun .geos.i .po.in.teu).ga .da.si .bi.sang.ha.go.iss.da.
+# text_en = No longer a throwback to the Seventies, flock – or coating a surface is material – is flying again.
+# ToDoOrigText = 70년대 디자인과는 다른 솜털무늬(표면을 덮는 것이 포인트)가 다시 비상하고 있다.
+1	70	70	NUM	CD	NumType=Card	2	nummod	_	SpaceAfter=No|Translit=70|LTranslit=70
+2	년대	_	NOUN	NNB	_	3	compound	_	Translit=.nyeon.dae
+3	디자인과	디자인	NOUN	NN+CM	Polite=Form	5	obl	_	SpaceAfter=No|MSeg=디자인-과|Translit=.di.ja.in.gwa|LTranslit=.di.ja.in
+4	는	는	PART	AP	_	3	case	_	Translit=.neun|LTranslit=.neun
+5	다른	_	ADJ	JJ	Form=Adn	7	acl:relcl	_	Translit=.da.reun
+6	솜털	_	NOUN	NN	_	7	compound	_	SpaceAfter=No|Translit=.som.teol
+7	무늬	_	NOUN	NN	_	17	nsubj	_	SpaceAfter=No|Translit=.mu.nyi
+8	(	(	PUNCT	(	_	12	punct	_	SpaceAfter=No|Translit=(|LTranslit=(
+9	표면을	표면	NOUN	NN+CM	Case=Acc|Polite=Form	10	obj	_	MSeg=표면-을|Translit=.pyo.myeon.eul|LTranslit=.pyo.myeon
+10	덮는	_	VERB	VV	Form=Adn	11	dep	_	Translit=.deop.neun
+11	것이	것	NOUN	NNB+CM	Case=Nom|Polite=Form	12	nsubj	_	MSeg=것-이|Translit=.geos.i|LTranslit=.geos
+12	포인트	_	NOUN	NN	_	7	appos	_	SpaceAfter=No|Translit=.po.in.teu
+13	)	)	PUNCT	)	_	12	punct	_	SpaceAfter=No|Translit=)|LTranslit=)
+14	가	가	PART	CM	Case=Nom|Polite=Form	7	case	_	Translit=.ga|LTranslit=.ga
+15	다시	_	ADV	RB	_	17	advmod	_	Translit=.da.si
+16	비상하고	_	NOUN	NN	_	17	obl	_	OrigDeprel=aux|SpaceAfter=No|Translit=.bi.sang.ha.go
+17	있다	_	VERB	VX	Mood=Ind|VerbForm=Fin	0	root	_	SpaceAfter=No|Translit=.iss.da
+18	.	.	PUNCT	.	_	17	punct	_	Translit=.|LTranslit=.
+
+# sent_id = w02002032
+# parallel_id = pud/w02002032
+# text = 1882년, 34개의 화재 경보기를 갖춘 전신 시스템이 가동되었다.
+# translit = 1882.nyeon, 34.gae.yi .hwa.jae .gyeong.bo.gi.reul .gaj.chun .jeon.sin .si.seu.tem.i .ga.dong.doe.eoss.da.
+# text_en = In 1882, a telegraphic system equipped with 34 fire alarm signals was put in operation.
+1	1882	1882	NUM	CD	NumType=Card	2	nummod	_	SpaceAfter=No|Translit=1882|LTranslit=1882
+2	년	_	NOUN	NNB	_	11	obl:tmod	_	SpaceAfter=No|Translit=.nyeon
+3	,	,	PUNCT	,	_	2	punct	_	Translit=,|LTranslit=,
+4	34	34	NUM	CD	NumType=Card	5	nummod	_	SpaceAfter=No|Translit=34|LTranslit=34
+5	개의	개	NOUN	NNB+CM	Case=Gen|Polite=Form	7	nmod:poss	_	MSeg=개-의|Translit=.gae.yi|LTranslit=.gae
+6	화재	_	NOUN	NN	_	7	compound	_	Translit=.hwa.jae
+7	경보기를	경보기	NOUN	NN+CM	Case=Acc|Polite=Form	8	obj	_	MSeg=경보기-를|Translit=.gyeong.bo.gi.reul|LTranslit=.gyeong.bo.gi
+8	갖춘	_	VERB	VV	Form=Adn|Tense=Past	10	acl:relcl	_	Translit=.gaj.chun
+9	전신	_	NOUN	NN	_	10	compound	_	Translit=.jeon.sin
+10	시스템이	시스템	NOUN	NN+CM	Case=Nom|Polite=Form	11	nsubj:pass	_	MSeg=시스템-이|Translit=.si.seu.tem.i|LTranslit=.si.seu.tem
+11	가동되었다	_	NOUN	NN	_	0	root	_	SpaceAfter=No|Translit=.ga.dong.doe.eoss.da
+12	.	.	PUNCT	.	_	11	punct	_	Translit=.|LTranslit=.
+
+# sent_id = n01130003
+# parallel_id = pud/n01130003
+# text = 노스캐롤라이나는 이번 선거에서 그라운드 제로 지역이다.
+# translit = .no.seu.kae.rol.ra.i.na.neun .i.beon .seon.geo.e.seo .geu.ra.un.deu .je.ro .ji.yeog.i.da.
+# text_en = North Carolina is ground zero in this election.
+1	노스	_	NOUN	NN	_	2	compound	_	SpaceAfter=No|Proper=True|Translit=.no.seu
+2	캐롤라이나는	캐롤라이나	PROPN	NNP+CM	Case=Nom|Polite=Form	7	nsubj	_	MSeg=캐롤라이나-는|Translit=.kae.rol.ra.i.na.neun|LTranslit=.kae.rol.ra.i.na
+3	이번	_	NOUN	NN	_	4	compound	_	Translit=.i.beon
+4	선거에서	선거	NOUN	NN+CM	Polite=Form	7	obl	_	MSeg=선거-에서|Translit=.seon.geo.e.seo|LTranslit=.seon.geo
+5	그라운드	_	NOUN	NN	_	6	compound	_	Translit=.geu.ra.un.deu
+6	제로	_	NOUN	NN	_	7	compound	_	Translit=.je.ro
+7	지역	_	NOUN	NN	_	0	root	_	SpaceAfter=No|Translit=.ji.yeog
+8	이다	이	AUX	VC	Mood=Ind|VerbForm=Fin	7	cop	_	SpaceAfter=No|Translit=.i.da|LTranslit=.i
+9	.	.	PUNCT	.	_	7	punct	_	Translit=.|LTranslit=.
+
+# sent_id = n01125030
+# parallel_id = pud/n01125030
+# text = 물론, 촉감 트렌드는 물건을 만드는 것에 대한 우리의 집착이 점점 커지는 것과 밀접한관련이 있다.
+# translit = .mul.ron, .chog.gam .teu.ren.deu.neun .mul.geon.eul .man.deu.neun .geos.e .dae.han .u.ri.yi .jib.chag.i .jeom.jeom .keo.ji.neun .geos.gwa .mil.jeob.han.gwan.ryeon.i .iss.da.
+# text_en = Of course, the tactile trend is closely linked to our growing obsession with making things.
+# ToDoOrigText = 물론, 촉감 트렌드는 물건을 만드는 것에 대한 우리의 집착이 점점 커지는 것과 밀접한 관련이 있다.
+1	물론	_	ADV	RB	_	16	advmod	_	SpaceAfter=No|Translit=.mul.ron
+2	,	,	PUNCT	,	_	1	punct	_	Translit=,|LTranslit=,
+3	촉감	_	NOUN	NN	_	4	compound	_	Translit=.chog.gam
+4	트렌드는	트렌드	NOUN	NN+CM	Case=Nom|Polite=Form	16	nsubj	_	MSeg=트렌드-는|Translit=.teu.ren.deu.neun|LTranslit=.teu.ren.deu
+5	물건을	물건	NOUN	NN+CM	Case=Acc|Polite=Form	6	obj	_	MSeg=물건-을|Translit=.mul.geon.eul|LTranslit=.mul.geon
+6	만드는	_	VERB	VV	Form=Adn	7	dep	_	Translit=.man.deu.neun
+7	것에	것	NOUN	NNB+CM	Polite=Form	8	obl	_	MSeg=것-에|Translit=.geos.e|LTranslit=.geos
+8	대한	_	VERB	VV	Form=Adn	10	acl:relcl	_	Translit=.dae.han
+9	우리의	우리	PRON	PRP+CM	Case=Gen|Person=1|Polite=Form	10	nmod:poss	_	MSeg=우리-의|Translit=.u.ri.yi|LTranslit=.u.ri
+10	집착이	집착	NOUN	NN+CM	Case=Nom|Polite=Form	12	nsubj	_	MSeg=집착-이|Translit=.jib.chag.i|LTranslit=.jib.chag
+11	점점	_	ADV	RB	_	12	advmod	_	Translit=.jeom.jeom
+12	커지는	_	VERB	VV	Form=Adn	13	dep	_	Translit=.keo.ji.neun
+13	것과	것	NOUN	NNB+CM	Polite=Form	16	obl	_	MSeg=것-과|Translit=.geos.gwa|LTranslit=.geos
+14	밀접한	_	NOUN	NN	_	15	amod	_	SpaceAfter=No|Translit=.mil.jeob.han
+15	관련이	관련	NOUN	NN+CM	Case=Nom|Polite=Form	16	nsubj	_	MSeg=관련-이|Translit=.gwan.ryeon.i|LTranslit=.gwan.ryeon
+16	있다	_	ADJ	JJ	Mood=Ind|VerbForm=Fin	0	root	_	SpaceAfter=No|Translit=.iss.da
+17	.	.	PUNCT	.	_	16	punct	_	Translit=.|LTranslit=.
+
+# sent_id = n01049022
+# parallel_id = pud/n01049022
+# text = 마리화나 판매가 합법인 콜로라도주 덴버에 있는 본사 직원 디트리히는 이 품종이 요통과 구토 완화에 도움이 되고 숙면을 돕는다고 말했다.
+# translit = .ma.ri.hwa.na .pan.mae.ga .hab.beob.in .kol.ro.ra.do.ju .den.beo.e .iss.neun .bon.sa .jig.weon .di.teu.ri.hi.neun .i .pum.jong.i .yo.tong.gwa .gu.to .wan.hwa.e .do.um.i .doe.go .sug.myeon.eul .dob.neun.da.go .mal.haess.da.
+# text_en = "This strain helps with back pain, this strain helps with nausea, this product makes you sleep at night," says Dietrich from the company's headquarters in Denver, Colorado, where pot is sold legally.
+1	마리화나	_	NOUN	NN	_	2	compound	_	Translit=.ma.ri.hwa.na
+2	판매가	판매	NOUN	NN+CM	Case=Nom|Polite=Form	3	compound	_	MSeg=판매-가|Translit=.pan.mae.ga|LTranslit=.pan.mae
+3	합법	_	NOUN	NN	_	7	acl:relcl	_	SpaceAfter=No|Translit=.hab.beob
+4	인	이	AUX	VC	Form=Adn	3	cop	_	Translit=.in|LTranslit=.i
+5	콜로라도	_	PROPN	NNP	_	6	compound	_	SpaceAfter=No|Translit=.kol.ro.ra.do
+6	주	_	NOUN	NN	_	7	compound	_	Proper=True|Translit=.ju
+7	덴버에	덴버	PROPN	NNP+CM	Polite=Form	8	obl	_	MSeg=덴버-에|Translit=.den.beo.e|LTranslit=.den.beo
+8	있는	_	ADJ	JJ	Form=Adn	9	acl:relcl	_	Translit=.iss.neun
+9	본사	_	NOUN	NN	_	10	compound	_	Translit=.bon.sa
+10	직원	_	NOUN	NN	_	11	compound	_	Translit=.jig.weon
+11	디트리히는	디트리히	PROPN	NNP+CM	Case=Nom|Polite=Form	21	nsubj	_	MSeg=디트리히-는|Translit=.di.teu.ri.hi.neun|LTranslit=.di.teu.ri.hi
+12	이	_	DET	DT	_	13	det	_	Translit=.i
+13	품종이	품종	NOUN	NN+CM	Case=Nom|Polite=Form	20	nsubj	_	MSeg=품종-이|Translit=.pum.jong.i|LTranslit=.pum.jong
+14	요통과	요통	NOUN	NN+CP	Polite=Form	18	obl	_	MSeg=요통-과|Translit=.yo.tong.gwa|LTranslit=.yo.tong
+15	구토	_	NOUN	NN	_	16	compound	_	Translit=.gu.to
+16	완화에	완화	NOUN	NN+CM	Polite=Form	14	conj	_	MSeg=완화-에|Translit=.wan.hwa.e|LTranslit=.wan.hwa
+17	도움이	도움	NOUN	NN+CM	Polite=Form	18	compound:lvc	_	MSeg=도움-이|Translit=.do.um.i|LTranslit=.do.um
+18	되고	_	VERB	VV	Form=Compl	21	advcl	_	Translit=.doe.go
+19	숙면을	숙면	NOUN	NN+CM	Case=Acc|Polite=Form	20	obj	_	MSeg=숙면-을|Translit=.sug.myeon.eul|LTranslit=.sug.myeon
+20	돕는다고	돕는다	PART	VV+QP	Mood=Ind|VerbForm=Fin	18	conj	_	MSeg=돕는다-고|Translit=.dob.neun.da.go|LTranslit=.dob.neun.da
+21	말했다	_	NOUN	NN	_	0	root	_	SpaceAfter=No|Translit=.mal.haess.da
+22	.	.	PUNCT	.	_	21	punct	_	Translit=.|LTranslit=.
+
+# sent_id = w01100048
+# parallel_id = pud/w01100048
+# text = 홍콩 섬이 영국에 양도되었으며, 상하이 및 광저우를 포함한특정 지역은 영국의 교역 및 영국민 거주를 위해 개방되었다.
+# translit = .hong.kong .seom.i .yeong.gug.e .yang.do.doe.eoss.eu.myeo, .sang.ha.i .mich .gwang.jeo.u.reul .po.ham.han.teug.jeong .ji.yeog.eun .yeong.gug.yi .gyo.yeog .mich .yeong.gug.min .geo.ju.reul .wi.hae .gae.bang.doe.eoss.da.
+# text_en = Hong Kong Island was ceded to Britain, and certain ports, including Shanghai and Guangzhou, were opened to British trade and residence.
+# ToDoOrigText = 홍콩 섬이 영국에 양도되었으며, 상하이 및 광저우를 포함한 특정 지역은 영국의 교역 및 영국민 거주를 위해 개방되었다.
+1	홍콩	_	PROPN	NNP	Typo=Yes	5	nsubj:pass	_	Translit=.hong.kong
+2	섬	_	X	_	_	1	goeswith	_	SpaceAfter=No|Translit=.seom
+3	이	이	PART	CM	Case=Nom|Polite=Form	1	case	_	Translit=.i|LTranslit=.i
+4	영국에	영국	PROPN	NNP+CM	Polite=Form	5	obl	_	MSeg=영국-에|Translit=.yeong.gug.e|LTranslit=.yeong.gug
+5	양도되었으며	_	NOUN	NN	_	0	root	_	SpaceAfter=No|Translit=.yang.do.doe.eoss.eu.myeo
+6	,	,	PUNCT	,	_	19	punct	_	Translit=,|LTranslit=,
+7	상하이	_	PROPN	NNP	_	10	obj	_	Translit=.sang.ha.i
+8	및	_	CCONJ	CC	_	9	cc	_	ToDo=cc-after-conj|Translit=.mich
+9	광저우를	광저우	PROPN	NNP+CM	Case=Acc|Polite=Form	7	conj	_	MSeg=광저우-를|Translit=.gwang.jeo.u.reul|LTranslit=.gwang.jeo.u
+10	포함한	_	NOUN	NN	_	12	acl:relcl	_	SpaceAfter=No|Translit=.po.ham.han
+11	특정	_	NOUN	NN	_	12	compound	_	Translit=.teug.jeong
+12	지역은	지역	NOUN	NN+CM	Case=Nom|Polite=Form	19	nsubj:pass	_	MSeg=지역-은|Translit=.ji.yeog.eun|LTranslit=.ji.yeog
+13	영국의	영국	PROPN	NNP+CM	Case=Gen|Polite=Form	14	nmod:poss	_	MSeg=영국-의|Translit=.yeong.gug.yi|LTranslit=.yeong.gug
+14	교역	_	NOUN	NN	_	18	obj	_	Translit=.gyo.yeog
+15	및	_	CCONJ	CC	_	17	cc	_	ToDo=cc-after-conj|Translit=.mich
+16	영국민	_	PROPN	NNP	_	17	compound	_	Translit=.yeong.gug.min
+17	거주를	거주	NOUN	NN+CM	Case=Acc|Polite=Form	14	conj	_	MSeg=거주-를|Translit=.geo.ju.reul|LTranslit=.geo.ju
+18	위해	_	VERB	VV	Form=Compl	19	advcl	_	Translit=.wi.hae
+19	개방되었다	_	NOUN	NN	_	5	conj	_	SpaceAfter=No|Translit=.gae.bang.doe.eoss.da
+20	.	.	PUNCT	.	_	5	punct	_	Translit=.|LTranslit=.
+
+# sent_id = n01072010
+# parallel_id = pud/n01072010
+# text = 그 후 그는 부시 행정부 시절에 BBC 월드 서비스 라디오에서 4년간 일했다.
+# translit = .geu .hu .geu.neun .bu.si .haeng.jeong.bu .si.jeol.e BBC .weol.deu .seo.bi.seu .ra.di.o.e.seo 4.nyeon.gan .il.haess.da.
+# text_en = He then spent four years with BBC World Service radio at Bush House.
+1	그	_	DET	DT	_	2	det	_	Translit=.geu
+2	후	_	NOUN	NN	_	13	obl	_	Translit=.hu
+3	그는	그	PRON	PRP+CM	Case=Nom|Person=3|Polite=Form	13	nsubj	_	MSeg=그-는|Translit=.geu.neun|LTranslit=.geu
+4	부시	_	PROPN	NNP	_	5	compound	_	Translit=.bu.si
+5	행정부	_	NOUN	NN	_	6	compound	_	Proper=True|Translit=.haeng.jeong.bu
+6	시절에	시절	NOUN	NN+CM	Polite=Form	13	obl	_	MSeg=시절-에|Translit=.si.jeol.e|LTranslit=.si.jeol
+7	BBC	_	PROPN	NNP	_	10	compound	_	Translit=BBC
+8	월드	_	NOUN	NN	_	9	compound	_	Proper=True|Translit=.weol.deu
+9	서비스	_	NOUN	NN	_	10	compound	_	Proper=True|Translit=.seo.bi.seu
+10	라디오에서	라디오	NOUN	NN+CM	Polite=Form	13	obl	_	MSeg=라디오-에서|Translit=.ra.di.o.e.seo|LTranslit=.ra.di.o
+11	4	4	NUM	CD	NumType=Card	12	nummod	_	SpaceAfter=No|Translit=4|LTranslit=4
+12	년간	_	NOUN	NNB	_	13	obl	_	Translit=.nyeon.gan
+13	일했다	_	NOUN	NN	_	0	root	_	SpaceAfter=No|Translit=.il.haess.da
+14	.	.	PUNCT	.	_	13	punct	_	Translit=.|LTranslit=.
+
+# sent_id = w01043065
+# parallel_id = pud/w01043065
+# text = 반면, 나일강을 추가적으로 통제한결과 게지라 섬과 도시 수변 지역 내 발전이 크게 일어났다.
+# translit = .ban.myeon, .na.il.gang.eul .chu.ga.jeog.eu.ro .tong.je.han.gyeol.gwa .ge.ji.ra .seom.gwa .do.si .su.byeon .ji.yeog .nae .bal.jeon.i .keu.ge .il.eo.nass.da.
+# text_en = Meanwhile, additional controls of the Nile fostered development within Gezira Island and along the city's waterfront.
+# ToDoOrigText = 반면, 나일강을 추가적으로 통제한 결과 게지라 섬과 도시 수변 지역 내 발전이 크게 일어났다.
+1	반면	_	NOUN	NN	_	16	obl	_	SpaceAfter=No|Translit=.ban.myeon
+2	,	,	PUNCT	,	_	1	punct	_	Translit=,|LTranslit=,
+3	나일	_	PROPN	NNP	_	4	compound	_	SpaceAfter=No|Translit=.na.il
+4	강을	강	NOUN	NN+CM	Case=Acc|Polite=Form	6	obj	_	Proper=True|MSeg=강-을|Translit=.gang.eul|LTranslit=.gang
+5	추가적으로	추가적	NOUN	NN+CM	Polite=Form	6	obl	_	MSeg=추가적-으로|Translit=.chu.ga.jeog.eu.ro|LTranslit=.chu.ga.jeog
+6	통제한	_	NOUN	NN	_	7	acl:relcl	_	SpaceAfter=No|Translit=.tong.je.han
+7	결과	_	NOUN	NN	_	16	obl	_	Translit=.gyeol.gwa
+8	게지라	_	PROPN	NNP	_	9	compound	_	Translit=.ge.ji.ra
+9	섬과	섬	NOUN	NN+CP	Polite=Form	13	compound	_	Proper=True|MSeg=섬-과|Translit=.seom.gwa|LTranslit=.seom
+10	도시	_	NOUN	NN	_	12	compound	_	Translit=.do.si
+11	수변	_	NOUN	NN	_	12	compound	_	Translit=.su.byeon
+12	지역	_	NOUN	NN	_	9	conj	_	Translit=.ji.yeog
+13	내	_	NOUN	NNB	_	14	compound	_	Translit=.nae
+14	발전이	발전	NOUN	NN+CM	Case=Nom|Polite=Form	16	nsubj	_	MSeg=발전-이|Translit=.bal.jeon.i|LTranslit=.bal.jeon
+15	크게	_	ADJ	JJ	Form=Compl	16	advmod	_	Translit=.keu.ge
+16	일어났다	_	VERB	VV	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	SpaceAfter=No|Translit=.il.eo.nass.da
+17	.	.	PUNCT	.	_	16	punct	_	Translit=.|LTranslit=.
+
+# sent_id = n01099035
+# parallel_id = pud/n01099035
+# text = 나중에 오전 시장(오전 6시30분-10시)에 가서 쌀 막대사탕, 말벌 고치(번데기는 이 시장의 별미이다), 버펄로 허파, 빈랑나무 껍질과 잎, 생 두꺼비와 메기를 둘러보았다.
+# translit = .na.jung.e .o.jeon .si.jang(.o.jeon 6.si30.bun-10.si).e .ga.seo .ssal .mag.dae.sa.tang, .mal.beol .go.chi(.beon.de.gi.neun .i .si.jang.yi .byeol.mi.i.da), .beo.peol.ro .heo.pa, .bin.rang.na.mu .ggeob.jil.gwa .ip, .saeng .du.ggeo.bi.wa .me.gi.reul .dul.reo.bo.ass.da.
+# text_en = Afterwards, browse at the morning market (6.30-10am): rice lollipops, wasp cocoons (the pupae are considered a delicacy), buffalo lung, betel-nut bark and leaves, live toads and catfish.
+1	나중에	나중	NOUN	NN+CM	Polite=Form	15	obl	_	MSeg=나중-에|Translit=.na.jung.e|LTranslit=.na.jung
+2	오전	_	NOUN	NN	_	3	compound	_	Translit=.o.jeon
+3	시장	_	NOUN	NN	_	15	obl	_	SpaceAfter=No|Translit=.si.jang
+4	(	(	PUNCT	(	_	7	punct	_	SpaceAfter=No|Translit=(|LTranslit=(
+5	오전	_	NOUN	NN	_	7	compound	_	Translit=.o.jeon
+6	6	6	NUM	CD	NumType=Card	7	nummod	_	SpaceAfter=No|Translit=6|LTranslit=6
+7	시	_	NOUN	NNB	_	3	appos	_	SpaceAfter=No|Translit=.si
+8	30	30	NUM	CD	NumType=Card	7	nummod	_	SpaceAfter=No|Translit=30|LTranslit=30
+9	분	_	NOUN	NNB	_	7	flat	_	SpaceAfter=No|Translit=.bun
+10	-	-	PUNCT	HYPH	_	11	punct	_	SpaceAfter=No|Translit=-|LTranslit=-
+11	10	10	NUM	CD	NumType=Card	7	nummod	_	SpaceAfter=No|Translit=10|LTranslit=10
+12	시	_	NOUN	NNB	_	7	flat	_	SpaceAfter=No|Translit=.si
+13	)	)	PUNCT	)	_	7	punct	_	SpaceAfter=No|Translit=)|LTranslit=)
+14	에	에	PART	CM	Polite=Form	3	case	_	Translit=.e|LTranslit=.e
+15	가서	_	VERB	VV	Form=Compl	41	advcl	_	Translit=.ga.seo
+16	쌀	_	NOUN	NN	_	18	compound	_	Translit=.ssal
+17	막대	_	NOUN	NN	_	18	compound	_	SpaceAfter=No|Translit=.mag.dae
+18	사탕	_	NOUN	NN	_	41	obj	_	SpaceAfter=No|Translit=.sa.tang
+19	,	,	PUNCT	,	_	21	punct	_	Translit=,|LTranslit=,
+20	말벌	_	NOUN	NN	_	21	compound	_	Translit=.mal.beol
+21	고치	_	NOUN	NN	_	18	conj	_	SpaceAfter=No|Translit=.go.chi
+22	(	(	PUNCT	(	_	26	punct	_	SpaceAfter=No|Translit=(|LTranslit=(
+23	번데기는	번데기	NOUN	NN+CM	Case=Nom|Polite=Form	26	nsubj	_	MSeg=번데기-는|Translit=.beon.de.gi.neun|LTranslit=.beon.de.gi
+24	이	_	DET	DT	_	25	det	_	Translit=.i
+25	시장의	시장	NOUN	NN+CM	Case=Gen|Polite=Form	26	nmod:poss	_	MSeg=시장-의|Translit=.si.jang.yi|LTranslit=.si.jang
+26	별미	_	NOUN	NN	_	21	appos	_	SpaceAfter=No|Translit=.byeol.mi
+27	이다	이	AUX	VC	Mood=Ind|VerbForm=Fin	26	cop	_	SpaceAfter=No|Translit=.i.da|LTranslit=.i
+28	)	)	PUNCT	)	_	26	punct	_	SpaceAfter=No|Translit=)|LTranslit=)
+29	,	,	PUNCT	,	_	31	punct	_	Translit=,|LTranslit=,
+30	버펄로	_	NOUN	NN	_	31	compound	_	Translit=.beo.peol.ro
+31	허파	_	NOUN	NN	_	18	conj	_	SpaceAfter=No|Translit=.heo.pa
+32	,	,	PUNCT	,	_	34	punct	_	Translit=,|LTranslit=,
+33	빈랑나무	_	NOUN	NN	_	34	compound	_	Translit=.bin.rang.na.mu
+34	껍질과	껍질	NOUN	NN+CP	Polite=Form	18	conj	_	MSeg=껍질-과|Translit=.ggeob.jil.gwa|LTranslit=.ggeob.jil
+35	잎	_	NOUN	NN	_	34	conj	_	SpaceAfter=No|Translit=.ip
+36	,	,	PUNCT	,	_	37	punct	_	Translit=,|LTranslit=,
+37	생	_	NOUN	NN	Typo=Yes	18	conj	_	Translit=.saeng
+38	두꺼비	_	X	_	_	37	goeswith	_	SpaceAfter=No|Translit=.du.ggeo.bi
+39	와	와	PART	CP	Polite=Form	37	case	_	Translit=.wa|LTranslit=.wa
+40	메기를	메기	NOUN	NN+CM	Case=Acc|Polite=Form	18	conj	_	MSeg=메기-를|Translit=.me.gi.reul|LTranslit=.me.gi
+41	둘러보았다	_	VERB	VV	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	SpaceAfter=No|Translit=.dul.reo.bo.ass.da
+42	.	.	PUNCT	.	_	41	punct	_	Translit=.|LTranslit=.
+
+# sent_id = n01090004
+# parallel_id = pud/n01090004
+# text = 나는 모터크로스를 보았는데 보면 볼수록 이 한 여성의 얼굴이 1970년대에 찍은 것 같은 사진들 속에 계속 등장했다.
+# translit = .na.neun .mo.teo.keu.ro.seu.reul .bo.ass.neun.de .bo.myeon .bol.su.rog .i .han .yeo.seong.yi .eol.gul.i 1970.nyeon.dae.e .jjig.eun .geos .gat.eun .sa.jin.deul .sog.e .gye.sog .deung.jang.haess.da.
+# text_en = I looked at motocross and the more I looked, this one woman’s face kept coming up, in photographs that looked as if they were from the 1970s.
+1	나는	나	PRON	PRP+CM	Case=Nom|Person=1|Polite=Form	3	nsubj	_	MSeg=나-는|Translit=.na.neun|LTranslit=.na
+2	모터크로스를	모터크로스	NOUN	NN+CM	Case=Acc|Polite=Form	3	obj	_	MSeg=모터크로스-를|Translit=.mo.teo.keu.ro.seu.reul|LTranslit=.mo.teo.keu.ro.seu
+3	보았는데	_	VERB	VV	Form=Compl|Tense=Past	18	advcl	_	Translit=.bo.ass.neun.de
+4	보면	_	VERB	VV	Form=Compl	5	advcl	_	Translit=.bo.myeon
+5	볼수록	_	VERB	VV	Form=Compl	18	advcl	_	Translit=.bol.su.rog
+6	이	_	DET	DT	_	8	det	_	Translit=.i
+7	한	_	DET	DT	_	8	det	_	Translit=.han
+8	여성의	여성	NOUN	NN+CM	Case=Gen|Polite=Form	9	nmod:poss	_	MSeg=여성-의|Translit=.yeo.seong.yi|LTranslit=.yeo.seong
+9	얼굴이	얼굴	NOUN	NN+CM	Case=Nom|Polite=Form	18	nsubj	_	MSeg=얼굴-이|Translit=.eol.gul.i|LTranslit=.eol.gul
+10	1970	1970	NUM	CD	NumType=Card	11	nummod	_	SpaceAfter=No|Translit=1970|LTranslit=1970
+11	년대에	년대	NOUN	NNB+CM	Polite=Form	12	obl	_	MSeg=년대-에|Translit=.nyeon.dae.e|LTranslit=.nyeon.dae
+12	찍은	_	VERB	VV	Form=Adn|Tense=Past	13	dep	_	Translit=.jjig.eun
+13	것	_	NOUN	NNB	_	14	obl	_	Translit=.geos
+14	같은	_	ADJ	JJ	Form=Adn	15	acl:relcl	_	Translit=.gat.eun
+15	사진들	_	NOUN	NN	Number=Plur	16	compound	_	Translit=.sa.jin.deul
+16	속에	속	NOUN	NN+CM	Polite=Form	18	obl	_	MSeg=속-에|Translit=.sog.e|LTranslit=.sog
+17	계속	_	ADV	RB	_	18	advmod	_	Translit=.gye.sog
+18	등장했다	_	NOUN	NN	_	0	root	_	SpaceAfter=No|Translit=.deung.jang.haess.da
+19	.	.	PUNCT	.	_	18	punct	_	Translit=.|LTranslit=.
+
+# sent_id = n01128025
+# parallel_id = pud/n01128025
+# text = 첫째, 안전한온라인 이용 방법에 대한 교육을 시행해야한다.
+# translit = .cheos.jjae, .an.jeon.han.on.ra.in .i.yong .bang.beob.e .dae.han .gyo.yug.eul .si.haeng.hae.ya.han.da.
+# text_en = First, we must educate people on how to protect themselves better online.
+# ToDoOrigText = 첫째, 안전한 온라인 이용 방법에 대한 교육을 시행해야 한다.
+1	첫째	_	NUM	CD	NumType=Card	10	obl	_	SpaceAfter=No|Translit=.cheos.jjae
+2	,	,	PUNCT	,	_	1	punct	_	Translit=,|LTranslit=,
+3	안전한	_	NOUN	NN	_	6	compound	_	SpaceAfter=No|Translit=.an.jeon.han
+4	온라인	_	NOUN	NN	_	5	compound	_	Translit=.on.ra.in
+5	이용	_	NOUN	NN	_	6	compound	_	Translit=.i.yong
+6	방법에	방법	NOUN	NN+CM	Polite=Form	7	obl	_	MSeg=방법-에|Translit=.bang.beob.e|LTranslit=.bang.beob
+7	대한	_	VERB	VV	Form=Adn	8	acl:relcl	_	Translit=.dae.han
+8	교육을	교육	NOUN	NN+CM	Case=Acc|Polite=Form	10	obj	_	MSeg=교육-을|Translit=.gyo.yug.eul|LTranslit=.gyo.yug
+9	시행해야	_	NOUN	NN	_	10	obl	_	OrigDeprel=aux|SpaceAfter=No|Translit=.si.haeng.hae.ya
+10	한다	_	VERB	VX	Mood=Ind|VerbForm=Fin	0	root	_	SpaceAfter=No|Translit=.han.da
+11	.	.	PUNCT	.	_	10	punct	_	Translit=.|LTranslit=.
+
+# sent_id = w01050070
+# parallel_id = pud/w01050070
+# text = 복드 칸은 몽골과 중국 모두청 왕조 당시 만주의 지배를 받았으며 1911년청 왕조 몰락 이후 만주의 몽골 지배에 대한 계약은 더 이상 무효하다고 말했다.
+# translit = .bog.deu .kan.eun .mong.gol.gwa .jung.gug .mo.du.cheong .wang.jo .dang.si .man.ju.yi .ji.bae.reul .bad.ass.eu.myeo 1911.nyeon.cheong .wang.jo .mol.rag .i.hu .man.ju.yi .mong.gol .ji.bae.e .dae.han .gye.yag.eun .deo .i.sang .mu.hyo.ha.da.go .mal.haess.da.
+# text_en = Bogd Khaan said that both Mongolia and China had been administered by the Manchu during the Qing, and after the fall of the Qing dynasty in 1911, the contract of Mongolian submission to the Manchu had become invalid.
+1	복드	_	PROPN	NNP	_	2	compound	_	Translit=.bog.deu
+2	칸은	칸	NOUN	NN+CM	Case=Nom|Polite=Form	26	nsubj	_	Proper=True|MSeg=칸-은|Translit=.kan.eun|LTranslit=.kan
+3	몽골과	몽골	PROPN	NNP+CP	Polite=Form	5	compound	_	MSeg=몽골-과|Translit=.mong.gol.gwa|LTranslit=.mong.gol
+4	중국	_	PROPN	NNP	_	3	conj	_	Translit=.jung.gug
+5	모두	_	NOUN	NN	_	11	nsubj	_	SpaceAfter=No|Translit=.mo.du
+6	청	_	PROPN	NNP	_	7	compound	_	Translit=.cheong
+7	왕조	_	NOUN	NN	_	8	compound	_	Proper=True|Translit=.wang.jo
+8	당시	_	NOUN	NN	_	11	obl	_	Translit=.dang.si
+9	만주의	만주	PROPN	NNP+CM	Case=Gen|Polite=Form	10	nmod:poss	_	MSeg=만주-의|Translit=.man.ju.yi|LTranslit=.man.ju
+10	지배를	지배	NOUN	NN+CM	Case=Acc|Polite=Form	11	obj	_	MSeg=지배-를|Translit=.ji.bae.reul|LTranslit=.ji.bae
+11	받았으며	_	VERB	VV	Form=Compl|Tense=Past	25	advcl	_	Translit=.bad.ass.eu.myeo
+12	1911	1911	NUM	CD	NumType=Card	13	nummod	_	SpaceAfter=No|Translit=1911|LTranslit=1911
+13	년	_	NOUN	NNB	_	16	compound	_	SpaceAfter=No|Translit=.nyeon
+14	청	_	PROPN	NNP	_	15	compound	_	Translit=.cheong
+15	왕조	_	NOUN	NN	_	16	compound	_	Proper=True|Translit=.wang.jo
+16	몰락	_	NOUN	NN	_	17	compound	_	Translit=.mol.rag
+17	이후	_	NOUN	NN	_	25	obl	_	Translit=.i.hu
+18	만주의	만주	PROPN	NNP+CM	Case=Gen|Polite=Form	20	nmod:poss	_	MSeg=만주-의|Translit=.man.ju.yi|LTranslit=.man.ju
+19	몽골	_	PROPN	NNP	_	20	compound	_	Translit=.mong.gol
+20	지배에	지배	NOUN	NN+CM	Polite=Form	21	obl	_	MSeg=지배-에|Translit=.ji.bae.e|LTranslit=.ji.bae
+21	대한	_	VERB	VV	Form=Adn	22	acl:relcl	_	Translit=.dae.han
+22	계약은	계약	NOUN	NN+CM	Case=Nom|Polite=Form	25	nsubj	_	MSeg=계약-은|Translit=.gye.yag.eun|LTranslit=.gye.yag
+23	더	_	ADV	RB	_	24	advmod	_	Translit=.deo
+24	이상	_	NOUN	NN	_	25	obl	_	Translit=.i.sang
+25	무효하다고	무효하다	NOUN	NN+QP	_	26	advcl	_	MSeg=무효하다-고|Translit=.mu.hyo.ha.da.go|LTranslit=.mu.hyo.ha.da
+26	말했다	_	NOUN	NN	_	0	root	_	SpaceAfter=No|Translit=.mal.haess.da
+27	.	.	PUNCT	.	_	26	punct	_	Translit=.|LTranslit=.
+
+# sent_id = n01086031
+# parallel_id = pud/n01086031
+# text = 그것은 대단히 끔찍하다.
+# translit = .geu.geos.eun .dae.dan.hi .ggeum.jjig.ha.da.
+# text_en = That’s just legitimately horrendous.
+1	그것은	그것	PRON	PRD+CM	Case=Nom|Polite=Form	3	nsubj	_	MSeg=그것-은|Translit=.geu.geos.eun|LTranslit=.geu.geos
+2	대단히	_	ADV	RB	_	3	advmod	_	Translit=.dae.dan.hi
+3	끔찍하다	_	ADJ	JJ	Mood=Ind|VerbForm=Fin	0	root	_	SpaceAfter=No|Translit=.ggeum.jjig.ha.da
+4	.	.	PUNCT	.	_	3	punct	_	Translit=.|LTranslit=.
+
+# sent_id = n01016014
+# parallel_id = pud/n01016014
+# text = 대한민국 소재 회사는 처음에는 배터리 결함으로 인해발생한문제라고 생각하고자사 배터리 부품을 타사 파워셀로 교체했다.
+# translit = .dae.han.min.gug .so.jae .hoe.sa.neun .cheo.eum.e.neun .bae.teo.ri .gyeol.ham.eu.ro .in.hae.bal.saeng.han.mun.je.ra.go .saeng.gag.ha.go.ja.sa .bae.teo.ri .bu.pum.eul .ta.sa .pa.weo.sel.ro .gyo.che.haess.da.
+# text_en = The South Korean company initially thought a battery fault was to blame, and switched its own component for a third-party power cell.
+# ToDoOrigText = 대한민국 소재 회사는 처음에는 배터리 결함으로 인해 발생한 문제라고 생각하고 자사 배터리 부품을 타사 파워셀로 교체했다.
+1	대한민국	_	PROPN	NNP	_	2	compound	_	Translit=.dae.han.min.gug
+2	소재	_	NOUN	NN	_	3	compound	_	Translit=.so.jae
+3	회사는	회사	NOUN	NN+CM	Case=Nom|Polite=Form	18	nsubj	_	MSeg=회사-는|Translit=.hoe.sa.neun|LTranslit=.hoe.sa
+4	처음에는	처음	NOUN	NN+CM	Polite=Form	12	obl	_	MSeg=처음-에는|Translit=.cheo.eum.e.neun|LTranslit=.cheo.eum
+5	배터리	_	NOUN	NN	_	6	compound	_	Translit=.bae.teo.ri
+6	결함으로	결함	NOUN	NN+CM	Polite=Form	7	obl	_	MSeg=결함-으로|Translit=.gyeol.ham.eu.ro|LTranslit=.gyeol.ham
+7	인해	_	NOUN	NN	_	8	advcl	_	SpaceAfter=No|Translit=.in.hae
+8	발생한	_	NOUN	NN	_	9	acl:relcl	_	SpaceAfter=No|Translit=.bal.saeng.han
+9	문제	_	NOUN	NN	_	12	advcl	_	SpaceAfter=No|Translit=.mun.je
+10	라	_	AUX	VC	Mood=Ind|VerbForm=Fin	9	cop	_	SpaceAfter=No|Translit=.ra
+11	고	고	PART	QP	_	9	case	_	Translit=.go|LTranslit=.go
+12	생각하고	_	NOUN	NN	_	18	advcl	_	SpaceAfter=No|Translit=.saeng.gag.ha.go
+13	자사	_	NOUN	NN	_	15	compound	_	Translit=.ja.sa
+14	배터리	_	NOUN	NN	_	15	compound	_	Translit=.bae.teo.ri
+15	부품을	부품	NOUN	NN+CM	Case=Acc|Polite=Form	18	obj	_	MSeg=부품-을|Translit=.bu.pum.eul|LTranslit=.bu.pum
+16	타사	_	NOUN	NN	_	17	compound	_	Translit=.ta.sa
+17	파워셀로	파워셀	NOUN	NN+CM	Polite=Form	18	obl	_	MSeg=파워셀-로|Translit=.pa.weo.sel.ro|LTranslit=.pa.weo.sel
+18	교체했다	_	NOUN	NN	_	0	root	_	SpaceAfter=No|Translit=.gyo.che.haess.da
+19	.	.	PUNCT	.	_	18	punct	_	Translit=.|LTranslit=.
+
+# sent_id = n01035004
+# parallel_id = pud/n01035004
+# text = 오늘 아침에 배포된사진에도 불구하고 B.C. 경찰은 애버츠포드 고등학교 십대 여학생을 칼로 찔러 죽게 한 혐의로 기소된노숙자에 대해 알아낸 것보다 모르는 것이 더 많다고 말했다.
+# translit = .o.neul .a.chim.e .bae.po.doen.sa.jin.e.do .bul.gu.ha.go B.C. .gyeong.chal.eun .ae.beo.cheu.po.deu .go.deung.hag.gyo .sib.dae .yeo.hag.saeng.eul .kal.ro .jjil.reo .jug.ge .han .hyeom.yi.ro .gi.so.doen.no.sug.ja.e .dae.hae .al.a.naen .geos.bo.da .mo.reu.neun .geos.i .deo .manh.da.go .mal.haess.da.
+# text_en = Despite the release of a photo this morning, police in B.C. say they have more questions than answers about an apparently homeless man charged in the fatal stabbing of a teen girl at her Abbotsford high school.
+# ToDoOrigText = 오늘 아침에 배포된 사진에도 불구하고 B.C. 경찰은 애버츠포드 고등학교 십대 여학생을 칼로 찔러 죽게 한 혐의로 기소된 노숙자에 대해 알아낸 것보다 모르는 것이 더 많다고 말했다.
+1	오늘	_	NOUN	NN	_	2	compound	_	Translit=.o.neul
+2	아침에	아침	NOUN	NN+CM	Polite=Form	3	obl	_	MSeg=아침-에|Translit=.a.chim.e|LTranslit=.a.chim
+3	배포된	_	NOUN	NN	_	4	acl:relcl	_	SpaceAfter=No|Translit=.bae.po.doen
+4	사진에	사진	NOUN	NN+CM	Polite=Form	6	obl	_	SpaceAfter=No|MSeg=사진-에|Translit=.sa.jin.e|LTranslit=.sa.jin
+5	도	도	PART	AP	_	4	case	_	Translit=.do|LTranslit=.do
+6	불구하고	_	VERB	VV	Form=Compl	29	advcl	_	Translit=.bul.gu.ha.go
+7	B.C.	_	PROPN	NNP	_	8	compound	_	Translit=B.C.
+8	경찰은	경찰	NOUN	NN+CM	Case=Nom|Polite=Form	29	nsubj	_	MSeg=경찰-은|Translit=.gyeong.chal.eun|LTranslit=.gyeong.chal
+9	애버츠포드	_	PROPN	NNP	_	11	compound	_	Translit=.ae.beo.cheu.po.deu
+10	고등	_	NOUN	NN	_	11	compound	_	SpaceAfter=No|Proper=True|Translit=.go.deung
+11	학교	_	NOUN	NN	_	14	compound	_	Proper=True|Translit=.hag.gyo
+12	십	_	DET	DT	_	13	det	_	OrigDeprel=nummod|SpaceAfter=No|Translit=.sib
+13	대	_	NOUN	NNB	_	14	compound	_	Translit=.dae
+14	여학생을	여학생	NOUN	NN+CM	Case=Acc|Polite=Form	16	obj	_	MSeg=여학생-을|Translit=.yeo.hag.saeng.eul|LTranslit=.yeo.hag.saeng
+15	칼로	칼	NOUN	NN+CM	Polite=Form	16	obl	_	MSeg=칼-로|Translit=.kal.ro|LTranslit=.kal
+16	찔러	_	VERB	VV	Form=Compl	17	advcl	_	Translit=.jjil.reo
+17	죽게	_	VERB	VV	Form=Aux	19	acl:relcl	_	Translit=.jug.ge
+18	한	_	AUX	VX	Form=Adn|Tense=Past	17	aux	_	Translit=.han
+19	혐의로	혐의	NOUN	NN+CM	Polite=Form	20	obl	_	MSeg=혐의-로|Translit=.hyeom.yi.ro|LTranslit=.hyeom.yi
+20	기소된	_	NOUN	NN	_	21	acl:relcl	_	SpaceAfter=No|Translit=.gi.so.doen
+21	노숙자에	노숙자	NOUN	NN+CM	Polite=Form	22	obl	_	MSeg=노숙자-에|Translit=.no.sug.ja.e|LTranslit=.no.sug.ja
+22	대해	_	VERB	VV	Form=Compl	23	advcl	_	Translit=.dae.hae
+23	알아낸	_	VERB	VV	Form=Adn|Tense=Past	24	dep	_	Translit=.al.a.naen
+24	것보다	것	NOUN	NNB+CM	Polite=Form	28	obl	_	MSeg=것-보다|Translit=.geos.bo.da|LTranslit=.geos
+25	모르는	_	VERB	VV	Form=Adn	26	dep	_	Translit=.mo.reu.neun
+26	것이	것	NOUN	NNB+CM	Case=Nom|Polite=Form	28	nsubj	_	MSeg=것-이|Translit=.geos.i|LTranslit=.geos
+27	더	_	ADV	RB	_	28	advmod	_	Translit=.deo
+28	많다고	많다	ADJ	JJ+QP	Mood=Ind|VerbForm=Fin	29	advcl	_	MSeg=많다-고|Translit=.manh.da.go|LTranslit=.manh.da
+29	말했다	_	NOUN	NN	_	0	root	_	SpaceAfter=No|Translit=.mal.haess.da
+30	.	.	PUNCT	.	_	29	punct	_	Translit=.|LTranslit=.
+
+# sent_id = w01062063
+# parallel_id = pud/w01062063
+# text = 그는 단지 상원과 주 정부가 자신이 없이도 행동하길원했으며그의 직접적인 명령은 오히려 모호한 구석이 있었기 때문에 법안을 통과시키는것보다 실제로 그가 어떤 의도를 갖고 있는지에 대한 논쟁을 촉발시켰다.
+# translit = .geu.neun .dan.ji .sang.weon.gwa .ju .jeong.bu.ga .ja.sin.i .eobs.i.do .haeng.dong.ha.gil.weon.haess.eu.myeo.geu.yi .jig.jeob.jeog.in .myeong.ryeong.eun .o.hi.ryeo .mo.ho.han .gu.seog.i .iss.eoss.gi .ddae.mun.e .beob.an.eul .tong.gwa.si.ki.neun.geos.bo.da .sil.je.ro .geu.ga .eo.ddeon .yi.do.reul .gaj.go .iss.neun.ji.e .dae.han .non.jaeng.eul .chog.bal.si.kyeoss.da.
+# text_en = He seems to have wished for the Senate and the state to simply act without him and his direct orders were rather vague, inspiring debate more on what he actually meant than on passing his legislation.
+# ToDoOrigText = 그는 단지 상원과 주 정부가 자신이 없이도 행동하길 원했으며 그의 직접적인 명령은 오히려 모호한 구석이 있었기 때문에 법안을 통과시키는 것보다 실제로 그가 어떤 의도를 갖고 있는지에 대한 논쟁을 촉발시켰다.
+1	그는	그	PRON	PRP+CM	Case=Nom|Person=3|Polite=Form	9	nsubj	_	MSeg=그-는|Translit=.geu.neun|LTranslit=.geu
+2	단지	_	ADV	RB	_	9	advmod	_	Translit=.dan.ji
+3	상원과	상원	NOUN	NN+CP	Polite=Form	8	nsubj	_	MSeg=상원-과|Translit=.sang.weon.gwa|LTranslit=.sang.weon
+4	주	_	NOUN	NN	_	5	compound	_	Translit=.ju
+5	정부가	정부	NOUN	NN+CM	Case=Nom|Polite=Form	3	conj	_	MSeg=정부-가|Translit=.jeong.bu.ga|LTranslit=.jeong.bu
+6	자신이	자신	PRON	PRP+CM	Case=Nom|Polite=Form	7	nsubj	_	MSeg=자신-이|Translit=.ja.sin.i|LTranslit=.ja.sin
+7	없이도	없이	ADV	RB+AP	_	8	advcl	_	MSeg=없이-도|Translit=.eobs.i.do|LTranslit=.eobs.i
+8	행동하길	_	NOUN	NN	_	9	ccomp	_	SpaceAfter=No|Translit=.haeng.dong.ha.gil
+9	원했으며	_	NOUN	NN	_	18	compound	_	SpaceAfter=No|Translit=.weon.haess.eu.myeo
+10	그의	그	PRON	PRP+CM	Case=Gen|Person=3|Polite=Form	13	nmod:poss	_	MSeg=그-의|Translit=.geu.yi|LTranslit=.geu
+11	직접적	_	NOUN	NN	_	13	acl:relcl	_	SpaceAfter=No|Translit=.jig.jeob.jeog
+12	인	이	AUX	VC	Form=Adn	11	cop	_	Translit=.in|LTranslit=.i
+13	명령은	명령	NOUN	NN+CM	Case=Nom|Polite=Form	17	nsubj	_	MSeg=명령-은|Translit=.myeong.ryeong.eun|LTranslit=.myeong.ryeong
+14	오히려	_	ADV	RB	_	17	advmod	_	Translit=.o.hi.ryeo
+15	모호한	_	ADJ	JJ	Form=Adn	16	acl:relcl	_	Translit=.mo.ho.han
+16	구석이	구석	NOUN	NN+CM	Case=Nom|Polite=Form	17	nsubj	_	MSeg=구석-이|Translit=.gu.seog.i|LTranslit=.gu.seog
+17	있었기	_	ADJ	JJ	Tense=Past|VerbForm=Ger	9	conj	_	Translit=.iss.eoss.gi
+18	때문에	때문	NOUN	NNB+CM	Polite=Form	30	obl	_	MSeg=때문-에|Translit=.ddae.mun.e|LTranslit=.ddae.mun
+19	법안을	법안	NOUN	NN+CM	Case=Acc|Polite=Form	20	obj	_	MSeg=법안-을|Translit=.beob.an.eul|LTranslit=.beob.an
+20	통과시키는	_	NOUN	NN	_	21	dep	_	SpaceAfter=No|Translit=.tong.gwa.si.ki.neun
+21	것보다	것	NOUN	NNB+CM	Polite=Form	28	obl	_	MSeg=것-보다|Translit=.geos.bo.da|LTranslit=.geos
+22	실제로	_	ADV	RB	_	26	advmod	_	Translit=.sil.je.ro
+23	그가	그	PRON	PRP+CM	Case=Nom|Person=3|Polite=Form	26	nsubj	_	MSeg=그-가|Translit=.geu.ga|LTranslit=.geu
+24	어떤	_	DET	DT	_	25	det	_	Translit=.eo.ddeon
+25	의도를	의도	NOUN	NN+CM	Case=Acc|Polite=Form	26	obj	_	MSeg=의도-를|Translit=.yi.do.reul|LTranslit=.yi.do
+26	갖고	_	VERB	VV	Form=Aux	28	advcl	_	Translit=.gaj.go
+27	있는지에	있	AUX	VX+CM	Polite=Form|VerbForm=Fin	26	aux	_	MSeg=있는지-에|Translit=.iss.neun.ji.e|LTranslit=.iss
+28	대한	_	VERB	VV	Form=Adn	29	acl:relcl	_	Translit=.dae.han
+29	논쟁을	논쟁	NOUN	NN+CM	Case=Acc|Polite=Form	30	obj	_	MSeg=논쟁-을|Translit=.non.jaeng.eul|LTranslit=.non.jaeng
+30	촉발시켰다	_	NOUN	NN	_	0	root	_	SpaceAfter=No|Translit=.chog.bal.si.kyeoss.da
+31	.	.	PUNCT	.	_	30	punct	_	Translit=.|LTranslit=.
+
+# sent_id = w05010024
+# parallel_id = pud/w05010024
+# text = 시저는 개인적으로 큐리오를 통해 폼페이의 행위를 인지했으며당시 큐리오는 임기를 마친 상태였다.
+# translit = .si.jeo.neun .gae.in.jeog.eu.ro .kyu.ri.o.reul .tong.hae .pom.pe.i.yi .haeng.wi.reul .in.ji.haess.eu.myeo.dang.si .kyu.ri.o.neun .im.gi.reul .ma.chin .sang.tae.yeoss.da.
+# text_en = César was personally informed of Pompey's actions by Curio, who at that time had finished his term in office.
+# ToDoOrigText = 시저는 개인적으로 큐리오를 통해 폼페이의 행위를 인지했으며 당시 큐리오는 임기를 마친 상태였다.
+1	시저는	시저	PROPN	NNP+CM	Case=Nom|Polite=Form	7	nsubj	_	MSeg=시저-는|Translit=.si.jeo.neun|LTranslit=.si.jeo
+2	개인적으로	개인적	NOUN	NN+CM	Polite=Form	7	obl	_	MSeg=개인적-으로|Translit=.gae.in.jeog.eu.ro|LTranslit=.gae.in.jeog
+3	큐리오를	큐리오	PROPN	NNP+CM	Case=Acc|Polite=Form	4	obj	_	MSeg=큐리오-를|Translit=.kyu.ri.o.reul|LTranslit=.kyu.ri.o
+4	통해	_	VERB	VV	Form=Compl	7	advcl	_	Translit=.tong.hae
+5	폼페이의	폼페이	PROPN	NNP+CM	Case=Gen|Polite=Form	6	nmod:poss	_	MSeg=폼페이-의|Translit=.pom.pe.i.yi|LTranslit=.pom.pe.i
+6	행위를	행위	NOUN	NN+CM	Case=Acc|Polite=Form	7	obj	_	MSeg=행위-를|Translit=.haeng.wi.reul|LTranslit=.haeng.wi
+7	인지했으며	_	NOUN	NN	_	12	advcl	_	SpaceAfter=No|Translit=.in.ji.haess.eu.myeo
+8	당시	_	NOUN	NN	_	12	obl	_	Translit=.dang.si
+9	큐리오는	큐리오	PROPN	NNP+CM	Case=Nom|Polite=Form	11	nsubj	_	MSeg=큐리오-는|Translit=.kyu.ri.o.neun|LTranslit=.kyu.ri.o
+10	임기를	임기	NOUN	NN+CM	Case=Acc|Polite=Form	11	obj	_	MSeg=임기-를|Translit=.im.gi.reul|LTranslit=.im.gi
+11	마친	_	VERB	VV	Form=Adn|Tense=Past	12	acl:relcl	_	Translit=.ma.chin
+12	상태	_	NOUN	NN	_	0	root	_	SpaceAfter=No|Translit=.sang.tae
+13	였다	이	AUX	VC	Mood=Ind|Tense=Past|VerbForm=Fin	12	cop	_	SpaceAfter=No|Translit=.yeoss.da|LTranslit=.i
+14	.	.	PUNCT	.	_	12	punct	_	Translit=.|LTranslit=.
+
+# sent_id = w04003054
+# parallel_id = pud/w04003054
+# text = 주화 발행은 대부분 그 특성상 화폐학에 관한 내용으로 주로 수집가들에게 판매하기위한 목적이었다.
+# translit = .ju.hwa .bal.haeng.eun .dae.bu.bun .geu .teug.seong.sang .hwa.pye.hag.e .gwan.han .nae.yong.eu.ro .ju.ro .su.jib.ga.deul.e.ge .pan.mae.ha.gi.wi.han .mog.jeog.i.eoss.da.
+# text_en = The issuing of coinage is predominantly numismatic in nature, with the intention of being sold mainly to collectors.
+# ToDoOrigText = 주화 발행은 대부분 그 특성상 화폐학에 관한 내용으로 주로 수집가들에게 판매하기 위한 목적이었다.
+1	주화	_	NOUN	NN	_	2	compound	_	Translit=.ju.hwa
+2	발행은	발행	NOUN	NN+CM	Case=Nom|Polite=Form	13	nsubj	_	MSeg=발행-은|Translit=.bal.haeng.eun|LTranslit=.bal.haeng
+3	대부분	_	ADV	RB	_	7	advmod	_	Translit=.dae.bu.bun
+4	그	_	DET	DT	_	5	det	_	Translit=.geu
+5	특성상	_	NOUN	NN	_	7	obl	_	Translit=.teug.seong.sang
+6	화폐학에	화폐학	NOUN	NN+CM	Polite=Form	7	obl	_	MSeg=화폐학-에|Translit=.hwa.pye.hag.e|LTranslit=.hwa.pye.hag
+7	관한	_	VERB	VV	Form=Adn	8	acl:relcl	_	Translit=.gwan.han
+8	내용으로	내용	NOUN	NN+CM	Polite=Form	13	obl	_	MSeg=내용-으로|Translit=.nae.yong.eu.ro|LTranslit=.nae.yong
+9	주로	_	ADV	RB	_	10	advmod	_	Translit=.ju.ro
+10	수집가들에게	수집가들	NOUN	NN+CM	Number=Plur|Polite=Form	11	obl	_	MSeg=수집가들-에게|Translit=.su.jib.ga.deul.e.ge|LTranslit=.su.jib.ga.deul
+11	판매하기	_	NOUN	NN	_	12	ccomp	_	SpaceAfter=No|Translit=.pan.mae.ha.gi
+12	위한	_	VERB	VV	Form=Adn	13	acl:relcl	_	Translit=.wi.han
+13	목적	_	NOUN	NN	_	0	root	_	SpaceAfter=No|Translit=.mog.jeog
+14	이었다	이	AUX	VC	Mood=Ind|Tense=Past|VerbForm=Fin	13	cop	_	SpaceAfter=No|Translit=.i.eoss.da|LTranslit=.i
+15	.	.	PUNCT	.	_	13	punct	_	Translit=.|LTranslit=.
+
+# sent_id = w01046056
+# parallel_id = pud/w01046056
+# text = 케이프 타운 지방 정부는 광역지방자치단체인 케이프 타운 시이다.
+# translit = .ke.i.peu .ta.un .ji.bang .jeong.bu.neun .gwang.yeog.ji.bang.ja.chi.dan.che.in .ke.i.peu .ta.un .si.i.da.
+# text_en = Cape Town's local government is the City of Cape Town, which is a metropolitan municipality.
+1	케이프	_	PROPN	NNP	_	4	compound	_	Translit=.ke.i.peu
+2	타운	_	PROPN	NNP	_	1	flat:name	_	Translit=.ta.un
+3	지방	_	NOUN	NN	_	4	compound	_	Translit=.ji.bang
+4	정부는	정부	NOUN	NN+CM	Case=Nom|Polite=Form	12	nsubj	_	MSeg=정부-는|Translit=.jeong.bu.neun|LTranslit=.jeong.bu
+5	광역	_	NOUN	NN	_	8	compound	_	SpaceAfter=No|Translit=.gwang.yeog
+6	지방	_	NOUN	NN	_	7	compound	_	SpaceAfter=No|Translit=.ji.bang
+7	자치	_	NOUN	NN	_	8	compound	_	SpaceAfter=No|Translit=.ja.chi
+8	단체	_	NOUN	NN	_	12	acl:relcl	_	SpaceAfter=No|Translit=.dan.che
+9	인	이	AUX	VC	Form=Adn	8	cop	_	Translit=.in|LTranslit=.i
+10	케이프	_	PROPN	NNP	_	11	compound	_	Translit=.ke.i.peu
+11	타운	_	NOUN	NN	_	12	compound	_	Proper=True|Translit=.ta.un
+12	시	_	NOUN	NN	_	0	root	_	SpaceAfter=No|Proper=True|Translit=.si
+13	이다	이	AUX	VC	Mood=Ind|VerbForm=Fin	12	cop	_	SpaceAfter=No|Translit=.i.da|LTranslit=.i
+14	.	.	PUNCT	.	_	12	punct	_	Translit=.|LTranslit=.
+
+# sent_id = w01029049
+# parallel_id = pud/w01029049
+# text = 미 대륙 전반에 거주하던원주민은 주요 치료의 수단으로 그것에 의존하였다.
+# translit = .mi .dae.ryug .jeon.ban.e .geo.ju.ha.deon.weon.ju.min.eun .ju.yo .chi.ryo.yi .su.dan.eu.ro .geu.geos.e .yi.jon.ha.yeoss.da.
+# text_en = Native Americans across the Americas relied on it as a staple of their medical treatments.
+# ToDoOrigText = 미 대륙 전반에 거주하던 원주민은 주요 치료의 수단으로 그것에 의존하였다.
+1	미	_	PROPN	NNP	_	2	compound	_	Translit=.mi
+2	대륙	_	NOUN	NN	_	3	compound	_	Proper=True|Translit=.dae.ryug
+3	전반에	전반	NOUN	NN+CM	Polite=Form	4	obl	_	MSeg=전반-에|Translit=.jeon.ban.e|LTranslit=.jeon.ban
+4	거주하던	_	NOUN	NN	_	5	acl:relcl	_	SpaceAfter=No|Translit=.geo.ju.ha.deon
+5	원주민은	원주민	NOUN	NN+CM	Case=Nom|Polite=Form	10	nsubj	_	MSeg=원주민-은|Translit=.weon.ju.min.eun|LTranslit=.weon.ju.min
+6	주요	_	NOUN	NN	_	7	compound	_	Translit=.ju.yo
+7	치료의	치료	NOUN	NN+CM	Case=Gen|Polite=Form	8	nmod:poss	_	MSeg=치료-의|Translit=.chi.ryo.yi|LTranslit=.chi.ryo
+8	수단으로	수단	NOUN	NN+CM	Polite=Form	10	obl	_	MSeg=수단-으로|Translit=.su.dan.eu.ro|LTranslit=.su.dan
+9	그것에	그것	PRON	PRD+CM	Polite=Form	10	obl	_	MSeg=그것-에|Translit=.geu.geos.e|LTranslit=.geu.geos
+10	의존하였다	_	NOUN	NN	_	0	root	_	SpaceAfter=No|Translit=.yi.jon.ha.yeoss.da
+11	.	.	PUNCT	.	_	10	punct	_	Translit=.|LTranslit=.
+
+# sent_id = w01141137
+# parallel_id = pud/w01141137
+# text = 부샤르는 충격적인 3세트 셧아웃 패를 당했다.
+# translit = .bu.sya.reu.neun .chung.gyeog.jeog.in 3.se.teu .syeos.a.us .pae.reul .dang.haess.da.
+# text_en = Bouchard suffered a shocking three-set loss.
+1	부샤르는	부샤르	PROPN	NNP+CM	Case=Nom|Polite=Form	8	nsubj	_	MSeg=부샤르-는|Translit=.bu.sya.reu.neun|LTranslit=.bu.sya.reu
+2	충격적	_	NOUN	NN	_	7	acl:relcl	_	SpaceAfter=No|Translit=.chung.gyeog.jeog
+3	인	이	AUX	VC	Form=Adn	2	cop	_	Translit=.in|LTranslit=.i
+4	3	3	NUM	CD	NumType=Card	5	nummod	_	SpaceAfter=No|Translit=3|LTranslit=3
+5	세트	_	NOUN	NN	_	7	compound	_	Translit=.se.teu
+6	셧아웃	_	NOUN	NN	_	7	compound	_	Translit=.syeos.a.us
+7	패를	패	NOUN	NN+CM	Case=Acc|Polite=Form	8	obj	_	MSeg=패-를|Translit=.pae.reul|LTranslit=.pae
+8	당했다	_	VERB	VV	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	SpaceAfter=No|Translit=.dang.haess.da
+9	.	.	PUNCT	.	_	8	punct	_	Translit=.|LTranslit=.
+
+# sent_id = w01150047
+# parallel_id = pud/w01150047
+# text = 오스만 제국이 마케도니아의 통치권을 잃고 알바니아와의 영토 관계가 단절된후 강대국들은 자신들의 결정을 번복해야한다고 깨달았다.
+# translit = .o.seu.man .je.gug.i .ma.ke.do.ni.a.yi .tong.chi.gweon.eul .irh.go .al.ba.ni.a.wa.yi .yeong.to .gwan.gye.ga .dan.jeol.doen.hu .gang.dae.gug.deul.eun .ja.sin.deul.yi .gyeol.jeong.eul .beon.bog.hae.ya.han.da.go .ggae.dal.ass.da.
+# text_en = After it became obvious that Ottoman Empire would lose all of Macedonia and its territorial connection with Albania, the Great Powers realized they had to change their decision.
+# ToDoOrigText = 오스만 제국이 마케도니아의 통치권을 잃고 알바니아와의 영토 관계가 단절된 후 강대국들은 자신들의 결정을 번복해야 한다고 깨달았다.
+1	오스만	_	PROPN	NNP	_	2	compound	_	Translit=.o.seu.man
+2	제국이	제국	NOUN	NN+CM	Case=Nom|Polite=Form	10	nsubj	_	Proper=True|MSeg=제국-이|Translit=.je.gug.i|LTranslit=.je.gug
+3	마케도니아의	마케도니아	PROPN	NNP+CM	Case=Gen|Polite=Form	4	nmod:poss	_	MSeg=마케도니아-의|Translit=.ma.ke.do.ni.a.yi|LTranslit=.ma.ke.do.ni.a
+4	통치권을	통치권	NOUN	NN+CM	Case=Acc|Polite=Form	5	obj	_	MSeg=통치권-을|Translit=.tong.chi.gweon.eul|LTranslit=.tong.chi.gweon
+5	잃고	_	VERB	VV	Form=Compl	10	advcl	_	Translit=.irh.go
+6	알바니아와	알바니아	PROPN	NNP+CM	Polite=Form	9	nmod:poss	_	SpaceAfter=No|MSeg=알바니아-와|Translit=.al.ba.ni.a.wa|LTranslit=.al.ba.ni.a
+7	의	의	PART	CM	Case=Gen|Polite=Form	6	case	_	Translit=.yi|LTranslit=.yi
+8	영토	_	NOUN	NN	_	9	compound	_	Translit=.yeong.to
+9	관계가	관계	NOUN	NN+CM	Case=Nom|Polite=Form	10	nsubj:pass	_	MSeg=관계-가|Translit=.gwan.gye.ga|LTranslit=.gwan.gye
+10	단절된	_	NOUN	NN	_	11	acl:relcl	_	SpaceAfter=No|Translit=.dan.jeol.doen
+11	후	_	NOUN	NN	_	17	obl	_	Translit=.hu
+12	강대국들은	강대국들	NOUN	NN+CM	Case=Nom|Number=Plur|Polite=Form	17	nsubj	_	MSeg=강대국들-은|Translit=.gang.dae.gug.deul.eun|LTranslit=.gang.dae.gug.deul
+13	자신들의	자신들	PRON	PRP+CM	Case=Gen|Number=Plur|Polite=Form	14	nmod:poss	_	MSeg=자신들-의|Translit=.ja.sin.deul.yi|LTranslit=.ja.sin.deul
+14	결정을	결정	NOUN	NN+CM	Case=Acc|Polite=Form	16	obj	_	MSeg=결정-을|Translit=.gyeol.jeong.eul|LTranslit=.gyeol.jeong
+15	번복해야	_	NOUN	NN	_	16	obl	_	OrigDeprel=aux|SpaceAfter=No|Translit=.beon.bog.hae.ya
+16	한다고	한다	PART	VX+QP	Mood=Ind|VerbForm=Fin	17	advcl	_	MSeg=한다-고|Translit=.han.da.go|LTranslit=.han.da
+17	깨달았다	_	VERB	VV	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	SpaceAfter=No|Translit=.ggae.dal.ass.da
+18	.	.	PUNCT	.	_	17	punct	_	Translit=.|LTranslit=.
+
+# sent_id = n01043005
+# parallel_id = pud/n01043005
+# text = 임원들은 예상 목표를 달성하거나초과 달성한공로로 150만 달러의 거금을 나눠 갖거나 각자 평균 약 15,000달러를 받는 등 이른바 "성공 보수"를 받았다.
+# translit = .im.weon.deul.eun .ye.sang .mog.pyo.reul .dal.seong.ha.geo.na.cho.gwa .dal.seong.han.gong.ro.ro 150.man .dal.reo.yi .geo.geum.eul .na.nweo .gaj.geo.na .gag.ja .pyeong.gyun .yag 15,000.dal.reo.reul .bad.neun .deung .i.reun.ba ".seong.gong .bo.su".reul .bad.ass.da.
+# text_en = The executives also received so-called "performance pay" for succeeding or surpassing expectations, sharing a pot of $1.5 million among them, or an estimated $15,000 each on average.
+# ToDoOrigText = 임원들은 예상 목표를 달성하거나 초과 달성한 공로로 150만 달러의 거금을 나눠 갖거나 각자 평균 약 15,000달러를 받는 등 이른바 "성공 보수"를 받았다.
+1	임원들은	임원들	NOUN	NN+CM	Case=Nom|Number=Plur|Polite=Form	27	nsubj	_	MSeg=임원들-은|Translit=.im.weon.deul.eun|LTranslit=.im.weon.deul
+2	예상	_	NOUN	NN	_	3	compound	_	Translit=.ye.sang
+3	목표를	목표	NOUN	NN+CM	Case=Acc|Polite=Form	4	obj	_	MSeg=목표-를|Translit=.mog.pyo.reul|LTranslit=.mog.pyo
+4	달성하거나	_	NOUN	NN	_	6	advcl	_	SpaceAfter=No|Translit=.dal.seong.ha.geo.na
+5	초과	_	NOUN	NN	_	6	obl	_	Translit=.cho.gwa
+6	달성한	_	NOUN	NN	_	7	acl:relcl	_	SpaceAfter=No|Translit=.dal.seong.han
+7	공로로	공로	NOUN	NN+CM	Polite=Form	27	obl	_	MSeg=공로-로|Translit=.gong.ro.ro|LTranslit=.gong.ro
+8	150	150	NUM	CD	NumType=Card	9	nummod	_	SpaceAfter=No|Translit=150|LTranslit=150
+9	만	_	DET	DT	_	10	det	_	OrigDeprel=nummod|Translit=.man
+10	달러의	달러	NOUN	NNB+CM	Case=Gen|Polite=Form	11	nmod:poss	_	MSeg=달러-의|Translit=.dal.reo.yi|LTranslit=.dal.reo
+11	거금을	거금	NOUN	NN+CM	Case=Acc|Polite=Form	12	obj	_	MSeg=거금-을|Translit=.geo.geum.eul|LTranslit=.geo.geum
+12	나눠	_	VERB	VV	Form=Compl	13	advcl	_	Translit=.na.nweo
+13	갖거나	_	VERB	VV	Form=Compl	20	acl:relcl	_	Translit=.gaj.geo.na
+14	각자	_	ADV	RB	_	19	advmod	_	Translit=.gag.ja
+15	평균	_	NOUN	NN	_	18	compound	_	Translit=.pyeong.gyun
+16	약	_	DET	DT	_	18	det	_	Translit=.yag
+17	15,000	15,000	NUM	CD	NumType=Card	19	obj	_	SpaceAfter=No|Translit=15,000|LTranslit=15,000
+18	달러를	달러	NOUN	NNB+CM	Case=Acc|Polite=Form	17	conj	_	MSeg=달러-를|Translit=.dal.reo.reul|LTranslit=.dal.reo
+19	받는	_	VERB	VV	Form=Adn	13	conj	_	Translit=.bad.neun
+20	등	_	NOUN	NNB	_	27	obl	_	Translit=.deung
+21	이른바	_	ADV	RB	_	24	advmod	_	Translit=.i.reun.ba
+22	"	"	PUNCT	``	_	24	punct	_	SpaceAfter=No|Translit="|LTranslit="
+23	성공	_	NOUN	NN	_	24	compound	_	Translit=.seong.gong
+24	보수	_	NOUN	NN	_	27	obj	_	SpaceAfter=No|Translit=.bo.su
+25	"	"	PUNCT	''	_	24	punct	_	SpaceAfter=No|Translit="|LTranslit="
+26	를	를	PART	CM	Case=Acc|Polite=Form	24	case	_	Translit=.reul|LTranslit=.reul
+27	받았다	_	VERB	VV	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	SpaceAfter=No|Translit=.bad.ass.da
+28	.	.	PUNCT	.	_	27	punct	_	Translit=.|LTranslit=.
+
+# sent_id = n03009006
+# parallel_id = pud/n03009006
+# text = 그는 또한 "이러한 문서의 존재가 받아들일 수 없을 정도의 결과를 초래할수 있다"고 지적했다.
+# translit = .geu.neun .ddo.han ".i.reo.han .mun.seo.yi .jon.jae.ga .bad.a.deul.il .su .eobs.eul .jeong.do.yi .gyeol.gwa.reul .cho.rae.hal.su .iss.da".go .ji.jeog.haess.da.
+# text_en = He also remarked that "the existence of such a document could lead to consequences that are as likely as they are unacceptable".
+# ToDoOrigText = 그는 또한 "이러한 문서의 존재가 받아들일 수 없을 정도의 결과를 초래할 수 있다"고 지적했다.
+1	그는	그	PRON	PRP+CM	Case=Nom|Person=3|Polite=Form	17	nsubj	_	MSeg=그-는|Translit=.geu.neun|LTranslit=.geu
+2	또한	_	ADV	RB	_	17	advmod	_	Translit=.ddo.han
+3	"	"	PUNCT	``	_	14	punct	_	SpaceAfter=No|Translit="|LTranslit="
+4	이러한	_	ADJ	JJ	Form=Adn	5	amod	_	Translit=.i.reo.han
+5	문서의	문서	NOUN	NN+CM	Case=Gen|Polite=Form	6	nmod:poss	_	MSeg=문서-의|Translit=.mun.seo.yi|LTranslit=.mun.seo
+6	존재가	존재	NOUN	NN+CM	Case=Nom|Polite=Form	12	nsubj	_	MSeg=존재-가|Translit=.jon.jae.ga|LTranslit=.jon.jae
+7	받아들일	_	VERB	VV	Form=Adn	8	acl:relcl	_	Translit=.bad.a.deul.il
+8	수	_	NOUN	NNB	_	9	nsubj	_	Translit=.su
+9	없을	_	ADJ	JJ	Form=Adn	10	acl:relcl	_	Translit=.eobs.eul
+10	정도의	정도	NOUN	NN+CM	Case=Gen|Polite=Form	11	nmod:poss	_	MSeg=정도-의|Translit=.jeong.do.yi|LTranslit=.jeong.do
+11	결과를	결과	NOUN	NN+CM	Case=Acc|Polite=Form	12	obj	_	MSeg=결과-를|Translit=.gyeol.gwa.reul|LTranslit=.gyeol.gwa
+12	초래할	_	NOUN	NN	_	13	acl:relcl	_	SpaceAfter=No|Translit=.cho.rae.hal
+13	수	_	NOUN	NNB	_	14	nsubj	_	Translit=.su
+14	있다	_	ADJ	JJ	Mood=Ind|VerbForm=Fin	17	advcl	_	SpaceAfter=No|Translit=.iss.da
+15	"	"	PUNCT	''	_	14	punct	_	SpaceAfter=No|Translit="|LTranslit="
+16	고	고	PART	QP	_	14	case	_	Translit=.go|LTranslit=.go
+17	지적했다	_	NOUN	NN	_	0	root	_	SpaceAfter=No|Translit=.ji.jeog.haess.da
+18	.	.	PUNCT	.	_	17	punct	_	Translit=.|LTranslit=.
+
+# sent_id = n01051006
+# parallel_id = pud/n01051006
+# text = 천미부 기형종은 출생 전 태아기에 신생아의 꼬리뼈에서 자라는 종양이다.
+# translit = .cheon.mi.bu .gi.hyeong.jong.eun .chul.saeng .jeon .tae.a.gi.e .sin.saeng.a.yi .ggo.ri.bbyeo.e.seo .ja.ra.neun .jong.yang.i.da.
+# text_en = A sacrococcygeal teratoma is a tumour that develops before birth and grows from a baby's tailbone.
+1	천미부	_	NOUN	NN	_	2	compound	_	Translit=.cheon.mi.bu
+2	기형종은	기형종	NOUN	NN+CM	Case=Nom|Polite=Form	9	nsubj	_	MSeg=기형종-은|Translit=.gi.hyeong.jong.eun|LTranslit=.gi.hyeong.jong
+3	출생	_	NOUN	NN	_	4	compound	_	Translit=.chul.saeng
+4	전	_	NOUN	NN	_	5	compound	_	Translit=.jeon
+5	태아기에	태아기	NOUN	NN+CM	Polite=Form	8	obl	_	MSeg=태아기-에|Translit=.tae.a.gi.e|LTranslit=.tae.a.gi
+6	신생아의	신생아	NOUN	NN+CM	Case=Gen|Polite=Form	7	nmod:poss	_	MSeg=신생아-의|Translit=.sin.saeng.a.yi|LTranslit=.sin.saeng.a
+7	꼬리뼈에서	꼬리뼈	NOUN	NN+CM	Polite=Form	8	obl	_	MSeg=꼬리뼈-에서|Translit=.ggo.ri.bbyeo.e.seo|LTranslit=.ggo.ri.bbyeo
+8	자라는	_	VERB	VV	Form=Adn	9	acl:relcl	_	Translit=.ja.ra.neun
+9	종양	_	NOUN	NN	_	0	root	_	SpaceAfter=No|Translit=.jong.yang
+10	이다	이	AUX	VC	Mood=Ind|VerbForm=Fin	9	cop	_	SpaceAfter=No|Translit=.i.da|LTranslit=.i
+11	.	.	PUNCT	.	_	9	punct	_	Translit=.|LTranslit=.
+
+# sent_id = n01063011
+# parallel_id = pud/n01063011
+# text = 마이애미 베이스(Miami Bass) 음악 프로듀서들은 엉덩이를 흔드는 기술을 실험했고그것이 그들의 주요 관심사였다.
+# translit = .ma.i.ae.mi .be.i.seu(Miami Bass) .eum.ag .peu.ro.dyu.seo.deul.eun .eong.deong.i.reul .heun.deu.neun .gi.sul.eul .sil.heom.haess.go.geu.geos.i .geu.deul.yi .ju.yo .gwan.sim.sa.yeoss.da.
+# text_en = Miami Bass producers were clinical in the art of moving butts—their main concern.
+# ToDoOrigText = 마이애미 베이스(Miami Bass) 음악 프로듀서들은 엉덩이를 흔드는 기술을 실험했고 그것이 그들의 주요 관심사였다.
+1	마이애미	_	PROPN	NNP	_	2	compound	_	Translit=.ma.i.ae.mi
+2	베이스	_	NOUN	NN	_	8	compound	_	SpaceAfter=No|Proper=True|Translit=.be.i.seu
+3	(	(	PUNCT	(	_	4	punct	_	SpaceAfter=No|Translit=(|LTranslit=(
+4	Miami	_	PROPN	NNP	_	2	appos	_	Translit=Miami
+5	Bass	_	PROPN	NNP	_	4	flat:name	_	SpaceAfter=No|Translit=Bass
+6	)	)	PUNCT	)	_	4	punct	_	Translit=)|LTranslit=)
+7	음악	_	NOUN	NN	_	8	compound	_	Translit=.eum.ag
+8	프로듀서들은	프로듀서들	NOUN	NN+CM	Case=Nom|Number=Plur|Polite=Form	12	nsubj	_	MSeg=프로듀서들-은|Translit=.peu.ro.dyu.seo.deul.eun|LTranslit=.peu.ro.dyu.seo.deul
+9	엉덩이를	엉덩이	NOUN	NN+CM	Case=Acc|Polite=Form	10	obj	_	MSeg=엉덩이-를|Translit=.eong.deong.i.reul|LTranslit=.eong.deong.i
+10	흔드는	_	VERB	VV	Form=Adn	11	acl:relcl	_	Translit=.heun.deu.neun
+11	기술을	기술	NOUN	NN+CM	Case=Acc|Polite=Form	12	obj	_	MSeg=기술-을|Translit=.gi.sul.eul|LTranslit=.gi.sul
+12	실험했고	_	NOUN	NN	_	16	advcl	_	SpaceAfter=No|Translit=.sil.heom.haess.go
+13	그것이	그것	PRON	PRD+CM	Case=Nom|Polite=Form	16	nsubj	_	MSeg=그것-이|Translit=.geu.geos.i|LTranslit=.geu.geos
+14	그들의	그들	PRON	PRP+CM	Case=Gen|Number=Plur|Person=3|Polite=Form	16	nmod:poss	_	MSeg=그들-의|Translit=.geu.deul.yi|LTranslit=.geu.deul
+15	주요	_	NOUN	NN	_	16	compound	_	Translit=.ju.yo
+16	관심사	_	NOUN	NN	_	0	root	_	SpaceAfter=No|Translit=.gwan.sim.sa
+17	였다	이	AUX	VC	Mood=Ind|Tense=Past|VerbForm=Fin	16	cop	_	SpaceAfter=No|Translit=.yeoss.da|LTranslit=.i
+18	.	.	PUNCT	.	_	16	punct	_	Translit=.|LTranslit=.
+
+# sent_id = n01011004
+# parallel_id = pud/n01011004
+# text = 그녀는 2살 된 딸의 살인 미수 혐의로도 기소되었다.
+# translit = .geu.nyeo.neun 2.sal .doen .ddal.yi .sal.in .mi.su .hyeom.yi.ro.do .gi.so.doe.eoss.da.
+# text_en = She has also been charged with trying to kill her two-year-old daughter.
+1	그녀는	그녀	PRON	PRP+CM	Case=Nom|Person=3|Polite=Form	10	nsubj:pass	_	MSeg=그녀-는|Translit=.geu.nyeo.neun|LTranslit=.geu.nyeo
+2	2	2	NUM	CD	NumType=Card	3	nummod	_	SpaceAfter=No|Translit=2|LTranslit=2
+3	살	_	NOUN	NNB	_	4	compound:lvc	_	Translit=.sal
+4	된	_	VERB	VV	Form=Adn|Tense=Past	5	acl:relcl	_	Translit=.doen
+5	딸의	딸	NOUN	NN+CM	Case=Gen|Polite=Form	6	nmod:poss	_	MSeg=딸-의|Translit=.ddal.yi|LTranslit=.ddal
+6	살인	_	NOUN	NN	_	7	compound	_	Translit=.sal.in
+7	미수	_	NOUN	NN	_	8	compound	_	Translit=.mi.su
+8	혐의로	혐의	NOUN	NN+CM	Polite=Form	10	obl	_	SpaceAfter=No|MSeg=혐의-로|Translit=.hyeom.yi.ro|LTranslit=.hyeom.yi
+9	도	도	PART	AP	_	8	case	_	Translit=.do|LTranslit=.do
+10	기소되었다	_	NOUN	NN	_	0	root	_	SpaceAfter=No|Translit=.gi.so.doe.eoss.da
+11	.	.	PUNCT	.	_	10	punct	_	Translit=.|LTranslit=.
+
+# sent_id = n01028022
+# parallel_id = pud/n01028022
+# text = 폴은 다행히 소니 오스트레일리아의 누군가가 "이봐, 그나저나 너희들 이거 알아차렸어?'라고 물었다고 말했다.
+# translit = .pol.eun .da.haeng.hi .so.ni .o.seu.teu.re.il.ri.a.yi .nu.gun.ga.ga ".i.bwa, .geu.na.jeo.na .neo.hyi.deul .i.geo .al.a.cha.ryeoss.eo?'.ra.go .mul.eoss.da.go .mal.haess.da.
+# text_en = "Luckily, someone in Sony Australia was like, 'Hey, by the way, did you guys notice this?'" says Pall.
+1	폴은	폴	PROPN	NNP+CM	Case=Nom|Polite=Form	20	nsubj	_	MSeg=폴-은|Translit=.pol.eun|LTranslit=.pol
+2	다행히	_	ADV	RB	_	19	advmod	_	Translit=.da.haeng.hi
+3	소니	_	PROPN	NNP	_	6	nmod:poss	_	Translit=.so.ni
+4	오스트레일리아	_	PROPN	NNP	_	3	flat:name	_	SpaceAfter=No|Translit=.o.seu.teu.re.il.ri.a
+5	의	의	PART	CM	Case=Gen|Polite=Form	3	case	_	Translit=.yi|LTranslit=.yi
+6	누군	_	PRON	WP	_	19	csubj	_	SpaceAfter=No|Translit=.nu.gun
+7	가	_	AUX	VC	PronType=Int|VerbForm=Fin	6	cop	_	SpaceAfter=No|Translit=.ga
+8	가	가	PART	CM	Case=Nom|Polite=Form	6	case	_	Translit=.ga|LTranslit=.ga
+9	"	"	PUNCT	``	_	6	punct	_	SpaceAfter=No|Translit="|LTranslit="
+10	이봐	_	X	UH	_	15	discourse	_	SpaceAfter=No|Translit=.i.bwa
+11	,	,	PUNCT	,	_	10	punct	_	Translit=,|LTranslit=,
+12	그나저나	_	ADV	RB	_	15	advmod	_	Translit=.geu.na.jeo.na
+13	너희들	_	PRON	PRP	Number=Plur|Person=2	15	nsubj	_	Translit=.neo.hyi.deul
+14	이거	_	PRON	PRD	_	15	obj	_	Translit=.i.geo
+15	알아차렸어	_	VERB	VV	Tense=Past|VerbForm=Fin	19	advcl	_	SpaceAfter=No|Translit=.al.a.cha.ryeoss.eo
+16	?	?	PUNCT	.	_	15	punct	_	SpaceAfter=No|Translit=?|LTranslit=?
+17	'	'	PUNCT	''	_	18	punct	_	SpaceAfter=No|Translit='|LTranslit='
+18	라고	라고	PART	QP	_	15	case	_	Translit=.ra.go|LTranslit=.ra.go
+19	물었다고	물었다	PART	VV+QP	Mood=Ind|Tense=Past|VerbForm=Fin	20	advcl	_	MSeg=물었다-고|Translit=.mul.eoss.da.go|LTranslit=.mul.eoss.da
+20	말했다	_	NOUN	NN	_	0	root	_	SpaceAfter=No|Translit=.mal.haess.da
+21	.	.	PUNCT	.	_	20	punct	_	Translit=.|LTranslit=.
+
+# sent_id = n01119019
+# parallel_id = pud/n01119019
+# text = 그래서 결과는 고양이 파자마처럼 너무도 포근한 느낌이 되었다.
+# translit = .geu.rae.seo .gyeol.gwa.neun .go.yang.i .pa.ja.ma.cheo.reom .neo.mu.do .po.geun.han .neu.ggim.i .doe.eoss.da.
+# text_en = The result, then, is hardly the cat's pyjamas.
+1	그래서	_	CCONJ	CC	_	8	advmod	_	Translit=.geu.rae.seo
+2	결과는	결과	NOUN	NN+CM	Case=Nom|Polite=Form	8	nsubj	_	MSeg=결과-는|Translit=.gyeol.gwa.neun|LTranslit=.gyeol.gwa
+3	고양이	_	NOUN	NN	_	4	compound	_	Translit=.go.yang.i
+4	파자마처럼	파자마	NOUN	NN+CM	Polite=Form	6	obl	_	MSeg=파자마-처럼|Translit=.pa.ja.ma.cheo.reom|LTranslit=.pa.ja.ma
+5	너무도	너무	ADV	RB+AP	_	6	advmod	_	MSeg=너무-도|Translit=.neo.mu.do|LTranslit=.neo.mu
+6	포근한	_	ADJ	JJ	Form=Adn	7	acl:relcl	_	Translit=.po.geun.han
+7	느낌이	느낌	NOUN	NN+CM	Polite=Form	8	compound:lvc	_	MSeg=느낌-이|Translit=.neu.ggim.i|LTranslit=.neu.ggim
+8	되었다	_	VERB	VV	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	SpaceAfter=No|Translit=.doe.eoss.da
+9	.	.	PUNCT	.	_	8	punct	_	Translit=.|LTranslit=.
+
+# sent_id = n01119017
+# parallel_id = pud/n01119017
+# text = 그리고 물론 끊임없는 즐거움의 원천인 Bob이 있다.
+# translit = .geu.ri.go .mul.ron .ggeunh.im.eobs.neun .jeul.geo.um.yi .weon.cheon.in Bob.i .iss.da.
+# text_en = And, of course, there's Bob, a constant source of entertainment.
+1	그리고	_	CCONJ	CC	_	8	advmod	_	Translit=.geu.ri.go
+2	물론	_	ADV	RB	_	8	advmod	_	Translit=.mul.ron
+3	끊임없는	_	ADJ	JJ	Form=Adn	4	amod	_	Translit=.ggeunh.im.eobs.neun
+4	즐거움의	즐거움	NOUN	NN+CM	Case=Gen|Polite=Form	5	nmod:poss	_	MSeg=즐거움-의|Translit=.jeul.geo.um.yi|LTranslit=.jeul.geo.um
+5	원천	_	NOUN	NN	_	7	acl:relcl	_	SpaceAfter=No|Translit=.weon.cheon
+6	인	이	AUX	VC	Form=Adn	5	cop	_	Translit=.in|LTranslit=.i
+7	Bob이	Bob	PROPN	NNP+CM	Case=Nom|Polite=Form	8	nsubj	_	MSeg=Bob-이|Translit=Bob.i|LTranslit=Bob
+8	있다	_	ADJ	JJ	Mood=Ind|VerbForm=Fin	0	root	_	SpaceAfter=No|Translit=.iss.da
+9	.	.	PUNCT	.	_	8	punct	_	Translit=.|LTranslit=.
+
+# sent_id = w01079077
+# parallel_id = pud/w01079077
+# text = 스페인은 1492년 세파르디인들을 추방했고, 스페인계유대인 중 다수는 스페인을 떠나 포르투갈로 향했지만 결국 포르투갈에서도 핍박을 받았다.
+# translit = .seu.pe.in.eun 1492.nyeon .se.pa.reu.di.in.deul.eul .chu.bang.haess.go, .seu.pe.in.gye.yu.dae.in .jung .da.su.neun .seu.pe.in.eul .ddeo.na .po.reu.tu.gal.ro .hyang.haess.ji.man .gyeol.gug .po.reu.tu.gal.e.seo.do .pib.bag.eul .bad.ass.da.
+# text_en = Spain had expelled its Sephardic population in 1492; many of these Spanish Jews left Spain for Portugal but eventually were targeted there as well.
+# ToDoOrigText = 스페인은 1492년 세파르디인들을 추방했고, 스페인계 유대인 중 다수는 스페인을 떠나 포르투갈로 향했지만 결국 포르투갈에서도 핍박을 받았다.
+1	스페인은	스페인	PROPN	NNP+CM	Case=Nom|Polite=Form	5	nsubj	_	MSeg=스페인-은|Translit=.seu.pe.in.eun|LTranslit=.seu.pe.in
+2	1492	1492	NUM	CD	NumType=Card	3	nummod	_	SpaceAfter=No|Translit=1492|LTranslit=1492
+3	년	_	NOUN	NNB	_	5	obl:tmod	_	Translit=.nyeon
+4	세파르디인들을	세파르디인들	PROPN	NNP+CM	Case=Acc|Number=Plur|Polite=Form	5	obj	_	MSeg=세파르디인들-을|Translit=.se.pa.reu.di.in.deul.eul|LTranslit=.se.pa.reu.di.in.deul
+5	추방했고	_	NOUN	NN	_	19	advcl	_	SpaceAfter=No|Translit=.chu.bang.haess.go
+6	,	,	PUNCT	,	_	5	punct	_	Translit=,|LTranslit=,
+7	스페인계	_	PROPN	NNP	_	9	compound	_	SpaceAfter=No|Translit=.seu.pe.in.gye
+8	유대인	_	PROPN	NNP	_	7	flat:name	_	Translit=.yu.dae.in
+9	중	_	NOUN	NNB	_	10	compound	_	Translit=.jung
+10	다수는	다수	NOUN	NN+CM	Case=Nom|Polite=Form	19	nsubj	_	MSeg=다수-는|Translit=.da.su.neun|LTranslit=.da.su
+11	스페인을	스페인	PROPN	NNP+CM	Case=Acc|Polite=Form	12	obj	_	MSeg=스페인-을|Translit=.seu.pe.in.eul|LTranslit=.seu.pe.in
+12	떠나	_	VERB	VV	Form=Compl	14	advcl	_	Translit=.ddeo.na
+13	포르투갈로	포르투갈	PROPN	NNP+CM	Polite=Form	14	obl	_	MSeg=포르투갈-로|Translit=.po.reu.tu.gal.ro|LTranslit=.po.reu.tu.gal
+14	향했지만	_	VERB	VV	Form=Compl|Tense=Past	19	advcl	_	Translit=.hyang.haess.ji.man
+15	결국	_	ADV	RB	_	19	advmod	_	Translit=.gyeol.gug
+16	포르투갈에서	포르투갈	PROPN	NNP+CM	Polite=Form	19	obl	_	SpaceAfter=No|MSeg=포르투갈-에서|Translit=.po.reu.tu.gal.e.seo|LTranslit=.po.reu.tu.gal
+17	도	도	PART	AP	_	16	case	_	Translit=.do|LTranslit=.do
+18	핍박을	핍박	NOUN	NN+CM	Case=Acc|Polite=Form	19	obj	_	MSeg=핍박-을|Translit=.pib.bag.eul|LTranslit=.pib.bag
+19	받았다	_	VERB	VV	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	SpaceAfter=No|Translit=.bad.ass.da
+20	.	.	PUNCT	.	_	19	punct	_	Translit=.|LTranslit=.
+
+# sent_id = n01004009
+# parallel_id = pud/n01004009
+# text = 학생들에게 과학적방법을 별도의 학과 단위로 가르치기보다는 예를 들어 학생들이 응용을 통해 과학 내용을 배우게 한다.
+# translit = .hag.saeng.deul.e.ge .gwa.hag.jeog.bang.beob.eul .byeol.do.yi .hag.gwa .dan.wi.ro .ga.reu.chi.gi.bo.da.neun .ye.reul .deul.eo .hag.saeng.deul.i .eung.yong.eul .tong.hae .gwa.hag .nae.yong.eul .bae.u.ge .han.da.
+# text_en = Rather than teaching the scientific method as a separate unit, for example, students learn science content by applying it.
+# ToDoOrigText = 학생들에게 과학적 방법을 별도의 학과 단위로 가르치기보다는 예를 들어 학생들이 응용을 통해 과학 내용을 배우게 한다.
+1	학생들에게	학생들	NOUN	NN+CM	Number=Plur|Polite=Form	7	iobj	_	MSeg=학생들-에게|Translit=.hag.saeng.deul.e.ge|LTranslit=.hag.saeng.deul
+2	과학적	_	NOUN	NN	_	3	compound	_	SpaceAfter=No|Translit=.gwa.hag.jeog
+3	방법을	방법	NOUN	NN+CM	Case=Acc|Polite=Form	7	obj	_	MSeg=방법-을|Translit=.bang.beob.eul|LTranslit=.bang.beob
+4	별도의	별도	NOUN	NN+CM	Case=Gen|Polite=Form	6	nmod:poss	_	MSeg=별도-의|Translit=.byeol.do.yi|LTranslit=.byeol.do
+5	학과	_	NOUN	NN	_	6	compound	_	Translit=.hag.gwa
+6	단위로	단위	NOUN	NN+CM	Polite=Form	7	obl	_	MSeg=단위-로|Translit=.dan.wi.ro|LTranslit=.dan.wi
+7	가르치기보다	가르치기	PART	VV+CM	Polite=Form|VerbForm=Ger	16	advcl	_	SpaceAfter=No|MSeg=가르치기-보다|Translit=.ga.reu.chi.gi.bo.da|LTranslit=.ga.reu.chi.gi
+8	는	는	PART	AP	_	7	case	_	Translit=.neun|LTranslit=.neun
+9	예를	예	NOUN	NN+CM	Case=Acc|Polite=Form	10	obj	_	MSeg=예-를|Translit=.ye.reul|LTranslit=.ye
+10	들어	_	VERB	VV	Form=Compl	16	advcl	_	Translit=.deul.eo
+11	학생들이	학생들	NOUN	NN+CM	Case=Nom|Number=Plur|Polite=Form	16	nsubj	_	MSeg=학생들-이|Translit=.hag.saeng.deul.i|LTranslit=.hag.saeng.deul
+12	응용을	응용	NOUN	NN+CM	Case=Acc|Polite=Form	13	obj	_	MSeg=응용-을|Translit=.eung.yong.eul|LTranslit=.eung.yong
+13	통해	_	VERB	VV	Form=Compl	16	advcl	_	Translit=.tong.hae
+14	과학	_	NOUN	NN	_	15	compound	_	Translit=.gwa.hag
+15	내용을	내용	NOUN	NN+CM	Case=Acc|Polite=Form	16	obj	_	MSeg=내용-을|Translit=.nae.yong.eul|LTranslit=.nae.yong
+16	배우게	_	VERB	VV	Form=Aux	0	root	_	Translit=.bae.u.ge
+17	한다	_	AUX	VX	Mood=Ind|VerbForm=Fin	16	aux	_	SpaceAfter=No|Translit=.han.da
+18	.	.	PUNCT	.	_	17	punct	_	Translit=.|LTranslit=.
+
+# sent_id = n01038025
+# parallel_id = pud/n01038025
+# text = 그는 또한 첫 번째 임기를 마칠 때까지 기다린 후 파리 기후 협약의 한 조항을 빌미로 협약에서 탈퇴할수 있었다.
+# translit = .geu.neun .ddo.han .cheos .beon.jjae .im.gi.reul .ma.chil .ddae.gga.ji .gi.da.rin .hu .pa.ri .gi.hu .hyeob.yag.yi .han .jo.hang.eul .bil.mi.ro .hyeob.yag.e.seo .tal.toe.hal.su .iss.eoss.da.
+# text_en = He could also wait until the end of his first term to use a provision in the Paris agreement to pull out of the pact.
+# ToDoOrigText = 그는 또한 첫 번째 임기를 마칠 때까지 기다린 후 파리 기후 협약의 한 조항을 빌미로 협약에서 탈퇴할 수 있었다.
+1	그는	그	PRON	PRP+CM	Case=Nom|Person=3|Polite=Form	19	nsubj	_	MSeg=그-는|Translit=.geu.neun|LTranslit=.geu
+2	또한	_	ADV	RB	_	19	advmod	_	Translit=.ddo.han
+3	첫	_	DET	DT	_	4	det	_	Translit=.cheos
+4	번째	_	NOUN	NNB	_	5	compound	_	Translit=.beon.jjae
+5	임기를	임기	NOUN	NN+CM	Case=Acc|Polite=Form	6	obj	_	MSeg=임기-를|Translit=.im.gi.reul|LTranslit=.im.gi
+6	마칠	_	VERB	VV	Form=Adn	7	acl:relcl	_	Translit=.ma.chil
+7	때까지	때	NOUN	NN+AP	_	8	obl	_	MSeg=때-까지|Translit=.ddae.gga.ji|LTranslit=.ddae
+8	기다린	_	VERB	VV	Form=Adn|Tense=Past	9	acl:relcl	_	Translit=.gi.da.rin
+9	후	_	NOUN	NN	_	19	obl	_	Translit=.hu
+10	파리	_	PROPN	NNP	_	12	compound	_	Translit=.pa.ri
+11	기후	_	NOUN	NN	_	12	compound	_	Proper=True|Translit=.gi.hu
+12	협약의	협약	NOUN	NN+CM	Case=Gen|Polite=Form	14	nmod:poss	_	Proper=True|MSeg=협약-의|Translit=.hyeob.yag.yi|LTranslit=.hyeob.yag
+13	한	_	DET	DT	_	14	det	_	Translit=.han
+14	조항을	조항	NOUN	NN+CM	Case=Acc|Polite=Form	15	obj	_	MSeg=조항-을|Translit=.jo.hang.eul|LTranslit=.jo.hang
+15	빌미로	빌미	NOUN	NN+CM	Polite=Form	19	advcl	_	MSeg=빌미-로|Translit=.bil.mi.ro|LTranslit=.bil.mi
+16	협약에서	협약	NOUN	NN+CM	Polite=Form	17	obl	_	MSeg=협약-에서|Translit=.hyeob.yag.e.seo|LTranslit=.hyeob.yag
+17	탈퇴할	_	NOUN	NN	_	18	acl:relcl	_	SpaceAfter=No|Translit=.tal.toe.hal
+18	수	_	NOUN	NNB	_	19	nsubj	_	Translit=.su
+19	있었다	_	ADJ	JJ	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	SpaceAfter=No|Translit=.iss.eoss.da
+20	.	.	PUNCT	.	_	19	punct	_	Translit=.|LTranslit=.
+
+# sent_id = w01050069
+# parallel_id = pud/w01050069
+# text = 중국의 위안 스카이 총통은 새로운 중국을 청의 후계자로 선언하였다.
+# translit = .jung.gug.yi .wi.an .seu.ka.i .chong.tong.eun .sae.ro.un .jung.gug.eul .cheong.yi .hu.gye.ja.ro .seon.eon.ha.yeoss.da.
+# text_en = Yuan Shikai, the President of the Republic of China, considered the new republic to be the successor of the Qing.
+1	중국의	중국	PROPN	NNP+CM	Case=Gen|Polite=Form	4	nmod:poss	_	MSeg=중국-의|Translit=.jung.gug.yi|LTranslit=.jung.gug
+2	위안	_	PROPN	NNP	_	4	compound	_	Translit=.wi.an
+3	스카이	_	PROPN	NNP	_	2	flat:name	_	Translit=.seu.ka.i
+4	총통은	총통	NOUN	NN+CM	Case=Nom|Polite=Form	9	nsubj	_	MSeg=총통-은|Translit=.chong.tong.eun|LTranslit=.chong.tong
+5	새로운	_	ADJ	JJ	Form=Adn	6	amod	_	Translit=.sae.ro.un
+6	중국을	중국	PROPN	NNP+CM	Case=Acc|Polite=Form	9	obj	_	MSeg=중국-을|Translit=.jung.gug.eul|LTranslit=.jung.gug
+7	청의	청	PROPN	NNP+CM	Case=Gen|Polite=Form	8	nmod:poss	_	MSeg=청-의|Translit=.cheong.yi|LTranslit=.cheong
+8	후계자로	후계자	NOUN	NN+CM	Polite=Form	9	obl	_	MSeg=후계자-로|Translit=.hu.gye.ja.ro|LTranslit=.hu.gye.ja
+9	선언하였다	_	NOUN	NN	_	0	root	_	SpaceAfter=No|Translit=.seon.eon.ha.yeoss.da
+10	.	.	PUNCT	.	_	9	punct	_	Translit=.|LTranslit=.
+
+# sent_id = w03001037
+# parallel_id = pud/w03001037
+# text = 비구에르와 라 콩테 구역에는 도시의 대다수 공공 지원 주택이 자리잡고 있었으며 주민은 대부분 이민자 또는 이민자의 후손들이었다.
+# translit = .bi.gu.e.reu.wa .ra .kong.te .gu.yeog.e.neun .do.si.yi .dae.da.su .gong.gong .ji.weon .ju.taeg.i .ja.ri.jab.go .iss.eoss.eu.myeo .ju.min.eun .dae.bu.bun .i.min.ja .ddo.neun .i.min.ja.yi .hu.son.deul.i.eoss.da.
+# text_en = The Viguier and La Conte districts contain the majority of the city's social housing, where the population is mainly made up of immigrants or those of immigrant origin.
+1	비구에르와	비구에르	PROPN	NNP+CP	Polite=Form	4	compound	_	MSeg=비구에르-와|Translit=.bi.gu.e.reu.wa|LTranslit=.bi.gu.e.reu
+2	라	_	NOUN	NN	_	3	compound	_	Proper=True|Translit=.ra
+3	콩테	_	PROPN	NNP	_	1	conj	_	Translit=.kong.te
+4	구역에는	구역	NOUN	NN+CM	Polite=Form	11	obl	_	MSeg=구역-에는|Translit=.gu.yeog.e.neun|LTranslit=.gu.yeog
+5	도시의	도시	NOUN	NN+CM	Case=Gen|Polite=Form	9	nmod:poss	_	MSeg=도시-의|Translit=.do.si.yi|LTranslit=.do.si
+6	대다수	_	NOUN	NN	_	9	compound	_	Translit=.dae.da.su
+7	공공	_	NOUN	NN	_	8	compound	_	Translit=.gong.gong
+8	지원	_	NOUN	NN	_	9	compound	_	Translit=.ji.weon
+9	주택이	주택	NOUN	NN+CM	Case=Nom|Polite=Form	11	nsubj	_	MSeg=주택-이|Translit=.ju.taeg.i|LTranslit=.ju.taeg
+10	자리	_	NOUN	NN	_	11	obj	_	SpaceAfter=No|Translit=.ja.ri
+11	잡고	_	VERB	VV	Form=Aux	18	advcl	_	Translit=.jab.go
+12	있었으며	있	AUX	VX	Form=Compl|Tense=Past	11	aux	_	Translit=.iss.eoss.eu.myeo|LTranslit=.iss
+13	주민은	주민	NOUN	NN+CM	Case=Nom|Polite=Form	18	nsubj	_	MSeg=주민-은|Translit=.ju.min.eun|LTranslit=.ju.min
+14	대부분	_	ADV	RB	_	18	advmod	_	Translit=.dae.bu.bun
+15	이민자	_	NOUN	NN	_	0	root	_	Translit=.i.min.ja
+16	또는	_	CCONJ	CC	_	18	cc	_	ToDo=cc-after-conj|Translit=.ddo.neun
+17	이민자의	이민자	NOUN	NN+CM	Case=Gen|Polite=Form	18	nmod:poss	_	MSeg=이민자-의|Translit=.i.min.ja.yi|LTranslit=.i.min.ja
+18	후손들	_	NOUN	NN	Number=Plur	15	conj	_	SpaceAfter=No|Translit=.hu.son.deul
+19	이었다	이	AUX	VC	Mood=Ind|Tense=Past|VerbForm=Fin	18	cop	_	SpaceAfter=No|Translit=.i.eoss.da|LTranslit=.i
+20	.	.	PUNCT	.	_	15	punct	_	Translit=.|LTranslit=.
+
+# sent_id = n03009011
+# parallel_id = pud/n03009011
+# text = 디지털 기술에 대한 질문과 함께 법안에 대한 의견을 제공하는프랑스 디지털 위원회 또한 수사가 가능하다.
+# translit = .di.ji.teol .gi.sul.e .dae.han .jil.mun.gwa .ham.gge .beob.an.e .dae.han .yi.gyeon.eul .je.gong.ha.neun.peu.rang.seu .di.ji.teol .wi.weon.hoe .ddo.han .su.sa.ga .ga.neung.ha.da.
+# text_en = The French Digital Council, which advises on bills in line with questions of digital technology, could also scrutinise it.
+# ToDoOrigText = 디지털 기술에 대한 질문과 함께 법안에 대한 의견을 제공하는 프랑스 디지털 위원회 또한 수사가 가능하다.
+1	디지털	_	NOUN	NN	_	2	compound	_	Translit=.di.ji.teol
+2	기술에	기술	NOUN	NN+CM	Polite=Form	3	obl	_	MSeg=기술-에|Translit=.gi.sul.e|LTranslit=.gi.sul
+3	대한	_	VERB	VV	Form=Adn	4	acl:relcl	_	Translit=.dae.han
+4	질문과	질문	NOUN	NN+CM	Polite=Form	5	obl	_	MSeg=질문-과|Translit=.jil.mun.gwa|LTranslit=.jil.mun
+5	함께	_	ADV	RB	_	9	advcl	_	Translit=.ham.gge
+6	법안에	법안	NOUN	NN+CM	Polite=Form	7	obl	_	MSeg=법안-에|Translit=.beob.an.e|LTranslit=.beob.an
+7	대한	_	VERB	VV	Form=Adn	8	acl:relcl	_	Translit=.dae.han
+8	의견을	의견	NOUN	NN+CM	Case=Acc|Polite=Form	9	obj	_	MSeg=의견-을|Translit=.yi.gyeon.eul|LTranslit=.yi.gyeon
+9	제공하는	_	NOUN	NN	_	12	advcl	_	SpaceAfter=No|Translit=.je.gong.ha.neun
+10	프랑스	_	PROPN	NNP	_	12	compound	_	Translit=.peu.rang.seu
+11	디지털	_	NOUN	NN	_	12	compound	_	Proper=True|Translit=.di.ji.teol
+12	위원회	_	NOUN	NN	_	15	nsubj	_	Proper=True|Translit=.wi.weon.hoe
+13	또한	_	ADV	RB	_	15	advmod	_	Translit=.ddo.han
+14	수사가	수사	NOUN	NN+CM	Case=Nom|Polite=Form	15	nsubj	_	MSeg=수사-가|Translit=.su.sa.ga|LTranslit=.su.sa
+15	가능하다	_	NOUN	NN	_	0	root	_	SpaceAfter=No|Translit=.ga.neung.ha.da
+16	.	.	PUNCT	.	_	15	punct	_	Translit=.|LTranslit=.
+
+# sent_id = n01121032
+# parallel_id = pud/n01121032
+# text = 밀리칸이 사망했을때, 우리는 불안하고초조해하는오디를 보는 것도 이제 마지막이라고 생각했다.
+# translit = .mil.ri.kan.i .sa.mang.haess.eul.ddae, .u.ri.neun .bul.an.ha.go.cho.jo.hae.ha.neun.o.di.reul .bo.neun .geos.do .i.je .ma.ji.mag.i.ra.go .saeng.gag.haess.da.
+# text_en = When Millican died, we assumed that was the last we’d see of glitchy, twitchy Odi too.
+# ToDoOrigText = 밀리칸이 사망했을 때, 우리는 불안하고 초조해하는 오디를 보는 것도 이제 마지막이라고 생각했다.
+1	밀리칸이	밀리칸	PROPN	NNP+CM	Case=Nom|Polite=Form	2	nsubj	_	MSeg=밀리칸-이|Translit=.mil.ri.kan.i|LTranslit=.mil.ri.kan
+2	사망했을	_	NOUN	NN	_	3	acl:relcl	_	SpaceAfter=No|Translit=.sa.mang.haess.eul
+3	때	_	NOUN	NN	_	15	obl	_	SpaceAfter=No|Translit=.ddae
+4	,	,	PUNCT	,	_	3	punct	_	Translit=,|LTranslit=,
+5	우리는	우리	PRON	PRP+CM	Case=Nom|Person=1|Polite=Form	15	nsubj	_	MSeg=우리-는|Translit=.u.ri.neun|LTranslit=.u.ri
+6	불안하고	_	NOUN	NN	_	8	acl:relcl	_	SpaceAfter=No|Translit=.bul.an.ha.go
+7	초조해하는	_	NOUN	NN	_	6	conj	_	SpaceAfter=No|Translit=.cho.jo.hae.ha.neun
+8	오디를	오디	PROPN	NNP+CM	Case=Acc|Polite=Form	9	obj	_	MSeg=오디-를|Translit=.o.di.reul|LTranslit=.o.di
+9	보는	_	VERB	VV	Form=Adn	10	dep	_	Translit=.bo.neun
+10	것도	것	NOUN	NNB+AP	_	12	nsubj	_	MSeg=것-도|Translit=.geos.do|LTranslit=.geos
+11	이제	_	ADV	RB	_	12	advmod	_	Translit=.i.je
+12	마지막	_	NOUN	NN	_	15	advcl	_	SpaceAfter=No|Translit=.ma.ji.mag
+13	이라	이	AUX	VC	Mood=Ind|VerbForm=Fin	12	cop	_	SpaceAfter=No|Translit=.i.ra|LTranslit=.i
+14	고	고	PART	QP	_	12	case	_	Translit=.go|LTranslit=.go
+15	생각했다	_	NOUN	NN	_	0	root	_	SpaceAfter=No|Translit=.saeng.gag.haess.da
+16	.	.	PUNCT	.	_	15	punct	_	Translit=.|LTranslit=.
+
+# sent_id = n01066045
+# parallel_id = pud/n01066045
+# text = 2010년, 재단은 “Zettel’s Traum”의 조판본을 발매함으로써 사진 오프셋 인쇄의 초안 같은 느낌 때문에 망설였던 사람들의 진입 장벽을 철폐했다.
+# translit = 2010.nyeon, .jae.dan.eun “Zettel’s Traum”.yi .jo.pan.bon.eul .bal.mae.ham.eu.ro.sseo .sa.jin .o.peu.ses .in.swae.yi .cho.an .gat.eun .neu.ggim .ddae.mun.e .mang.seol.yeoss.deon .sa.ram.deul.yi .jin.ib .jang.byeog.eul .cheol.pye.haess.da.
+# text_en = In 2010, the foundation released a typeset edition of “Zettel’s Traum,” removing the bar to entry for those who balked at the draft-like feel of the photo-offset.
+1	2010	2010	NUM	CD	NumType=Card	2	nummod	_	SpaceAfter=No|Translit=2010|LTranslit=2010
+2	년	_	NOUN	NNB	_	23	obl:tmod	_	SpaceAfter=No|Translit=.nyeon
+3	,	,	PUNCT	,	_	2	punct	_	Translit=,|LTranslit=,
+4	재단은	재단	NOUN	NN+CM	Case=Nom|Polite=Form	23	nsubj	_	MSeg=재단-은|Translit=.jae.dan.eun|LTranslit=.jae.dan
+5	“	“	PUNCT	``	_	6	punct	_	SpaceAfter=No|Translit=“|LTranslit=“
+6	Zettel’s	_	PROPN	NNP	_	10	nmod:poss	_	Translit=Zettel’s
+7	Traum	_	PROPN	NNP	_	6	flat:name	_	SpaceAfter=No|Translit=Traum
+8	”	”	PUNCT	''	_	6	punct	_	SpaceAfter=No|Translit=”|LTranslit=”
+9	의	의	PART	CM	Case=Gen|Polite=Form	6	case	_	Translit=.yi|LTranslit=.yi
+10	조판본을	조판본	NOUN	NN+CM	Case=Acc|Polite=Form	11	obj	_	MSeg=조판본-을|Translit=.jo.pan.bon.eul|LTranslit=.jo.pan.bon
+11	발매함으로써	발매함	NOUN	NN+CM	Polite=Form	23	advcl	_	MSeg=발매함-으로써|Translit=.bal.mae.ham.eu.ro.sseo|LTranslit=.bal.mae.ham
+12	사진	_	NOUN	NN	_	13	compound	_	Translit=.sa.jin
+13	오프셋	_	NOUN	NN	_	14	compound	_	Translit=.o.peu.ses
+14	인쇄의	인쇄	NOUN	NN+CM	Case=Gen|Polite=Form	17	nmod:poss	_	MSeg=인쇄-의|Translit=.in.swae.yi|LTranslit=.in.swae
+15	초안	_	NOUN	NN	_	16	obl	_	Translit=.cho.an
+16	같은	_	ADJ	JJ	Form=Adn	17	acl:relcl	_	Translit=.gat.eun
+17	느낌	_	NOUN	NN	_	18	compound	_	Translit=.neu.ggim
+18	때문에	때문	NOUN	NNB+CM	Polite=Form	19	obl	_	MSeg=때문-에|Translit=.ddae.mun.e|LTranslit=.ddae.mun
+19	망설였던	_	VERB	VV	Form=Adn|Tense=Past	20	acl:relcl	_	Translit=.mang.seol.yeoss.deon
+20	사람들의	사람들	NOUN	NN+CM	Case=Gen|Number=Plur|Polite=Form	22	nmod:poss	_	MSeg=사람들-의|Translit=.sa.ram.deul.yi|LTranslit=.sa.ram.deul
+21	진입	_	NOUN	NN	_	22	compound	_	Translit=.jin.ib
+22	장벽을	장벽	NOUN	NN+CM	Case=Acc|Polite=Form	23	obj	_	MSeg=장벽-을|Translit=.jang.byeog.eul|LTranslit=.jang.byeog
+23	철폐했다	_	NOUN	NN	_	0	root	_	SpaceAfter=No|Translit=.cheol.pye.haess.da
+24	.	.	PUNCT	.	_	23	punct	_	Translit=.|LTranslit=.
+
+# sent_id = w01027007
+# parallel_id = pud/w01027007
+# text = 기후가 상당히 건조하기때문에 해당 평야 지역은 보통 사하라 사막의 일부가 아닌가라는 생각이 들 정도이다.
+# translit = .gi.hu.ga .sang.dang.hi .geon.jo.ha.gi.ddae.mun.e .hae.dang .pyeong.ya .ji.yeog.eun .bo.tong .sa.ha.ra .sa.mag.yi .il.bu.ga .a.nin.ga.ra.neun .saeng.gag.i .deul .jeong.do.i.da.
+# text_en = The climate is so dry that these plains are sometimes thought of as part of the Sahara.
+# ToDoOrigText = 기후가 상당히 건조하기 때문에 해당 평야 지역은 보통 사하라 사막의 일부가 아닌가라는 생각이 들 정도이다.
+1	기후가	기후	NOUN	NN+CM	Case=Nom|Polite=Form	3	nsubj	_	MSeg=기후-가|Translit=.gi.hu.ga|LTranslit=.gi.hu
+2	상당히	_	ADV	RB	_	3	advmod	_	Translit=.sang.dang.hi
+3	건조하기	_	NOUN	NN	_	4	compound	_	SpaceAfter=No|Translit=.geon.jo.ha.gi
+4	때문에	때문	NOUN	NNB+CM	Polite=Form	16	obl	_	MSeg=때문-에|Translit=.ddae.mun.e|LTranslit=.ddae.mun
+5	해당	_	NOUN	NN	_	6	compound	_	Translit=.hae.dang
+6	평야	_	NOUN	NN	_	7	compound	_	Translit=.pyeong.ya
+7	지역은	지역	NOUN	NN+CM	Case=Nom|Polite=Form	16	nsubj	_	MSeg=지역-은|Translit=.ji.yeog.eun|LTranslit=.ji.yeog
+8	보통	_	ADV	RB	_	16	advmod	_	Translit=.bo.tong
+9	사하라	_	PROPN	NNP	_	10	compound	_	Translit=.sa.ha.ra
+10	사막의	사막	NOUN	NN+CM	Case=Gen|Polite=Form	11	nmod:poss	_	Proper=True|MSeg=사막-의|Translit=.sa.mag.yi|LTranslit=.sa.mag
+11	일부가	일부	NOUN	NN+CM	Polite=Form	12	compound:lvc	_	MSeg=일부-가|Translit=.il.bu.ga|LTranslit=.il.bu
+12	아닌가	_	DET	JJ	PronType=Int|VerbForm=Fin	13	advcl	_	SpaceAfter=No|Translit=.a.nin.ga
+13	라는	_	VERB	VV	Form=Adn	14	acl:relcl	_	Translit=.ra.neun
+14	생각이	생각	NOUN	NN+CM	Case=Nom|Polite=Form	15	nsubj	_	MSeg=생각-이|Translit=.saeng.gag.i|LTranslit=.saeng.gag
+15	들	_	VERB	VV	Form=Adn	16	acl:relcl	_	Translit=.deul
+16	정도	_	NOUN	NN	_	0	root	_	SpaceAfter=No|Translit=.jeong.do
+17	이다	이	AUX	VC	Mood=Ind|VerbForm=Fin	16	cop	_	SpaceAfter=No|Translit=.i.da|LTranslit=.i
+18	.	.	PUNCT	.	_	16	punct	_	Translit=.|LTranslit=.
+
+# sent_id = n01052006
+# parallel_id = pud/n01052006
+# text = 그는 그녀를 작품으로 문학계에 족적을 남긴 "놀랍고" "사랑스럽고훌륭한" 여성으로 묘사했다.
+# translit = .geu.neun .geu.nyeo.reul .jag.pum.eu.ro .mun.hag.gye.e .jog.jeog.eul .nam.gin ".nol.rab.go" ".sa.rang.seu.reob.go.hul.ryung.han" .yeo.seong.eu.ro .myo.sa.haess.da.
+# text_en = He described her as a "remarkable" and "loving and wonderful" woman who left her mark in the literary world with her stories.
+# ToDoOrigText = 그는 그녀를 작품으로 문학계에 족적을 남긴 "놀랍고" "사랑스럽고 훌륭한" 여성으로 묘사했다.
+1	그는	그	PRON	PRP+CM	Case=Nom|Person=3|Polite=Form	15	nsubj	_	MSeg=그-는|Translit=.geu.neun|LTranslit=.geu
+2	그녀를	그녀	PRON	PRP+CM	Case=Acc|Person=3|Polite=Form	15	obj	_	MSeg=그녀-를|Translit=.geu.nyeo.reul|LTranslit=.geu.nyeo
+3	작품으로	작품	NOUN	NN+CM	Polite=Form	6	obl	_	MSeg=작품-으로|Translit=.jag.pum.eu.ro|LTranslit=.jag.pum
+4	문학계에	문학계	NOUN	NN+CM	Polite=Form	6	obl	_	MSeg=문학계-에|Translit=.mun.hag.gye.e|LTranslit=.mun.hag.gye
+5	족적을	족적	NOUN	NN+CM	Case=Acc|Polite=Form	6	obj	_	MSeg=족적-을|Translit=.jog.jeog.eul|LTranslit=.jog.jeog
+6	남긴	_	VERB	VV	Form=Adn|Tense=Past|Voice=Cau	14	acl:relcl	_	Translit=.nam.gin
+7	"	"	PUNCT	``	_	8	punct	_	SpaceAfter=No|Translit="|LTranslit="
+8	놀랍고	_	ADJ	JJ	Form=Compl	14	amod	_	SpaceAfter=No|Translit=.nol.rab.go
+9	"	"	PUNCT	''	_	8	punct	_	Translit="|LTranslit="
+10	"	"	PUNCT	``	_	11	punct	_	SpaceAfter=No|Translit="|LTranslit="
+11	사랑스럽고	_	NOUN	NN	_	8	conj	_	SpaceAfter=No|Translit=.sa.rang.seu.reob.go
+12	훌륭한	_	ADJ	JJ	Form=Adn	8	conj	_	SpaceAfter=No|Translit=.hul.ryung.han
+13	"	"	PUNCT	''	_	12	punct	_	Translit="|LTranslit="
+14	여성으로	여성	NOUN	NN+CM	Polite=Form	15	obl	_	MSeg=여성-으로|Translit=.yeo.seong.eu.ro|LTranslit=.yeo.seong
+15	묘사했다	_	NOUN	NN	_	0	root	_	SpaceAfter=No|Translit=.myo.sa.haess.da
+16	.	.	PUNCT	.	_	15	punct	_	Translit=.|LTranslit=.
+
+# sent_id = n04010016
+# parallel_id = pud/n04010016
+# text = 점점 더 많은 기술 회사들이 심지어 실리콘밸리에서보다 월가에 전보다 더 많이 진출하려하고 있다.
+# translit = .jeom.jeom .deo .manh.eun .gi.sul .hoe.sa.deul.i .sim.ji.eo .sil.ri.kon.bael.ri.e.seo.bo.da .weol.ga.e .jeon.bo.da .deo .manh.i .jin.chul.ha.ryeo.ha.go .iss.da.
+# text_en = More and more tech companies are calling the shots more than ever before on Wall Street, even more than in Silicon Valley.
+# ToDoOrigText = 점점 더 많은 기술 회사들이 심지어 실리콘밸리에서보다 월가에 전보다 더 많이 진출하려 하고 있다.
+1	점점	_	ADV	RB	_	2	advmod	_	Translit=.jeom.jeom
+2	더	_	ADV	RB	_	3	advmod	_	Translit=.deo
+3	많은	_	ADJ	JJ	Form=Adn	5	acl:relcl	_	Translit=.manh.eun
+4	기술	_	NOUN	NN	_	5	compound	_	Translit=.gi.sul
+5	회사들이	회사들	NOUN	NN+CM	Case=Nom|Number=Plur|Polite=Form	15	nsubj	_	MSeg=회사들-이|Translit=.hoe.sa.deul.i|LTranslit=.hoe.sa.deul
+6	심지어	_	ADV	RB	_	15	advmod	_	Translit=.sim.ji.eo
+7	실리콘	_	NOUN	NN	_	8	compound	_	SpaceAfter=No|Proper=True|Translit=.sil.ri.kon
+8	밸리에서	밸리	NOUN	NN+CM	Polite=Form	15	obl	_	SpaceAfter=No|Proper=True|MSeg=밸리-에서|Translit=.bael.ri.e.seo|LTranslit=.bael.ri
+9	보다	보다	PART	CM	Polite=Form	8	case	_	Translit=.bo.da|LTranslit=.bo.da
+10	월가에	월가	NOUN	NN+CM	Polite=Form	15	obl	_	MSeg=월가-에|Translit=.weol.ga.e|LTranslit=.weol.ga
+11	전보다	전	NOUN	NN+CM	Polite=Form	13	obl	_	MSeg=전-보다|Translit=.jeon.bo.da|LTranslit=.jeon
+12	더	_	ADV	RB	_	13	advmod	_	Translit=.deo
+13	많이	_	ADV	RB	_	15	advcl	_	Translit=.manh.i
+14	진출하려	_	NOUN	NN	_	15	obl	_	OrigDeprel=aux|SpaceAfter=No|Translit=.jin.chul.ha.ryeo
+15	하고	_	VERB	VX	Form=Aux	0	root	_	Translit=.ha.go
+16	있다	있	AUX	VX	Mood=Ind|VerbForm=Fin	15	aux	_	SpaceAfter=No|Translit=.iss.da|LTranslit=.iss
+17	.	.	PUNCT	.	_	16	punct	_	Translit=.|LTranslit=.
+
+# sent_id = w02019085
+# parallel_id = pud/w02019085
+# text = 그 이듬해인 1977년 그는 미국에 대한 우호적인 언론 보도로 American Friendship Medal를 수상하는영예를 얻었다.
+# translit = .geu .i.deum.hae.in 1977.nyeon .geu.neun .mi.gug.e .dae.han .u.ho.jeog.in .eon.ron .bo.do.ro American Friendship Medal.reul .su.sang.ha.neun.yeong.ye.reul .eod.eoss.da.
+# text_en = In the following year, 1977, he received the distinction of the American Friendship Medal for the friendly position of his press toward the USA.
+# ToDoOrigText = 그 이듬해인 1977년 그는 미국에 대한 우호적인 언론 보도로 American Friendship Medal를 수상하는 영예를 얻었다.
+1	그	_	DET	DT	_	2	det	_	Translit=.geu
+2	이듬해	_	NOUN	NN	_	5	acl:relcl	_	SpaceAfter=No|Translit=.i.deum.hae
+3	인	이	AUX	VC	Form=Adn	2	cop	_	Translit=.in|LTranslit=.i
+4	1977	1977	NUM	CD	NumType=Card	5	nummod	_	SpaceAfter=No|Translit=1977|LTranslit=1977
+5	년	_	NOUN	NNB	_	18	obl:tmod	_	Translit=.nyeon
+6	그는	그	PRON	PRP+CM	Case=Nom|Person=3|Polite=Form	18	nsubj	_	MSeg=그-는|Translit=.geu.neun|LTranslit=.geu
+7	미국에	미국	PROPN	NNP+CM	Polite=Form	8	obl	_	MSeg=미국-에|Translit=.mi.gug.e|LTranslit=.mi.gug
+8	대한	_	VERB	VV	Form=Adn	12	acl:relcl	_	Translit=.dae.han
+9	우호적	_	NOUN	NN	_	12	acl:relcl	_	SpaceAfter=No|Translit=.u.ho.jeog
+10	인	이	AUX	VC	Form=Adn	9	cop	_	Translit=.in|LTranslit=.i
+11	언론	_	NOUN	NN	_	12	compound	_	Translit=.eon.ron
+12	보도로	보도	NOUN	NN+CM	Polite=Form	18	obl	_	MSeg=보도-로|Translit=.bo.do.ro|LTranslit=.bo.do
+13	American	_	PROPN	NNP	_	16	obj	_	Translit=American
+14	Friendship	_	PROPN	NNP	_	13	flat:name	_	Translit=Friendship
+15	Medal를	Medal	PROPN	NNP+CM	Case=Acc|Polite=Form	13	flat:name	_	MSeg=Medal-를|Translit=Medal.reul|LTranslit=Medal
+16	수상하는	_	NOUN	NN	_	17	acl:relcl	_	SpaceAfter=No|Translit=.su.sang.ha.neun
+17	영예를	영예	NOUN	NN+CM	Case=Acc|Polite=Form	18	obj	_	MSeg=영예-를|Translit=.yeong.ye.reul|LTranslit=.yeong.ye
+18	얻었다	_	VERB	VV	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	SpaceAfter=No|Translit=.eod.eoss.da
+19	.	.	PUNCT	.	_	18	punct	_	Translit=.|LTranslit=.
+
+# sent_id = w02007074
+# parallel_id = pud/w02007074
+# text = 오스만 제국과 러시아는 자신들의 전함을 흑해에 주둔시키기위해 허락을 구했지만 거부당했다.
+# translit = .o.seu.man .je.gug.gwa .reo.si.a.neun .ja.sin.deul.yi .jeon.ham.eul .heug.hae.e .ju.dun.si.ki.gi.wi.hae .heo.rag.eul .gu.haess.ji.man .geo.bu.dang.haess.da.
+# text_en = The Ottoman Empire and Russia were denied permission to keep their war fleet in the Black Sea.
+# ToDoOrigText = 오스만 제국과 러시아는 자신들의 전함을 흑해에 주둔시키기 위해 허락을 구했지만 거부 당했다.
+1	오스만	_	PROPN	NNP	_	2	compound	_	Translit=.o.seu.man
+2	제국과	제국	NOUN	NN+CP	Polite=Form	11	nsubj:pass	_	Proper=True|MSeg=제국-과|Translit=.je.gug.gwa|LTranslit=.je.gug
+3	러시아는	러시아	PROPN	NNP+CM	Case=Nom|Polite=Form	2	conj	_	MSeg=러시아-는|Translit=.reo.si.a.neun|LTranslit=.reo.si.a
+4	자신들의	자신들	PRON	PRP+CM	Case=Gen|Number=Plur|Polite=Form	5	nmod:poss	_	MSeg=자신들-의|Translit=.ja.sin.deul.yi|LTranslit=.ja.sin.deul
+5	전함을	전함	NOUN	NN+CM	Case=Acc|Polite=Form	7	obj	_	MSeg=전함-을|Translit=.jeon.ham.eul|LTranslit=.jeon.ham
+6	흑해에	흑해	PROPN	NNP+CM	Polite=Form	7	obl	_	MSeg=흑해-에|Translit=.heug.hae.e|LTranslit=.heug.hae
+7	주둔시키기	_	NOUN	NN	_	8	ccomp	_	SpaceAfter=No|Translit=.ju.dun.si.ki.gi
+8	위해	_	VERB	VV	Form=Compl	10	advcl	_	Translit=.wi.hae
+9	허락을	허락	NOUN	NN+CM	Case=Acc|Polite=Form	10	obj	_	MSeg=허락-을|Translit=.heo.rag.eul|LTranslit=.heo.rag
+10	구했지만	_	VERB	VV	Form=Compl|Tense=Past	11	advcl	_	Translit=.gu.haess.ji.man
+11	거부당했다	_	NOUN	NN	_	0	root	_	SpaceAfter=No|Translit=.geo.bu.dang.haess.da
+12	.	.	PUNCT	.	_	11	punct	_	Translit=.|LTranslit=.
+
+# sent_id = w04002048
+# parallel_id = pud/w04002048
+# text = 1928년 90 헥타르 면적의 골프장이 경마장 옆 공원의 북동부 지방에 들어섰다.
+# translit = 1928.nyeon 90 .heg.ta.reu .myeon.jeog.yi .gol.peu.jang.i .gyeong.ma.jang .yeop .gong.weon.yi .bug.dong.bu .ji.bang.e .deul.eo.seoss.da.
+# text_en = In 1928, a 90-hectare golf course was built in the north-eastern part of the park, next to the racetrack.
+1	1928	1928	NUM	CD	NumType=Card	2	nummod	_	SpaceAfter=No|Translit=1928|LTranslit=1928
+2	년	_	NOUN	NNB	_	12	obl:tmod	_	Translit=.nyeon
+3	90	90	NUM	CD	NumType=Card	4	nummod	_	Translit=90|LTranslit=90
+4	헥타르	_	NOUN	NNB	_	5	compound	_	Translit=.heg.ta.reu
+5	면적의	면적	NOUN	NN+CM	Case=Gen|Polite=Form	6	nmod:poss	_	MSeg=면적-의|Translit=.myeon.jeog.yi|LTranslit=.myeon.jeog
+6	골프장이	골프장	NOUN	NN+CM	Case=Nom|Polite=Form	12	nsubj	_	MSeg=골프장-이|Translit=.gol.peu.jang.i|LTranslit=.gol.peu.jang
+7	경마장	_	NOUN	NN	_	8	compound	_	Translit=.gyeong.ma.jang
+8	옆	_	NOUN	NN	_	9	compound	_	Translit=.yeop
+9	공원의	공원	NOUN	NN+CM	Case=Gen|Polite=Form	11	nmod:poss	_	MSeg=공원-의|Translit=.gong.weon.yi|LTranslit=.gong.weon
+10	북동부	_	NOUN	NN	_	11	compound	_	Translit=.bug.dong.bu
+11	지방에	지방	NOUN	NN+CM	Polite=Form	12	obl	_	MSeg=지방-에|Translit=.ji.bang.e|LTranslit=.ji.bang
+12	들어섰다	_	VERB	VV	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	SpaceAfter=No|Translit=.deul.eo.seoss.da
+13	.	.	PUNCT	.	_	12	punct	_	Translit=.|LTranslit=.
+
+# sent_id = n01046036
+# parallel_id = pud/n01046036
+# text = 지난 달 SaskTel 무제한 데이터 고객 린제이 게이는 놀랍다고 보고했다.
+# translit = .ji.nan .dal SaskTel .mu.je.han .de.i.teo .go.gaeg .rin.je.i .ge.i.neun .nol.rab.da.go .bo.go.haess.da.
+# text_en = "It is amazing," reported SaskTel unlimited data customer Lindsay Gay last month.
+1	지난	_	NOUN	NN	Typo=Yes	11	obl	_	Translit=.ji.nan
+2	달	_	X	_	_	1	goeswith	_	Translit=.dal
+3	SaskTel	_	PROPN	NNP	_	6	compound	_	Translit=SaskTel
+4	무제한	_	NOUN	NN	_	5	compound	_	Translit=.mu.je.han
+5	데이터	_	NOUN	NN	_	6	compound	_	Translit=.de.i.teo
+6	고객	_	NOUN	NN	_	7	compound	_	Translit=.go.gaeg
+7	린제이	_	PROPN	NNP	_	11	nsubj	_	Translit=.rin.je.i
+8	게이	_	PROPN	NNP	_	7	flat:name	_	SpaceAfter=No|Translit=.ge.i
+9	는	는	PART	CM	Case=Nom|Polite=Form	7	case	_	Translit=.neun|LTranslit=.neun
+10	놀랍다고	놀랍다	ADJ	JJ+QP	Mood=Ind|VerbForm=Fin	11	advcl	_	MSeg=놀랍다-고|Translit=.nol.rab.da.go|LTranslit=.nol.rab.da
+11	보고했다	_	NOUN	NN	_	0	root	_	SpaceAfter=No|Translit=.bo.go.haess.da
+12	.	.	PUNCT	.	_	11	punct	_	Translit=.|LTranslit=.
+
+# sent_id = n01041006
+# parallel_id = pud/n01041006
+# text = 마일리스는 목요일 CBC News와의 인터뷰에서 이것은 통증 환자들에게 재앙이라고 말했다.
+# translit = .ma.il.ri.seu.neun .mog.yo.il CBC News.wa.yi .in.teo.byu.e.seo .i.geos.eun .tong.jeung .hwan.ja.deul.e.ge .jae.ang.i.ra.go .mal.haess.da.
+# text_en = "This is a disaster for pain patients," Mailis said in an interview Thursday with CBC News.
+1	마일리스는	마일리스	PROPN	NNP+CM	Case=Nom|Polite=Form	13	nsubj	_	MSeg=마일리스-는|Translit=.ma.il.ri.seu.neun|LTranslit=.ma.il.ri.seu
+2	목요일	_	NOUN	NN	_	6	obl:tmod	_	Translit=.mog.yo.il
+3	CBC	_	PROPN	NNP	_	4	compound	_	Translit=CBC
+4	News와	News	NOUN	NN+CM	Polite=Form	6	nmod:poss	_	SpaceAfter=No|Proper=True|MSeg=News-와|Translit=News.wa|LTranslit=News
+5	의	의	PART	CM	Case=Gen|Polite=Form	4	case	_	Translit=.yi|LTranslit=.yi
+6	인터뷰에서	인터뷰	NOUN	NN+CM	Polite=Form	13	obl	_	MSeg=인터뷰-에서|Translit=.in.teo.byu.e.seo|LTranslit=.in.teo.byu
+7	이것은	이것	PRON	PRD+CM	Case=Nom|Polite=Form	10	nsubj	_	MSeg=이것-은|Translit=.i.geos.eun|LTranslit=.i.geos
+8	통증	_	NOUN	NN	_	9	compound	_	Translit=.tong.jeung
+9	환자들에게	환자들	NOUN	NN+CM	Number=Plur|Polite=Form	10	obl	_	MSeg=환자들-에게|Translit=.hwan.ja.deul.e.ge|LTranslit=.hwan.ja.deul
+10	재앙	_	NOUN	NN	_	13	advcl	_	SpaceAfter=No|Translit=.jae.ang
+11	이라	이	AUX	VC	Mood=Ind|VerbForm=Fin	10	cop	_	SpaceAfter=No|Translit=.i.ra|LTranslit=.i
+12	고	고	PART	QP	_	10	case	_	Translit=.go|LTranslit=.go
+13	말했다	_	NOUN	NN	_	0	root	_	SpaceAfter=No|Translit=.mal.haess.da
+14	.	.	PUNCT	.	_	13	punct	_	Translit=.|LTranslit=.
+
+# sent_id = w01142063
+# parallel_id = pud/w01142063
+# text = 기사 라이벳이 풀려났으며 그의 추종자는 타워로 던져졌다.
+# translit = .gi.sa .ra.i.bes.i .pul.ryeo.nass.eu.myeo .geu.yi .chu.jong.ja.neun .ta.weo.ro .deon.jyeo.jyeoss.da.
+# text_en = The knight Lyvet was released and his follower thrown into the Tower.
+1	기사	_	NOUN	NN	_	2	compound	_	Translit=.gi.sa
+2	라이벳이	라이벳	PROPN	NNP+CM	Case=Nom|Polite=Form	3	nsubj	_	MSeg=라이벳-이|Translit=.ra.i.bes.i|LTranslit=.ra.i.bes
+3	풀려났으며	_	VERB	VV	Form=Compl|Tense=Past	7	advcl	_	Translit=.pul.ryeo.nass.eu.myeo
+4	그의	그	PRON	PRP+CM	Case=Gen|Person=3|Polite=Form	5	nmod:poss	_	MSeg=그-의|Translit=.geu.yi|LTranslit=.geu
+5	추종자는	추종자	NOUN	NN+CM	Case=Nom|Polite=Form	7	nsubj:pass	_	MSeg=추종자-는|Translit=.chu.jong.ja.neun|LTranslit=.chu.jong.ja
+6	타워로	타워	NOUN	NN+CM	Polite=Form	7	obl	_	MSeg=타워-로|Translit=.ta.weo.ro|LTranslit=.ta.weo
+7	던져졌다	_	VERB	VV	Mood=Ind|Tense=Past|VerbForm=Fin|Voice=Pass	0	root	_	SpaceAfter=No|Translit=.deon.jyeo.jyeoss.da
+8	.	.	PUNCT	.	_	7	punct	_	Translit=.|LTranslit=.
+
+# sent_id = w01056103
+# parallel_id = pud/w01056103
+# text = 국가의 경제 및 사법 메커니즘은 라티움에서 이탈리아 전역으로 퍼진 것과 마찬가지로 지중해 지역 전역으로 적용할수 있는 기반을 마련하였다.
+# translit = .gug.ga.yi .gyeong.je .mich .sa.beob .me.keo.ni.jeum.eun .ra.ti.um.e.seo .i.tal.ri.a .jeon.yeog.eu.ro .peo.jin .geos.gwa .ma.chan.ga.ji.ro .ji.jung.hae .ji.yeog .jeon.yeog.eu.ro .jeog.yong.hal.su .iss.neun .gi.ban.eul .ma.ryeon.ha.yeoss.da.
+# text_en = It set the basis for integration where the economic and judicial mechanisms of the state could be applied throughout the Mediterranean as was once done from Latium into all Italy.
+# ToDoOrigText = 국가의 경제 및 사법 메커니즘은 라티움에서 이탈리아 전역으로 퍼진 것과 마찬가지로 지중해 지역 전역으로 적용할 수 있는 기반을 마련하였다.
+1	국가의	국가	NOUN	NN+CM	Case=Gen|Polite=Form	5	nmod:poss	_	MSeg=국가-의|Translit=.gug.ga.yi|LTranslit=.gug.ga
+2	경제	_	NOUN	NN	_	5	compound	_	Translit=.gyeong.je
+3	및	_	CCONJ	CC	_	4	cc	_	ToDo=cc-after-conj|Translit=.mich
+4	사법	_	NOUN	NN	_	2	conj	_	Translit=.sa.beob
+5	메커니즘은	메커니즘	NOUN	NN+CM	Case=Nom|Polite=Form	15	obj	_	MSeg=메커니즘-은|Translit=.me.keo.ni.jeum.eun|LTranslit=.me.keo.ni.jeum
+6	라티움에서	라티움	PROPN	NNP+CM	Polite=Form	9	obl	_	MSeg=라티움-에서|Translit=.ra.ti.um.e.seo|LTranslit=.ra.ti.um
+7	이탈리아	_	PROPN	NNP	_	8	compound	_	Translit=.i.tal.ri.a
+8	전역으로	전역	NOUN	NN+CM	Polite=Form	9	obl	_	MSeg=전역-으로|Translit=.jeon.yeog.eu.ro|LTranslit=.jeon.yeog
+9	퍼진	_	VERB	VV	Form=Adn|Tense=Past	10	dep	_	Translit=.peo.jin
+10	것과	것	NOUN	NNB+CM	Polite=Form	11	obl	_	MSeg=것-과|Translit=.geos.gwa|LTranslit=.geos
+11	마찬가지로	마찬가지	NOUN	NN+CM	Polite=Form	15	obl	_	MSeg=마찬가지-로|Translit=.ma.chan.ga.ji.ro|LTranslit=.ma.chan.ga.ji
+12	지중해	_	PROPN	NNP	_	13	compound	_	Translit=.ji.jung.hae
+13	지역	_	NOUN	NN	_	14	compound	_	Translit=.ji.yeog
+14	전역으로	전역	NOUN	NN+CM	Polite=Form	15	obl	_	MSeg=전역-으로|Translit=.jeon.yeog.eu.ro|LTranslit=.jeon.yeog
+15	적용할	_	NOUN	NN	_	16	acl:relcl	_	SpaceAfter=No|Translit=.jeog.yong.hal
+16	수	_	NOUN	NNB	_	17	nsubj	_	Translit=.su
+17	있는	_	ADJ	JJ	Form=Adn	18	acl:relcl	_	Translit=.iss.neun
+18	기반을	기반	NOUN	NN+CM	Case=Acc|Polite=Form	19	obj	_	MSeg=기반-을|Translit=.gi.ban.eul|LTranslit=.gi.ban
+19	마련하였다	_	NOUN	NN	_	0	root	_	SpaceAfter=No|Translit=.ma.ryeon.ha.yeoss.da
+20	.	.	PUNCT	.	_	19	punct	_	Translit=.|LTranslit=.
+
+# sent_id = w01125035
+# parallel_id = pud/w01125035
+# text = 그래프턴 정부는 1770년 붕괴되었으며이를 통해 노스 경이 이끄는 보수당이 집권했다.
+# translit = .geu.rae.peu.teon .jeong.bu.neun 1770.nyeon .bung.goe.doe.eoss.eu.myeo.i.reul .tong.hae .no.seu .gyeong.i .i.ggeu.neun .bo.su.dang.i .jib.gweon.haess.da.
+# text_en = Grafton's government disintegrated in 1770, allowing the Tories led by Lord North to return to power.
+# ToDoOrigText = 그래프턴 정부는 1770년 붕괴되었으며 이를 통해 노스 경이 이끄는 보수당이 집권했다.
+1	그래프턴	_	PROPN	NNP	_	2	compound	_	Translit=.geu.rae.peu.teon
+2	정부는	정부	NOUN	NN+CM	Case=Nom|Polite=Form	5	nsubj:pass	_	MSeg=정부-는|Translit=.jeong.bu.neun|LTranslit=.jeong.bu
+3	1770	1770	NUM	CD	NumType=Card	4	nummod	_	SpaceAfter=No|Translit=1770|LTranslit=1770
+4	년	_	NOUN	NNB	_	5	obl:tmod	_	Translit=.nyeon
+5	붕괴되었으며	_	NOUN	NN	_	12	advcl	_	SpaceAfter=No|Translit=.bung.goe.doe.eoss.eu.myeo
+6	이를	이	PRON	PRD+CM	Case=Acc|Polite=Form	7	obj	_	MSeg=이-를|Translit=.i.reul|LTranslit=.i
+7	통해	_	VERB	VV	Form=Compl	12	advcl	_	Translit=.tong.hae
+8	노스	_	PROPN	NNP	_	9	compound	_	Translit=.no.seu
+9	경이	경	NOUN	NN+CM	Case=Nom	10	nsubj	_	MSeg=경-이|Translit=.gyeong.i|LTranslit=.gyeong
+10	이끄는	_	VERB	VV	Form=Adn	11	acl:relcl	_	Translit=.i.ggeu.neun
+11	보수당이	보수당	NOUN	NN+CM	Case=Nom|Polite=Form	12	nsubj	_	Proper=True|MSeg=보수당-이|Translit=.bo.su.dang.i|LTranslit=.bo.su.dang
+12	집권했다	_	NOUN	NN	_	0	root	_	SpaceAfter=No|Translit=.jib.gweon.haess.da
+13	.	.	PUNCT	.	_	12	punct	_	Translit=.|LTranslit=.
+
+# sent_id = w02017061
+# parallel_id = pud/w02017061
+# text = 그 옷에 묻은 핏자국은 살인 당일 뉴스에서 보도된것과 같은 형태의 것이었다.
+# translit = .geu .os.e .mud.eun .pis.ja.gug.eun .sal.in .dang.il .nyu.seu.e.seo .bo.do.doen.geos.gwa .gat.eun .hyeong.tae.yi .geos.i.eoss.da.
+# text_en = The traces of blood on the clothes were in the shape that they were reported to have by the news reports on the day of the murder.
+# ToDoOrigText = 그 옷에 묻은 핏자국은 살인 당일 뉴스에서 보도된 것과 같은 형태의 것이었다.
+1	그	_	DET	DT	_	2	det	_	Translit=.geu
+2	옷에	옷	NOUN	NN+CM	Polite=Form	3	obl	_	MSeg=옷-에|Translit=.os.e|LTranslit=.os
+3	묻은	_	VERB	VV	Form=Adn|Tense=Past	4	acl:relcl	_	Translit=.mud.eun
+4	핏자국은	핏자국	NOUN	NN+CM	Case=Nom|Polite=Form	12	nsubj	_	MSeg=핏자국-은|Translit=.pis.ja.gug.eun|LTranslit=.pis.ja.gug
+5	살인	_	NOUN	NN	_	6	compound	_	Translit=.sal.in
+6	당일	_	NOUN	NN	_	8	obl	_	Translit=.dang.il
+7	뉴스에서	뉴스	NOUN	NN+CM	Polite=Form	8	obl	_	MSeg=뉴스-에서|Translit=.nyu.seu.e.seo|LTranslit=.nyu.seu
+8	보도된	_	NOUN	NN	_	9	dep	_	SpaceAfter=No|Translit=.bo.do.doen
+9	것과	것	NOUN	NNB+CM	Polite=Form	10	obl	_	MSeg=것-과|Translit=.geos.gwa|LTranslit=.geos
+10	같은	_	ADJ	JJ	Form=Adn	11	acl:relcl	_	Translit=.gat.eun
+11	형태의	형태	NOUN	NN+CM	Case=Gen|Polite=Form	12	nmod:poss	_	MSeg=형태-의|Translit=.hyeong.tae.yi|LTranslit=.hyeong.tae
+12	것	_	NOUN	NNB	_	0	root	_	SpaceAfter=No|Translit=.geos
+13	이었다	이	AUX	VC	Mood=Ind|Tense=Past|VerbForm=Fin	12	cop	_	SpaceAfter=No|Translit=.i.eoss.da|LTranslit=.i
+14	.	.	PUNCT	.	_	12	punct	_	Translit=.|LTranslit=.
+
+# sent_id = w02002093
+# parallel_id = pud/w02002093
+# text = 1992년, 그 공동체의 공간으로 방임되었던옛 인형 극장 부지를 배우들과 직원들이 인수했다
+# translit = 1992.nyeon, .geu .gong.dong.che.yi .gong.gan.eu.ro .bang.im.doe.eoss.deon.yes .in.hyeong .geug.jang .bu.ji.reul .bae.u.deul.gwa .jig.weon.deul.i .in.su.haess.da
+# text_en = In 1992, grounds of the former puppet theater, which had been left to the commune, were taken over by players and employees.
+# ToDoOrigText = 1992년, 그 공동체의 공간으로 방임되었던 옛 인형 극장 부지를 배우들과 직원들이 인수했다
+1	1992	1992	NUM	CD	NumType=Card	2	nummod	_	SpaceAfter=No|Translit=1992|LTranslit=1992
+2	년	_	NOUN	NNB	_	14	obl:tmod	_	SpaceAfter=No|Translit=.nyeon
+3	,	,	PUNCT	,	_	2	punct	_	Translit=,|LTranslit=,
+4	그	_	DET	DT	_	5	det	_	Translit=.geu
+5	공동체의	공동체	NOUN	NN+CM	Case=Gen|Polite=Form	6	nmod:poss	_	MSeg=공동체-의|Translit=.gong.dong.che.yi|LTranslit=.gong.dong.che
+6	공간으로	공간	NOUN	NN+CM	Polite=Form	7	obl	_	MSeg=공간-으로|Translit=.gong.gan.eu.ro|LTranslit=.gong.gan
+7	방임되었던	_	NOUN	NN	_	11	acl:relcl	_	SpaceAfter=No|Translit=.bang.im.doe.eoss.deon
+8	옛	_	DET	DT	_	10	det	_	Translit=.yes
+9	인형	_	NOUN	NN	_	10	compound	_	Translit=.in.hyeong
+10	극장	_	NOUN	NN	_	11	compound	_	Translit=.geug.jang
+11	부지를	부지	NOUN	NN+CM	Case=Acc|Polite=Form	14	obj	_	MSeg=부지-를|Translit=.bu.ji.reul|LTranslit=.bu.ji
+12	배우들과	배우들	NOUN	NN+CP	Number=Plur|Polite=Form	14	nsubj	_	MSeg=배우들-과|Translit=.bae.u.deul.gwa|LTranslit=.bae.u.deul
+13	직원들이	직원들	NOUN	NN+CM	Case=Nom|Number=Plur|Polite=Form	12	conj	_	MSeg=직원들-이|Translit=.jig.weon.deul.i|LTranslit=.jig.weon.deul
+14	인수했다	_	NOUN	NN	_	0	root	_	SpaceAfter=No|Translit=.in.su.haess.da
+
+# sent_id = w01045005
+# parallel_id = pud/w01045005
+# text = 16세기부터 카리브해 지역을 방문한유럽인들은 "북해"(카리브해, 파나마 지협의 북쪽)와는 반대로 "남해"(태평양, 파나마 지협의 남쪽)라고 불렀다.
+# translit = 16.se.gi.bu.teo .ka.ri.beu.hae .ji.yeog.eul .bang.mun.han.yu.reob.in.deul.eun ".bug.hae"(.ka.ri.beu.hae, .pa.na.ma .ji.hyeob.yi .bug.jjog).wa.neun .ban.dae.ro ".nam.hae"(.tae.pyeong.yang, .pa.na.ma .ji.hyeob.yi .nam.jjog).ra.go .bul.reoss.da.
+# text_en = From the 16th century, Europeans visiting the Caribbean region identified the "South Sea" (the Pacific Ocean, to the south of the isthmus of Panama) as opposed to the "North Sea" (the Caribbean Sea, to the north of the same isthmus).
+# ToDoOrigText = 16세기부터 카리브해 지역을 방문한 유럽인들은 "북해"(카리브해, 파나마 지협의 북쪽)와는 반대로 "남해"(태평양, 파나마 지협의 남쪽)라고 불렀다.
+1	16	16	NUM	CD	NumType=Card	2	nummod	_	SpaceAfter=No|Translit=16|LTranslit=16
+2	세기부터	세기	NOUN	NN+AP	_	6	obl	_	MSeg=세기-부터|Translit=.se.gi.bu.teo|LTranslit=.se.gi
+3	카리브	_	PROPN	NNP	_	4	compound	_	SpaceAfter=No|Translit=.ka.ri.beu
+4	해	_	NOUN	NN	_	5	compound	_	Proper=True|Translit=.hae
+5	지역을	지역	NOUN	NN+CM	Case=Acc|Polite=Form	6	obj	_	MSeg=지역-을|Translit=.ji.yeog.eul|LTranslit=.ji.yeog
+6	방문한	_	NOUN	NN	_	7	acl:relcl	_	SpaceAfter=No|Translit=.bang.mun.han
+7	유럽인들은	유럽인들	PROPN	NNP+CM	Case=Nom|Number=Plur|Polite=Form	33	nsubj	_	MSeg=유럽인들-은|Translit=.yu.reob.in.deul.eun|LTranslit=.yu.reob.in.deul
+8	"	"	PUNCT	``	_	9	punct	_	SpaceAfter=No|Translit="|LTranslit="
+9	북해	_	PROPN	NNP	_	21	obl	_	SpaceAfter=No|Translit=.bug.hae
+10	"	"	PUNCT	''	_	9	punct	_	SpaceAfter=No|Translit="|LTranslit="
+11	(	(	PUNCT	(	_	13	punct	_	SpaceAfter=No|Translit=(|LTranslit=(
+12	카리브	_	PROPN	NNP	_	13	compound	_	SpaceAfter=No|Translit=.ka.ri.beu
+13	해	_	NOUN	NN	_	9	appos	_	SpaceAfter=No|Proper=True|Translit=.hae
+14	,	,	PUNCT	,	_	17	punct	_	Translit=,|LTranslit=,
+15	파나마	_	PROPN	NNP	_	16	compound	_	Translit=.pa.na.ma
+16	지협의	지협	NOUN	NN+CM	Case=Gen|Polite=Form	17	nmod:poss	_	Proper=True|MSeg=지협-의|Translit=.ji.hyeob.yi|LTranslit=.ji.hyeob
+17	북쪽	_	NOUN	NN	_	13	appos	_	SpaceAfter=No|Translit=.bug.jjog
+18	)	)	PUNCT	)	_	13	punct	_	SpaceAfter=No|Translit=)|LTranslit=)
+19	와	와	PART	CM	Polite=Form	9	case	_	SpaceAfter=No|Translit=.wa|LTranslit=.wa
+20	는	는	PART	AP	_	9	case	_	Translit=.neun|LTranslit=.neun
+21	반대로	반대	NOUN	NN+CM	Polite=Form	33	obl	_	MSeg=반대-로|Translit=.ban.dae.ro|LTranslit=.ban.dae
+22	"	"	PUNCT	``	_	23	punct	_	SpaceAfter=No|Translit="|LTranslit="
+23	남해	_	PROPN	NNP	_	33	obl	_	SpaceAfter=No|Translit=.nam.hae
+24	"	"	PUNCT	''	_	23	punct	_	SpaceAfter=No|Translit="|LTranslit="
+25	(	(	PUNCT	(	_	26	punct	_	SpaceAfter=No|Translit=(|LTranslit=(
+26	태평양	_	PROPN	NNP	_	23	appos	_	SpaceAfter=No|Translit=.tae.pyeong.yang
+27	,	,	PUNCT	,	_	30	punct	_	Translit=,|LTranslit=,
+28	파나마	_	PROPN	NNP	_	29	compound	_	Translit=.pa.na.ma
+29	지협의	지협	NOUN	NN+CM	Case=Gen|Polite=Form	30	nmod:poss	_	Proper=True|MSeg=지협-의|Translit=.ji.hyeob.yi|LTranslit=.ji.hyeob
+30	남쪽	_	NOUN	NN	_	26	appos	_	SpaceAfter=No|Translit=.nam.jjog
+31	)	)	PUNCT	)	_	26	punct	_	SpaceAfter=No|Translit=)|LTranslit=)
+32	라고	라고	PART	QP	_	23	case	_	Translit=.ra.go|LTranslit=.ra.go
+33	불렀다	_	VERB	VV	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	SpaceAfter=No|Translit=.bul.reoss.da
+34	.	.	PUNCT	.	_	33	punct	_	Translit=.|LTranslit=.
+
+# sent_id = n04006016
+# parallel_id = pud/n04006016
+# text = 단일 화폐를 수용한국가의 평균을 훨씬 상회하는높은 비용으로 리터당 1,365 유로 수준이었다.
+# translit = .dan.il .hwa.pye.reul .su.yong.han.gug.ga.yi .pyeong.gyun.eul .hweol.ssin .sang.hoe.ha.neun.nop.eun .bi.yong.eu.ro .ri.teo.dang 1,365 .yu.ro .su.jun.i.eoss.da.
+# text_en = A significantly higher cost which clearly exceeds the average of the countries that adopt the single currency, which is equal to 1,365 euros per litre.
+# ToDoOrigText = 단일 화폐를 수용한 국가의 평균을 훨씬 상회하는 높은 비용으로 리터당 1,365 유로 수준이었다.
+1	단일	_	NOUN	NN	_	2	compound	_	Translit=.dan.il
+2	화폐를	화폐	NOUN	NN+CM	Case=Acc|Polite=Form	3	obj	_	MSeg=화폐-를|Translit=.hwa.pye.reul|LTranslit=.hwa.pye
+3	수용한	_	NOUN	NN	_	4	acl:relcl	_	SpaceAfter=No|Translit=.su.yong.han
+4	국가의	국가	NOUN	NN+CM	Case=Gen|Polite=Form	5	nmod:poss	_	MSeg=국가-의|Translit=.gug.ga.yi|LTranslit=.gug.ga
+5	평균을	평균	NOUN	NN+CM	Case=Acc|Polite=Form	7	obj	_	MSeg=평균-을|Translit=.pyeong.gyun.eul|LTranslit=.pyeong.gyun
+6	훨씬	_	ADV	RB	_	7	advmod	_	Translit=.hweol.ssin
+7	상회하는	_	NOUN	NN	_	9	acl:relcl	_	SpaceAfter=No|Translit=.sang.hoe.ha.neun
+8	높은	_	ADJ	JJ	Form=Adn	9	amod	_	Translit=.nop.eun
+9	비용으로	비용	NOUN	NN+CM	Polite=Form	13	obl	_	MSeg=비용-으로|Translit=.bi.yong.eu.ro|LTranslit=.bi.yong
+10	리터당	_	NOUN	NN	_	12	compound	_	Translit=.ri.teo.dang
+11	1,365	1,365	NUM	CD	NumType=Card	12	nummod	_	Translit=1,365|LTranslit=1,365
+12	유로	_	NOUN	NNB	_	13	compound	_	Translit=.yu.ro
+13	수준	_	NOUN	NN	_	0	root	_	SpaceAfter=No|Translit=.su.jun
+14	이었다	이	AUX	VC	Mood=Ind|Tense=Past|VerbForm=Fin	13	cop	_	SpaceAfter=No|Translit=.i.eoss.da|LTranslit=.i
+15	.	.	PUNCT	.	_	13	punct	_	Translit=.|LTranslit=.
+
+# sent_id = w01105057
+# parallel_id = pud/w01105057
+# text = 그것은 상당히 성공적이었고 군은 전쟁 이후에도 이를 수년간 계속 사용했으며, 몇몇 국가에서는 1980년대에도 사용했다.
+# translit = .geu.geos.eun .sang.dang.hi .seong.gong.jeog.i.eoss.go .gun.eun .jeon.jaeng .i.hu.e.do .i.reul .su.nyeon.gan .gye.sog .sa.yong.haess.eu.myeo, .myeoch.myeoch .gug.ga.e.seo.neun 1980.nyeon.dae.e.do .sa.yong.haess.da.
+# text_en = It was so successful that the military continued to use it for many years after the war, and it was still in use in some countries in the 1980s.
+1	그것은	그것	PRON	PRD+CM	Case=Nom|Polite=Form	3	nsubj	_	MSeg=그것-은|Translit=.geu.geos.eun|LTranslit=.geu.geos
+2	상당히	_	ADV	RB	_	3	advmod	_	Translit=.sang.dang.hi
+3	성공적	_	NOUN	NN	_	21	advcl	_	SpaceAfter=No|Translit=.seong.gong.jeog
+4	이었고	이	AUX	VC	Form=Compl|Tense=Past	3	cop	_	Translit=.i.eoss.go|LTranslit=.i
+5	군은	군	NOUN	NN+CM	Case=Nom|Polite=Form	13	nsubj	_	MSeg=군-은|Translit=.gun.eun|LTranslit=.gun
+6	전쟁	_	NOUN	NN	_	7	compound	_	Translit=.jeon.jaeng
+7	이후에	이후	NOUN	NN+CM	Polite=Form	13	obl	_	SpaceAfter=No|MSeg=이후-에|Translit=.i.hu.e|LTranslit=.i.hu
+8	도	도	PART	AP	_	7	case	_	Translit=.do|LTranslit=.do
+9	이를	이	PRON	PRD+CM	Case=Acc|Polite=Form	13	obj	_	MSeg=이-를|Translit=.i.reul|LTranslit=.i
+10	수	_	DET	DT	_	11	det	_	SpaceAfter=No|Translit=.su
+11	년간	_	NOUN	NNB	_	13	obl	_	Translit=.nyeon.gan
+12	계속	_	ADV	RB	_	13	advmod	_	Translit=.gye.sog
+13	사용했으며	_	NOUN	NN	_	21	advcl	_	SpaceAfter=No|Translit=.sa.yong.haess.eu.myeo
+14	,	,	PUNCT	,	_	13	punct	_	Translit=,|LTranslit=,
+15	몇몇	_	DET	DT	_	16	det	_	Translit=.myeoch.myeoch
+16	국가에서	국가	NOUN	NN+CM	Polite=Form	21	obl	_	SpaceAfter=No|MSeg=국가-에서|Translit=.gug.ga.e.seo|LTranslit=.gug.ga
+17	는	는	PART	AP	_	16	case	_	Translit=.neun|LTranslit=.neun
+18	1980	1980	NUM	CD	NumType=Card	19	nummod	_	SpaceAfter=No|Translit=1980|LTranslit=1980
+19	년대에	년대	NOUN	NNB+CM	Polite=Form	21	obl	_	SpaceAfter=No|MSeg=년대-에|Translit=.nyeon.dae.e|LTranslit=.nyeon.dae
+20	도	도	PART	AP	_	19	case	_	Translit=.do|LTranslit=.do
+21	사용했다	_	NOUN	NN	_	0	root	_	SpaceAfter=No|Translit=.sa.yong.haess.da
+22	.	.	PUNCT	.	_	21	punct	_	Translit=.|LTranslit=.
+
+# sent_id = w04002055
+# parallel_id = pud/w04002055
+# text = 1976년 경마장이 문을 닫았으며, 1990년 화재로 인해목재로 된 큰 스탠드가 타버렸고 그 잔해는 축사와 함께 나중에 철거되었다.
+# translit = 1976.nyeon .gyeong.ma.jang.i .mun.eul .dad.ass.eu.myeo, 1990.nyeon .hwa.jae.ro .in.hae.mog.jae.ro .doen .keun .seu.taen.deu.ga .ta.beo.ryeoss.go .geu .jan.hae.neun .chug.sa.wa .ham.gge .na.jung.e .cheol.geo.doe.eoss.da.
+# text_en = In 1976, the racecourse was no longer used; in 1990, a fire destroyed what remained of the wooden grandstands, which were later demolished along with the stables.
+# ToDoOrigText = 1976년 경마장이 문을 닫았으며, 1990년 화재로 인해 목재로 된 큰 스탠드가 타버렸고 그 잔해는 축사와 함께 나중에 철거되었다.
+1	1976	1976	NUM	CD	NumType=Card	2	nummod	_	SpaceAfter=No|Translit=1976|LTranslit=1976
+2	년	_	NOUN	NNB	_	5	obl:tmod	_	Translit=.nyeon
+3	경마장이	경마장	NOUN	NN+CM	Case=Nom|Polite=Form	5	nsubj	_	MSeg=경마장-이|Translit=.gyeong.ma.jang.i|LTranslit=.gyeong.ma.jang
+4	문을	문	NOUN	NN+CM	Case=Acc|Polite=Form	5	obj	_	MSeg=문-을|Translit=.mun.eul|LTranslit=.mun
+5	닫았으며	_	VERB	VV	Form=Compl|Tense=Past	22	advcl	_	SpaceAfter=No|Translit=.dad.ass.eu.myeo
+6	,	,	PUNCT	,	_	5	punct	_	Translit=,|LTranslit=,
+7	1990	1990	NUM	CD	NumType=Card	8	nummod	_	SpaceAfter=No|Translit=1990|LTranslit=1990
+8	년	_	NOUN	NNB	_	15	obl:tmod	_	Translit=.nyeon
+9	화재로	화재	NOUN	NN+CM	Polite=Form	10	obl	_	MSeg=화재-로|Translit=.hwa.jae.ro|LTranslit=.hwa.jae
+10	인해	_	NOUN	NN	_	15	advcl	_	SpaceAfter=No|Translit=.in.hae
+11	목재로	목재	NOUN	NN+CM	Polite=Form	12	obl	_	MSeg=목재-로|Translit=.mog.jae.ro|LTranslit=.mog.jae
+12	된	_	VERB	VV	Form=Adn	14	acl:relcl	_	Translit=.doen
+13	큰	_	ADJ	JJ	Form=Adn	14	amod	_	Translit=.keun
+14	스탠드가	스탠드	NOUN	NN+CM	Case=Nom|Polite=Form	15	nsubj	_	MSeg=스탠드-가|Translit=.seu.taen.deu.ga|LTranslit=.seu.taen.deu
+15	타	_	VERB	VV	Form=Aux	22	advcl	_	SpaceAfter=No|Translit=.ta
+16	버렸고	_	AUX	VX	Form=Compl|Tense=Past	15	aux	_	Translit=.beo.ryeoss.go
+17	그	_	DET	DT	_	18	det	_	Translit=.geu
+18	잔해는	잔해	NOUN	NN+CM	Case=Nom|Polite=Form	22	nsubj:pass	_	MSeg=잔해-는|Translit=.jan.hae.neun|LTranslit=.jan.hae
+19	축사와	축사	NOUN	NN+CM	Polite=Form	20	obl	_	MSeg=축사-와|Translit=.chug.sa.wa|LTranslit=.chug.sa
+20	함께	_	ADV	RB	_	22	advcl	_	Translit=.ham.gge
+21	나중에	나중	NOUN	NN+CM	Polite=Form	22	obl	_	MSeg=나중-에|Translit=.na.jung.e|LTranslit=.na.jung
+22	철거되었다	_	NOUN	NN	_	0	root	_	SpaceAfter=No|Translit=.cheol.geo.doe.eoss.da
+23	.	.	PUNCT	.	_	22	punct	_	Translit=.|LTranslit=.
+
+# sent_id = w04010028
+# parallel_id = pud/w04010028
+# text = 이들 사이에는 직업적, 개인적인 친분이 있었으며 이 친분은 수년간 지속됐다.
+# translit = .i.deul .sa.i.e.neun .jig.eob.jeog, .gae.in.jeog.in .chin.bun.i .iss.eoss.eu.myeo .i .chin.bun.eun .su.nyeon.gan .ji.sog.dwaess.da.
+# text_en = Between them bloomed a long professional and amicable relationship that lasted for years.
+1	이들	_	PRON	PRD	Number=Plur	2	compound	_	Translit=.i.deul
+2	사이에는	사이	NOUN	NN+CM	Polite=Form	8	obl	_	MSeg=사이-에는|Translit=.sa.i.e.neun|LTranslit=.sa.i
+3	직업적	_	NOUN	NN	_	7	acl:relcl	_	SpaceAfter=No|Translit=.jig.eob.jeog
+4	,	,	PUNCT	,	_	5	punct	_	Translit=,|LTranslit=,
+5	개인적	_	NOUN	NN	_	3	conj	_	SpaceAfter=No|Translit=.gae.in.jeog
+6	인	이	AUX	VC	Form=Adn	5	cop	_	Translit=.in|LTranslit=.i
+7	친분이	친분	NOUN	NN+CM	Case=Nom|Polite=Form	8	nsubj	_	MSeg=친분-이|Translit=.chin.bun.i|LTranslit=.chin.bun
+8	있었으며	_	ADJ	JJ	Form=Compl|Tense=Past	12	advcl	_	Translit=.iss.eoss.eu.myeo
+9	이	_	DET	DT	_	10	det	_	Translit=.i
+10	친분은	친분	NOUN	NN+CM	Case=Nom|Polite=Form	12	nsubj:pass	_	MSeg=친분-은|Translit=.chin.bun.eun|LTranslit=.chin.bun
+11	수년간	_	NOUN	NN	_	12	obl	_	Translit=.su.nyeon.gan
+12	지속됐다	_	NOUN	NN	_	0	root	_	SpaceAfter=No|Translit=.ji.sog.dwaess.da
+13	.	.	PUNCT	.	_	12	punct	_	Translit=.|LTranslit=.
+
+# sent_id = w01095093
+# parallel_id = pud/w01095093
+# text = 일본 밖에서는 쇼와 일왕 이후로 왕이 살아 있는 동안 그리고 사후에도 일왕의 성을 종종 부르곤 했다.
+# translit = .il.bon .bagg.e.seo.neun .syo.wa .il.wang .i.hu.ro .wang.i .sal.a .iss.neun .dong.an .geu.ri.go .sa.hu.e.do .il.wang.yi .seong.eul .jong.jong .bu.reu.gon .haess.da.
+# text_en = Outside Japan, beginning with Emperor Shōwa, the Emperors are often referred to by their given names, both whilst alive and posthumously.
+1	일본	_	PROPN	NNP	_	2	compound	_	Translit=.il.bon
+2	밖에서	밖	NOUN	NN+CM	Polite=Form	19	obl	_	SpaceAfter=No|MSeg=밖-에서|Translit=.bagg.e.seo|LTranslit=.bagg
+3	는	는	PART	AP	_	2	case	_	Translit=.neun|LTranslit=.neun
+4	쇼와	_	PROPN	NNP	_	6	compound	_	Translit=.syo.wa
+5	일	_	PROPN	NNP	_	6	compound	_	SpaceAfter=No|Translit=.il
+6	왕	_	NOUN	NN	_	7	compound	_	Translit=.wang
+7	이후로	이후	NOUN	NN+CM	Polite=Form	19	obl	_	MSeg=이후-로|Translit=.i.hu.ro|LTranslit=.i.hu
+8	왕이	왕	NOUN	NN+CM	Case=Nom|Polite=Form	9	nsubj	_	MSeg=왕-이|Translit=.wang.i|LTranslit=.wang
+9	살아	_	VERB	VV	Form=Aux	11	acl:relcl	_	Translit=.sal.a
+10	있는	있	AUX	VX	Form=Adn	9	aux	_	Translit=.iss.neun|LTranslit=.iss
+11	동안	_	NOUN	NN	_	19	obl	_	Translit=.dong.an
+12	그리고	_	CCONJ	CC	_	13	cc	_	ToDo=cc-after-conj|Translit=.geu.ri.go
+13	사후에	사후	NOUN	NN+CM	Polite=Form	11	conj	_	SpaceAfter=No|MSeg=사후-에|Translit=.sa.hu.e|LTranslit=.sa.hu
+14	도	도	PART	AP	_	13	case	_	Translit=.do|LTranslit=.do
+15	일	_	PROPN	NNP	_	16	compound	_	SpaceAfter=No|Translit=.il
+16	왕의	왕	NOUN	NN+CM	Case=Gen|Polite=Form	17	nmod:poss	_	MSeg=왕-의|Translit=.wang.yi|LTranslit=.wang
+17	성을	성	NOUN	NN+CM	Case=Acc|Polite=Form	19	obj	_	MSeg=성-을|Translit=.seong.eul|LTranslit=.seong
+18	종종	_	ADV	RB	_	19	advmod	_	Translit=.jong.jong
+19	부르곤	_	VERB	VV	Form=Aux	0	root	_	Translit=.bu.reu.gon
+20	했다	_	AUX	VX	Mood=Ind|Tense=Past|VerbForm=Fin	19	aux	_	SpaceAfter=No|Translit=.haess.da
+21	.	.	PUNCT	.	_	20	punct	_	Translit=.|LTranslit=.
+
+# sent_id = n01039018
+# parallel_id = pud/n01039018
+# text = 그것은 우리 나라에 필요한것이 아닙니다, 여러분.
+# translit = .geu.geos.eun .u.ri .na.ra.e .pil.yo.han.geos.i .a.nib.ni.da, .yeo.reo.bun.
+# text_en = That's not what we need in our country, folks.
+# ToDoOrigText = 그것은 우리 나라에 필요한 것이 아닙니다, 여러분.
+1	그것은	그것	PRON	PRD+CM	Case=Nom|Polite=Form	7	nsubj	_	MSeg=그것-은|Translit=.geu.geos.eun|LTranslit=.geu.geos
+2	우리	_	NOUN	NN	Typo=Yes	5	obl	_	Translit=.u.ri
+3	나라	_	X	_	_	2	goeswith	_	SpaceAfter=No|Translit=.na.ra
+4	에	에	PART	CM	Polite=Form	2	case	_	Translit=.e|LTranslit=.e
+5	필요한	_	NOUN	NN	_	6	dep	_	SpaceAfter=No|Translit=.pil.yo.han
+6	것이	것	NOUN	NNB+CM	Polite=Form	7	compound:lvc	_	MSeg=것-이|Translit=.geos.i|LTranslit=.geos
+7	아닙니다	_	ADJ	JJ	Mood=Ind|VerbForm=Fin	0	root	_	SpaceAfter=No|Translit=.a.nib.ni.da
+8	,	,	PUNCT	,	_	9	punct	_	Translit=,|LTranslit=,
+9	여러분	_	PRON	PRP	Person=2	7	vocative	_	SpaceAfter=No|Translit=.yeo.reo.bun
+10	.	.	PUNCT	.	_	7	punct	_	Translit=.|LTranslit=.
+
+# sent_id = n04006004
+# parallel_id = pud/n04006004
+# text = CGI 메스트레는 최소한 2017년에는 부가 가치세를 인상하지않을 것으로 노트에서 밝혔다.
+# translit = CGI .me.seu.teu.re.neun .choe.so.han 2017.nyeon.e.neun .bu.ga .ga.chi.se.reul .in.sang.ha.ji.anh.eul .geos.eu.ro .no.teu.e.seo .barg.hyeoss.da.
+# text_en = The CGI Mestre have stated in a note, that there will be no rise in VAT, for 2017 at least.
+# ToDoOrigText = CGI 메스트레는 최소한 2017년에는 부가 가치세를 인상하지 않을 것으로 노트에서 밝혔다.
+1	CGI	_	PROPN	NNP	_	13	nsubj	_	Translit=CGI
+2	메스트레	_	PROPN	NNP	_	1	flat:name	_	SpaceAfter=No|Translit=.me.seu.teu.re
+3	는	는	PART	CM	Case=Nom|Polite=Form	1	case	_	Translit=.neun|LTranslit=.neun
+4	최소한	_	ADV	RB	_	10	advmod	_	Translit=.choe.so.han
+5	2017	2017	NUM	CD	NumType=Card	6	nummod	_	SpaceAfter=No|Translit=2017|LTranslit=2017
+6	년에는	년	NOUN	NNB+CM	Polite=Form	10	obl	_	MSeg=년-에는|Translit=.nyeon.e.neun|LTranslit=.nyeon
+7	부가	_	NOUN	NN	_	8	compound	_	Translit=.bu.ga
+8	가치세를	가치세	NOUN	NN+CM	Case=Acc|Polite=Form	10	obj	_	MSeg=가치세-를|Translit=.ga.chi.se.reul|LTranslit=.ga.chi.se
+9	인상하지	_	NOUN	NN	_	10	obl	_	OrigDeprel=aux|SpaceAfter=No|Translit=.in.sang.ha.ji
+10	않을	_	VERB	VX	Form=Adn	11	dep	_	Translit=.anh.eul
+11	것으로	것	NOUN	NNB+CM	Polite=Form	13	obl	_	MSeg=것-으로|Translit=.geos.eu.ro|LTranslit=.geos
+12	노트에서	노트	NOUN	NN+CM	Polite=Form	13	obl	_	MSeg=노트-에서|Translit=.no.teu.e.seo|LTranslit=.no.teu
+13	밝혔다	_	VERB	VV	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	SpaceAfter=No|Translit=.barg.hyeoss.da
+14	.	.	PUNCT	.	_	13	punct	_	Translit=.|LTranslit=.
+
+# sent_id = w04008006
+# parallel_id = pud/w04008006
+# text = 종교적관행이라는 측면에서, 피오렐로는 영국 성공회에서 교육을 받았으며 일생을 개신교 교회의 일원으로 보냈다.
+# translit = .jong.gyo.jeog.gwan.haeng.i.ra.neun .cheug.myeon.e.seo, .pi.o.rel.ro.neun .yeong.gug .seong.gong.hoe.e.seo .gyo.yug.eul .bad.ass.eu.myeo .il.saeng.eul .gae.sin.gyo .gyo.hoe.yi .il.weon.eu.ro .bo.naess.da.
+# text_en = With regards to religious practices, Fiorello was educated within the Episcopal Church, and remained a member of the Protestant Church throughout his life.
+# ToDoOrigText = 종교적 관행이라는 측면에서, 피오렐로는 영국 성공회에서 교육을 받았으며 일생을 개신교 교회의 일원으로 보냈다.
+1	종교적	_	NOUN	NN	_	2	compound	_	SpaceAfter=No|Translit=.jong.gyo.jeog
+2	관행	_	NOUN	NN	_	4	acl:relcl	_	SpaceAfter=No|Translit=.gwan.haeng
+3	이라는	이	AUX	VC	Form=Adn	2	cop	_	Translit=.i.ra.neun|LTranslit=.i
+4	측면에서	측면	NOUN	NN+CM	Polite=Form	16	obl	_	SpaceAfter=No|MSeg=측면-에서|Translit=.cheug.myeon.e.seo|LTranslit=.cheug.myeon
+5	,	,	PUNCT	,	_	4	punct	_	Translit=,|LTranslit=,
+6	피오렐로는	피오렐로	PROPN	NNP+CM	Case=Nom|Polite=Form	16	nsubj	_	MSeg=피오렐로-는|Translit=.pi.o.rel.ro.neun|LTranslit=.pi.o.rel.ro
+7	영국	_	PROPN	NNP	_	11	obl	_	Translit=.yeong.gug
+8	성공회	_	PROPN	NNP	_	7	flat:name	_	SpaceAfter=No|Translit=.seong.gong.hoe
+9	에서	에서	PART	CM	Polite=Form	7	case	_	Translit=.e.seo|LTranslit=.e.seo
+10	교육을	교육	NOUN	NN+CM	Case=Acc|Polite=Form	11	obj	_	MSeg=교육-을|Translit=.gyo.yug.eul|LTranslit=.gyo.yug
+11	받았으며	_	VERB	VV	Form=Compl|Tense=Past	16	advcl	_	Translit=.bad.ass.eu.myeo
+12	일생을	일생	NOUN	NN+CM	Case=Acc|Polite=Form	16	obj	_	MSeg=일생-을|Translit=.il.saeng.eul|LTranslit=.il.saeng
+13	개신교	_	PROPN	NNP	_	14	compound	_	Translit=.gae.sin.gyo
+14	교회의	교회	NOUN	NN+CM	Case=Gen|Polite=Form	15	nmod:poss	_	MSeg=교회-의|Translit=.gyo.hoe.yi|LTranslit=.gyo.hoe
+15	일원으로	일원	NOUN	NN+CM	Polite=Form	16	obl	_	MSeg=일원-으로|Translit=.il.weon.eu.ro|LTranslit=.il.weon
+16	보냈다	_	VERB	VV	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	SpaceAfter=No|Translit=.bo.naess.da
+17	.	.	PUNCT	.	_	16	punct	_	Translit=.|LTranslit=.
+
+# sent_id = w01102020
+# parallel_id = pud/w01102020
+# text = SS 장교가 되고 레지스탕스 일원을 토벌하던밀리스 민병대를 지휘하던조셉 다르낭은 1945년 10월 처형되었다.
+# translit = SS .jang.gyo.ga .doe.go .re.ji.seu.tang.seu .il.weon.eul .to.beol.ha.deon.mil.ri.seu .min.byeong.dae.reul .ji.hwi.ha.deon.jo.seb .da.reu.nang.eun 1945.nyeon 10.weol .cheo.hyeong.doe.eoss.da.
+# text_en = Joseph Darnand, who became an SS officer and led the Milice paramilitaries who hunted down members of the Resistance, was executed in October 1945.
+# ToDoOrigText = SS 장교가 되고 레지스탕스 일원을 토벌하던 밀리스 민병대를 지휘하던 조셉 다르낭은 1945년 10월 처형되었다.
+1	SS	_	PROPN	NNP	_	2	compound	_	Translit=SS
+2	장교가	장교	NOUN	NN+CM	Polite=Form	3	compound:lvc	_	MSeg=장교-가|Translit=.jang.gyo.ga|LTranslit=.jang.gyo
+3	되고	_	VERB	VV	Form=Compl	9	advcl	_	Translit=.doe.go
+4	레지스탕스	_	NOUN	NN	_	5	compound	_	Translit=.re.ji.seu.tang.seu
+5	일원을	일원	NOUN	NN+CM	Case=Acc|Polite=Form	6	obj	_	MSeg=일원-을|Translit=.il.weon.eul|LTranslit=.il.weon
+6	토벌하던	_	NOUN	NN	_	9	acl:relcl	_	SpaceAfter=No|Translit=.to.beol.ha.deon
+7	밀리스	_	PROPN	NNP	_	8	compound	_	Translit=.mil.ri.seu
+8	민병대를	민병대	NOUN	NN+CM	Case=Acc|Polite=Form	9	obj	_	MSeg=민병대-를|Translit=.min.byeong.dae.reul|LTranslit=.min.byeong.dae
+9	지휘하던	_	NOUN	NN	_	10	acl:relcl	_	SpaceAfter=No|Translit=.ji.hwi.ha.deon
+10	조셉	_	PROPN	NNP	_	17	nsubj:pass	_	Translit=.jo.seb
+11	다르낭	_	PROPN	NNP	_	10	flat:name	_	SpaceAfter=No|Translit=.da.reu.nang
+12	은	은	PART	CM	Case=Nom|Polite=Form	10	case	_	Translit=.eun|LTranslit=.eun
+13	1945	1945	NUM	CD	NumType=Card	14	nummod	_	SpaceAfter=No|Translit=1945|LTranslit=1945
+14	년	_	NOUN	NNB	_	17	obl:tmod	_	Translit=.nyeon
+15	10	10	NUM	CD	NumType=Card	14	nummod	_	SpaceAfter=No|Translit=10|LTranslit=10
+16	월	_	NOUN	NNB	_	14	flat	_	Translit=.weol
+17	처형되었다	_	NOUN	NN	_	0	root	_	SpaceAfter=No|Translit=.cheo.hyeong.doe.eoss.da
+18	.	.	PUNCT	.	_	17	punct	_	Translit=.|LTranslit=.
+
+# sent_id = n01024010
+# parallel_id = pud/n01024010
+# text = 지구 씨앗에서 자란 식물이 17일 후 살아있을 확률은 70%를 약간 넘고 우주 씨앗에서 자란 식물이 생존할확률은 이보다 약간 낮은 66% 정도였다.
+# translit = .ji.gu .ssi.as.e.seo .ja.ran .sig.mul.i 17.il .hu .sal.a.iss.eul .hwag.ryul.eun 70%.reul .yag.gan .neom.go .u.ju .ssi.as.e.seo .ja.ran .sig.mul.i .saeng.jon.hal.hwag.ryul.eun .i.bo.da .yag.gan .naj.eun 66% .jeong.do.yeoss.da.
+# text_en = Just over 70% of the plants grown from Earth seeds were alive after 17 days - just slightly more than the plants grown from space seeds - just over 66%.
+# ToDoOrigText = 지구 씨앗에서 자란 식물이 17일 후 살아있을 확률은 70%를 약간 넘고 우주 씨앗에서 자란 식물이 생존할 확률은 이보다 약간 낮은 66% 정도였다.
+1	지구	_	PROPN	NNP	_	2	compound	_	Translit=.ji.gu
+2	씨앗에서	씨앗	NOUN	NN+CM	Polite=Form	3	obl	_	MSeg=씨앗-에서|Translit=.ssi.as.e.seo|LTranslit=.ssi.as
+3	자란	_	VERB	VV	Form=Adn|Tense=Past	4	acl:relcl	_	Translit=.ja.ran
+4	식물이	식물	NOUN	NN+CM	Case=Nom|Polite=Form	8	nsubj	_	MSeg=식물-이|Translit=.sig.mul.i|LTranslit=.sig.mul
+5	17	17	NUM	CD	NumType=Card	6	nummod	_	SpaceAfter=No|Translit=17|LTranslit=17
+6	일	_	NOUN	NNB	_	7	compound	_	Translit=.il
+7	후	_	NOUN	NN	_	8	obl	_	Translit=.hu
+8	살아	_	VERB	VV	Form=Aux	10	acl:relcl	_	SpaceAfter=No|Translit=.sal.a
+9	있을	있	AUX	VX	Form=Adn|Tense=Fut	8	aux	_	Translit=.iss.eul|LTranslit=.iss
+10	확률은	확률	NOUN	NN+CM	Case=Nom|Polite=Form	14	nsubj	_	MSeg=확률-은|Translit=.hwag.ryul.eun|LTranslit=.hwag.ryul
+11	70	70	NUM	CD	NumType=Card	12	nummod	_	SpaceAfter=No|Translit=70|LTranslit=70
+12	%를	%	NOUN	NNB+CM	Case=Acc|Polite=Form	14	obj	_	MSeg=%-를|Translit=%.reul|LTranslit=%
+13	약간	_	ADV	RB	_	14	advmod	_	Translit=.yag.gan
+14	넘고	_	VERB	VV	Form=Compl	26	advcl	_	Translit=.neom.go
+15	우주	_	NOUN	NN	_	16	compound	_	Translit=.u.ju
+16	씨앗에서	씨앗	NOUN	NN+CM	Polite=Form	17	obl	_	MSeg=씨앗-에서|Translit=.ssi.as.e.seo|LTranslit=.ssi.as
+17	자란	_	VERB	VV	Form=Adn|Tense=Past	18	acl:relcl	_	Translit=.ja.ran
+18	식물이	식물	NOUN	NN+CM	Case=Nom|Polite=Form	19	nsubj	_	MSeg=식물-이|Translit=.sig.mul.i|LTranslit=.sig.mul
+19	생존할	_	NOUN	NN	_	20	acl:relcl	_	SpaceAfter=No|Translit=.saeng.jon.hal
+20	확률은	확률	NOUN	NN+CM	Case=Nom|Polite=Form	26	nsubj	_	MSeg=확률-은|Translit=.hwag.ryul.eun|LTranslit=.hwag.ryul
+21	이보다	이	PRON	PRD+CM	Polite=Form	23	obl	_	MSeg=이-보다|Translit=.i.bo.da|LTranslit=.i
+22	약간	_	ADV	RB	_	23	advmod	_	Translit=.yag.gan
+23	낮은	_	ADJ	JJ	Form=Adn	25	acl:relcl	_	Translit=.naj.eun
+24	66	66	NUM	CD	NumType=Card	25	nummod	_	SpaceAfter=No|Translit=66|LTranslit=66
+25	%	%	NOUN	NNB	_	26	compound	_	Translit=%|LTranslit=%
+26	정도	_	NOUN	NN	_	0	root	_	SpaceAfter=No|Translit=.jeong.do
+27	였다	이	AUX	VC	Mood=Ind|Tense=Past|VerbForm=Fin	26	cop	_	SpaceAfter=No|Translit=.yeoss.da|LTranslit=.i
+28	.	.	PUNCT	.	_	26	punct	_	Translit=.|LTranslit=.
+
+# sent_id = w01095091
+# parallel_id = pud/w01095091
+# text = 메이지 왕조 이후, 왕에 따라 시대를 구분하고왕의 서거 이후 해당 왕이 통치했던시기를 왕의 이름을 따 부르는 게 일반적이다.
+# translit = .me.i.ji .wang.jo .i.hu, .wang.e .dda.ra .si.dae.reul .gu.bun.ha.go.wang.yi .seo.geo .i.hu .hae.dang .wang.i .tong.chi.haess.deon.si.gi.reul .wang.yi .i.reum.eul .dda .bu.reu.neun .ge .il.ban.jeog.i.da.
+# text_en = Since Emperor Meiji, it has been customary to have one era per Emperor and to rename each Emperor after his death using the name of the era over which he presided.
+# ToDoOrigText = 메이지 왕조 이후, 왕에 따라 시대를 구분하고 왕의 서거 이후 해당 왕이 통치했던 시기를 왕의 이름을 따 부르는 게 일반적이다.
+1	메이지	_	PROPN	NNP	_	2	compound	_	Translit=.me.i.ji
+2	왕조	_	NOUN	NN	_	3	compound	_	Proper=True|Translit=.wang.jo
+3	이후	_	NOUN	NN	_	21	obl	_	SpaceAfter=No|Translit=.i.hu
+4	,	,	PUNCT	,	_	3	punct	_	Translit=,|LTranslit=,
+5	왕에	왕	NOUN	NN+CM	Polite=Form	6	obl	_	MSeg=왕-에|Translit=.wang.e|LTranslit=.wang
+6	따라	_	VERB	VV	Form=Compl	8	advcl	_	Translit=.dda.ra
+7	시대를	시대	NOUN	NN+CM	Case=Acc|Polite=Form	8	obj	_	MSeg=시대-를|Translit=.si.dae.reul|LTranslit=.si.dae
+8	구분하고	_	NOUN	NN	_	19	advcl	_	SpaceAfter=No|Translit=.gu.bun.ha.go
+9	왕의	왕	NOUN	NN+CM	Case=Gen|Polite=Form	10	nmod:poss	_	MSeg=왕-의|Translit=.wang.yi|LTranslit=.wang
+10	서거	_	NOUN	NN	_	11	compound	_	Translit=.seo.geo
+11	이후	_	NOUN	NN	_	19	obl	_	Translit=.i.hu
+12	해당	_	NOUN	NN	_	13	compound	_	Translit=.hae.dang
+13	왕이	왕	NOUN	NN+CM	Case=Nom|Polite=Form	14	nsubj	_	MSeg=왕-이|Translit=.wang.i|LTranslit=.wang
+14	통치했던	_	NOUN	NN	_	15	acl:relcl	_	SpaceAfter=No|Translit=.tong.chi.haess.deon
+15	시기를	시기	NOUN	NN+CM	Case=Acc|Polite=Form	19	obj	_	MSeg=시기-를|Translit=.si.gi.reul|LTranslit=.si.gi
+16	왕의	왕	NOUN	NN+CM	Case=Gen|Polite=Form	17	nmod:poss	_	MSeg=왕-의|Translit=.wang.yi|LTranslit=.wang
+17	이름을	이름	NOUN	NN+CM	Case=Acc|Polite=Form	18	obj	_	MSeg=이름-을|Translit=.i.reum.eul|LTranslit=.i.reum
+18	따	_	VERB	VV	Form=Compl	19	advcl	_	Translit=.dda
+19	부르는	_	VERB	VV	Form=Adn	20	dep	_	Translit=.bu.reu.neun
+20	게	_	NOUN	NNB	Case=Nom	21	nsubj	_	Translit=.ge
+21	일반적	_	NOUN	NN	_	0	root	_	SpaceAfter=No|Translit=.il.ban.jeog
+22	이다	이	AUX	VC	Mood=Ind|VerbForm=Fin	21	cop	_	SpaceAfter=No|Translit=.i.da|LTranslit=.i
+23	.	.	PUNCT	.	_	21	punct	_	Translit=.|LTranslit=.
+
+# sent_id = w04007021
+# parallel_id = pud/w04007021
+# text = 갈증의 해결자는 아니었지만 마렝고 전투에서 프랑스가 거둔 승리를 통해 오스트리아는 두 번째로 이탈리아를 포기할수밖에 없었다.
+# translit = .gal.jeung.yi .hae.gyeol.ja.neun .a.ni.eoss.ji.man .ma.reng.go .jeon.tu.e.seo .peu.rang.seu.ga .geo.dun .seung.ri.reul .tong.hae .o.seu.teu.ri.a.neun .du .beon.jjae.ro .i.tal.ri.a.reul .po.gi.hal.su.bagg.e .eobs.eoss.da.
+# text_en = Although not a resolver of the conflict, the French victory at the Battle of Marengo forced the Austrians to give Italy up for the second time.
+# ToDoOrigText = 갈증의 해결자는 아니었지만 마렝고 전투에서 프랑스가 거둔 승리를 통해 오스트리아는 두 번째로 이탈리아를 포기할 수밖에 없었다.
+1	갈증의	갈증	NOUN	NN+CM	Case=Gen|Polite=Form	2	nmod:poss	_	MSeg=갈증-의|Translit=.gal.jeung.yi|LTranslit=.gal.jeung
+2	해결자는	해결자	NOUN	NN+AP	_	3	compound:lvc	_	MSeg=해결자-는|Translit=.hae.gyeol.ja.neun|LTranslit=.hae.gyeol.ja
+3	아니었지만	_	ADJ	JJ	Form=Compl|Tense=Past	16	advcl	_	Translit=.a.ni.eoss.ji.man
+4	마렝고	_	PROPN	NNP	_	5	compound	_	Translit=.ma.reng.go
+5	전투에서	전투	NOUN	NN+CM	Polite=Form	7	obl	_	Proper=True|MSeg=전투-에서|Translit=.jeon.tu.e.seo|LTranslit=.jeon.tu
+6	프랑스가	프랑스	PROPN	NNP+CM	Case=Nom|Polite=Form	7	nsubj	_	MSeg=프랑스-가|Translit=.peu.rang.seu.ga|LTranslit=.peu.rang.seu
+7	거둔	_	VERB	VV	Form=Adn|Tense=Past	8	acl:relcl	_	Translit=.geo.dun
+8	승리를	승리	NOUN	NN+CM	Case=Acc|Polite=Form	9	obj	_	MSeg=승리-를|Translit=.seung.ri.reul|LTranslit=.seung.ri
+9	통해	_	VERB	VV	Form=Compl	16	advcl	_	Translit=.tong.hae
+10	오스트리아는	오스트리아	PROPN	NNP+CM	Case=Nom|Polite=Form	14	nsubj	_	MSeg=오스트리아-는|Translit=.o.seu.teu.ri.a.neun|LTranslit=.o.seu.teu.ri.a
+11	두	_	DET	DT	_	12	det	_	OrigDeprel=nummod|Translit=.du
+12	번째로	번째	NOUN	NNB+CM	Polite=Form	14	obl	_	MSeg=번째-로|Translit=.beon.jjae.ro|LTranslit=.beon.jjae
+13	이탈리아를	이탈리아	PROPN	NNP+CM	Case=Acc|Polite=Form	14	obj	_	MSeg=이탈리아-를|Translit=.i.tal.ri.a.reul|LTranslit=.i.tal.ri.a
+14	포기할	_	NOUN	NN	_	15	acl:relcl	_	SpaceAfter=No|Translit=.po.gi.hal
+15	수밖에	수	NOUN	NNB+AP	_	16	nsubj	_	MSeg=수-밖에|Translit=.su.bagg.e|LTranslit=.su
+16	없었다	_	ADJ	JJ	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	SpaceAfter=No|Translit=.eobs.eoss.da
+17	.	.	PUNCT	.	_	16	punct	_	Translit=.|LTranslit=.
+
+# sent_id = w03006024
+# parallel_id = pud/w03006024
+# text = 중세 시대에는 대부분의 기독교도들이 모국어로 된 성경을 읽을 수 없었다.
+# translit = .jung.se .si.dae.e.neun .dae.bu.bun.yi .gi.dog.gyo.do.deul.i .mo.gug.eo.ro .doen .seong.gyeong.eul .irg.eul .su .eobs.eoss.da.
+# text_en = In the Middle Ages, most Christians did not have access to the Bible in their mother tongue.
+1	중세	_	NOUN	NN	_	2	compound	_	Translit=.jung.se
+2	시대에는	시대	NOUN	NN+CM	Polite=Form	10	obl	_	MSeg=시대-에는|Translit=.si.dae.e.neun|LTranslit=.si.dae
+3	대부분의	대부분	NOUN	NN+CM	Case=Gen|Polite=Form	4	nmod:poss	_	MSeg=대부분-의|Translit=.dae.bu.bun.yi|LTranslit=.dae.bu.bun
+4	기독교도들이	기독교도들	PROPN	NNP+CM	Case=Nom|Polite=Form	10	nsubj	_	MSeg=기독교도들-이|Translit=.gi.dog.gyo.do.deul.i|LTranslit=.gi.dog.gyo.do.deul
+5	모국어로	모국어	NOUN	NN+CM	Polite=Form	6	obl	_	MSeg=모국어-로|Translit=.mo.gug.eo.ro|LTranslit=.mo.gug.eo
+6	된	_	VERB	VV	Form=Adn|Tense=Past	7	acl:relcl	_	Translit=.doen
+7	성경을	성경	PROPN	NNP+CM	Case=Acc|Polite=Form	8	obj	_	MSeg=성경-을|Translit=.seong.gyeong.eul|LTranslit=.seong.gyeong
+8	읽을	_	VERB	VV	Form=Adn	9	acl:relcl	_	Translit=.irg.eul
+9	수	_	NOUN	NNB	_	10	nsubj	_	Translit=.su
+10	없었다	_	ADJ	JJ	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	SpaceAfter=No|Translit=.eobs.eoss.da
+11	.	.	PUNCT	.	_	10	punct	_	Translit=.|LTranslit=.
+
+# sent_id = n01110006
+# parallel_id = pud/n01110006
+# text = 평범한 행운의 소유자이며 10,000파운드의 채권에 투자한투자자는 연간 125파운드의 상금을 받게 될 것으로 예상할수 있다.
+# translit = .pyeong.beom.han .haeng.un.yi .so.yu.ja.i.myeo 10,000.pa.un.deu.yi .chae.gweon.e .tu.ja.han.tu.ja.ja.neun .yeon.gan 125.pa.un.deu.yi .sang.geum.eul .bad.ge .doel .geos.eu.ro .ye.sang.hal.su .iss.da.
+# text_en = An investor with average luck and £10,000 in bonds could expect to receive £125 in prizes per year.
+# ToDoOrigText = 평범한 행운의 소유자이며 10,000파운드의 채권에 투자한 투자자는 연간 125파운드의 상금을 받게 될 것으로 예상할 수 있다.
+1	평범한	_	ADJ	JJ	Form=Adn	2	amod	_	Translit=.pyeong.beom.han
+2	행운의	행운	NOUN	NN+CM	Case=Gen|Polite=Form	3	nmod:poss	_	MSeg=행운-의|Translit=.haeng.un.yi|LTranslit=.haeng.un
+3	소유자	_	NOUN	NN	_	9	acl:relcl	_	SpaceAfter=No|Translit=.so.yu.ja
+4	이며	이	AUX	VC	Form=Compl	3	cop	_	Translit=.i.myeo|LTranslit=.i
+5	10,000	10,000	NUM	CD	NumType=Card	6	nummod	_	SpaceAfter=No|Translit=10,000|LTranslit=10,000
+6	파운드의	파운드	NOUN	NNB+CM	Case=Gen|Polite=Form	7	nmod:poss	_	MSeg=파운드-의|Translit=.pa.un.deu.yi|LTranslit=.pa.un.deu
+7	채권에	채권	NOUN	NN+CM	Polite=Form	8	obl	_	MSeg=채권-에|Translit=.chae.gweon.e|LTranslit=.chae.gweon
+8	투자한	_	NOUN	NN	_	3	conj	_	SpaceAfter=No|Translit=.tu.ja.han
+9	투자자는	투자자	NOUN	NN+CM	Case=Nom|Polite=Form	14	nsubj	_	MSeg=투자자-는|Translit=.tu.ja.ja.neun|LTranslit=.tu.ja.ja
+10	연간	_	NOUN	NN	_	12	compound	_	Translit=.yeon.gan
+11	125	125	NUM	CD	NumType=Card	12	nummod	_	SpaceAfter=No|Translit=125|LTranslit=125
+12	파운드의	파운드	NOUN	NNB+CM	Case=Gen|Polite=Form	13	nmod:poss	_	MSeg=파운드-의|Translit=.pa.un.deu.yi|LTranslit=.pa.un.deu
+13	상금을	상금	NOUN	NN+CM	Case=Acc|Polite=Form	14	obj	_	MSeg=상금-을|Translit=.sang.geum.eul|LTranslit=.sang.geum
+14	받게	_	VERB	VV	Form=Compl	15	advcl	_	Translit=.bad.ge
+15	될	_	VERB	VV	Form=Adn|Tense=Fut	16	dep	_	Translit=.doel
+16	것으로	것	NOUN	NNB+CM	Polite=Form	17	obl	_	MSeg=것-으로|Translit=.geos.eu.ro|LTranslit=.geos
+17	예상할	_	NOUN	NN	_	18	acl:relcl	_	SpaceAfter=No|Translit=.ye.sang.hal
+18	수	_	NOUN	NNB	_	19	nsubj	_	Translit=.su
+19	있다	_	ADJ	JJ	Mood=Ind|VerbForm=Fin	0	root	_	SpaceAfter=No|Translit=.iss.da
+20	.	.	PUNCT	.	_	19	punct	_	Translit=.|LTranslit=.
+
+# sent_id = w01065021
+# parallel_id = pud/w01065021
+# text = 역사적으로 알려진 가장 오래된도시는 카르낙의 투트모세 사원 내 정복지의 필사본에서 확인되었다.
+# translit = .yeog.sa.jeog.eu.ro .al.ryeo.jin .ga.jang .o.rae.doen.do.si.neun .ka.reu.nag.yi .tu.teu.mo.se .sa.weon .nae .jeong.bog.ji.yi .pil.sa.bon.e.seo .hwag.in.doe.eoss.da.
+# text_en = The oldest known historical reference to the city is to be found on an inscription of conquered sites at Thutmose's temple at Karnak.
+# ToDoOrigText = 역사적으로 알려진 가장 오래된 도시는 카르낙의 투트모세 사원 내 정복지의 필사본에서 확인되었다.
+1	역사적으로	역사적	NOUN	NN+CM	Polite=Form	2	obl	_	MSeg=역사적-으로|Translit=.yeog.sa.jeog.eu.ro|LTranslit=.yeog.sa.jeog
+2	알려진	_	VERB	VV	Form=Adn|Tense=Past	5	acl:relcl	_	Translit=.al.ryeo.jin
+3	가장	_	ADV	RB	_	4	advmod	_	Translit=.ga.jang
+4	오래된	_	ADV	RB	_	5	acl:relcl	_	SpaceAfter=No|Translit=.o.rae.doen
+5	도시는	도시	NOUN	NN+CM	Case=Nom|Polite=Form	12	nsubj:pass	_	MSeg=도시-는|Translit=.do.si.neun|LTranslit=.do.si
+6	카르낙의	카르낙	PROPN	NNP+CM	Case=Gen|Polite=Form	8	nmod:poss	_	MSeg=카르낙-의|Translit=.ka.reu.nag.yi|LTranslit=.ka.reu.nag
+7	투트모세	_	PROPN	NNP	_	8	compound	_	Translit=.tu.teu.mo.se
+8	사원	_	NOUN	NN	_	9	compound	_	Translit=.sa.weon
+9	내	_	NOUN	NNB	_	10	compound	_	Translit=.nae
+10	정복지의	정복지	NOUN	NN+CM	Case=Gen|Polite=Form	11	nmod:poss	_	MSeg=정복지-의|Translit=.jeong.bog.ji.yi|LTranslit=.jeong.bog.ji
+11	필사본에서	필사본	NOUN	NN+CM	Polite=Form	12	obl	_	MSeg=필사본-에서|Translit=.pil.sa.bon.e.seo|LTranslit=.pil.sa.bon
+12	확인되었다	_	NOUN	NN	_	0	root	_	SpaceAfter=No|Translit=.hwag.in.doe.eoss.da
+13	.	.	PUNCT	.	_	12	punct	_	Translit=.|LTranslit=.
+
+# sent_id = n01118017
+# parallel_id = pud/n01118017
+# text = 헐리우드 영화의 급격한 변화로 가족 단위 영화 관객이 소외되었다.
+# translit = .heol.ri.u.deu .yeong.hwa.yi .geub.gyeog.han .byeon.hwa.ro .ga.jog .dan.wi .yeong.hwa .gwan.gaeg.i .so.oe.doe.eoss.da.
+# text_en = "Cinema had changed so drastically that Hollywood had alienated the family audience."
+1	헐리우드	_	PROPN	NNP	_	2	compound	_	Translit=.heol.ri.u.deu
+2	영화의	영화	NOUN	NN+CM	Case=Gen|Polite=Form	4	nmod:poss	_	MSeg=영화-의|Translit=.yeong.hwa.yi|LTranslit=.yeong.hwa
+3	급격한	_	ADJ	JJ	Form=Adn	4	amod	_	Translit=.geub.gyeog.han
+4	변화로	변화	NOUN	NN+CM	Polite=Form	9	obl	_	MSeg=변화-로|Translit=.byeon.hwa.ro|LTranslit=.byeon.hwa
+5	가족	_	NOUN	NN	_	6	compound	_	Translit=.ga.jog
+6	단위	_	NOUN	NN	_	8	compound	_	Translit=.dan.wi
+7	영화	_	NOUN	NN	_	8	compound	_	Translit=.yeong.hwa
+8	관객이	관객	NOUN	NN+CM	Case=Nom|Polite=Form	9	nsubj:pass	_	MSeg=관객-이|Translit=.gwan.gaeg.i|LTranslit=.gwan.gaeg
+9	소외되었다	_	NOUN	NN	_	0	root	_	SpaceAfter=No|Translit=.so.oe.doe.eoss.da
+10	.	.	PUNCT	.	_	9	punct	_	Translit=.|LTranslit=.
+
+# sent_id = n01109022
+# parallel_id = pud/n01109022
+# text = 아니면 비싼 표준 또는 선불 관세인가?
+# translit = .a.ni.myeon .bi.ssan .pyo.jun .ddo.neun .seon.bul .gwan.se.in.ga?
+# text_en = Or is it an expensive standard or prepayment tariff?
+1	아니면	_	ADJ	JJ	Form=Compl	6	advmod	_	Translit=.a.ni.myeon
+2	비싼	_	ADJ	JJ	Form=Adn	3	amod	_	Translit=.bi.ssan
+3	표준	_	NOUN	NN	_	0	root	_	Translit=.pyo.jun
+4	또는	_	CCONJ	CC	_	6	cc	_	ToDo=cc-after-conj|Translit=.ddo.neun
+5	선불	_	NOUN	NN	_	6	compound	_	Translit=.seon.bul
+6	관세	_	NOUN	NN	_	3	conj	_	SpaceAfter=No|Translit=.gwan.se
+7	인가	이	AUX	VC	PronType=Int|VerbForm=Fin	6	cop	_	SpaceAfter=No|Translit=.in.ga|LTranslit=.i
+8	?	?	PUNCT	.	_	3	punct	_	Translit=?|LTranslit=?
+
+# sent_id = w03004107
+# parallel_id = pud/w03004107
+# text = 그러나 피로스는 강제로 시칠리아를 떠나 이탈리아 남부의 사업에 참여해야만 했다.
+# translit = .geu.reo.na .pi.ro.seu.neun .gang.je.ro .si.chil.ri.a.reul .ddeo.na .i.tal.ri.a .nam.bu.yi .sa.eob.e .cham.yeo.hae.ya.man .haess.da.
+# text_en = However, Pyrrhus was forced to leave Sicily in order to attend to business in southern Italy.
+1	그러나	_	CCONJ	CC	_	10	advmod	_	Translit=.geu.reo.na
+2	피로스는	피로스	PROPN	NNP+CM	Case=Nom|Polite=Form	10	nsubj	_	MSeg=피로스-는|Translit=.pi.ro.seu.neun|LTranslit=.pi.ro.seu
+3	강제로	강제	NOUN	NN+CM	Polite=Form	5	obl	_	MSeg=강제-로|Translit=.gang.je.ro|LTranslit=.gang.je
+4	시칠리아를	시칠리아	PROPN	NNP+CM	Case=Acc|Polite=Form	5	obj	_	MSeg=시칠리아-를|Translit=.si.chil.ri.a.reul|LTranslit=.si.chil.ri.a
+5	떠나	_	VERB	VV	Form=Compl	10	advcl	_	Translit=.ddeo.na
+6	이탈리아	_	PROPN	NNP	_	7	compound	_	Translit=.i.tal.ri.a
+7	남부의	남부	NOUN	NN+CM	Case=Gen|Polite=Form	8	nmod:poss	_	MSeg=남부-의|Translit=.nam.bu.yi|LTranslit=.nam.bu
+8	사업에	사업	NOUN	NN+CM	Polite=Form	10	obl	_	MSeg=사업-에|Translit=.sa.eob.e|LTranslit=.sa.eob
+9	참여해야만	참여해야	NOUN	NN+AP	_	10	obl	_	MSeg=참여해야-만|OrigDeprel=aux|Translit=.cham.yeo.hae.ya.man|LTranslit=.cham.yeo.hae.ya
+10	했다	_	VERB	VX	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	SpaceAfter=No|Translit=.haess.da
+11	.	.	PUNCT	.	_	10	punct	_	Translit=.|LTranslit=.
+
+# sent_id = w03010096
+# parallel_id = pud/w03010096
+# text = 이런 모든 것들로부터 벗어나기 위해 레미는 1947년 여름을 대부분 스위스에서 보냈다.
+# translit = .i.reon .mo.deun .geos.deul.ro.bu.teo .beos.eo.na.gi .wi.hae .re.mi.neun 1947.nyeon .yeo.reum.eul .dae.bu.bun .seu.wi.seu.e.seo .bo.naess.da.
+# text_en = To get away from it all, the Remis resided in Switzerland for most of summer 1947.
+1	이런	_	DET	DT	_	3	det	_	Translit=.i.reon
+2	모든	_	DET	DT	_	3	det	_	Translit=.mo.deun
+3	것들로부터	것들	NOUN	NNB+CM	Number=Plur|Polite=Form	4	obl	_	MSeg=것들-로부터|Translit=.geos.deul.ro.bu.teo|LTranslit=.geos.deul
+4	벗어나기	_	VERB	VV	VerbForm=Ger	5	ccomp	_	Translit=.beos.eo.na.gi
+5	위해	_	VERB	VV	Form=Compl	12	advcl	_	Translit=.wi.hae
+6	레미는	레미	PROPN	NNP+CM	Case=Nom|Polite=Form	12	nsubj	_	MSeg=레미-는|Translit=.re.mi.neun|LTranslit=.re.mi
+7	1947	1947	NUM	CD	NumType=Card	8	nummod	_	SpaceAfter=No|Translit=1947|LTranslit=1947
+8	년	_	NOUN	NNB	_	9	compound	_	Translit=.nyeon
+9	여름을	여름	NOUN	NN+CM	Case=Acc|Polite=Form	12	obj	_	MSeg=여름-을|Translit=.yeo.reum.eul|LTranslit=.yeo.reum
+10	대부분	_	ADV	RB	_	12	advmod	_	Translit=.dae.bu.bun
+11	스위스에서	스위스	PROPN	NNP+CM	Polite=Form	12	obl	_	MSeg=스위스-에서|Translit=.seu.wi.seu.e.seo|LTranslit=.seu.wi.seu
+12	보냈다	_	VERB	VV	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	SpaceAfter=No|Translit=.bo.naess.da
+13	.	.	PUNCT	.	_	12	punct	_	Translit=.|LTranslit=.
+
+# sent_id = n03006003
+# parallel_id = pud/n03006003
+# text = 민간 기업에서 종교적신념의 표현을 막을 수 있는 한계는 어디까지인가?
+# translit = .min.gan .gi.eob.e.seo .jong.gyo.jeog.sin.nyeom.yi .pyo.hyeon.eul .mag.eul .su .iss.neun .han.gye.neun .eo.di.gga.ji.in.ga?
+# text_en = What are the limits that could inhibit the expression of religious beliefs in private companies?
+# ToDoOrigText = 민간 기업에서 종교적 신념의 표현을 막을 수 있는 한계는 어디까지인가?
+1	민간	_	NOUN	NN	_	2	compound	_	Translit=.min.gan
+2	기업에서	기업	NOUN	NN+CM	Polite=Form	6	obl	_	MSeg=기업-에서|Translit=.gi.eob.e.seo|LTranslit=.gi.eob
+3	종교적	_	NOUN	NN	_	4	compound	_	SpaceAfter=No|Translit=.jong.gyo.jeog
+4	신념의	신념	NOUN	NN+CM	Case=Gen|Polite=Form	5	nmod:poss	_	MSeg=신념-의|Translit=.sin.nyeom.yi|LTranslit=.sin.nyeom
+5	표현을	표현	NOUN	NN+CM	Case=Acc|Polite=Form	6	obj	_	MSeg=표현-을|Translit=.pyo.hyeon.eul|LTranslit=.pyo.hyeon
+6	막을	_	VERB	VV	Form=Adn	7	acl:relcl	_	Translit=.mag.eul
+7	수	_	NOUN	NNB	_	8	nsubj	_	Translit=.su
+8	있는	_	ADJ	JJ	Form=Adn	9	acl:relcl	_	Translit=.iss.neun
+9	한계는	한계	NOUN	NN+CM	Case=Nom|Polite=Form	10	nsubj	_	MSeg=한계-는|Translit=.han.gye.neun|LTranslit=.han.gye
+10	어디까지	어디	PRON	WP+AP	_	0	root	_	SpaceAfter=No|MSeg=어디-까지|Translit=.eo.di.gga.ji|LTranslit=.eo.di
+11	인가	이	AUX	VC	PronType=Int|VerbForm=Fin	10	cop	_	SpaceAfter=No|Translit=.in.ga|LTranslit=.i
+12	?	?	PUNCT	.	_	10	punct	_	Translit=?|LTranslit=?
+
+# sent_id = n04008007
+# parallel_id = pud/n04008007
+# text = LUISS 대학의 학생들은 로마에서 개최하는회의에 참석했다.
+# translit = LUISS .dae.hag.yi .hag.saeng.deul.eun .ro.ma.e.seo .gae.choe.ha.neun.hoe.yi.e .cham.seog.haess.da.
+# text_en = Students at LUISS University were told during the course of a meeting which took place in Rome.
+# ToDoOrigText = LUISS 대학의 학생들은 로마에서 개최하는 회의에 참석했다.
+1	LUISS	_	PROPN	NNP	_	2	compound	_	Translit=LUISS
+2	대학의	대학	NOUN	NN+CM	Case=Gen|Polite=Form	3	nmod:poss	_	Proper=True|MSeg=대학-의|Translit=.dae.hag.yi|LTranslit=.dae.hag
+3	학생들은	학생들	NOUN	NN+CM	Case=Nom|Number=Plur|Polite=Form	7	nsubj	_	MSeg=학생들-은|Translit=.hag.saeng.deul.eun|LTranslit=.hag.saeng.deul
+4	로마에서	로마	PROPN	NNP+CM	Polite=Form	5	obl	_	MSeg=로마-에서|Translit=.ro.ma.e.seo|LTranslit=.ro.ma
+5	개최하는	_	NOUN	NN	_	6	acl:relcl	_	SpaceAfter=No|Translit=.gae.choe.ha.neun
+6	회의에	회의	NOUN	NN+CM	Polite=Form	7	obl	_	MSeg=회의-에|Translit=.hoe.yi.e|LTranslit=.hoe.yi
+7	참석했다	_	NOUN	NN	_	0	root	_	SpaceAfter=No|Translit=.cham.seog.haess.da
+8	.	.	PUNCT	.	_	7	punct	_	Translit=.|LTranslit=.
+
+# sent_id = w01073054
+# parallel_id = pud/w01073054
+# text = 편집자인 스테판 휠러는 키플링을 열심히 도왔지만 키플링의 저술 욕구는 멈출 수 없었다.
+# translit = .pyeon.jib.ja.in .seu.te.pan .hwil.reo.neun .ki.peul.ring.eul .yeol.sim.hi .do.wass.ji.man .ki.peul.ring.yi .jeo.sul .yog.gu.neun .meom.chul .su .eobs.eoss.da.
+# text_en = Stephen Wheeler, the editor, worked Kipling hard, but Kipling's need to write was unstoppable.
+1	편집자	_	NOUN	NN	_	3	acl:relcl	_	SpaceAfter=No|Translit=.pyeon.jib.ja
+2	인	이	AUX	VC	Form=Adn	1	cop	_	Translit=.in|LTranslit=.i
+3	스테판	_	PROPN	NNP	_	8	nsubj	_	Translit=.seu.te.pan
+4	휠러	_	PROPN	NNP	_	3	flat:name	_	SpaceAfter=No|Translit=.hwil.reo
+5	는	는	PART	CM	Case=Nom|Polite=Form	3	case	_	Translit=.neun|LTranslit=.neun
+6	키플링을	키플링	PROPN	NNP+CM	Case=Acc|Polite=Form	8	obj	_	MSeg=키플링-을|Translit=.ki.peul.ring.eul|LTranslit=.ki.peul.ring
+7	열심히	_	ADV	RB	_	8	advmod	_	Translit=.yeol.sim.hi
+8	도왔지만	_	VERB	VV	Form=Compl|Tense=Past	14	advcl	_	Translit=.do.wass.ji.man
+9	키플링의	키플링	PROPN	NNP+CM	Case=Gen|Polite=Form	11	nmod:poss	_	MSeg=키플링-의|Translit=.ki.peul.ring.yi|LTranslit=.ki.peul.ring
+10	저술	_	NOUN	NN	_	11	compound	_	Translit=.jeo.sul
+11	욕구는	욕구	NOUN	NN+CM	Case=Nom|Polite=Form	12	nsubj	_	MSeg=욕구-는|Translit=.yog.gu.neun|LTranslit=.yog.gu
+12	멈출	_	VERB	VV	Form=Adn	13	acl:relcl	_	Translit=.meom.chul
+13	수	_	NOUN	NNB	_	14	nsubj	_	Translit=.su
+14	없었다	_	ADJ	JJ	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	SpaceAfter=No|Translit=.eobs.eoss.da
+15	.	.	PUNCT	.	_	14	punct	_	Translit=.|LTranslit=.
+
+# sent_id = w01022055
+# parallel_id = pud/w01022055
+# text = 덴마크어에서 이 단어는 얕은 석호를 의미하기도 한다.
+# translit = .den.ma.keu.eo.e.seo .i .dan.eo.neun .yat.eun .seog.ho.reul .yi.mi.ha.gi.do .han.da.
+# text_en = In Danish, the word may even apply to shallow lagoons.
+1	덴마크어에서	덴마크어	PROPN	NNP+CM	Polite=Form	7	obl	_	MSeg=덴마크어-에서|Translit=.den.ma.keu.eo.e.seo|LTranslit=.den.ma.keu.eo
+2	이	_	DET	DT	_	3	det	_	Translit=.i
+3	단어는	단어	NOUN	NN+CM	Case=Nom|Polite=Form	7	nsubj	_	MSeg=단어-는|Translit=.dan.eo.neun|LTranslit=.dan.eo
+4	얕은	_	ADJ	JJ	Form=Adn	5	amod	_	Translit=.yat.eun
+5	석호를	석호	NOUN	NN+CM	Case=Acc|Polite=Form	7	obj	_	MSeg=석호-를|Translit=.seog.ho.reul|LTranslit=.seog.ho
+6	의미하기도	의미하기	NOUN	NN+AP	_	7	obl	_	MSeg=의미하기-도|OrigDeprel=aux|Translit=.yi.mi.ha.gi.do|LTranslit=.yi.mi.ha.gi
+7	한다	_	VERB	VX	Mood=Ind|VerbForm=Fin	0	root	_	SpaceAfter=No|Translit=.han.da
+8	.	.	PUNCT	.	_	7	punct	_	Translit=.|LTranslit=.
+
+# sent_id = w03003023
+# parallel_id = pud/w03003023
+# text = 폰 벨링스하우센은 브란스필트가 남극을 발견하기3일 전이자 1820년 11월 팔머가 남극을 발견하기10개월 전인 1820년 1월 27일 남극을 발견했다.
+# translit = .pon .bel.ring.seu.ha.u.sen.eun .beu.ran.seu.pil.teu.ga .nam.geug.eul .bal.gyeon.ha.gi3.il .jeon.i.ja 1820.nyeon 11.weol .pal.meo.ga .nam.geug.eul .bal.gyeon.ha.gi10.gae.weol .jeon.in 1820.nyeon 1.weol 27.il .nam.geug.eul .bal.gyeon.haess.da.
+# text_en = Von Bellingshausen sighted Antarctica on the 27th of January 1820, three days before Bransfield sighted land, and ten months before Palmer did so in November 1820.
+# ToDoOrigText = 폰 벨링스하우센은 브란스필트가 남극을 발견하기 3일 전이자 1820년 11월 팔머가 남극을 발견하기 10개월 전인 1820년 1월 27일 남극을 발견했다.
+1	폰	_	PROPN	NNP	_	29	nsubj	_	Translit=.pon
+2	벨링스하우센	_	PROPN	NNP	_	1	flat:name	_	SpaceAfter=No|Translit=.bel.ring.seu.ha.u.sen
+3	은	은	PART	CM	Case=Nom|Polite=Form	1	case	_	Translit=.eun|LTranslit=.eun
+4	브란스필트가	브란스필트	PROPN	NNP+CM	Case=Nom|Polite=Form	6	nsubj	_	MSeg=브란스필트-가|Translit=.beu.ran.seu.pil.teu.ga|LTranslit=.beu.ran.seu.pil.teu
+5	남극을	남극	PROPN	NNP+CM	Case=Acc|Polite=Form	6	obj	_	MSeg=남극-을|Translit=.nam.geug.eul|LTranslit=.nam.geug
+6	발견하기	_	NOUN	NN	_	9	compound	_	SpaceAfter=No|Translit=.bal.gyeon.ha.gi
+7	3	3	NUM	CD	NumType=Card	8	nummod	_	SpaceAfter=No|Translit=3|LTranslit=3
+8	일	_	NOUN	NNB	_	9	compound	_	Translit=.il
+9	전	_	NOUN	NN	_	23	acl:relcl	_	SpaceAfter=No|Translit=.jeon
+10	이자	이	AUX	VC	Form=Compl	9	cop	_	Translit=.i.ja|LTranslit=.i
+11	1820	1820	NUM	CD	NumType=Card	12	nummod	_	SpaceAfter=No|Translit=1820|LTranslit=1820
+12	년	_	NOUN	NNB	_	17	obl:tmod	_	Translit=.nyeon
+13	11	11	NUM	CD	NumType=Card	12	nummod	_	SpaceAfter=No|Translit=11|LTranslit=11
+14	월	_	NOUN	NNB	_	12	flat	_	Translit=.weol
+15	팔머가	팔머	PROPN	NNP+CM	Case=Nom|Polite=Form	17	nsubj	_	MSeg=팔머-가|Translit=.pal.meo.ga|LTranslit=.pal.meo
+16	남극을	남극	PROPN	NNP+CM	Case=Acc|Polite=Form	17	obj	_	MSeg=남극-을|Translit=.nam.geug.eul|LTranslit=.nam.geug
+17	발견하기	_	NOUN	NN	_	20	compound	_	SpaceAfter=No|Translit=.bal.gyeon.ha.gi
+18	10	10	NUM	CD	NumType=Card	19	nummod	_	SpaceAfter=No|Translit=10|LTranslit=10
+19	개월	_	NOUN	NNB	_	20	compound	_	Translit=.gae.weol
+20	전	_	NOUN	NN	_	9	conj	_	SpaceAfter=No|Translit=.jeon
+21	인	이	AUX	VC	Form=Adn	20	cop	_	Translit=.in|LTranslit=.i
+22	1820	1820	NUM	CD	NumType=Card	23	nummod	_	SpaceAfter=No|Translit=1820|LTranslit=1820
+23	년	_	NOUN	NNB	_	29	obl:tmod	_	Translit=.nyeon
+24	1	1	NUM	CD	NumType=Card	25	nummod	_	SpaceAfter=No|Translit=1|LTranslit=1
+25	월	_	NOUN	NNB	_	23	flat	_	Translit=.weol
+26	27	27	NUM	CD	NumType=Card	23	nummod	_	SpaceAfter=No|Translit=27|LTranslit=27
+27	일	_	NOUN	NNB	_	23	flat	_	Translit=.il
+28	남극을	남극	PROPN	NNP+CM	Case=Acc|Polite=Form	29	obj	_	MSeg=남극-을|Translit=.nam.geug.eul|LTranslit=.nam.geug
+29	발견했다	_	NOUN	NN	_	0	root	_	SpaceAfter=No|Translit=.bal.gyeon.haess.da
+30	.	.	PUNCT	.	_	29	punct	_	Translit=.|LTranslit=.
+
+# sent_id = n01025045
+# parallel_id = pud/n01025045
+# text = 타를로는 역사를 통틀어, 국제 모발 시장은 항상 정치적차원의 성격을 띤다고 말했다.
+# translit = .ta.reul.ro.neun .yeog.sa.reul .tong.teul.eo, .gug.je .mo.bal .si.jang.eun .hang.sang .jeong.chi.jeog.cha.weon.yi .seong.gyeog.eul .ddin.da.go .mal.haess.da.
+# text_en = Throughout history, the international hair market has always had a political dimension, says Tarlo.
+# ToDoOrigText = 타를로는 역사를 통틀어, 국제 모발 시장은 항상 정치적 차원의 성격을 띤다고 말했다.
+1	타를로는	타를로	PROPN	NNP+CM	Case=Nom|Polite=Form	13	nsubj	_	MSeg=타를로-는|Translit=.ta.reul.ro.neun|LTranslit=.ta.reul.ro
+2	역사를	역사	NOUN	NN+CM	Case=Acc|Polite=Form	3	obj	_	MSeg=역사-를|Translit=.yeog.sa.reul|LTranslit=.yeog.sa
+3	통틀어	_	VERB	VV	Form=Compl	12	advcl	_	SpaceAfter=No|Translit=.tong.teul.eo
+4	,	,	PUNCT	,	_	3	punct	_	Translit=,|LTranslit=,
+5	국제	_	NOUN	NN	_	7	compound	_	Translit=.gug.je
+6	모발	_	NOUN	NN	_	7	compound	_	Translit=.mo.bal
+7	시장은	시장	NOUN	NN+CM	Case=Nom|Polite=Form	12	nsubj	_	MSeg=시장-은|Translit=.si.jang.eun|LTranslit=.si.jang
+8	항상	_	ADV	RB	_	12	advmod	_	Translit=.hang.sang
+9	정치적	_	NOUN	NN	_	10	compound	_	SpaceAfter=No|Translit=.jeong.chi.jeog
+10	차원의	차원	NOUN	NN+CM	Case=Gen|Polite=Form	11	nmod:poss	_	MSeg=차원-의|Translit=.cha.weon.yi|LTranslit=.cha.weon
+11	성격을	성격	NOUN	NN+CM	Case=Acc|Polite=Form	12	obj	_	MSeg=성격-을|Translit=.seong.gyeog.eul|LTranslit=.seong.gyeog
+12	띤다고	띤다	PART	VV+QP	Mood=Ind|VerbForm=Fin	13	advcl	_	MSeg=띤다-고|Translit=.ddin.da.go|LTranslit=.ddin.da
+13	말했다	_	NOUN	NN	_	0	root	_	SpaceAfter=No|Translit=.mal.haess.da
+14	.	.	PUNCT	.	_	13	punct	_	Translit=.|LTranslit=.
+
+# sent_id = n01134020
+# parallel_id = pud/n01134020
+# text = 미국환경보호국이 세계에 그 사안의 위험을 경고한후에야 문제가 불거졌다.
+# translit = .mi.gug.hwan.gyeong.bo.ho.gug.i .se.gye.e .geu .sa.an.yi .wi.heom.eul .gyeong.go.han.hu.e.ya .mun.je.ga .bul.geo.jyeoss.da.
+# text_en = But it only came forward after the U.S. Environmental Protection Agency alerted the world to the issue.
+# ToDoOrigText = 미국환경보호국이 세계에 그 사안의 위험을 경고한 후에야 문제가 불거졌다.
+1	미국	_	PROPN	NNP	_	3	compound	_	SpaceAfter=No|Translit=.mi.gug
+2	환경	_	NOUN	NN	_	3	compound	_	SpaceAfter=No|Proper=True|Translit=.hwan.gyeong
+3	보호국이	보호국	NOUN	NN+CM	Case=Nom|Polite=Form	8	nsubj	_	Proper=True|MSeg=보호국-이|Translit=.bo.ho.gug.i|LTranslit=.bo.ho.gug
+4	세계에	세계	NOUN	NN+CM	Polite=Form	8	obl	_	MSeg=세계-에|Translit=.se.gye.e|LTranslit=.se.gye
+5	그	_	DET	DT	_	6	det	_	Translit=.geu
+6	사안의	사안	NOUN	NN+CM	Case=Gen|Polite=Form	7	nmod:poss	_	MSeg=사안-의|Translit=.sa.an.yi|LTranslit=.sa.an
+7	위험을	위험	NOUN	NN+CM	Case=Acc|Polite=Form	8	obj	_	MSeg=위험-을|Translit=.wi.heom.eul|LTranslit=.wi.heom
+8	경고한	_	NOUN	NN	_	9	acl:relcl	_	SpaceAfter=No|Translit=.gyeong.go.han
+9	후에야	후	NOUN	NN+CM	Polite=Form	11	obl	_	MSeg=후-에야|Translit=.hu.e.ya|LTranslit=.hu
+10	문제가	문제	NOUN	NN+CM	Case=Nom|Polite=Form	11	nsubj	_	MSeg=문제-가|Translit=.mun.je.ga|LTranslit=.mun.je
+11	불거졌다	_	VERB	VV	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	SpaceAfter=No|Translit=.bul.geo.jyeoss.da
+12	.	.	PUNCT	.	_	11	punct	_	Translit=.|LTranslit=.
+
+# sent_id = w01127071
+# parallel_id = pud/w01127071
+# text = 그녀의 1981년 앨범인 와일드 웨스트는 최고 인기 앨범 중 하나였다.
+# translit = .geu.nyeo.yi 1981.nyeon .ael.beom.in .wa.il.deu .we.seu.teu.neun .choe.go .in.gi .ael.beom .jung .ha.na.yeoss.da.
+# text_en = Her 1981 album Wild West was one of her biggest sellers.
+1	그녀의	그녀	PRON	PRP+CM	Case=Gen|Person=3|Polite=Form	4	nmod:poss	_	MSeg=그녀-의|Translit=.geu.nyeo.yi|LTranslit=.geu.nyeo
+2	1981	1981	NUM	CD	NumType=Card	3	nummod	_	SpaceAfter=No|Translit=1981|LTranslit=1981
+3	년	_	NOUN	NNB	_	4	obl:tmod	_	Translit=.nyeon
+4	앨범	_	NOUN	NN	_	7	acl:relcl	_	SpaceAfter=No|Translit=.ael.beom
+5	인	이	AUX	VC	Form=Adn	4	cop	_	Translit=.in|LTranslit=.i
+6	와일드	_	NOUN	NN	_	7	compound	_	Proper=True|Translit=.wa.il.deu
+7	웨스트는	웨스트	NOUN	NN+CM	Case=Nom|Polite=Form	12	nsubj	_	Proper=True|MSeg=웨스트-는|Translit=.we.seu.teu.neun|LTranslit=.we.seu.teu
+8	최고	_	NOUN	NN	_	9	compound	_	Translit=.choe.go
+9	인기	_	NOUN	NN	_	10	compound	_	Translit=.in.gi
+10	앨범	_	NOUN	NN	_	11	compound	_	Translit=.ael.beom
+11	중	_	NOUN	NNB	_	12	compound	_	Translit=.jung
+12	하나	_	NUM	CD	NumType=Card	0	root	_	SpaceAfter=No|Translit=.ha.na
+13	였다	이	AUX	VC	Mood=Ind|Tense=Past|VerbForm=Fin	12	cop	_	SpaceAfter=No|Translit=.yeoss.da|LTranslit=.i
+14	.	.	PUNCT	.	_	12	punct	_	Translit=.|LTranslit=.
+
+# sent_id = w01036044
+# parallel_id = pud/w01036044
+# text = 파푸아뉴기니는 종종 전세계에서 성폭력이 가장 심각한 수준으로 발생하는곳으로 분류된다.
+# translit = .pa.pu.a.nyu.gi.ni.neun .jong.jong .jeon.se.gye.e.seo .seong.pog.ryeog.i .ga.jang .sim.gag.han .su.jun.eu.ro .bal.saeng.ha.neun.gos.eu.ro .bun.ryu.doen.da.
+# text_en = Papua New Guinea is often labelled as potentially the worst place in the world for gender violence.
+# ToDoOrigText = 파푸아뉴기니는 종종 전세계에서 성폭력이 가장 심각한 수준으로 발생하는 곳으로 분류된다.
+1	파푸아뉴기니는	파푸아뉴기니	PROPN	NNP+CM	Case=Nom|Polite=Form	11	nsubj:pass	_	MSeg=파푸아뉴기니-는|Translit=.pa.pu.a.nyu.gi.ni.neun|LTranslit=.pa.pu.a.nyu.gi.ni
+2	종종	_	ADV	RB	_	11	advmod	_	Translit=.jong.jong
+3	전	_	DET	DT	_	4	det	_	SpaceAfter=No|Translit=.jeon
+4	세계에서	세계	NOUN	NN+CM	Polite=Form	9	obl	_	MSeg=세계-에서|Translit=.se.gye.e.seo|LTranslit=.se.gye
+5	성폭력이	성폭력	NOUN	NN+CM	Case=Nom|Polite=Form	9	nsubj	_	MSeg=성폭력-이|Translit=.seong.pog.ryeog.i|LTranslit=.seong.pog.ryeog
+6	가장	_	ADV	RB	_	7	advmod	_	Translit=.ga.jang
+7	심각한	_	ADJ	JJ	Form=Adn	8	acl:relcl	_	Translit=.sim.gag.han
+8	수준으로	수준	NOUN	NN+CM	Polite=Form	9	obl	_	MSeg=수준-으로|Translit=.su.jun.eu.ro|LTranslit=.su.jun
+9	발생하는	_	NOUN	NN	_	10	acl:relcl	_	SpaceAfter=No|Translit=.bal.saeng.ha.neun
+10	곳으로	곳	NOUN	NN+CM	Polite=Form	11	obl	_	MSeg=곳-으로|Translit=.gos.eu.ro|LTranslit=.gos
+11	분류된다	_	NOUN	NN	_	0	root	_	SpaceAfter=No|Translit=.bun.ryu.doen.da
+12	.	.	PUNCT	.	_	11	punct	_	Translit=.|LTranslit=.
+
+# sent_id = w01007035
+# parallel_id = pud/w01007035
+# text = 집행부는 정부 수반으로서 국무장관으로 구성되며국무장관은 5인으로 구성된정부의 주재가 된다.
+# translit = .jib.haeng.bu.neun .jeong.bu .su.ban.eu.ro.seo .gug.mu.jang.gwan.eu.ro .gu.seong.doe.myeo.gug.mu.jang.gwan.eun 5.in.eu.ro .gu.seong.doen.jeong.bu.yi .ju.jae.ga .doen.da.
+# text_en = The executive branch consists of a Minister of State as the head of government, who presides over a five-member Council of Government.
+# ToDoOrigText = 집행부는 정부 수반으로서 국무장관으로 구성되며 국무장관은 5인으로 구성된 정부의 주재가 된다.
+1	집행부는	집행부	NOUN	NN+CM	Case=Nom|Polite=Form	6	nsubj:pass	_	MSeg=집행부-는|Translit=.jib.haeng.bu.neun|LTranslit=.jib.haeng.bu
+2	정부	_	NOUN	NN	_	3	compound	_	Translit=.jeong.bu
+3	수반으로서	수반	NOUN	NN+CM	Polite=Form	5	nmod:poss	_	MSeg=수반-으로서|Translit=.su.ban.eu.ro.seo|LTranslit=.su.ban
+4	국무	_	NOUN	NN	_	5	compound	_	SpaceAfter=No|Translit=.gug.mu
+5	장관으로	장관	NOUN	NN+CM	Polite=Form	6	obl	_	MSeg=장관-으로|Translit=.jang.gwan.eu.ro|LTranslit=.jang.gwan
+6	구성되며	_	NOUN	NN	_	14	advcl	_	SpaceAfter=No|Translit=.gu.seong.doe.myeo
+7	국무	_	NOUN	NN	_	8	compound	_	SpaceAfter=No|Translit=.gug.mu
+8	장관은	장관	NOUN	NN+CM	Case=Nom|Polite=Form	14	nsubj	_	MSeg=장관-은|Translit=.jang.gwan.eun|LTranslit=.jang.gwan
+9	5	5	NUM	CD	NumType=Card	10	nummod	_	SpaceAfter=No|Translit=5|LTranslit=5
+10	인으로	인	NOUN	NN+CM	Polite=Form	11	obl	_	MSeg=인-으로|Translit=.in.eu.ro|LTranslit=.in
+11	구성된	_	NOUN	NN	_	12	acl:relcl	_	SpaceAfter=No|Translit=.gu.seong.doen
+12	정부의	정부	NOUN	NN+CM	Case=Gen|Polite=Form	13	nmod:poss	_	MSeg=정부-의|Translit=.jeong.bu.yi|LTranslit=.jeong.bu
+13	주재가	주재	NOUN	NN+CM	Polite=Form	14	compound:lvc	_	MSeg=주재-가|Translit=.ju.jae.ga|LTranslit=.ju.jae
+14	된다	_	VERB	VV	Mood=Ind|VerbForm=Fin	0	root	_	SpaceAfter=No|Translit=.doen.da
+15	.	.	PUNCT	.	_	14	punct	_	Translit=.|LTranslit=.
+
+# sent_id = w01115023
+# parallel_id = pud/w01115023
+# text = 배리는 에든버러대학에 입학했으며에든버러 이브닝 쿠란트지에서 드라마 리뷰를 작성하였다.
+# translit = .bae.ri.neun .e.deun.beo.reo.dae.hag.e .ib.hag.haess.eu.myeo.e.deun.beo.reo .i.beu.ning .ku.ran.teu.ji.e.seo .deu.ra.ma .ri.byu.reul .jag.seong.ha.yeoss.da.
+# text_en = Barrie enrolled at the University of Edinburgh where he wrote drama reviews for the Edinburgh Evening Courant.
+# ToDoOrigText = 배리는 에든버러대학에 입학했으며 에든버러 이브닝 쿠란트지에서 드라마 리뷰를 작성하였다.
+1	배리는	배리	PROPN	NNP+CM	Case=Nom|Polite=Form	10	nsubj	_	MSeg=배리-는|Translit=.bae.ri.neun|LTranslit=.bae.ri
+2	에든버러	_	PROPN	NNP	_	3	compound	_	SpaceAfter=No|Translit=.e.deun.beo.reo
+3	대학에	대학	NOUN	NN+CM	Polite=Form	4	obl	_	Proper=True|MSeg=대학-에|Translit=.dae.hag.e|LTranslit=.dae.hag
+4	입학했으며	_	NOUN	NN	_	10	advcl	_	SpaceAfter=No|Translit=.ib.hag.haess.eu.myeo
+5	에든버러	_	PROPN	NNP	_	6	compound	_	Translit=.e.deun.beo.reo
+6	이브닝	_	NOUN	NN	_	7	compound	_	Proper=True|Translit=.i.beu.ning
+7	쿠란트지에서	쿠란트지	PROPN	NNP+CM	Polite=Form	10	obl	_	MSeg=쿠란트지-에서|Translit=.ku.ran.teu.ji.e.seo|LTranslit=.ku.ran.teu.ji
+8	드라마	_	NOUN	NN	_	9	compound	_	Translit=.deu.ra.ma
+9	리뷰를	리뷰	NOUN	NN+CM	Case=Acc|Polite=Form	10	obj	_	MSeg=리뷰-를|Translit=.ri.byu.reul|LTranslit=.ri.byu
+10	작성하였다	_	NOUN	NN	_	0	root	_	SpaceAfter=No|Translit=.jag.seong.ha.yeoss.da
+11	.	.	PUNCT	.	_	10	punct	_	Translit=.|LTranslit=.
+
+# sent_id = w01049066
+# parallel_id = pud/w01049066
+# text = 1879년 문을 연 호주의 왕립 국립공원은 전 세계에서 두번째로 공식 설립된국립공원이다.
+# translit = 1879.nyeon .mun.eul .yeon .ho.ju.yi .wang.rib .gug.rib.gong.weon.eun .jeon .se.gye.e.seo .du.beon.jjae.ro .gong.sig .seol.rib.doen.gug.rib.gong.weon.i.da.
+# text_en = Australia's Royal National Park, established in 1879, was the world's second officially established national park.
+# ToDoOrigText = 1879년 문을 연 호주의 왕립 국립공원은 전 세계에서 두번째로 공식 설립된 국립공원이다.
+1	1879	1879	NUM	CD	NumType=Card	2	nummod	_	SpaceAfter=No|Translit=1879|LTranslit=1879
+2	년	_	NOUN	NNB	_	4	obl:tmod	_	Translit=.nyeon
+3	문을	문	NOUN	NN+CM	Case=Acc|Polite=Form	4	obj	_	MSeg=문-을|Translit=.mun.eul|LTranslit=.mun
+4	연	_	VERB	VV	Form=Adn|Tense=Past	8	acl:relcl	_	Translit=.yeon
+5	호주의	호주	PROPN	NNP+CM	Case=Gen|Polite=Form	8	nmod:poss	_	MSeg=호주-의|Translit=.ho.ju.yi|LTranslit=.ho.ju
+6	왕립	_	NOUN	NN	_	8	compound	_	Proper=True|Translit=.wang.rib
+7	국립	_	NOUN	NN	_	8	compound	_	SpaceAfter=No|Proper=True|Translit=.gug.rib
+8	공원은	공원	NOUN	NN+CM	Case=Nom|Polite=Form	16	nsubj	_	Proper=True|MSeg=공원-은|Translit=.gong.weon.eun|LTranslit=.gong.weon
+9	전	_	DET	DT	_	10	det	_	Translit=.jeon
+10	세계에서	세계	NOUN	NN+CM	Polite=Form	14	obl	_	MSeg=세계-에서|Translit=.se.gye.e.seo|LTranslit=.se.gye
+11	두	_	DET	DT	_	12	det	_	OrigDeprel=nummod|SpaceAfter=No|Translit=.du
+12	번째로	번째	NOUN	NNB+CM	Polite=Form	14	obl	_	MSeg=번째-로|Translit=.beon.jjae.ro|LTranslit=.beon.jjae
+13	공식	_	NOUN	NN	_	14	obl	_	Translit=.gong.sig
+14	설립된	_	NOUN	NN	_	16	acl:relcl	_	SpaceAfter=No|Translit=.seol.rib.doen
+15	국립	_	NOUN	NN	_	16	compound	_	SpaceAfter=No|Translit=.gug.rib
+16	공원	_	NOUN	NN	_	0	root	_	SpaceAfter=No|Translit=.gong.weon
+17	이다	이	AUX	VC	Mood=Ind|VerbForm=Fin	16	cop	_	SpaceAfter=No|Translit=.i.da|LTranslit=.i
+18	.	.	PUNCT	.	_	16	punct	_	Translit=.|LTranslit=.
+
+# sent_id = n01144021
+# parallel_id = pud/n01144021
+# text = 스노우맨은 옆집에서 높은 담을 뛰어넘어 와 자신의 보금자리라고 느끼는 곳으로 항상 되돌아왔다.
+# translit = .seu.no.u.maen.eun .yeop.jib.e.seo .nop.eun .dam.eul .ddwi.eo.neom.eo .wa .ja.sin.yi .bo.geum.ja.ri.ra.go .neu.ggi.neun .gos.eu.ro .hang.sang .doe.dol.a.wass.da.
+# text_en = Snowman would jump the high fencing that separated the two properties and always return to where he felt was home.
+1	스노우맨은	스노우맨	PROPN	NNP+CM	Case=Nom|Polite=Form	12	obl	_	MSeg=스노우맨-은|Translit=.seu.no.u.maen.eun|LTranslit=.seu.no.u.maen
+2	옆집에서	옆집	NOUN	NN+CM	Polite=Form	6	obl	_	MSeg=옆집-에서|Translit=.yeop.jib.e.seo|LTranslit=.yeop.jib
+3	높은	_	ADJ	JJ	Form=Adn	4	amod	_	Translit=.nop.eun
+4	담을	담	NOUN	NN+CM	Case=Acc|Polite=Form	5	obj	_	MSeg=담-을|Translit=.dam.eul|LTranslit=.dam
+5	뛰어넘어	_	VERB	VV	Form=Compl	6	advcl	_	Translit=.ddwi.eo.neom.eo
+6	와	_	VERB	VV	Form=Compl	12	advcl	_	Translit=.wa
+7	자신의	자신	PRON	PRP+CM	Case=Gen|Polite=Form	8	nmod:poss	_	MSeg=자신-의|Translit=.ja.sin.yi|LTranslit=.ja.sin
+8	보금자리라고	보금자리	NOUN	NN+QP	_	9	obl	_	MSeg=보금자리-라고|Translit=.bo.geum.ja.ri.ra.go|LTranslit=.bo.geum.ja.ri
+9	느끼는	_	VERB	VV	Form=Adn	10	acl:relcl	_	Translit=.neu.ggi.neun
+10	곳으로	곳	NOUN	NN+CM	Polite=Form	12	obl	_	MSeg=곳-으로|Translit=.gos.eu.ro|LTranslit=.gos
+11	항상	_	ADV	RB	_	12	advmod	_	Translit=.hang.sang
+12	되돌아왔다	_	VERB	VV	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	SpaceAfter=No|Translit=.doe.dol.a.wass.da
+13	.	.	PUNCT	.	_	12	punct	_	Translit=.|LTranslit=.
+
+# sent_id = n02044008
+# parallel_id = pud/n02044008
+# text = 그럼에도 불구하고 커버에게 이번 시즌 결승전은 믿지 못할 한 해의 마침표를 찍은 경기였다.
+# translit = .geu.reom.e.do .bul.gu.ha.go .keo.beo.e.ge .i.beon .si.jeun .gyeol.seung.jeon.eun .mid.ji .mos.hal .han .hae.yi .ma.chim.pyo.reul .jjig.eun .gyeong.gi.yeoss.da.
+# text_en = For Kerber, the season finale nevertheless marks the end of an unbelievable year.
+1	그럼에도	_	ADJ	JJ	Form=Compl	2	advmod	_	Translit=.geu.reom.e.do
+2	불구하고	_	VERB	VV	Form=Compl	13	advcl	_	Translit=.bul.gu.ha.go
+3	커버에게	커버	PROPN	NNP+CM	Polite=Form	13	obl	_	MSeg=커버-에게|Translit=.keo.beo.e.ge|LTranslit=.keo.beo
+4	이번	_	NOUN	NN	_	5	compound	_	Translit=.i.beon
+5	시즌	_	NOUN	NN	_	6	compound	_	Translit=.si.jeun
+6	결승전은	결승전	NOUN	NN+CM	Case=Nom|Polite=Form	13	nsubj	_	MSeg=결승전-은|Translit=.gyeol.seung.jeon.eun|LTranslit=.gyeol.seung.jeon
+7	믿지	_	VERB	VV	Form=Aux	10	acl:relcl	_	Translit=.mid.ji
+8	못할	_	AUX	VX	Form=Adn	7	aux	_	Translit=.mos.hal
+9	한	_	DET	DT	_	10	det	_	OrigDeprel=nummod|Translit=.han
+10	해의	해	NOUN	NN+CM	Case=Gen|Polite=Form	11	nmod:poss	_	MSeg=해-의|Translit=.hae.yi|LTranslit=.hae
+11	마침표를	마침표	NOUN	NN+CM	Case=Acc|Polite=Form	12	obj	_	MSeg=마침표-를|Translit=.ma.chim.pyo.reul|LTranslit=.ma.chim.pyo
+12	찍은	_	VERB	VV	Form=Adn|Tense=Past	13	acl:relcl	_	Translit=.jjig.eun
+13	경기	_	NOUN	NN	_	0	root	_	SpaceAfter=No|Translit=.gyeong.gi
+14	였다	이	AUX	VC	Mood=Ind|Tense=Past|VerbForm=Fin	13	cop	_	SpaceAfter=No|Translit=.yeoss.da|LTranslit=.i
+15	.	.	PUNCT	.	_	13	punct	_	Translit=.|LTranslit=.
+
+# sent_id = w01088099
+# parallel_id = pud/w01088099
+# text = 그러나 출산이라는 측면에서 여성을 포함하는인구 데이터에 대한 포괄적인 통계 분석은 쭉 있었다.
+# translit = .geu.reo.na .chul.san.i.ra.neun .cheug.myeon.e.seo .yeo.seong.eul .po.ham.ha.neun.in.gu .de.i.teo.e .dae.han .po.gwal.jeog.in .tong.gye .bun.seog.eun .jjug .iss.eoss.da.
+# text_en = There has, however, been extensive statistical analysis of demographic and population data which includes women, especially in their childbearing roles.
+# ToDoOrigText = 그러나 출산이라는 측면에서 여성을 포함하는 인구 데이터에 대한 포괄적인 통계 분석은 쭉 있었다.
+1	그러나	_	CCONJ	CC	_	15	advmod	_	Translit=.geu.reo.na
+2	출산	_	NOUN	NN	_	4	acl:relcl	_	SpaceAfter=No|Translit=.chul.san
+3	이라는	이	AUX	VC	Form=Adn	2	cop	_	Translit=.i.ra.neun|LTranslit=.i
+4	측면에서	측면	NOUN	NN+CM	Polite=Form	15	obl	_	MSeg=측면-에서|Translit=.cheug.myeon.e.seo|LTranslit=.cheug.myeon
+5	여성을	여성	NOUN	NN+CM	Case=Acc|Polite=Form	6	obj	_	MSeg=여성-을|Translit=.yeo.seong.eul|LTranslit=.yeo.seong
+6	포함하는	_	NOUN	NN	_	8	acl:relcl	_	SpaceAfter=No|Translit=.po.ham.ha.neun
+7	인구	_	NOUN	NN	_	8	compound	_	Translit=.in.gu
+8	데이터에	데이터	NOUN	NN+CM	Polite=Form	9	obl	_	MSeg=데이터-에|Translit=.de.i.teo.e|LTranslit=.de.i.teo
+9	대한	_	VERB	VV	Form=Adn	13	acl:relcl	_	Translit=.dae.han
+10	포괄적	_	NOUN	NN	_	13	acl:relcl	_	SpaceAfter=No|Translit=.po.gwal.jeog
+11	인	이	AUX	VC	Form=Adn	10	cop	_	Translit=.in|LTranslit=.i
+12	통계	_	NOUN	NN	_	13	compound	_	Translit=.tong.gye
+13	분석은	분석	NOUN	NN+CM	Case=Nom|Polite=Form	15	nsubj	_	MSeg=분석-은|Translit=.bun.seog.eun|LTranslit=.bun.seog
+14	쭉	_	ADV	RB	_	15	advmod	_	Translit=.jjug
+15	있었다	_	ADJ	JJ	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	SpaceAfter=No|Translit=.iss.eoss.da
+16	.	.	PUNCT	.	_	15	punct	_	Translit=.|LTranslit=.
+
+# sent_id = n02082017
+# parallel_id = pud/n02082017
+# text = 그 오염물질은 아직 충분히 발달되지않은 어린이의 폐를 손상시킬수 있을 뿐 아니라 청소년 뇌 발달에도 장기적인 손상을 가져올 수 있다.
+# translit = .geu .o.yeom.mul.jil.eun .a.jig .chung.bun.hi .bal.dal.doe.ji.anh.eun .eo.rin.i.yi .pye.reul .son.sang.si.kil.su .iss.eul .bbun .a.ni.ra .cheong.so.nyeon .noe .bal.dal.e.do .jang.gi.jeog.in .son.sang.eul .ga.jyeo.ol .su .iss.da.
+# text_en = The contaminants not only attack the undeveloped lungs of the little ones; they can also lead to long-term impairment in the development of the adolescent brain.
+# ToDoOrigText = 그 오염물질은 아직 충분히 발달되지 않은 어린이의 폐를 손상시킬 수 있을 뿐 아니라 청소년 뇌 발달에도 장기적인 손상을 가져올 수 있다.
+1	그	_	DET	DT	_	3	det	_	Translit=.geu
+2	오염	_	NOUN	NN	_	3	compound	_	SpaceAfter=No|Translit=.o.yeom
+3	물질은	물질	NOUN	NN+CM	Case=Nom|Polite=Form	24	nsubj	_	MSeg=물질-은|Translit=.mul.jil.eun|LTranslit=.mul.jil
+4	아직	_	ADV	RB	_	7	advmod	_	Translit=.a.jig
+5	충분히	_	ADV	RB	_	7	advmod	_	Translit=.chung.bun.hi
+6	발달되지	_	NOUN	NN	_	7	obl	_	OrigDeprel=aux|SpaceAfter=No|Translit=.bal.dal.doe.ji
+7	않은	_	VERB	VX	Form=Adn	9	acl:relcl	_	Translit=.anh.eun
+8	어린이의	어린이	NOUN	NN+CM	Case=Gen|Polite=Form	9	nmod:poss	_	MSeg=어린이-의|Translit=.eo.rin.i.yi|LTranslit=.eo.rin.i
+9	폐를	폐	NOUN	NN+CM	Case=Acc|Polite=Form	10	obj	_	MSeg=폐-를|Translit=.pye.reul|LTranslit=.pye
+10	손상시킬	_	NOUN	NN	_	11	acl:relcl	_	SpaceAfter=No|Translit=.son.sang.si.kil
+11	수	_	NOUN	NNB	_	12	nsubj	_	Translit=.su
+12	있을	_	ADJ	JJ	Form=Adn	13	acl:relcl	_	Translit=.iss.eul
+13	뿐	_	NOUN	NNB	_	24	advcl	_	Translit=.bbun
+14	아니라	_	ADJ	JJ	Form=Compl	13	fixed	_	Translit=.a.ni.ra
+15	청소년	_	NOUN	NN	_	17	compound	_	Translit=.cheong.so.nyeon
+16	뇌	_	NOUN	NN	_	17	compound	_	Translit=.noe
+17	발달에	발달	NOUN	NN+CM	Polite=Form	22	obl	_	SpaceAfter=No|MSeg=발달-에|Translit=.bal.dal.e|LTranslit=.bal.dal
+18	도	도	PART	AP	_	17	case	_	Translit=.do|LTranslit=.do
+19	장기적	_	NOUN	NN	_	21	acl:relcl	_	SpaceAfter=No|Translit=.jang.gi.jeog
+20	인	이	AUX	VC	Form=Adn	19	cop	_	Translit=.in|LTranslit=.i
+21	손상을	손상	NOUN	NN+CM	Case=Acc|Polite=Form	22	obj	_	MSeg=손상-을|Translit=.son.sang.eul|LTranslit=.son.sang
+22	가져올	_	VERB	VV	Form=Adn	23	acl:relcl	_	Translit=.ga.jyeo.ol
+23	수	_	NOUN	NNB	_	24	nsubj	_	Translit=.su
+24	있다	_	ADJ	JJ	Mood=Ind|VerbForm=Fin	0	root	_	SpaceAfter=No|Translit=.iss.da
+25	.	.	PUNCT	.	_	24	punct	_	Translit=.|LTranslit=.
+
+# sent_id = n01144038
+# parallel_id = pud/n01144038
+# text = 그는 스노우맨이 자니 카슨 같은 사람이 발판 사다리에 올라가 자기를 마주보고 앉는 일이 일어날 거라고는 상상도 하지 못했을 거라고 덧붙였다.
+# translit = .geu.neun .seu.no.u.maen.i .ja.ni .ka.seun .gat.eun .sa.ram.i .bal.pan .sa.da.ri.e .ol.ra.ga .ja.gi.reul .ma.ju.bo.go .anj.neun .il.i .il.eo.nal .geo.ra.go.neun .sang.sang.do .ha.ji .mos.haess.eul .geo.ra.go .deos.but.yeoss.da.
+# text_en = "Snowman didn't think anything of Johnny Carson getting a step ladder and sitting back to front on him," he adds.
+1	그는	그	PRON	PRP+CM	Case=Nom|Person=3|Polite=Form	24	nsubj	_	MSeg=그-는|Translit=.geu.neun|LTranslit=.geu
+2	스노우맨이	스노우맨	PROPN	NNP+CM	Case=Nom|Polite=Form	19	nsubj	_	MSeg=스노우맨-이|Translit=.seu.no.u.maen.i|LTranslit=.seu.no.u.maen
+3	자니	_	PROPN	NNP	_	5	obl	_	Translit=.ja.ni
+4	카슨	_	PROPN	NNP	_	3	flat:name	_	Translit=.ka.seun
+5	같은	_	ADJ	JJ	Form=Adn	6	acl:relcl	_	Translit=.gat.eun
+6	사람이	사람	NOUN	NN+CM	Case=Nom|Polite=Form	13	nsubj	_	MSeg=사람-이|Translit=.sa.ram.i|LTranslit=.sa.ram
+7	발판	_	NOUN	NN	_	8	compound	_	Translit=.bal.pan
+8	사다리에	사다리	NOUN	NN+CM	Polite=Form	9	obl	_	MSeg=사다리-에|Translit=.sa.da.ri.e|LTranslit=.sa.da.ri
+9	올라가	_	VERB	VV	Form=Compl	13	advcl	_	Translit=.ol.ra.ga
+10	자기를	자기	NOUN	NN+CM	Case=Acc|Polite=Form	12	obj	_	MSeg=자기-를|Translit=.ja.gi.reul|LTranslit=.ja.gi
+11	마주	_	ADV	RB	_	12	advmod	_	SpaceAfter=No|Translit=.ma.ju
+12	보고	_	VERB	VV	Form=Compl	13	advcl	_	Translit=.bo.go
+13	앉는	_	VERB	VV	Form=Adn	14	acl:relcl	_	Translit=.anj.neun
+14	일이	일	NOUN	NN+CM	Case=Nom|Polite=Form	15	nsubj	_	MSeg=일-이|Translit=.il.i|LTranslit=.il
+15	일어날	_	VERB	VV	Form=Adn|Tense=Fut	16	dep	_	Translit=.il.eo.nal
+16	거라고	거	NOUN	NNB+AP	_	19	obl	_	SpaceAfter=No|MSeg=거-라고|Translit=.geo.ra.go|LTranslit=.geo
+17	는	는	PART	AP	_	16	case	_	Translit=.neun|LTranslit=.neun
+18	상상도	상상	NOUN	NN+AP	_	19	obj	_	MSeg=상상-도|Translit=.sang.sang.do|LTranslit=.sang.sang
+19	하지	_	VERB	VV	Form=Aux	21	dep	_	Translit=.ha.ji
+20	못했을	_	AUX	VX	Form=Adn|Tense=Past	19	aux	_	Translit=.mos.haess.eul
+21	거	_	NOUN	NNB	_	24	advcl	_	SpaceAfter=No|Translit=.geo
+22	라	_	AUX	VC	Mood=Ind|VerbForm=Fin	21	cop	_	SpaceAfter=No|Translit=.ra
+23	고	고	PART	QP	_	21	case	_	Translit=.go|LTranslit=.go
+24	덧붙였다	_	VERB	VV	Mood=Ind|Tense=Past|VerbForm=Fin|Voice=Cau	0	root	_	SpaceAfter=No|Translit=.deos.but.yeoss.da
+25	.	.	PUNCT	.	_	24	punct	_	Translit=.|LTranslit=.
+
+# sent_id = w01095090
+# parallel_id = pud/w01095090
+# text = 왕족의 경우, 이름을 부르는 건 상당히 부적절하게 여겨진다.
+# translit = .wang.jog.yi .gyeong.u, .i.reum.eul .bu.reu.neun .geon .sang.dang.hi .bu.jeog.jeol.ha.ge .yeo.gyeo.jin.da.
+# text_en = In the case of the imperial family, it is considered extremely inappropriate to use the given name.
+1	왕족의	왕족	NOUN	NN+CM	Case=Gen|Polite=Form	2	nmod:poss	_	MSeg=왕족-의|Translit=.wang.jog.yi|LTranslit=.wang.jog
+2	경우	_	NOUN	NN	_	9	obl	_	SpaceAfter=No|Translit=.gyeong.u
+3	,	,	PUNCT	,	_	2	punct	_	Translit=,|LTranslit=,
+4	이름을	이름	NOUN	NN+CM	Case=Acc|Polite=Form	5	obj	_	MSeg=이름-을|Translit=.i.reum.eul|LTranslit=.i.reum
+5	부르는	_	VERB	VV	Form=Adn	6	dep	_	Translit=.bu.reu.neun
+6	건	_	NOUN	NNB	Case=Nom	9	nsubj:pass	_	Translit=.geon
+7	상당히	_	ADV	RB	_	8	advmod	_	Translit=.sang.dang.hi
+8	부적절하게	_	ADJ	JJ	Form=Compl	9	advcl	_	Translit=.bu.jeog.jeol.ha.ge
+9	여겨진다	_	VERB	VV	Mood=Ind|VerbForm=Fin|Voice=Pass	0	root	_	SpaceAfter=No|Translit=.yeo.gyeo.jin.da
+10	.	.	PUNCT	.	_	9	punct	_	Translit=.|LTranslit=.
+

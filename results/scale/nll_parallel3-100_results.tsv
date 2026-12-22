@@ -1,0 +1,13 @@
+language	model_size	tokenization	vocab_size	data_size	value
+AR	medium	bpe	32768	parallel3-100	94.91821810230324
+AR	medium	unigram	32768	parallel3-100	80.85847757452387
+AR	medium	superbpe	32768	parallel3-100	85.70129615502232
+AR	medium	bpe	65536	parallel3-100	94.35573860025572
+AR	medium	unigram	65536	parallel3-100	80.8016427541705
+AR	medium	superbpe	65536	parallel3-100	85.88429685568279
+AR	small	bpe	32768	parallel3-100	96.98782882619084
+AR	small	unigram	32768	parallel3-100	83.31606154494146
+AR	small	superbpe	32768	parallel3-100	88.12542591017639
+AR	small	bpe	65536	parallel3-100	96.62507753781836
+AR	small	unigram	65536	parallel3-100	82.97793450036026
+AR	small	superbpe	65536	parallel3-100	88.06449888058569

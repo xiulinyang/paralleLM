@@ -1,0 +1,2061 @@
+# sent_id = w01124049
+# parallel_id = pud/w01124049
+# text = Irtisanomisensa jälkeen Peniston alkoi näytellä hyvää noita Glindaa The Wiz -musikaalinäytelmän teatterituotannossa.
+# text_en = Following her dismissal, Peniston took playing as Glinda the Good Witch in a theatrical production of musical play The Wiz.
+1	Irtisanomisensa	irtisanominen	NOUN	_	Case=Gen|Derivation=Minen|Number=Sing|Person[psor]=3	4	obl	4:obl	_
+2	jälkeen	jälkeen	ADP	_	AdpType=Post	1	case	1:case	_
+3	Peniston	Peniston	PROPN	_	Case=Gen|Number=Sing	4	nsubj	4:nsubj	_
+4	alkoi	alkaa	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	0:root	_
+5	näytellä	näytellä	VERB	_	InfForm=1|Number=Sing|VerbForm=Inf|Voice=Act	4	xcomp	4:xcomp	_
+6	hyvää	hyvä	ADJ	_	Case=Par|Degree=Pos|Number=Sing	8	amod	8:amod	_
+7	noita	noita	NOUN	_	Case=Nom|Number=Sing	8	compound:nn	8:compound:nn	_
+8	Glindaa	Glinda	PROPN	_	Case=Par|Number=Sing	5	obj	5:obj	_
+9	The	The	PROPN	_	Case=Nom|Number=Sing	11	compound:nn	11:compound:nn	_
+10	Wiz	Wiz	PROPN	_	Case=Nom|Number=Sing	9	flat:name	9:flat:name	_
+11	-musikaalinäytelmän	musikaali#näytelmä	NOUN	_	Case=Gen|Number=Sing	12	nmod:poss	12:nmod:poss	_
+12	teatterituotannossa	teatteri#tuotanto	NOUN	_	Case=Ine|Number=Sing	5	obl	5:obl	SpaceAfter=No
+13	.	.	PUNCT	_	_	4	punct	4:punct	_
+
+# sent_id = w01007070
+# parallel_id = pud/w01007070
+# text = Sen poliisiin kuuluu erikoisyksikkö, joka hoitaa partio- ja valvontaveneitä.
+# text_en = Its police includes a special unit which operates patrol and surveillance boats.
+1	Sen	se	PRON	_	Case=Gen|Number=Sing|PronType=Dem	2	nmod:poss	2:nmod:poss	_
+2	poliisiin	poliisi	NOUN	_	Case=Ill|Number=Sing	3	obl	3:obl	_
+3	kuuluu	kuulua	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	0:root	_
+4	erikoisyksikkö	erikois#yksikkö	NOUN	_	Case=Nom|Number=Sing	3	nsubj	3:nsubj	SpaceAfter=No
+5	,	,	PUNCT	_	_	7	punct	7:punct	_
+6	joka	joka	PRON	_	Case=Nom|Number=Sing|PronType=Rel	7	nsubj	7:nsubj	_
+7	hoitaa	hoitaa	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	acl:relcl	4:acl:relcl	_
+8	partio-	partio	NOUN	_	Case=Nom|Number=Sing	7	obj	7:obj	_
+9	ja	ja	CCONJ	_	_	10	cc	10:cc	_
+10	valvontaveneitä	valvonta#vene	NOUN	_	Case=Par|Number=Plur	8	conj	8:conj	SpaceAfter=No
+11	.	.	PUNCT	_	_	3	punct	3:punct	_
+
+# sent_id = w01070033
+# parallel_id = pud/w01070033
+# text = Kolme merkintää osoittavat auringonnousua kesä- ja talvipäivänseisauksen sekä kahden päiväntasauksen aikoihin.
+# text_en = Three markings locate sunrise at the summer and winter solstices and at the two equinoxes.
+1	Kolme	kolme	NUM	_	Case=Nom|Number=Sing|NumType=Card	2	nummod	2:nummod	_
+2	merkintää	merkintä	NOUN	_	Case=Par|Number=Sing	3	nsubj	3:nsubj	_
+3	osoittavat	osoittaa	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	0:root	_
+4	auringonnousua	auringon#nousu	NOUN	_	Case=Par|Derivation=U|Number=Sing	3	obj	3:obj	_
+5	kesä-	kesä	NOUN	_	Case=Nom|Number=Sing	11	nmod:poss	11:nmod:poss	_
+6	ja	ja	CCONJ	_	_	7	cc	7:cc	_
+7	talvipäivänseisauksen	talvipäivänseisaus	NOUN	_	Case=Gen|Number=Sing	5	conj	5:conj	_
+8	sekä	sekä	CCONJ	_	_	10	cc	10:cc	_
+9	kahden	kaksi	NUM	_	Case=Gen|Number=Sing|NumType=Card	10	nummod	10:nummod	_
+10	päiväntasauksen	päiväntasaus	NOUN	_	Case=Gen|Number=Sing	5	conj	5:conj	_
+11	aikoihin	aika	NOUN	_	Case=Ill|Number=Plur	3	obl	3:obl	SpaceAfter=No
+12	.	.	PUNCT	_	_	3	punct	3:punct	_
+
+# sent_id = w01033067
+# parallel_id = pud/w01033067
+# text = Tällaiset siirtokunnat alkoivat todennäköisesti vuoden 1000 eKr. tienoilla, kun itäiset melanesialaiset matkustivat pohjoiseen.
+# text_en = Such settlements probably began around 1000 BC, when eastern Melanesians travelled north.
+1	Tällaiset	tällainen	ADJ	_	Case=Nom|Derivation=Lainen|Number=Plur	2	amod	2:amod	_
+2	siirtokunnat	siirto#kunta	NOUN	_	Case=Nom|Number=Plur	3	nsubj	3:nsubj	_
+3	alkoivat	alkaa	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	0:root	_
+4	todennäköisesti	toden#näköisesti	ADV	_	Derivation=Sti	5	advmod	5:advmod	_
+5	vuoden	vuosi	NOUN	_	Case=Gen|Number=Sing	3	obl	3:obl	_
+6	1000	1000	NUM	_	NumType=Card	5	nummod	5:nummod	_
+7	eKr.	eKr.	NOUN	_	Abbr=Yes	5	nmod	5:nmod	_
+8	tienoilla	tienoilla	ADP	_	AdpType=Post	5	case	5:case	SpaceAfter=No
+9	,	,	PUNCT	_	_	13	punct	13:punct	_
+10	kun	kun	SCONJ	_	_	13	mark	13:mark	_
+11	itäiset	itäinen	ADJ	_	Case=Nom|Degree=Pos|Derivation=Inen|Number=Plur	12	amod	12:amod	_
+12	melanesialaiset	melanesialainen	NOUN	_	Case=Nom|Derivation=Lainen|Number=Plur	13	nsubj	13:nsubj	_
+13	matkustivat	matkustaa	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	3	advcl	3:advcl	_
+14	pohjoiseen	pohjoinen	NOUN	_	Case=Ill|Number=Sing	13	obl	13:obl	SpaceAfter=No
+15	.	.	PUNCT	_	_	3	punct	3:punct	_
+
+# sent_id = w01060039
+# parallel_id = pud/w01060039
+# text = Omaperäistä tekniikkaa käyttämällä Shen ruoppasi kanaalin onnistuneesti ja osoitti kerätyn lietteen merkittävän arvon lannoitteena.
+# text_en = Using an original technique, Shen successfully dredged the canal and demonstrated the formidable value of the silt gathered as a fertilizer.
+1	Omaperäistä	omaperäinen	ADJ	_	Case=Par|Degree=Pos|Derivation=Inen|Number=Sing	2	amod	2:amod	_
+2	tekniikkaa	tekniikka	NOUN	_	Case=Par|Number=Sing	3	obj	3:obj	_
+3	käyttämällä	käyttää	VERB	_	Case=Ade|InfForm=3|Number=Sing|VerbForm=Inf|Voice=Act	5	advcl	5:advcl	_
+4	Shen	Shen	PROPN	_	Case=Nom|Number=Sing	5	nsubj	5:nsubj	_
+5	ruoppasi	ruopata	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	0:root	_
+6	kanaalin	kanaali	NOUN	_	Case=Gen|Number=Sing	5	obj	5:obj	_
+7	onnistuneesti	onnistuneesti	ADV	_	Derivation=Sti	5	advmod	5:advmod	_
+8	ja	ja	CCONJ	_	_	9	cc	9:cc	_
+9	osoitti	osoittaa	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	5	conj	5:conj	_
+10	kerätyn	kerätä	VERB	_	Case=Gen|Number=Sing|PartForm=Past|VerbForm=Part|Voice=Pass	11	acl	11:acl	_
+11	lietteen	liete	NOUN	_	Case=Gen|Number=Sing	13	nmod:poss	13:nmod:poss	_
+12	merkittävän	merkittävä	ADJ	_	Case=Gen|Degree=Pos|Number=Sing	13	amod	13:amod	_
+13	arvon	arvo	NOUN	_	Case=Gen|Number=Sing	9	obj	9:obj	_
+14	lannoitteena	lannoite	NOUN	_	Case=Ess|Number=Sing	9	obl	9:obl	SpaceAfter=No
+15	.	.	PUNCT	_	_	5	punct	5:punct	_
+
+# newdoc id = n01041
+# sent_id = n01041006
+# parallel_id = pud/n01041006
+# text = ”Tämä on katastrofi kipupotilaille”, Mailis sanoi CBC News -uutistoimiston haastattelussa torstaina.
+# text_en = "This is a disaster for pain patients," Mailis said in an interview Thursday with CBC News.
+1	”	”	PUNCT	_	_	4	punct	4:punct	SpaceAfter=No
+2	Tämä	tämä	PRON	_	Case=Nom|Number=Sing|PronType=Dem	4	nsubj:cop	4:nsubj:cop	_
+3	on	olla	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	cop	4:cop	_
+4	katastrofi	katastrofi	NOUN	_	Case=Nom|Number=Sing	0	root	0:root	_
+5	kipupotilaille	kipu#potilas	NOUN	_	Case=All|Number=Plur	4	obl	4:obl	SpaceAfter=No
+6	”	”	PUNCT	_	_	4	punct	4:punct	SpaceAfter=No
+7	,	,	PUNCT	_	_	9	punct	9:punct	_
+8	Mailis	Mailis	PROPN	_	Case=Nom|Number=Sing	9	nsubj	9:nsubj	_
+9	sanoi	sanoa	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	4	parataxis	4:parataxis	_
+10	CBC	CBC	PROPN	_	Case=Nom|Number=Sing	12	compound:nn	12:compound:nn	_
+11	News	News	PROPN	_	Case=Nom|Number=Sing	10	flat:name	10:flat:name	_
+12	-uutistoimiston	uutis#toimisto	NOUN	_	Case=Gen|Number=Sing	13	nmod:poss	13:nmod:poss	_
+13	haastattelussa	haastattelu	NOUN	_	Case=Ine|Derivation=U|Number=Sing	9	obl	9:obl	_
+14	torstaina	torstai	NOUN	_	Case=Ess|Number=Sing	9	obl	9:obl	SpaceAfter=No
+15	.	.	PUNCT	_	_	4	punct	4:punct	_
+
+# newdoc id = w01008
+# sent_id = w01008043
+# parallel_id = pud/w01008043
+# text = Pohjois-Irlannin, Englannin ja Walesin välillä on kuitenkin tärkeitä eroavaisuuksia laeissa ja menetelmissä.
+# text_en = However, there are important differences in law and procedure between Northern Ireland and England and Wales.
+1	Pohjois-Irlannin	Pohjois-Irlanti	PROPN	_	Case=Gen|Number=Sing	0	root	0:root	SpaceAfter=No
+2	,	,	PUNCT	_	_	3	punct	3:punct	_
+3	Englannin	Englanti	PROPN	_	Case=Gen|Number=Sing	1	conj	1:conj	_
+4	ja	ja	CCONJ	_	_	5	cc	5:cc	_
+5	Walesin	Wales	PROPN	_	Case=Gen|Number=Sing	1	conj	1:conj	_
+6	välillä	välillä	ADP	_	AdpType=Post	1	case	1:case	_
+7	on	olla	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	1	cop	1:cop	_
+8	kuitenkin	kuitenkin	ADV	_	_	1	advmod	1:advmod	_
+9	tärkeitä	tärkeä	ADJ	_	Case=Par|Degree=Pos|Number=Plur	10	amod	10:amod	_
+10	eroavaisuuksia	eroavaisuus	NOUN	_	Case=Par|Derivation=Vs|Number=Plur	1	nsubj:cop	1:nsubj:cop	_
+11	laeissa	laki	NOUN	_	Case=Ine|Number=Plur	1	obl	1:obl	_
+12	ja	ja	CCONJ	_	_	13	cc	13:cc	_
+13	menetelmissä	menetelmä	NOUN	_	Case=Ine|Number=Plur	11	conj	11:conj	SpaceAfter=No
+14	.	.	PUNCT	_	_	1	punct	1:punct	_
+
+# newdoc id = w01130
+# sent_id = w01130099
+# parallel_id = pud/w01130099
+# text = Rafferty julkaisi vielä kaksi albumia 1990-luvulla, ja muusikko Tom Robinson kuvaili niitä myöhemmin ”perusteelliseksi paluuksi genreen”.
+# text_en = Rafferty released two further albums in the 1990s in what musician Tom Robinson later described as "a major return to form".
+1	Rafferty	Rafferty	PROPN	_	Case=Nom|Number=Sing	2	nsubj	2:nsubj	_
+2	julkaisi	julkaista	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	0:root	_
+3	vielä	vielä	ADV	_	_	2	advmod	2:advmod	_
+4	kaksi	kaksi	NUM	_	Case=Nom|Number=Sing|NumType=Card	5	nummod	5:nummod	_
+5	albumia	albumi	NOUN	_	Case=Par|Number=Sing	2	obj	2:obj	_
+6	1990-luvulla	1990#luku	NOUN	_	Case=Ade|Number=Sing	2	obl	2:obl	SpaceAfter=No
+7	,	,	PUNCT	_	_	12	punct	12:punct	_
+8	ja	ja	CCONJ	_	_	12	cc	12:cc	_
+9	muusikko	muusikko	NOUN	_	Case=Nom|Number=Sing	10	compound:nn	10:compound:nn	_
+10	Tom	Tom	PROPN	_	Case=Nom|Number=Sing	12	nsubj	12:nsubj	_
+11	Robinson	Robinson	PROPN	_	Case=Nom|Number=Sing	10	flat:name	10:flat:name	_
+12	kuvaili	kuvailla	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	2	conj	2:conj	_
+13	niitä	se	PRON	_	Case=Par|Number=Plur|PronType=Dem	12	obj	12:obj	_
+14	myöhemmin	myöhemmin	ADV	_	_	12	advmod	12:advmod	_
+15	”	”	PUNCT	_	_	17	punct	17:punct	SpaceAfter=No
+16	perusteelliseksi	perusteellinen	ADJ	_	Case=Tra|Degree=Pos|Derivation=Llinen|Number=Sing	17	amod	17:amod	_
+17	paluuksi	paluu	NOUN	_	Case=Tra|Derivation=U|Number=Sing	12	xcomp:ds	12:xcomp:ds	_
+18	genreen	genre	NOUN	_	Case=Ill|Number=Sing	17	nmod	17:nmod	SpaceAfter=No
+19	”	”	PUNCT	_	_	17	punct	17:punct	SpaceAfter=No
+20	.	.	PUNCT	_	_	2	punct	2:punct	_
+
+# newdoc id = w05007
+# sent_id = w05007004
+# parallel_id = pud/w05007004
+# text = Kaikesta huolimatta, mikäli englantilainen laki olisi hyväksytty, Ludvig X:n, Filip V:n sekä Kaarle IV:n tyttärillä olisi ollut enemmän oikeutusta valtaistuimeen, kuin heidän tädillään Isabella de Francella.
+# text_en = Nonetheless, if the English law had been accepted, the daughters of Luis X, Felipe V and Carlos IV would have had more of a claim to the throne, above their aunt Isabella of France.
+1	Kaikesta	kaikki	PRON	_	Case=Ela|Number=Sing|PronType=Ind	18	obl	18:obl	_
+2	huolimatta	huolimatta	ADP	_	AdpType=Post	1	case	1:case	SpaceAfter=No
+3	,	,	PUNCT	_	_	8	punct	8:punct	_
+4	mikäli	mikäli	SCONJ	_	_	8	mark	8:mark	_
+5	englantilainen	englantilainen	ADJ	_	Case=Nom|Degree=Pos|Derivation=Lainen|Number=Sing	6	amod	6:amod	_
+6	laki	laki	NOUN	_	Case=Nom|Number=Sing	8	obj	8:obj	_
+7	olisi	olla	AUX	_	Mood=Cnd|Number=Sing|Person=3|VerbForm=Fin|Voice=Act	8	aux:pass	8:aux:pass	_
+8	hyväksytty	hyväksyä	VERB	_	Case=Nom|Number=Sing|PartForm=Past|VerbForm=Part|Voice=Pass	18	advcl	18:advcl	SpaceAfter=No
+9	,	,	PUNCT	_	_	8	punct	8:punct	_
+10	Ludvig	Ludvig	PROPN	_	Case=Nom|Number=Sing	18	nmod:poss	18:nmod:poss	_
+11	X:n	X	PROPN	_	Case=Gen|Number=Sing	10	flat:name	10:flat:name	SpaceAfter=No
+12	,	,	PUNCT	_	_	13	punct	13:punct	_
+13	Filip	Filip	PROPN	_	Case=Nom|Number=Sing	10	conj	10:conj	_
+14	V:n	V	PROPN	_	Case=Gen|Number=Sing	13	flat:name	13:flat:name	_
+15	sekä	sekä	CCONJ	_	_	16	cc	16:cc	_
+16	Kaarle	Kaarle	PROPN	_	Case=Nom|Number=Sing	10	conj	10:conj	_
+17	IV:n	IV	PROPN	_	Case=Gen|NumType=Ord	16	flat:name	16:flat:name	_
+18	tyttärillä	tytär	NOUN	_	Case=Ade|Number=Plur	0	root	0:root	_
+19	olisi	olla	AUX	_	Mood=Cnd|Number=Sing|Person=3|VerbForm=Fin|Voice=Act	18	aux	18:aux	_
+20	ollut	olla	AUX	_	Case=Nom|Number=Sing|PartForm=Past|VerbForm=Part|Voice=Act	18	cop:own	18:cop:own	_
+21	enemmän	enemmän	ADV	_	_	22	advmod	22:advmod	_
+22	oikeutusta	oikeutus	NOUN	_	Case=Par|Number=Sing	18	nsubj:cop	18:nsubj:cop	_
+23	valtaistuimeen	valta#istuin	NOUN	_	Case=Ill|Number=Sing	22	nmod	22:nmod	SpaceAfter=No
+24	,	,	PUNCT	_	_	27	punct	27:punct	_
+25	kuin	kuin	SCONJ	_	_	27	mark	27:mark	_
+26	heidän	hän	PRON	_	Case=Gen|Number=Plur|Person=3|PronType=Prs	27	nmod:poss	27:nmod:poss	_
+27	tädillään	täti	NOUN	_	Case=Ade|Number=Sing|Person[psor]=3	21	advcl	21:advcl	_
+28	Isabella	Isabella	PROPN	_	Case=Nom|Number=Sing	27	appos	27:appos	_
+29	de	de	PROPN	_	Case=Nom|Number=Sing	28	flat:name	28:flat:name	_
+30	Francella	France	PROPN	_	Case=Ade|Number=Sing	28	flat:name	28:flat:name	SpaceAfter=No
+31	.	.	PUNCT	_	_	18	punct	18:punct	_
+
+# sent_id = w01140034
+# parallel_id = pud/w01140034
+# text = Tämä kiekko mahdollisti Ronan poloniumnäytteiden luonnin laboratoriossa, ja näitä käytettiin suuressa osassa instituutin myöhemmistä tutkimuksista.
+# text_en = This disc allowed Rona to create lab specimens of polonium, which were used in much of the Institute's subsequent research.
+1	Tämä	tämä	PRON	_	Case=Nom|Number=Sing|PronType=Dem	2	det	2:det	_
+2	kiekko	kiekko	NOUN	_	Case=Nom|Number=Sing	3	nsubj	3:nsubj	_
+3	mahdollisti	mahdollistaa	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	0:root	_
+4	Ronan	Rona	PROPN	_	Case=Gen|Number=Sing	6	nmod:gsubj	6:nmod:gsubj	_
+5	poloniumnäytteiden	polonium#näyte	NOUN	_	Case=Gen|Number=Plur	6	nmod:gobj	6:nmod:gobj	_
+6	luonnin	luonti	NOUN	_	Case=Gen|Number=Sing	3	obj	3:obj	_
+7	laboratoriossa	laboratorio	NOUN	_	Case=Ine|Number=Sing	3	obl	3:obl	SpaceAfter=No
+8	,	,	PUNCT	_	_	11	punct	11:punct	_
+9	ja	ja	CCONJ	_	_	11	cc	11:cc	_
+10	näitä	tämä	PRON	_	Case=Par|Number=Plur|PronType=Dem	11	obj	11:obj	_
+11	käytettiin	käyttää	VERB	_	Mood=Ind|Tense=Past|VerbForm=Fin|Voice=Pass	3	conj	3:conj	_
+12	suuressa	suuri	ADJ	_	Case=Ine|Degree=Pos|Number=Sing	13	amod	13:amod	_
+13	osassa	osa	NOUN	_	Case=Ine|Number=Sing	11	obl	11:obl	_
+14	instituutin	instituutti	NOUN	_	Case=Gen|Number=Sing	16	nmod:poss	16:nmod:poss	_
+15	myöhemmistä	myöhä	ADJ	_	Case=Ela|Degree=Cmp|Number=Plur	16	amod	16:amod	_
+16	tutkimuksista	tutkimus	NOUN	_	Case=Ela|Number=Plur	13	nmod	13:nmod	SpaceAfter=No
+17	.	.	PUNCT	_	_	3	punct	3:punct	_
+
+# sent_id = n01109022
+# parallel_id = pud/n01109022
+# text = Vai onko se kallis normi tai ennakkomaksuhinta?
+# text_en = Or is it an expensive standard or prepayment tariff?
+1	Vai	vai	CCONJ	_	_	5	cc	5:cc	_
+2	onko	olla	AUX	_	Clitic=Ko|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	5	cop	5:cop	_
+3	se	se	PRON	_	Case=Nom|Number=Sing|PronType=Dem	5	nsubj:cop	5:nsubj:cop	_
+4	kallis	kallis	ADJ	_	Case=Nom|Degree=Pos|Number=Sing	5	amod	5:amod	_
+5	normi	normi	NOUN	_	Case=Nom|Number=Sing	0	root	0:root	_
+6	tai	tai	CCONJ	_	_	7	cc	7:cc	_
+7	ennakkomaksuhinta	ennakko#maksu#hinta	NOUN	_	Case=Nom|Number=Sing	5	conj	5:conj	SpaceAfter=No
+8	?	?	PUNCT	_	_	5	punct	5:punct	_
+
+# sent_id = n01034060
+# parallel_id = pud/n01034060
+# text = Trudeau esittää tuon kutsun Yhdysvaltain 45. presidentille, kuka hän sitten onkaan.
+# text_en = Trudeau will extend that invitation to the 45th president of the United States, whoever he or she may be.
+1	Trudeau	Trudeau	PROPN	_	Case=Nom|Number=Sing	2	nsubj	2:nsubj	_
+2	esittää	esittää	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	0:root	_
+3	tuon	tuo	PRON	_	Case=Gen|Number=Sing|PronType=Dem	4	det	4:det	_
+4	kutsun	kutsu	NOUN	_	Case=Gen|Derivation=U|Number=Sing	2	obj	2:obj	_
+5	Yhdysvaltain	Yhdysvallat	PROPN	_	Case=Gen|Number=Plur	7	nmod:poss	7:nmod:poss	_
+6	45.	45.	ADJ	_	NumType=Ord	7	amod	7:amod	_
+7	presidentille	presidentti	NOUN	_	Case=All|Number=Sing	2	obl	2:obl	SpaceAfter=No
+8	,	,	PUNCT	_	_	9	punct	9:punct	_
+9	kuka	kuka	PRON	_	Case=Nom|Number=Sing|PronType=Int	2	ccomp	2:ccomp	_
+10	hän	hän	PRON	_	Case=Nom|Number=Sing|Person=3|PronType=Prs	9	nsubj:cop	9:nsubj:cop	_
+11	sitten	sitten	ADV	_	_	9	advmod	9:advmod	_
+12	onkaan	olla	AUX	_	Clitic=Kaan|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	9	cop	9:cop	SpaceAfter=No
+13	.	.	PUNCT	_	_	2	punct	2:punct	_
+
+# newdoc id = w01066
+# sent_id = w01066003
+# parallel_id = pud/w01066003
+# text = Thaimaalaisiin syntymätodistuksiin merkitään syntymän päivämäärä, kuukausi ja aika, joita seuraavat viikonpäivä, kuukalenterin mukainen päivä sekä soveltuva horoskooppieläin.
+# text_en = Thai birth certificates record the date, month and time of birth, followed by the day of the week, lunar date, and the applicable zodiac animal name.
+1	Thaimaalaisiin	thaimaalainen	ADJ	_	Case=Ill|Degree=Pos|Derivation=Lainen|Number=Plur	2	amod	2:amod	_
+2	syntymätodistuksiin	syntymä#todistus	NOUN	_	Case=Ill|Number=Plur	3	obl	3:obl	_
+3	merkitään	merkitä	VERB	_	Mood=Ind|Tense=Pres|VerbForm=Fin|Voice=Pass	0	root	0:root	_
+4	syntymän	syntymä	NOUN	_	Case=Gen|Number=Sing	5	nmod:poss	5:nmod:poss	_
+5	päivämäärä	päivä#määrä	NOUN	_	Case=Nom|Number=Sing	3	obj	3:obj	SpaceAfter=No
+6	,	,	PUNCT	_	_	7	punct	7:punct	_
+7	kuukausi	kuukausi	NOUN	_	Case=Nom|Number=Sing	5	conj	5:conj	_
+8	ja	ja	CCONJ	_	_	9	cc	9:cc	_
+9	aika	aika	NOUN	_	Case=Nom|Number=Sing	5	conj	5:conj	SpaceAfter=No
+10	,	,	PUNCT	_	_	12	punct	12:punct	_
+11	joita	joka	PRON	_	Case=Par|Number=Plur|PronType=Rel	12	obj	12:obj	_
+12	seuraavat	seurata	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	5	acl:relcl	5:acl:relcl	_
+13	viikonpäivä	viikon#päivä	NOUN	_	Case=Nom|Number=Sing	12	nsubj	12:nsubj	SpaceAfter=No
+14	,	,	PUNCT	_	_	17	punct	17:punct	_
+15	kuukalenterin	kuu#kalenteri	NOUN	_	Case=Gen|Number=Sing	16	nmod:poss	16:nmod:poss	_
+16	mukainen	mukainen	ADJ	_	Case=Nom|Degree=Pos|Derivation=Inen|Number=Sing	17	amod	17:amod	_
+17	päivä	päivä	NOUN	_	Case=Nom|Number=Sing	13	conj	13:conj	_
+18	sekä	sekä	CCONJ	_	_	20	cc	20:cc	_
+19	soveltuva	soveltua	VERB	_	Case=Nom|Number=Sing|PartForm=Pres|VerbForm=Part|Voice=Act	20	acl	20:acl	_
+20	horoskooppieläin	horoskooppi#eläin	NOUN	_	Case=Nom|Number=Sing	13	conj	13:conj	SpaceAfter=No
+21	.	.	PUNCT	_	_	3	punct	3:punct	_
+
+# sent_id = w01105056
+# parallel_id = pud/w01105056
+# text = Järjestelmä oli yksinkertainen, suora ja toimi hyvin myös aiemmin tottumattomien lentäjien kanssa.
+# text_en = The system was simple, direct, and worked well, even with previously untrained pilots.
+1	Järjestelmä	järjestelmä	NOUN	_	Case=Nom|Number=Sing	3	nsubj:cop	3:nsubj:cop	_
+2	oli	olla	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	3	cop	3:cop	_
+3	yksinkertainen	yksinkertainen	ADJ	_	Case=Nom|Degree=Pos|Derivation=Inen|Number=Sing	0	root	0:root	SpaceAfter=No
+4	,	,	PUNCT	_	_	5	punct	5:punct	_
+5	suora	suora	NOUN	_	Case=Nom|Number=Sing	3	conj	3:conj	_
+6	ja	ja	CCONJ	_	_	7	cc	7:cc	_
+7	toimi	toimia	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	3	conj	3:conj	_
+8	hyvin	hyvin	ADV	_	_	7	advmod	7:advmod	_
+9	myös	myös	ADV	_	_	7	advmod	7:advmod	_
+10	aiemmin	aiemmin	ADV	_	_	11	advmod	11:advmod	_
+11	tottumattomien	tottumaton	ADJ	_	Case=Gen|Degree=Pos|Derivation=Ton|Number=Plur	12	amod	12:amod	_
+12	lentäjien	lentäjä	NOUN	_	Case=Gen|Derivation=Ja|Number=Plur	7	obl	7:obl	_
+13	kanssa	kanssa	ADP	_	AdpType=Post	12	case	12:case	SpaceAfter=No
+14	.	.	PUNCT	_	_	3	punct	3:punct	_
+
+# newdoc id = w01048
+# sent_id = w01048027
+# parallel_id = pud/w01048027
+# text = 1350-luvulla kuningas Gongmin oli viimein vapaa uudistamaan Goryeon hallinnon, kun Yuan-dynastia alkoi murentua.
+# text_en = In the 1350s, King Gongmin was free at last to reform the Goryeo government when the Yuan dynasty began to crumble.
+1	1350-luvulla	1350#luku	NOUN	_	Case=Ade|Number=Sing	6	obl	6:obl	_
+2	kuningas	kuningas	NOUN	_	Case=Nom|Number=Sing	3	compound:nn	3:compound:nn	_
+3	Gongmin	Gongmin	PROPN	_	Case=Nom|Number=Sing	6	nsubj:cop	6:nsubj:cop	_
+4	oli	olla	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	6	cop	6:cop	_
+5	viimein	viimein	ADV	_	_	6	advmod	6:advmod	_
+6	vapaa	vapaa	ADJ	_	Case=Nom|Degree=Pos|Number=Sing	0	root	0:root	_
+7	uudistamaan	uudistaa	VERB	_	Case=Ill|InfForm=3|Number=Sing|VerbForm=Inf|Voice=Act	6	xcomp	6:xcomp	_
+8	Goryeon	Goryeo	PROPN	_	Case=Gen|Number=Sing	9	nmod:poss	9:nmod:poss	_
+9	hallinnon	hallinto	NOUN	_	Case=Gen|Number=Sing	7	obj	7:obj	SpaceAfter=No
+10	,	,	PUNCT	_	_	14	punct	14:punct	_
+11	kun	kun	SCONJ	_	_	14	mark	14:mark	_
+12	Yuan	Yuan	PROPN	_	Case=Nom|Number=Sing	13	compound:nn	13:compound:nn	SpaceAfter=No
+13	-dynastia	dynastia	NOUN	_	Case=Nom|Number=Sing	14	nsubj	14:nsubj	_
+14	alkoi	alkaa	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	6	advcl	6:advcl	_
+15	murentua	murentua	VERB	_	InfForm=1|Number=Sing|VerbForm=Inf|Voice=Act	14	xcomp	14:xcomp	SpaceAfter=No
+16	.	.	PUNCT	_	_	6	punct	6:punct	_
+
+# newdoc id = w05001
+# sent_id = w05001026
+# parallel_id = pud/w05001026
+# text = 1900-luvulla, vuosien 1904 ja 1914 välillä, Antonio Gaudí sai aikaan muutoksen, joka kesti kymmenen vuotta.
+# text_en = In the 20th century, between 1904 and 1914, Antonio Gaudí brought about a reform that lasted ten years.
+1	1900-luvulla	1900#luku	NOUN	_	Case=Ade|Number=Sing	11	obl	11:obl	SpaceAfter=No
+2	,	,	PUNCT	_	_	3	punct	3:punct	_
+3	vuosien	vuosi	NOUN	_	Case=Gen|Number=Plur	1	nmod	1:nmod	_
+4	1904	1904	NUM	_	NumType=Card	3	nummod	3:nummod	_
+5	ja	ja	CCONJ	_	_	6	cc	6:cc	_
+6	1914	1914	NUM	_	NumType=Card	4	conj	4:conj	_
+7	välillä	välillä	ADP	_	AdpType=Post	3	case	3:case	SpaceAfter=No
+8	,	,	PUNCT	_	_	3	punct	3:punct	_
+9	Antonio	Antonio	PROPN	_	Case=Nom|Number=Sing	11	nsubj	11:nsubj	_
+10	Gaudí	Gaudí	PROPN	_	Case=Nom|Number=Sing	9	flat:name	9:flat:name	_
+11	sai	saada	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	0:root	_
+12	aikaan	aika	NOUN	_	Case=Ill|Number=Sing	11	compound:prt	11:compound:prt	_
+13	muutoksen	muutos	NOUN	_	Case=Gen|Number=Sing	11	obj	11:obj	SpaceAfter=No
+14	,	,	PUNCT	_	_	16	punct	16:punct	_
+15	joka	joka	PRON	_	Case=Nom|Number=Sing|PronType=Rel	16	nsubj	16:nsubj	_
+16	kesti	kestää	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	13	acl:relcl	13:acl:relcl	_
+17	kymmenen	kymmenen	NUM	_	Case=Nom|Number=Sing|NumType=Card	18	nummod	18:nummod	_
+18	vuotta	vuosi	NOUN	_	Case=Par|Number=Sing	16	obj	16:obj	SpaceAfter=No
+19	.	.	PUNCT	_	_	11	punct	11:punct	_
+
+# newdoc id = w03009
+# sent_id = w03009029
+# parallel_id = pud/w03009029
+# text = Nämä koulut, jotka rahoitettiin täysin Bernard Tapien omilla rahoilla, suljettiin vuonna 1994, kun hänet julistettiin konkurssiin.
+# text_en = Financed entirely with Bernard Tapie's own money, these schools were closed in 1994 when he was declared bankrupt.
+1	Nämä	tämä	PRON	_	Case=Nom|Number=Plur|PronType=Dem	2	det	2:det	_
+2	koulut	koulu	NOUN	_	Case=Nom|Number=Plur	12	obj	12:obj	SpaceAfter=No
+3	,	,	PUNCT	_	_	5	punct	5:punct	_
+4	jotka	joka	PRON	_	Case=Nom|Number=Plur|PronType=Rel	5	obj	5:obj	_
+5	rahoitettiin	rahoittaa	VERB	_	Mood=Ind|Tense=Past|VerbForm=Fin|Voice=Pass	2	acl:relcl	2:acl:relcl	_
+6	täysin	täysin	ADV	_	_	10	advmod	10:advmod	_
+7	Bernard	Bernard	PROPN	_	Case=Nom|Number=Sing	10	nmod:poss	10:nmod:poss	_
+8	Tapien	Tapie	PROPN	_	Case=Gen|Number=Plur	7	flat:name	7:flat:name	_
+9	omilla	oma	ADJ	_	Case=Ade|Degree=Pos|Number=Plur	10	amod	10:amod	_
+10	rahoilla	raha	NOUN	_	Case=Ade|Number=Plur	5	obl	5:obl	SpaceAfter=No
+11	,	,	PUNCT	_	_	5	punct	5:punct	_
+12	suljettiin	sulkea	VERB	_	Mood=Ind|Tense=Past|VerbForm=Fin|Voice=Pass	0	root	0:root	_
+13	vuonna	vuosi	NOUN	_	Case=Ess|Number=Sing	12	obl	12:obl	_
+14	1994	1994	NUM	_	NumType=Card	13	nummod	13:nummod	SpaceAfter=No
+15	,	,	PUNCT	_	_	18	punct	18:punct	_
+16	kun	kun	SCONJ	_	_	18	mark	18:mark	_
+17	hänet	hän	PRON	_	Case=Acc|Number=Sing|Person=3|PronType=Prs	18	obj	18:obj	_
+18	julistettiin	julistaa	VERB	_	Mood=Ind|Tense=Past|VerbForm=Fin|Voice=Pass	12	advcl	12:advcl	_
+19	konkurssiin	konkurssi	NOUN	_	Case=Ill|Number=Sing	18	obl	18:obl	SpaceAfter=No
+20	.	.	PUNCT	_	_	12	punct	12:punct	_
+
+# newdoc id = n01016
+# sent_id = n01016014
+# parallel_id = pud/n01016014
+# text = Eteläkorealainen yritys uskoi ensin, että syynä oli akkuvika, ja vaihtoi itse valmistamansa komponentin kolmannen osapuolen akkuun.
+# text_en = The South Korean company initially thought a battery fault was to blame, and switched its own component for a third-party power cell.
+1	Eteläkorealainen	etelä#korealainen	ADJ	_	Case=Nom|Degree=Pos|Derivation=Lainen|Number=Sing	2	amod	2:amod	_
+2	yritys	yritys	NOUN	_	Case=Nom|Number=Sing	3	nsubj	3:nsubj	_
+3	uskoi	uskoa	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	0:root	_
+4	ensin	ensin	ADV	_	_	3	advmod	3:advmod	SpaceAfter=No
+5	,	,	PUNCT	_	_	7	punct	7:punct	_
+6	että	että	SCONJ	_	_	7	mark	7:mark	_
+7	syynä	syy	NOUN	_	Case=Ess|Number=Sing	3	ccomp	3:ccomp	_
+8	oli	olla	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	7	cop	7:cop	_
+9	akkuvika	akku#vika	NOUN	_	Case=Nom|Number=Sing	7	nsubj:cop	7:nsubj:cop	SpaceAfter=No
+10	,	,	PUNCT	_	_	7	punct	7:punct	_
+11	ja	ja	CCONJ	_	_	12	cc	12:cc	_
+12	vaihtoi	vaihtaa	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	3	conj	3:conj	_
+13	itse	itse	ADV	_	_	14	advmod	14:advmod	_
+14	valmistamansa	valmistaa	VERB	_	Case=Gen|Number=Sing|PartForm=Agt|Person[psor]=3|VerbForm=Part|Voice=Act	15	acl	15:acl	_
+15	komponentin	komponentti	NOUN	_	Case=Gen|Number=Sing	12	obj	12:obj	_
+16	kolmannen	kolmas	ADJ	_	Case=Gen|Number=Sing|NumType=Ord	17	amod	17:amod	_
+17	osapuolen	osapuoli	NOUN	_	Case=Gen|Number=Sing	18	nmod:poss	18:nmod:poss	_
+18	akkuun	akku	NOUN	_	Case=Ill|Number=Sing	12	obl	12:obl	SpaceAfter=No
+19	.	.	PUNCT	_	_	3	punct	3:punct	_
+
+# sent_id = w01003056
+# parallel_id = pud/w01003056
+# text = Graniittisaariin kuuluvat Seychellit ja Tioman, sekä tuliperäiset saaret kuten Saint Helena.
+# text_en = Granite islands include Seychelles and Tioman and volcanic islands such as Saint Helena.
+1	Graniittisaariin	Graniittisaaret	PROPN	_	Case=Ill|Number=Plur	2	obl	2:obl	_
+2	kuuluvat	kuulua	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	0:root	_
+3	Seychellit	Seychellit	PROPN	_	Case=Nom|Number=Plur	2	nsubj	2:nsubj	_
+4	ja	ja	CCONJ	_	_	5	cc	5:cc	_
+5	Tioman	Tioman	PROPN	_	Case=Nom|Number=Sing	3	conj	3:conj	SpaceAfter=No
+6	,	,	PUNCT	_	_	9	punct	9:punct	_
+7	sekä	sekä	CCONJ	_	_	9	cc	9:cc	_
+8	tuliperäiset	tuli#peräinen	ADJ	_	Case=Nom|Degree=Pos|Derivation=Inen|Number=Plur	9	amod	9:amod	_
+9	saaret	saari	NOUN	_	Case=Nom|Number=Plur	3	conj	3:conj	_
+10	kuten	kuten	ADV	_	_	11	advmod	11:advmod	_
+11	Saint	Saint	PROPN	_	Case=Nom|Number=Sing	9	appos	9:appos	_
+12	Helena	Helena	PROPN	_	Case=Nom|Number=Sing	11	flat:name	11:flat:name	SpaceAfter=No
+13	.	.	PUNCT	_	_	2	punct	2:punct	_
+
+# newdoc id = n04010
+# sent_id = n04010006
+# parallel_id = pud/n04010006
+# text = Vastavuoroisesti Uber saa miljardin dollarin sijoituksen ja paikan kiinalaisyrityksen johtokunnassa.
+# text_en = In return, Uber will receive a billion dollar investment and a seat on the board of directors of the Chinese company.
+1	Vastavuoroisesti	vasta#vuoroisesti	ADV	_	Derivation=Sti	3	advmod	3:advmod	_
+2	Uber	Uber	PROPN	_	Case=Nom|Number=Sing	3	nsubj	3:nsubj	_
+3	saa	saada	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	0:root	_
+4	miljardin	miljardi	NUM	_	Case=Gen|Number=Sing|NumType=Card	5	nummod	5:nummod	_
+5	dollarin	dollari	NOUN	_	Case=Gen|Number=Sing	6	nmod:poss	6:nmod:poss	_
+6	sijoituksen	sijoitus	NOUN	_	Case=Gen|Number=Sing	3	obj	3:obj	_
+7	ja	ja	CCONJ	_	_	8	cc	8:cc	_
+8	paikan	paikka	NOUN	_	Case=Gen|Number=Sing	6	conj	6:conj	_
+9	kiinalaisyrityksen	kiinalais#yritys	NOUN	_	Case=Gen|Number=Sing	10	nmod:poss	10:nmod:poss	_
+10	johtokunnassa	johto#kunta	NOUN	_	Case=Ine|Number=Sing	8	nmod	8:nmod	SpaceAfter=No
+11	.	.	PUNCT	_	_	3	punct	3:punct	_
+
+# sent_id = w01108063
+# parallel_id = pud/w01108063
+# text = Maaliskuun 10. päivänä vuonna 1896 Herzlin luona vieraili pastori William Hechler, joka oli Britannian suurlähetystön anglikaanipappi.
+# text_en = On March 10, 1896, Herzl was visited by Reverend William Hechler, the Anglican minister to the British Embassy.
+1	Maaliskuun	maaliskuu	NOUN	_	Case=Gen|Number=Sing	8	obl	8:obl	_
+2	10.	10.	ADJ	_	NumType=Ord	1	flat	1:flat	_
+3	päivänä	päivä	NOUN	_	Case=Ess|Number=Sing	1	flat	1:flat	_
+4	vuonna	vuosi	NOUN	_	Case=Ess|Number=Sing	1	flat	1:flat	_
+5	1896	1896	NUM	_	NumType=Card	1	flat	1:flat	_
+6	Herzlin	Herzl	PROPN	_	Case=Gen|Number=Sing	8	obl	8:obl	_
+7	luona	luona	ADP	_	AdpType=Post	6	case	6:case	_
+8	vieraili	vierailla	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	0:root	_
+9	pastori	pastori	NOUN	_	Case=Nom|Number=Sing	10	compound:nn	10:compound:nn	_
+10	William	William	PROPN	_	Case=Nom|Number=Sing	8	nsubj	8:nsubj	_
+11	Hechler	Hechler	PROPN	_	Case=Nom|Number=Sing	10	flat:name	10:flat:name	SpaceAfter=No
+12	,	,	PUNCT	_	_	17	punct	17:punct	_
+13	joka	joka	PRON	_	Case=Nom|Number=Sing|PronType=Rel	17	nsubj:cop	17:nsubj:cop	_
+14	oli	olla	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	17	cop	17:cop	_
+15	Britannian	Britannia	PROPN	_	Case=Gen|Number=Sing	16	nmod:poss	16:nmod:poss	_
+16	suurlähetystön	suur#lähetystö	NOUN	_	Case=Gen|Number=Sing	17	nmod:poss	17:nmod:poss	_
+17	anglikaanipappi	anglikaani#pappi	NOUN	_	Case=Nom|Number=Sing	10	acl:relcl	10:acl:relcl	SpaceAfter=No
+18	.	.	PUNCT	_	_	8	punct	8:punct	_
+
+# sent_id = n02078011
+# parallel_id = pud/n02078011
+# text = Töytäystä odotetaan kukoistavista kiinteistömarkkinoista ja liittovaltion lisääntyvistä kuluista.
+# text_en = One expects a bump from the booming real estate market and increasing federal expenditures.
+1	Töytäystä	töytäys	NOUN	_	Case=Par|Number=Sing	2	obj	2:obj	_
+2	odotetaan	odottaa	VERB	_	Mood=Ind|Tense=Pres|VerbForm=Fin|Voice=Pass	0	root	0:root	_
+3	kukoistavista	kukoistaa	VERB	_	Case=Ela|Number=Plur|PartForm=Pres|VerbForm=Part|Voice=Act	4	acl	4:acl	_
+4	kiinteistömarkkinoista	kiinteistö#markkinat	NOUN	_	Case=Ela|Number=Plur	2	obl	2:obl	_
+5	ja	ja	CCONJ	_	_	8	cc	8:cc	_
+6	liittovaltion	liitto#valtio	NOUN	_	Case=Gen|Number=Sing	8	nmod:poss	8:nmod:poss	_
+7	lisääntyvistä	lisääntyä	VERB	_	Case=Ela|Number=Plur|PartForm=Pres|VerbForm=Part|Voice=Act	8	acl	8:acl	_
+8	kuluista	kulu	NOUN	_	Case=Ela|Derivation=U|Number=Plur	4	conj	4:conj	SpaceAfter=No
+9	.	.	PUNCT	_	_	2	punct	2:punct	_
+
+# newdoc id = w01051
+# sent_id = w01051032
+# parallel_id = pud/w01051032
+# text = Ramses II teki vakavan taktisen virheen kiirehtiessään vangitsemaan Kadeshia.
+# text_en = In his haste to capture Kadesh, Ramesses II committed a major tactical error.
+1	Ramses	Ramses	PROPN	_	Case=Nom|Number=Sing	3	nsubj	3:nsubj	_
+2	II	II	ADJ	_	NumType=Ord	1	flat:name	1:flat:name	_
+3	teki	tehdä	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	0:root	_
+4	vakavan	vakava	ADJ	_	Case=Gen|Degree=Pos|Number=Sing	6	amod	6:amod	_
+5	taktisen	taktinen	ADJ	_	Case=Gen|Degree=Pos|Derivation=Inen|Number=Sing	6	amod	6:amod	_
+6	virheen	virhe	NOUN	_	Case=Gen|Number=Sing	3	obj	3:obj	_
+7	kiirehtiessään	kiirehtiä	VERB	_	Case=Ine|InfForm=2|Number=Sing|Person[psor]=3|VerbForm=Inf|Voice=Act	3	advcl	3:advcl	_
+8	vangitsemaan	vangita	VERB	_	Case=Ill|InfForm=3|Number=Sing|VerbForm=Inf|Voice=Act	7	xcomp	7:xcomp	_
+9	Kadeshia	Kadesh	PROPN	_	Case=Par|Number=Sing	8	obj	8:obj	SpaceAfter=No
+10	.	.	PUNCT	_	_	3	punct	3:punct	_
+
+# sent_id = n01002032
+# parallel_id = pud/n01002032
+# text = ”En haluaisi painostaa teitä, mutta tasavallan kohtalo lepää teidän hartioillanne”, hän kertoi North Carolina University -yliopiston urheilukentälle kerääntyneelle yleisölle.
+# text_en = “So I hate to put a little pressure on you, but the fate of the republic rests on your shoulders,” he told the crowd gathered on a sports field at the University of North Carolina.
+1	”	”	PUNCT	_	_	3	punct	3:punct	SpaceAfter=No
+2	En	ei	AUX	_	Number=Sing|Person=1|Polarity=Neg|VerbForm=Fin|Voice=Act	3	aux	3:aux	_
+3	haluaisi	haluta	VERB	_	Connegative=Yes|Mood=Cnd|VerbForm=Fin	0	root	0:root	_
+4	painostaa	painostaa	VERB	_	InfForm=1|Number=Sing|VerbForm=Inf|Voice=Act	3	xcomp	3:xcomp	_
+5	teitä	sinä	PRON	_	Case=Par|Number=Plur|Person=2|PronType=Prs	4	obj	4:obj	SpaceAfter=No
+6	,	,	PUNCT	_	_	10	punct	10:punct	_
+7	mutta	mutta	CCONJ	_	_	10	cc	10:cc	_
+8	tasavallan	tasa#valta	NOUN	_	Case=Gen|Number=Sing	9	nmod:poss	9:nmod:poss	_
+9	kohtalo	kohtalo	NOUN	_	Case=Nom|Number=Sing	10	nsubj	10:nsubj	_
+10	lepää	levätä	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	conj	3:conj	_
+11	teidän	sinä	PRON	_	Case=Gen|Number=Plur|Person=2|PronType=Prs	12	nmod:poss	12:nmod:poss	_
+12	hartioillanne	hartia	NOUN	_	Case=Ade|Number=Plur|Number[psor]=Plur|Person[psor]=2	10	obl	10:obl	SpaceAfter=No
+13	”	”	PUNCT	_	_	3	punct	3:punct	SpaceAfter=No
+14	,	,	PUNCT	_	_	16	punct	16:punct	_
+15	hän	hän	PRON	_	Case=Nom|Number=Sing|Person=3|PronType=Prs	16	nsubj	16:nsubj	_
+16	kertoi	kertoa	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	3	parataxis	3:parataxis	_
+17	North	North	PROPN	_	Case=Nom|Number=Sing	20	compound:nn	20:compound:nn	_
+18	Carolina	Carolina	PROPN	_	Case=Nom|Number=Sing	17	flat:name	17:flat:name	_
+19	University	University	PROPN	_	Case=Nom|Number=Sing	17	flat:name	17:flat:name	_
+20	-yliopiston	yli#opisto	NOUN	_	Case=Gen|Number=Sing	21	nmod:poss	21:nmod:poss	_
+21	urheilukentälle	urheilu#kenttä	NOUN	_	Case=All|Number=Sing	22	obl	22:obl	_
+22	kerääntyneelle	kerääntyä	VERB	_	Case=All|Number=Sing|PartForm=Past|VerbForm=Part|Voice=Act	23	acl	23:acl	_
+23	yleisölle	yleisö	NOUN	_	Case=All|Number=Sing	16	obl	16:obl	SpaceAfter=No
+24	.	.	PUNCT	_	_	3	punct	3:punct	_
+
+# newdoc id = n01066
+# sent_id = n01066045
+# parallel_id = pud/n01066045
+# text = Vuonna 2010 järjestö julkaisi ladotun version Zettels Traum -kirjasta siten poistaen tutustumiskynnyksen niiltä, jotka suhtautuivat karsaasti valokuva-offsetpainetun version vedosmaisuuteen.
+# text_en = In 2010, the foundation released a typeset edition of “Zettel’s Traum,” removing the bar to entry for those who balked at the draft-like feel of the photo-offset.
+1	Vuonna	vuosi	NOUN	_	Case=Ess|Number=Sing	4	obl	4:obl	_
+2	2010	2010	NUM	_	NumType=Card	1	nummod	1:nummod	_
+3	järjestö	järjestö	NOUN	_	Case=Nom|Number=Sing	4	nsubj	4:nsubj	_
+4	julkaisi	julkaista	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	0:root	_
+5	ladotun	latoa	VERB	_	Case=Gen|Number=Sing|PartForm=Past|VerbForm=Part|Voice=Pass	6	acl	6:acl	_
+6	version	versio	NOUN	_	Case=Gen|Number=Sing	4	obj	4:obj	_
+7	Zettels	Zettels	PROPN	_	Case=Nom|Number=Sing	9	compound:nn	9:compound:nn	_
+8	Traum	Traum	PROPN	_	Case=Nom|Number=Sing	7	flat:name	7:flat:name	_
+9	-kirjasta	kirja	NOUN	_	Case=Ela|Number=Sing	6	nmod	6:nmod	_
+10	siten	siten	ADV	_	_	11	advmod	11:advmod	_
+11	poistaen	poistaa	VERB	_	Case=Ins|InfForm=2|Number=Sing|VerbForm=Inf|Voice=Act	4	advcl	4:advcl	_
+12	tutustumiskynnyksen	tutustumis#kynnys	NOUN	_	Case=Gen|Number=Sing	11	obj	11:obj	_
+13	niiltä	se	PRON	_	Case=Abl|Number=Plur|PronType=Dem	11	obl	11:obl	SpaceAfter=No
+14	,	,	PUNCT	_	_	16	punct	16:punct	_
+15	jotka	joka	PRON	_	Case=Nom|Number=Plur|PronType=Rel	16	nsubj	16:nsubj	_
+16	suhtautuivat	suhtautua	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	13	acl:relcl	13:acl:relcl	_
+17	karsaasti	karsaasti	ADV	_	_	16	advmod	16:advmod	_
+18	valokuva-offsetpainetun	valo#kuva#offset#painaa	VERB	_	Case=Gen|Number=Sing|PartForm=Past|VerbForm=Part|Voice=Pass	19	acl	19:acl	_
+19	version	versio	NOUN	_	Case=Gen|Number=Sing	20	nmod:poss	20:nmod:poss	_
+20	vedosmaisuuteen	vedosmaisuus	NOUN	_	Case=Ill|Derivation=Inen,Vs|Number=Sing	16	obl	16:obl	SpaceAfter=No
+21	.	.	PUNCT	_	_	4	punct	4:punct	_
+
+# sent_id = w02019085
+# parallel_id = pud/w02019085
+# text = Seuraavana vuonna, 1977, hänelle myönnettiin American Friendship Medal -kunnianosoitus osoituksena hänen kustantamonsa ystävällisestä suhtautumisesta USA:han.
+# text_en = In the following year, 1977, he received the distinction of the American Friendship Medal for the friendly position of his press toward the USA.
+1	Seuraavana	seuraava	ADJ	_	Case=Ess|Degree=Pos|Number=Sing	2	amod	2:amod	_
+2	vuonna	vuosi	NOUN	_	Case=Ess|Number=Sing	7	obl	7:obl	SpaceAfter=No
+3	,	,	PUNCT	_	_	4	punct	4:punct	_
+4	1977	1977	NUM	_	NumType=Card	2	appos	2:appos	SpaceAfter=No
+5	,	,	PUNCT	_	_	4	punct	4:punct	_
+6	hänelle	hän	PRON	_	Case=All|Number=Sing|Person=3|PronType=Prs	7	obl	7:obl	_
+7	myönnettiin	myöntää	VERB	_	Mood=Ind|Tense=Past|VerbForm=Fin|Voice=Pass	0	root	0:root	_
+8	American	American	PROPN	_	Case=Nom|Number=Sing	11	compound:nn	11:compound:nn	_
+9	Friendship	Friendship	PROPN	_	Case=Nom|Number=Sing	8	flat:name	8:flat:name	_
+10	Medal	Medal	PROPN	_	Case=Nom|Number=Sing	8	flat:name	8:flat:name	_
+11	-kunnianosoitus	kunnian#osoitus	NOUN	_	Case=Nom|Number=Sing	7	obj	7:obj	_
+12	osoituksena	osoitus	NOUN	_	Case=Ess|Number=Sing	7	obl	7:obl	_
+13	hänen	hän	PRON	_	Case=Gen|Number=Sing|Person=3|PronType=Prs	14	nmod:poss	14:nmod:poss	_
+14	kustantamonsa	kustantamo	NOUN	_	Case=Gen|Number=Sing|Person[psor]=3	16	nmod:gsubj	16:nmod:gsubj	_
+15	ystävällisestä	ystävällinen	ADJ	_	Case=Ela|Degree=Pos|Derivation=Llinen|Number=Sing	16	amod	16:amod	_
+16	suhtautumisesta	suhtautuminen	NOUN	_	Case=Ela|Derivation=Minen|Number=Sing	12	nmod	12:nmod	_
+17	USA:han	USA	NOUN	_	Abbr=Yes|Case=Ill|Number=Sing	16	nmod	16:nmod	SpaceAfter=No
+18	.	.	PUNCT	_	_	7	punct	7:punct	_
+
+# sent_id = n01029014
+# parallel_id = pud/n01029014
+# text = Aiemmin tänä vuonna Seagalille myönnettiin Serbian kansalaisuus sen jälkeen, kun hän oli tarjoutunut perustamaan kamppailulajikoulun maan pääkaupunkiin Belgradiin.
+# text_en = Earlier this year Seagal was given Serbian nationality after offering to set up a martial arts school in the capital Belgrade.
+1	Aiemmin	aiemmin	ADV	_	_	3	advmod	3:advmod	_
+2	tänä	tämä	PRON	_	Case=Ess|Number=Sing|PronType=Dem	3	det	3:det	_
+3	vuonna	vuosi	NOUN	_	Case=Ess|Number=Sing	5	obl	5:obl	_
+4	Seagalille	Seagal	PROPN	_	Case=All|Number=Sing	5	obl	5:obl	_
+5	myönnettiin	myöntää	VERB	_	Mood=Ind|Tense=Past|VerbForm=Fin|Voice=Pass	0	root	0:root	_
+6	Serbian	Serbia	PROPN	_	Case=Gen|Number=Sing	7	nmod:poss	7:nmod:poss	_
+7	kansalaisuus	kansalaisuus	NOUN	_	Case=Nom|Derivation=Lainen,Vs|Number=Sing	5	obj	5:obj	_
+8	sen	se	PRON	_	Case=Gen|Number=Sing|PronType=Dem	14	obl	14:obl	_
+9	jälkeen	jälkeen	ADP	_	AdpType=Post	8	case	8:case	SpaceAfter=No
+10	,	,	PUNCT	_	_	14	punct	14:punct	_
+11	kun	kun	SCONJ	_	_	14	mark	14:mark	_
+12	hän	hän	PRON	_	Case=Nom|Number=Sing|Person=3|PronType=Prs	14	nsubj	14:nsubj	_
+13	oli	olla	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	14	aux	14:aux	_
+14	tarjoutunut	tarjoutua	VERB	_	Case=Nom|Number=Sing|PartForm=Past|VerbForm=Part|Voice=Act	5	advcl	5:advcl	_
+15	perustamaan	perustaa	VERB	_	Case=Ill|InfForm=3|Number=Sing|VerbForm=Inf|Voice=Act	14	xcomp	14:xcomp	_
+16	kamppailulajikoulun	kamppailu#laji#koulu	NOUN	_	Case=Gen|Number=Sing	15	obj	15:obj	_
+17	maan	maa	NOUN	_	Case=Gen|Number=Sing	18	nmod:poss	18:nmod:poss	_
+18	pääkaupunkiin	pää#kaupunki	NOUN	_	Case=Ill|Number=Sing	15	obl	15:obl	_
+19	Belgradiin	Belgrad	PROPN	_	Case=Ill|Number=Sing	18	appos	18:appos	SpaceAfter=No
+20	.	.	PUNCT	_	_	5	punct	5:punct	_
+
+# newdoc id = w01147
+# sent_id = w01147010
+# parallel_id = pud/w01147010
+# text = Pebe muutti perheen Tennesseen Nashvilleen vuonna 1991, kun hän oli varmistanut uuden julkaisusopimuksen lauluilleen.
+# text_en = Pebe moved the family to Nashville, Tennessee, in 1991 after securing a new publishing deal for her songwriting.
+1	Pebe	Pebe	PROPN	_	Case=Nom|Number=Sing	2	nsubj	2:nsubj	_
+2	muutti	muuttaa	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	0:root	_
+3	perheen	perhe	NOUN	_	Case=Gen|Number=Sing	2	obj	2:obj	_
+4	Tennesseen	Tennessee	PROPN	_	Case=Gen|Number=Sing	5	nmod:poss	5:nmod:poss	_
+5	Nashvilleen	Nashville	PROPN	_	Case=Ill|Number=Sing	2	obl	2:obl	_
+6	vuonna	vuosi	NOUN	_	Case=Ess|Number=Sing	2	obl	2:obl	_
+7	1991	1991	NUM	_	NumType=Card	6	nummod	6:nummod	SpaceAfter=No
+8	,	,	PUNCT	_	_	12	punct	12:punct	_
+9	kun	kun	SCONJ	_	_	12	mark	12:mark	_
+10	hän	hän	PRON	_	Case=Nom|Number=Sing|Person=3|PronType=Prs	12	nsubj	12:nsubj	_
+11	oli	olla	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	12	aux	12:aux	_
+12	varmistanut	varmistaa	VERB	_	Case=Nom|Number=Sing|PartForm=Past|VerbForm=Part|Voice=Act	2	advcl	2:advcl	_
+13	uuden	uusi	ADJ	_	Case=Gen|Degree=Pos|Number=Sing	14	amod	14:amod	_
+14	julkaisusopimuksen	julkaisu#sopimus	NOUN	_	Case=Gen|Number=Sing	12	obj	12:obj	_
+15	lauluilleen	laulu	NOUN	_	Case=All|Derivation=U|Number=Plur|Person[psor]=3	12	obl	12:obl	SpaceAfter=No
+16	.	.	PUNCT	_	_	2	punct	2:punct	_
+
+# newdoc id = w01095
+# sent_id = w01095089
+# parallel_id = pud/w01095089
+# text = Tämä käytäntö on vapautunut vain vähän nykyaikana ja ystävien keskuudessa ei ole vieläkään suositeltavaa käyttää etunimeä, mutta sukunimen käyttö on yhä yleistä.
+# text_en = This convention is only slightly relaxed in modern age and now it is still unadvisable among friends to use the given name, but use of the family name is still common.
+1	Tämä	tämä	PRON	_	Case=Nom|Number=Sing|PronType=Dem	2	det	2:det	_
+2	käytäntö	käytäntö	NOUN	_	Case=Nom|Number=Sing	4	nsubj	4:nsubj	_
+3	on	olla	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	aux	4:aux	_
+4	vapautunut	vapautua	VERB	_	Case=Nom|Number=Sing|PartForm=Past|VerbForm=Part|Voice=Act	0	root	0:root	_
+5	vain	vain	ADV	_	_	6	advmod	6:advmod	_
+6	vähän	vähän	ADV	_	_	4	advmod	4:advmod	_
+7	nykyaikana	nyky#aika	NOUN	_	Case=Ess|Number=Sing	4	obl	4:obl	_
+8	ja	ja	CCONJ	_	_	14	cc	14:cc	_
+9	ystävien	ystävä	NOUN	_	Case=Gen|Number=Plur	14	obl	14:obl	_
+10	keskuudessa	keskuudessa	ADP	_	AdpType=Post	9	case	9:case	_
+11	ei	ei	AUX	_	Number=Sing|Person=3|Polarity=Neg|VerbForm=Fin|Voice=Act	14	aux	14:aux	_
+12	ole	olla	AUX	_	Connegative=Yes|Mood=Ind|Tense=Pres|VerbForm=Fin	14	cop	14:cop	_
+13	vieläkään	vielä	ADV	_	Clitic=Kaan	14	advmod	14:advmod	_
+14	suositeltavaa	suositella	VERB	_	Case=Par|Number=Sing|PartForm=Pres|VerbForm=Part|Voice=Pass	4	conj	4:conj	_
+15	käyttää	käyttää	VERB	_	InfForm=1|Number=Sing|VerbForm=Inf|Voice=Act	14	xcomp:ds	14:xcomp:ds	_
+16	etunimeä	etu#nimi	NOUN	_	Case=Par|Number=Sing	15	obj	15:obj	SpaceAfter=No
+17	,	,	PUNCT	_	_	23	punct	23:punct	_
+18	mutta	mutta	CCONJ	_	_	23	cc	23:cc	_
+19	sukunimen	suku#nimi	NOUN	_	Case=Gen|Number=Sing	20	nmod:gobj	20:nmod:gobj	_
+20	käyttö	käyttö	NOUN	_	Case=Nom|Number=Sing	23	nsubj:cop	23:nsubj:cop	_
+21	on	olla	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	23	cop	23:cop	_
+22	yhä	yhä	ADV	_	_	23	advmod	23:advmod	_
+23	yleistä	yleinen	ADJ	_	Case=Par|Degree=Pos|Derivation=Inen|Number=Sing	14	conj	14:conj	SpaceAfter=No
+24	.	.	PUNCT	_	_	4	punct	4:punct	_
+
+# newdoc id = n01120
+# sent_id = n01120008
+# parallel_id = pud/n01120008
+# text = Nyky-yleisölle, joista suurimmalla osalla ei ole juurikaan kokemusta eturintaman taisteluista, Dossin saavutukset kuuluvat käsittämättömän kategoriaan.
+# text_en = To modern audiences, most of whom will have little experience of frontline conflict, Doss’s feats belong to the realm of the unimaginable.
+1	Nyky-yleisölle	nyky#yleisö	NOUN	_	Case=All|Number=Sing	15	obl	15:obl	SpaceAfter=No
+2	,	,	PUNCT	_	_	5	punct	5:punct	_
+3	joista	joka	PRON	_	Case=Ela|Number=Plur|PronType=Rel	5	nmod	5:nmod	_
+4	suurimmalla	suuri	ADJ	_	Case=Ade|Degree=Sup|Number=Sing	5	amod	5:amod	_
+5	osalla	osa	NOUN	_	Case=Ade|Number=Sing	1	acl:relcl	1:acl:relcl	_
+6	ei	ei	AUX	_	Number=Sing|Person=3|Polarity=Neg|VerbForm=Fin|Voice=Act	5	aux	5:aux	_
+7	ole	olla	AUX	_	Connegative=Yes|Mood=Ind|Tense=Pres|VerbForm=Fin	5	cop:own	5:cop:own	_
+8	juurikaan	juuri	ADV	_	Clitic=Kaan	9	advmod	9:advmod	_
+9	kokemusta	kokemus	NOUN	_	Case=Par|Number=Sing	5	nsubj:cop	5:nsubj:cop	_
+10	eturintaman	etu#rintama	NOUN	_	Case=Gen|Number=Sing	11	nmod:poss	11:nmod:poss	_
+11	taisteluista	taistelu	NOUN	_	Case=Ela|Derivation=U|Number=Plur	9	nmod	9:nmod	SpaceAfter=No
+12	,	,	PUNCT	_	_	5	punct	5:punct	_
+13	Dossin	Doss	PROPN	_	Case=Gen|Number=Sing	14	nmod:gsubj	14:nmod:gsubj	_
+14	saavutukset	saavutus	NOUN	_	Case=Nom|Number=Plur	15	nsubj	15:nsubj	_
+15	kuuluvat	kuulua	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	0:root	_
+16	käsittämättömän	käsittämätön	ADJ	_	Case=Gen|Degree=Pos|Derivation=Ton|Number=Sing	17	amod	17:amod	_
+17	kategoriaan	kategoria	NOUN	_	Case=Ill|Number=Sing	15	obl	15:obl	SpaceAfter=No
+18	.	.	PUNCT	_	_	15	punct	15:punct	_
+
+# sent_id = n01033012
+# parallel_id = pud/n01033012
+# text = Tutkimuksessa on havaittu suora yhteys elinaikana poltettujen savukkeiden määrän ja kasvaimen DNA:n muutosten määrän välillä.
+# text_en = The analysis shows a direct link between the number of cigarettes smoked in a lifetime and the number of mutations in tumour DNA.
+1	Tutkimuksessa	tutkimus	NOUN	_	Case=Ine|Number=Sing	3	obl	3:obl	_
+2	on	olla	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	aux:pass	3:aux:pass	_
+3	havaittu	havaita	VERB	_	Case=Nom|Number=Sing|PartForm=Past|VerbForm=Part|Voice=Pass	0	root	0:root	_
+4	suora	suora	ADJ	_	Case=Nom|Degree=Pos|Number=Sing	5	amod	5:amod	_
+5	yhteys	yhteys	NOUN	_	Case=Nom|Number=Sing	3	obj	3:obj	_
+6	elinaikana	elin#aika	NOUN	_	Case=Ess|Number=Sing	7	obl	7:obl	_
+7	poltettujen	polttaa	VERB	_	Case=Gen|Number=Plur|PartForm=Past|VerbForm=Part|Voice=Pass	8	acl	8:acl	_
+8	savukkeiden	savuke	NOUN	_	Case=Gen|Number=Plur	9	nmod:poss	9:nmod:poss	_
+9	määrän	määrä	NOUN	_	Case=Gen|Number=Sing	5	nmod	5:nmod	_
+10	ja	ja	CCONJ	_	_	14	cc	14:cc	_
+11	kasvaimen	kasvain	NOUN	_	Case=Gen|Number=Sing	12	nmod:poss	12:nmod:poss	_
+12	DNA:n	DNA	NOUN	_	Abbr=Yes|Case=Nom|Number=Sing	13	nmod:poss	13:nmod:poss	_
+13	muutosten	muutos	NOUN	_	Case=Gen|Number=Plur	14	nmod:poss	14:nmod:poss	_
+14	määrän	määrä	NOUN	_	Case=Gen|Number=Sing	9	conj	9:conj	_
+15	välillä	välillä	ADP	_	AdpType=Post	9	case	9:case	SpaceAfter=No
+16	.	.	PUNCT	_	_	3	punct	3:punct	_
+
+# sent_id = w04010031
+# parallel_id = pud/w04010031
+# text = Heidän lukuisten yhteistyöprojektiensa aikana ei käynyt selväksi, kumpi kaksikosta loi sovitusten tietyt tyylilliset ratkaisut, jotka myöhemmin olivat luonteenomaisia molempien artistien tyylille.
+# text_en = During their various collaborations, it is not clear who between the two conceived of some stylistic solutions in the arrangements that later on characterised both artists' style.
+1	Heidän	hän	PRON	_	Case=Gen|Number=Plur|Person=3|PronType=Prs	3	nmod:poss	3:nmod:poss	_
+2	lukuisten	lukuinen	ADJ	_	Case=Gen|Degree=Pos|Derivation=Inen|Number=Plur	3	amod	3:amod	_
+3	yhteistyöprojektiensa	yhteis#työ#projekti	NOUN	_	Case=Gen|Number=Plur|Person[psor]=3	4	nmod:poss	4:nmod:poss	_
+4	aikana	aika	NOUN	_	Case=Ess|Number=Sing	6	obl	6:obl	_
+5	ei	ei	AUX	_	Number=Sing|Person=3|Polarity=Neg|VerbForm=Fin|Voice=Act	6	aux	6:aux	_
+6	käynyt	käydä	VERB	_	Case=Nom|Number=Sing|PartForm=Past|VerbForm=Part|Voice=Act	0	root	0:root	_
+7	selväksi	selvä	ADJ	_	Case=Tra|Degree=Pos|Number=Sing	6	xcomp	6:xcomp	SpaceAfter=No
+8	,	,	PUNCT	_	_	11	punct	11:punct	_
+9	kumpi	kumpi	PRON	_	Case=Nom|Number=Sing|PronType=Int	11	nsubj	11:nsubj	_
+10	kaksikosta	kaksikko	NOUN	_	Case=Ela|Number=Sing	9	nmod	9:nmod	_
+11	loi	luoda	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	6	ccomp	6:ccomp	_
+12	sovitusten	sovitus	NOUN	_	Case=Gen|Number=Plur	15	nmod:poss	15:nmod:poss	_
+13	tietyt	tietty	ADJ	_	Case=Nom|Degree=Pos|Number=Plur	15	amod	15:amod	_
+14	tyylilliset	tyylillinen	ADJ	_	Case=Nom|Degree=Pos|Derivation=Llinen|Number=Plur	15	amod	15:amod	_
+15	ratkaisut	ratkaisu	NOUN	_	Case=Nom|Derivation=U|Number=Plur	11	obj	11:obj	SpaceAfter=No
+16	,	,	PUNCT	_	_	20	punct	20:punct	_
+17	jotka	joka	PRON	_	Case=Nom|Number=Plur|PronType=Rel	20	nsubj:cop	20:nsubj:cop	_
+18	myöhemmin	myöhemmin	ADV	_	_	20	advmod	20:advmod	_
+19	olivat	olla	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	20	cop	20:cop	_
+20	luonteenomaisia	luonteen#omainen	ADJ	_	Case=Par|Degree=Pos|Derivation=Inen|Number=Plur	15	acl:relcl	15:acl:relcl	_
+21	molempien	molemmat	PRON	_	Case=Gen|Number=Plur|PronType=Ind	22	det	22:det	_
+22	artistien	artisti	NOUN	_	Case=Gen|Number=Plur	23	nmod:poss	23:nmod:poss	_
+23	tyylille	tyyli	NOUN	_	Case=All|Number=Sing	20	obl	20:obl	SpaceAfter=No
+24	.	.	PUNCT	_	_	6	punct	6:punct	_
+
+# sent_id = n01003013
+# parallel_id = pud/n01003013
+# text = Ehkäpä pukukoodi oli liian vanhanaikainen.
+# text_en = Maybe the dress code was too stuffy.
+1	Ehkäpä	ehkäpä	ADV	_	_	5	advmod	5:advmod	_
+2	pukukoodi	puku#koodi	NOUN	_	Case=Nom|Number=Sing	5	nsubj:cop	5:nsubj:cop	_
+3	oli	olla	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	5	cop	5:cop	_
+4	liian	liian	ADV	_	_	5	advmod	5:advmod	_
+5	vanhanaikainen	vanhan#aikainen	ADJ	_	Case=Nom|Degree=Pos|Derivation=Inen|Number=Sing	0	root	0:root	SpaceAfter=No
+6	.	.	PUNCT	_	_	5	punct	5:punct	_
+
+# newdoc id = w01133
+# sent_id = w01133014
+# parallel_id = pud/w01133014
+# text = Starlin täytti juonensuunnittelijan paikan seuraavassa numerossa ja alkoi kehittää yksityiskohtaista tarinan kaarta, joka keskittyi roistomaiseen Thanokseen ja levittyi useisiin Marvelin nimikkeisiin.
+# text_en = Starlin took over as plotter the following issue, and began developing an elaborate story arc centered on the villainous Thanos, and spread across a number of Marvel titles.
+1	Starlin	Starlin	PROPN	_	Case=Nom|Number=Sing	2	nsubj	2:nsubj	_
+2	täytti	täyttää	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	0:root	_
+3	juonensuunnittelijan	juoni#suunnittelija	NOUN	_	Case=Gen|Derivation=Ja|Number=Sing	4	nmod:poss	4:nmod:poss	_
+4	paikan	paikka	NOUN	_	Case=Gen|Number=Sing	2	obj	2:obj	_
+5	seuraavassa	seuraava	ADJ	_	Case=Ine|Degree=Pos|Number=Sing	6	amod	6:amod	_
+6	numerossa	numero	NOUN	_	Case=Ine|Number=Sing	2	obl	2:obl	_
+7	ja	ja	CCONJ	_	_	8	cc	8:cc	_
+8	alkoi	alkaa	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	2	conj	2:conj	_
+9	kehittää	kehittää	VERB	_	InfForm=1|Number=Sing|VerbForm=Inf|Voice=Act	8	xcomp	8:xcomp	_
+10	yksityiskohtaista	yksityis#kohtainen	ADJ	_	Case=Par|Degree=Pos|Derivation=Inen|Number=Sing	12	amod	12:amod	_
+11	tarinan	tarina	NOUN	_	Case=Gen|Number=Sing	12	nmod:poss	12:nmod:poss	_
+12	kaarta	kaari	NOUN	_	Case=Par|Number=Sing	9	obj	9:obj	SpaceAfter=No
+13	,	,	PUNCT	_	_	15	punct	15:punct	_
+14	joka	joka	PRON	_	Case=Nom|Number=Sing|PronType=Rel	15	nsubj	15:nsubj	_
+15	keskittyi	keskittyä	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	12	acl:relcl	12:acl:relcl	_
+16	roistomaiseen	roistomainen	ADJ	_	Case=Ill|Degree=Pos|Derivation=Inen|Number=Sing	17	amod	17:amod	_
+17	Thanokseen	Thanos	PROPN	_	Case=Ill|Number=Sing	15	obl	15:obl	_
+18	ja	ja	CCONJ	_	_	19	cc	19:cc	_
+19	levittyi	levittyä	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	15	conj	15:conj	_
+20	useisiin	usea	ADJ	_	Case=Ill|Degree=Pos|Number=Plur	22	amod	22:amod	_
+21	Marvelin	Marvel	PROPN	_	Case=Gen|Number=Sing	22	nmod:poss	22:nmod:poss	_
+22	nimikkeisiin	nimike	NOUN	_	Case=Ill|Number=Plur	19	obl	19:obl	SpaceAfter=No
+23	.	.	PUNCT	_	_	2	punct	2:punct	_
+
+# sent_id = w01053062
+# parallel_id = pud/w01053062
+# text = Jälkimmäinen päivämäärä olisi osunut perjantaille ainoastaan, jos sinä vuonna olisi ollut poikkeuksellinen karkauskuukausi, mutta Newton suosi tätä.
+# text_en = The latter date can only have fallen on a Friday if an exceptional leap month had been introduced that year, but this was favoured by Newton.
+1	Jälkimmäinen	jälkimmäinen	ADJ	_	Case=Nom|Degree=Pos|Derivation=Inen|Number=Sing	2	amod	2:amod	_
+2	päivämäärä	päivä#määrä	NOUN	_	Case=Nom|Number=Sing	4	nsubj	4:nsubj	_
+3	olisi	olla	AUX	_	Mood=Cnd|Number=Sing|Person=3|VerbForm=Fin|Voice=Act	4	aux	4:aux	_
+4	osunut	osua	VERB	_	Case=Nom|Number=Sing|PartForm=Past|VerbForm=Part|Voice=Act	0	root	0:root	_
+5	perjantaille	perjantai	NOUN	_	Case=All|Number=Sing	4	obl	4:obl	_
+6	ainoastaan	ainoastaan	ADV	_	_	4	advmod	4:advmod	SpaceAfter=No
+7	,	,	PUNCT	_	_	10	punct	10:punct	_
+8	jos	jos	SCONJ	_	_	10	mark	10:mark	_
+9	sinä	sinä	PRON	_	Case=Nom|Number=Sing|Person=2|PronType=Prs	10	det	10:det	_
+10	vuonna	vuosi	NOUN	_	Case=Ess|Number=Sing	4	advcl	4:advcl	_
+11	olisi	olla	AUX	_	Mood=Cnd|Number=Sing|Person=3|VerbForm=Fin|Voice=Act	10	aux	10:aux	_
+12	ollut	olla	AUX	_	Case=Nom|Number=Sing|PartForm=Past|VerbForm=Part|Voice=Act	10	cop	10:cop	_
+13	poikkeuksellinen	poikkeuksellinen	ADJ	_	Case=Nom|Degree=Pos|Derivation=Llinen|Number=Sing	14	amod	14:amod	_
+14	karkauskuukausi	karkaus#kuukausi	NOUN	_	Case=Nom|Number=Sing	10	nsubj:cop	10:nsubj:cop	SpaceAfter=No
+15	,	,	PUNCT	_	_	10	punct	10:punct	_
+16	mutta	mutta	CCONJ	_	_	18	cc	18:cc	_
+17	Newton	Newton	PROPN	_	Case=Nom|Number=Sing	18	nsubj	18:nsubj	_
+18	suosi	suosia	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	4	conj	4:conj	_
+19	tätä	tämä	PRON	_	Case=Par|Number=Sing|PronType=Dem	18	obj	18:obj	SpaceAfter=No
+20	.	.	PUNCT	_	_	4	punct	4:punct	_
+
+# newdoc id = w01135
+# sent_id = w01135034
+# parallel_id = pud/w01135034
+# text = Vuonna 2011 Blunt nimettiin uuden Yves Saint Laurent -tuoksu Opiumin lähettilääksi.
+# text_en = In 2011, Blunt was named the ambassadress of the new Yves Saint Laurent fragrance, Opium.
+1	Vuonna	vuosi	NOUN	_	Case=Ess|Number=Sing	4	obl	4:obl	_
+2	2011	2011	NUM	_	NumType=Card	1	nummod	1:nummod	_
+3	Blunt	Blunt	PROPN	_	Case=Nom|Number=Sing	4	obj	4:obj	_
+4	nimettiin	nimetä	VERB	_	Mood=Ind|Tense=Past|VerbForm=Fin|Voice=Pass	0	root	0:root	_
+5	uuden	uusi	ADJ	_	Case=Gen|Degree=Pos|Number=Sing	10	amod	10:amod	_
+6	Yves	Yves	PROPN	_	Case=Nom|Number=Sing	9	compound:nn	9:compound:nn	_
+7	Saint	Saint	PROPN	_	Case=Nom|Number=Sing	6	flat:name	6:flat:name	_
+8	Laurent	Laurent	PROPN	_	Case=Nom|Number=Sing	6	flat:name	6:flat:name	_
+9	-tuoksu	tuoksu	NOUN	_	Case=Nom|Derivation=U|Number=Sing	10	compound:nn	10:compound:nn	_
+10	Opiumin	Opium	PROPN	_	Case=Gen|Number=Sing	11	nmod:poss	11:nmod:poss	_
+11	lähettilääksi	lähettiläs	NOUN	_	Case=Tra|Number=Sing	4	xcomp:ds	4:xcomp:ds	SpaceAfter=No
+12	.	.	PUNCT	_	_	4	punct	4:punct	_
+
+# newdoc id = w01119
+# sent_id = w01119059
+# parallel_id = pud/w01119059
+# text = Voidakseen välttää samanlaisen ongelman Jasminen kanssa, elokuvantekijät lopulta päättivät, että prinsessa animoitiin kokonaan yhdessä studiossa.
+# text_en = To avoid experiencing a similar dilemma with Jasmine, the filmmakers ultimately decided to have the princess animated entirely at one studio.
+1	Voidakseen	voida	AUX	_	Case=Tra|InfForm=1|Number=Sing|Person[psor]=3|VerbForm=Inf|Voice=Act	2	aux	2:aux	_
+2	välttää	välttää	VERB	_	InfForm=1|Number=Sing|VerbForm=Inf|Voice=Act	10	advcl	10:advcl	_
+3	samanlaisen	samanlainen	ADJ	_	Case=Gen|Degree=Pos|Derivation=Lainen|Number=Sing	4	amod	4:amod	_
+4	ongelman	ongelma	NOUN	_	Case=Gen|Number=Sing	2	obj	2:obj	_
+5	Jasminen	Jasmine	PROPN	_	Case=Gen|Number=Sing	4	nmod	4:nmod	_
+6	kanssa	kanssa	ADP	_	AdpType=Post	5	case	5:case	SpaceAfter=No
+7	,	,	PUNCT	_	_	2	punct	2:punct	_
+8	elokuvantekijät	elo#kuva#tekijä	NOUN	_	Case=Nom|Derivation=Ja|Number=Plur	10	nsubj	10:nsubj	_
+9	lopulta	lopulta	ADV	_	_	10	advmod	10:advmod	_
+10	päättivät	päättää	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	0:root	SpaceAfter=No
+11	,	,	PUNCT	_	_	14	punct	14:punct	_
+12	että	että	SCONJ	_	_	14	mark	14:mark	_
+13	prinsessa	prinsessa	NOUN	_	Case=Nom|Number=Sing	14	obj	14:obj	_
+14	animoitiin	animoida	VERB	_	Mood=Ind|Tense=Past|VerbForm=Fin|Voice=Pass	10	ccomp	10:ccomp	_
+15	kokonaan	kokonaan	ADV	_	_	14	advmod	14:advmod	_
+16	yhdessä	yksi	PRON	_	Case=Ine|Number=Sing|PronType=Ind	17	det	17:det	_
+17	studiossa	studio	NOUN	_	Case=Ine|Number=Sing	14	obl	14:obl	SpaceAfter=No
+18	.	.	PUNCT	_	_	10	punct	10:punct	_
+
+# sent_id = n01025040
+# parallel_id = pud/n01025040
+# text = Kiinassa hiukset tyypillisesti laitetaan kemikaalikylpyyn, joka poistaa hiustupen kokonaan, Tarlo selittää.
+# text_en = In China the hair is typically put in a chemical bath to remove the cuticle completely, Tarlo explains.
+1	Kiinassa	Kiina	PROPN	_	Case=Ine|Number=Sing	4	obl	4:obl	_
+2	hiukset	hius	NOUN	_	Case=Nom|Number=Plur	4	obj	4:obj	_
+3	tyypillisesti	tyypillisesti	ADV	_	Derivation=Sti	4	advmod	4:advmod	_
+4	laitetaan	laittaa	VERB	_	Mood=Ind|Tense=Pres|VerbForm=Fin|Voice=Pass	0	root	0:root	_
+5	kemikaalikylpyyn	kemikaali#kylpy	NOUN	_	Case=Ill|Number=Sing	4	obl	4:obl	SpaceAfter=No
+6	,	,	PUNCT	_	_	8	punct	8:punct	_
+7	joka	joka	PRON	_	Case=Nom|Number=Sing|PronType=Rel	8	nsubj	8:nsubj	_
+8	poistaa	poistaa	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	5	acl:relcl	5:acl:relcl	_
+9	hiustupen	hius#tuppi	NOUN	_	Case=Gen|Number=Sing	8	obj	8:obj	_
+10	kokonaan	kokonaan	ADV	_	_	8	advmod	8:advmod	SpaceAfter=No
+11	,	,	PUNCT	_	_	13	punct	13:punct	_
+12	Tarlo	Tarlo	PROPN	_	Case=Nom|Number=Sing	13	nsubj	13:nsubj	_
+13	selittää	selittää	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	parataxis	4:parataxis	SpaceAfter=No
+14	.	.	PUNCT	_	_	4	punct	4:punct	_
+
+# sent_id = n01064113
+# parallel_id = pud/n01064113
+# text = Caplan hylkää ajatuksen taannehtivasta äänestämisestä lainaten kahta tutkijaa, jotka kutsuvat sitä ”ei sen järkevämmäksi kuin faaraon tappaminen silloin, kun Niili ei tulvi.”
+# text_en = Caplan dismisses retrospective voting, quoting a pair of scholars who call it “no more rational than killing the pharaoh when the Nile does not flood.”
+1	Caplan	Caplan	PROPN	_	Case=Nom|Number=Sing	2	nsubj	2:nsubj	_
+2	hylkää	hylätä	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	0:root	_
+3	ajatuksen	ajatus	NOUN	_	Case=Gen|Number=Sing	2	obj	2:obj	_
+4	taannehtivasta	taannehtiva	ADJ	_	Case=Ela|Degree=Pos|Number=Sing	5	amod	5:amod	_
+5	äänestämisestä	äänestäminen	NOUN	_	Case=Ela|Derivation=Minen|Number=Sing	3	nmod	3:nmod	_
+6	lainaten	lainata	VERB	_	Case=Ins|InfForm=2|Number=Sing|VerbForm=Inf|Voice=Act	2	advcl	2:advcl	_
+7	kahta	kaksi	NUM	_	Case=Par|Number=Sing|NumType=Card	8	nummod	8:nummod	_
+8	tutkijaa	tutkija	NOUN	_	Case=Par|Derivation=Ja|Number=Sing	6	obj	6:obj	SpaceAfter=No
+9	,	,	PUNCT	_	_	11	punct	11:punct	_
+10	jotka	joka	PRON	_	Case=Nom|Number=Plur|PronType=Rel	11	nsubj	11:nsubj	_
+11	kutsuvat	kutsua	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	8	acl:relcl	8:acl:relcl	_
+12	sitä	se	PRON	_	Case=Par|Number=Sing|PronType=Dem	11	obj	11:obj	_
+13	”	”	PUNCT	_	_	16	punct	16:punct	SpaceAfter=No
+14	ei	ei	AUX	_	Number=Sing|Person=3|Polarity=Neg|VerbForm=Fin|Voice=Act	16	aux	16:aux	_
+15	sen	se	PRON	_	Case=Gen|Number=Sing|PronType=Dem	16	advcl	16:advcl	_
+16	järkevämmäksi	järkevä	ADJ	_	Case=Tra|Degree=Cmp|Number=Sing	11	parataxis	11:parataxis	_
+17	kuin	kuin	SCONJ	_	_	19	mark	19:mark	_
+18	faaraon	faarao	NOUN	_	Case=Gen|Number=Sing	19	nmod:gobj	19:nmod:gobj	_
+19	tappaminen	tappaminen	NOUN	_	Case=Nom|Derivation=Minen|Number=Sing	16	advcl	16:advcl	_
+20	silloin	silloin	ADV	_	_	22	advmod	22:advmod	SpaceAfter=No
+21	,	,	PUNCT	_	_	22	punct	22:punct	_
+22	kun	kun	SCONJ	_	_	25	mark	25:mark	_
+23	Niili	Niili	PROPN	_	Case=Nom|Number=Sing	25	nsubj	25:nsubj	_
+24	ei	ei	AUX	_	Number=Sing|Person=3|Polarity=Neg|VerbForm=Fin|Voice=Act	25	aux	25:aux	_
+25	tulvi	tulvia	VERB	_	Connegative=Yes|Mood=Ind|Tense=Pres|VerbForm=Fin	19	advcl	19:advcl	SpaceAfter=No
+26	.	.	PUNCT	_	_	16	punct	16:punct	SpaceAfter=No
+27	”	”	PUNCT	_	_	16	punct	16:punct	_
+
+# newdoc id = w01076
+# sent_id = w01076039
+# parallel_id = pud/w01076039
+# text = Sen takuu vapauksista lupasi purkaa yhteisöjen väliset jännitteet ja muuttaa valtakunnan harmonisemmaksi paikaksi.
+# text_en = Its guarantee of liberties promised to dissolve inter-communal tensions and transform the empire into a more harmonious place.
+1	Sen	se	PRON	_	Case=Gen|Number=Sing|PronType=Dem	2	nmod:poss	2:nmod:poss	_
+2	takuu	takuu	NOUN	_	Case=Nom|Derivation=U|Number=Sing	4	nsubj	4:nsubj	_
+3	vapauksista	vapaus	NOUN	_	Case=Ela|Number=Plur	2	nmod	2:nmod	_
+4	lupasi	luvata	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	0:root	_
+5	purkaa	purkaa	VERB	_	InfForm=1|Number=Sing|VerbForm=Inf|Voice=Act	4	xcomp	4:xcomp	_
+6	yhteisöjen	yhteisö	NOUN	_	Case=Gen|Number=Plur	7	nmod:poss	7:nmod:poss	_
+7	väliset	välinen	ADJ	_	Case=Nom|Degree=Pos|Derivation=Inen|Number=Plur	8	amod	8:amod	_
+8	jännitteet	jännite	NOUN	_	Case=Nom|Number=Plur	5	obj	5:obj	_
+9	ja	ja	CCONJ	_	_	10	cc	10:cc	_
+10	muuttaa	muuttaa	VERB	_	InfForm=1|Number=Sing|VerbForm=Inf|Voice=Act	5	conj	5:conj	_
+11	valtakunnan	valta#kunta	NOUN	_	Case=Gen|Number=Sing	10	obj	10:obj	_
+12	harmonisemmaksi	harmoninen	ADJ	_	Case=Tra|Degree=Cmp|Derivation=Inen|Number=Sing	13	amod	13:amod	_
+13	paikaksi	paikka	NOUN	_	Case=Tra|Number=Sing	10	obl	10:obl	SpaceAfter=No
+14	.	.	PUNCT	_	_	4	punct	4:punct	_
+
+# sent_id = w01031034
+# parallel_id = pud/w01031034
+# text = Ne eivät yleensä räjähdä katastrofaalisesti.
+# text_en = They generally do not explode catastrophically.
+1	Ne	se	PRON	_	Case=Nom|Number=Plur|PronType=Dem	4	nsubj	4:nsubj	_
+2	eivät	ei	AUX	_	Number=Plur|Person=3|Polarity=Neg|VerbForm=Fin|Voice=Act	4	aux	4:aux	_
+3	yleensä	yleensä	ADV	_	_	4	advmod	4:advmod	_
+4	räjähdä	räjähtää	VERB	_	Mood=Imp|Number=Sing|Person=2|VerbForm=Fin|Voice=Act	0	root	0:root	_
+5	katastrofaalisesti	katastrofaalisesti	ADV	_	Derivation=Sti	4	advmod	4:advmod	SpaceAfter=No
+6	.	.	PUNCT	_	_	4	punct	4:punct	_
+
+# sent_id = w01050071
+# parallel_id = pud/w01050071
+# text = Bogd Khanin hallitsema alue vastasi suurin piirtein Qing-dynastian aikaista entistä Ulko-Mongoliaa.
+# text_en = The area controlled by the Bogd Khaan was approximately that of the former Outer Mongolia during the Qing period.
+1	Bogd	Bogd	PROPN	_	Case=Nom|Number=Sing	3	nsubj	3:nsubj	_
+2	Khanin	Khan	PROPN	_	Case=Gen|Number=Sing	1	flat:name	1:flat:name	_
+3	hallitsema	hallita	VERB	_	Case=Nom|Number=Sing|PartForm=Agt|VerbForm=Part|Voice=Act	4	acl	4:acl	_
+4	alue	alue	NOUN	_	Case=Nom|Number=Sing	5	nsubj	5:nsubj	_
+5	vastasi	vastata	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	0:root	_
+6	suurin	suuri	ADV	_	_	7	advmod	7:advmod	_
+7	piirtein	piirre	ADV	_	_	5	advmod	5:advmod	_
+8	Qing	Qing	PROPN	_	Case=Nom|Number=Sing	9	compound:nn	9:compound:nn	SpaceAfter=No
+9	-dynastian	dynastia	NOUN	_	Case=Gen|Number=Sing	10	nmod:poss	10:nmod:poss	_
+10	aikaista	aikainen	ADJ	_	Case=Par|Degree=Pos|Derivation=Inen|Number=Sing	12	amod	12:amod	_
+11	entistä	entinen	ADJ	_	Case=Par|Degree=Pos|Derivation=Inen|Number=Sing	12	amod	12:amod	_
+12	Ulko-Mongoliaa	Ulko-Mongolia	NOUN	_	Case=Par|Number=Sing	5	obj	5:obj	SpaceAfter=No
+13	.	.	PUNCT	_	_	5	punct	5:punct	_
+
+# sent_id = w01113046
+# parallel_id = pud/w01113046
+# text = Hän myös rakensi ja kunnosti viisi perinteistä toria vuonna 2013 ja neljä perinteistä toria vuonna 2014.
+# text_en = He also built and renovated five traditional markets in 2013 and four traditional markets in 2014.
+1	Hän	hän	PRON	_	Case=Nom|Number=Sing|Person=3|PronType=Prs	3	nsubj	3:nsubj	_
+2	myös	myös	ADV	_	_	3	advmod	3:advmod	_
+3	rakensi	rakentaa	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	0:root	_
+4	ja	ja	CCONJ	_	_	5	cc	5:cc	_
+5	kunnosti	kunnostaa	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	3	conj	3:conj	_
+6	viisi	viisi	NUM	_	Case=Nom|Number=Sing|NumType=Card	8	nummod	8:nummod	_
+7	perinteistä	perinteinen	ADJ	_	Case=Par|Degree=Pos|Derivation=Inen|Number=Sing	8	amod	8:amod	_
+8	toria	tori	NOUN	_	Case=Par|Number=Sing	3	obj	3:obj	_
+9	vuonna	vuosi	NOUN	_	Case=Ess|Number=Sing	8	nmod	8:nmod	_
+10	2013	2013	NUM	_	NumType=Card	9	nummod	9:nummod	_
+11	ja	ja	CCONJ	_	_	14	cc	14:cc	_
+12	neljä	neljä	NUM	_	Case=Nom|Number=Sing|NumType=Card	14	nummod	14:nummod	_
+13	perinteistä	perinteinen	ADJ	_	Case=Par|Degree=Pos|Derivation=Inen|Number=Sing	14	amod	14:amod	_
+14	toria	tori	NOUN	_	Case=Par|Number=Sing	8	conj	8:conj	_
+15	vuonna	vuosi	NOUN	_	Case=Ess|Number=Sing	14	nmod	14:nmod	_
+16	2014	2014	NUM	_	NumType=Card	15	nummod	15:nummod	SpaceAfter=No
+17	.	.	PUNCT	_	_	3	punct	3:punct	_
+
+# newdoc id = n02043
+# sent_id = n02043008
+# parallel_id = pud/n02043008
+# text = Ja nyt hän on myös maailmanmestari.
+# text_en = And now he is also world champion.
+1	Ja	ja	CCONJ	_	_	6	cc	6:cc	_
+2	nyt	nyt	ADV	_	_	6	advmod	6:advmod	_
+3	hän	hän	PRON	_	Case=Nom|Number=Sing|Person=3|PronType=Prs	6	nsubj:cop	6:nsubj:cop	_
+4	on	olla	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	6	cop	6:cop	_
+5	myös	myös	ADV	_	_	6	advmod	6:advmod	_
+6	maailmanmestari	maailman#mestari	NOUN	_	Case=Nom|Number=Sing	0	root	0:root	SpaceAfter=No
+7	.	.	PUNCT	_	_	6	punct	6:punct	_
+
+# sent_id = n01058052
+# parallel_id = pud/n01058052
+# text = Sen jälkeen, kun Pohjois-Carolina vuonna 2013 hyväksyi ankaran äänioikeuslakialoitteensa, Campbell kulki ympäriinsä kirkoissa opettamassa ihmisille miten heidän täytyy hoitaa muutokset rekisteröitymisessä.
+# text_en = After North Carolina passed its restrictive voting-rights bill in 2013, Campbell went around to churches teaching people how to deal with challenges to their registration.
+1	Sen	se	PRON	_	Case=Gen|Number=Sing|PronType=Dem	8	obl	8:obl	_
+2	jälkeen	jälkeen	ADP	_	AdpType=Post	1	case	1:case	SpaceAfter=No
+3	,	,	PUNCT	_	_	8	punct	8:punct	_
+4	kun	kun	SCONJ	_	_	8	mark	8:mark	_
+5	Pohjois-Carolina	Pohjois-Carolina	PROPN	_	Case=Ess|Number=Sing	8	nsubj	8:nsubj	_
+6	vuonna	vuosi	NOUN	_	Case=Ess|Number=Sing	8	obl	8:obl	_
+7	2013	2013	NUM	_	NumType=Card	6	nummod	6:nummod	_
+8	hyväksyi	hyväksyä	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	13	advcl	13:advcl	_
+9	ankaran	ankara	ADJ	_	Case=Gen|Degree=Pos|Number=Sing	10	amod	10:amod	_
+10	äänioikeuslakialoitteensa	ääni#oikeus#laki#aloite	NOUN	_	Case=Gen|Number=Sing|Person[psor]=3	8	obj	8:obj	SpaceAfter=No
+11	,	,	PUNCT	_	_	8	punct	8:punct	_
+12	Campbell	Campbell	PROPN	_	Case=Nom|Number=Sing	13	nsubj	13:nsubj	_
+13	kulki	kulkea	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	0:root	_
+14	ympäriinsä	ympäriinsä	ADV	_	_	13	advmod	13:advmod	_
+15	kirkoissa	kirkko	NOUN	_	Case=Ine|Number=Plur	13	obl	13:obl	_
+16	opettamassa	opettaa	VERB	_	Case=Ine|InfForm=3|Number=Sing|VerbForm=Inf|Voice=Act	13	advcl	13:advcl	_
+17	ihmisille	ihminen	NOUN	_	Case=All|Number=Plur	16	obl	16:obl	_
+18	miten	miten	ADV	_	_	21	advmod	21:advmod	_
+19	heidän	hän	PRON	_	Case=Gen|Number=Plur|Person=3|PronType=Prs	21	nsubj	21:nsubj	_
+20	täytyy	täytyä	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	21	aux	21:aux	_
+21	hoitaa	hoitaa	VERB	_	InfForm=1|Number=Sing|VerbForm=Inf|Voice=Act	16	ccomp	16:ccomp	_
+22	muutokset	muutos	NOUN	_	Case=Nom|Number=Plur	21	obj	21:obj	_
+23	rekisteröitymisessä	rekisteröitymisessä	VERB	_	Case=Ine|InfForm=2|Number=Sing|VerbForm=Inf|Voice=Act	22	nmod	22:nmod	SpaceAfter=No
+24	.	.	PUNCT	_	_	13	punct	13:punct	_
+
+# newdoc id = n01010
+# sent_id = n01010042
+# parallel_id = pud/n01010042
+# text = Herra Panvalkar sanoi, että oli hetki, jolloin hän ajatteli, että heidän pitäisi lähteä rakennuksesta.
+# text_en = There was a time, Mr Panvalkar said, when he felt that they should leave the building.
+1	Herra	herra	NOUN	_	Case=Nom|Number=Sing	2	compound:nn	2:compound:nn	_
+2	Panvalkar	Panvalkar	PROPN	_	Case=Nom|Number=Sing	3	nsubj	3:nsubj	_
+3	sanoi	sanoa	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	0:root	SpaceAfter=No
+4	,	,	PUNCT	_	_	7	punct	7:punct	_
+5	että	että	SCONJ	_	_	7	mark	7:mark	_
+6	oli	olla	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	7	cop	7:cop	_
+7	hetki	hetki	NOUN	_	Case=Nom|Number=Sing	3	ccomp	3:ccomp	SpaceAfter=No
+8	,	,	PUNCT	_	_	11	punct	11:punct	_
+9	jolloin	jolloin	ADV	_	_	11	advmod	11:advmod	_
+10	hän	hän	PRON	_	Case=Nom|Number=Sing|Person=3|PronType=Prs	11	nsubj	11:nsubj	_
+11	ajatteli	ajatella	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	7	acl:relcl	7:acl:relcl	SpaceAfter=No
+12	,	,	PUNCT	_	_	16	punct	16:punct	_
+13	että	että	SCONJ	_	_	16	mark	16:mark	_
+14	heidän	hän	PRON	_	Case=Gen|Number=Plur|Person=3|PronType=Prs	16	nsubj	16:nsubj	_
+15	pitäisi	pitää	AUX	_	Mood=Cnd|Number=Sing|Person=3|VerbForm=Fin|Voice=Act	16	aux	16:aux	_
+16	lähteä	lähteä	VERB	_	InfForm=1|Number=Sing|VerbForm=Inf|Voice=Act	11	ccomp	11:ccomp	_
+17	rakennuksesta	rakennus	NOUN	_	Case=Ela|Number=Sing	16	obl	16:obl	SpaceAfter=No
+18	.	.	PUNCT	_	_	3	punct	3:punct	_
+
+# sent_id = n01054017
+# parallel_id = pud/n01054017
+# text = Monet ihmiset, mukaan lukien alkuperäisryhmittymät, väittävät, että puvut väheksyvät Kanadan reservaatti-intiaanien kulttuuria.
+# text_en = Many people, including Indigenous groups, argue they trivialize First Nations culture.
+1	Monet	moni	PRON	_	Case=Nom|Number=Plur|PronType=Ind	2	det	2:det	_
+2	ihmiset	ihminen	NOUN	_	Case=Nom|Number=Plur	8	nsubj	8:nsubj	SpaceAfter=No
+3	,	,	PUNCT	_	_	5	punct	5:punct	_
+4	mukaan	mukaan	ADV	_	_	5	compound:prt	5:compound:prt	_
+5	lukien	lukea	VERB	_	Case=Ins|InfForm=2|Number=Sing|VerbForm=Inf|Voice=Act	2	advcl	2:advcl	_
+6	alkuperäisryhmittymät	alku#peräis#ryhmittymä	NOUN	_	Case=Nom|Number=Plur	5	obj	5:obj	SpaceAfter=No
+7	,	,	PUNCT	_	_	5	punct	5:punct	_
+8	väittävät	väittää	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	0:root	SpaceAfter=No
+9	,	,	PUNCT	_	_	12	punct	12:punct	_
+10	että	että	SCONJ	_	_	12	mark	12:mark	_
+11	puvut	puku	NOUN	_	Case=Nom|Number=Plur	12	nsubj	12:nsubj	_
+12	väheksyvät	väheksyä	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	8	ccomp	8:ccomp	_
+13	Kanadan	Kanada	PROPN	_	Case=Gen|Number=Sing	14	nmod:poss	14:nmod:poss	_
+14	reservaatti-intiaanien	reservaatti#intiaani	NOUN	_	Case=Gen|Number=Plur	15	nmod:poss	15:nmod:poss	_
+15	kulttuuria	kulttuuri	NOUN	_	Case=Par|Number=Sing	12	obj	12:obj	SpaceAfter=No
+16	.	.	PUNCT	_	_	8	punct	8:punct	_
+
+# sent_id = w01150047
+# parallel_id = pud/w01150047
+# text = Sen jälkeen kun kävi selväksi, että Osmanien valtakunta menettäisi koko Makedonian ja alueyhteyden Albaniaan, suurvallat ymmärsivät, että niiden täytyi muuttaa päätöstään.
+# text_en = After it became obvious that Ottoman Empire would lose all of Macedonia and its territorial connection with Albania, the Great Powers realized they had to change their decision.
+1	Sen	se	PRON	_	Case=Gen|Number=Sing|PronType=Dem	4	obl	4:obl	_
+2	jälkeen	jälkeen	ADP	_	AdpType=Post	1	case	1:case	_
+3	kun	kun	SCONJ	_	_	4	mark	4:mark	_
+4	kävi	käydä	VERB	_	Mood=Ind|Number=Sing|Person=0|Tense=Past|VerbForm=Fin|Voice=Act	18	advcl	18:advcl	_
+5	selväksi	selvä	ADJ	_	Case=Tra|Degree=Pos|Number=Sing	4	xcomp	4:xcomp	SpaceAfter=No
+6	,	,	PUNCT	_	_	10	punct	10:punct	_
+7	että	että	SCONJ	_	_	10	mark	10:mark	_
+8	Osmanien	osmani	NOUN	_	Case=Gen|Number=Plur	9	nmod:poss	9:nmod:poss	_
+9	valtakunta	valta#kunta	NOUN	_	Case=Nom|Number=Sing	10	nsubj	10:nsubj	_
+10	menettäisi	menettää	VERB	_	Mood=Cnd|Number=Sing|Person=3|VerbForm=Fin|Voice=Act	4	ccomp	4:ccomp	_
+11	koko	koko	ADJ	_	_	12	amod	12:amod	_
+12	Makedonian	Makedonia	PROPN	_	Case=Gen|Number=Sing	10	obj	10:obj	_
+13	ja	ja	CCONJ	_	_	14	cc	14:cc	_
+14	alueyhteyden	alue#yhteys	NOUN	_	Case=Gen|Number=Sing	12	conj	12:conj	_
+15	Albaniaan	Albania	PROPN	_	Case=Ill|Number=Sing	14	nmod	14:nmod	SpaceAfter=No
+16	,	,	PUNCT	_	_	10	punct	10:punct	_
+17	suurvallat	suur#valta	NOUN	_	Case=Nom|Number=Plur	18	nsubj	18:nsubj	_
+18	ymmärsivät	ymmärtää	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	0:root	SpaceAfter=No
+19	,	,	PUNCT	_	_	23	punct	23:punct	_
+20	että	että	SCONJ	_	_	23	mark	23:mark	_
+21	niiden	se	PRON	_	Case=Gen|Number=Plur|PronType=Dem	23	nsubj	23:nsubj	_
+22	täytyi	täytyä	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	23	aux	23:aux	_
+23	muuttaa	muuttaa	VERB	_	InfForm=1|Number=Sing|VerbForm=Inf|Voice=Act	18	ccomp	18:ccomp	_
+24	päätöstään	päätös	NOUN	_	Case=Par|Number=Sing|Person[psor]=3	23	obj	23:obj	SpaceAfter=No
+25	.	.	PUNCT	_	_	18	punct	18:punct	_
+
+# sent_id = n01086016
+# parallel_id = pud/n01086016
+# text = Päädyt kuuntelemaan tarkemmin seuraavaa ääntä ja ärsyyntymään yhä enemmän sen tullessa.
+# text_en = You end up listening more acutely for the next noise and getting more irritated when it comes.
+1	Päädyt	päätyä	VERB	_	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	0:root	_
+2	kuuntelemaan	kuunnella	VERB	_	Case=Ill|InfForm=3|Number=Sing|VerbForm=Inf|Voice=Act	1	xcomp	1:xcomp	_
+3	tarkemmin	tarkemmin	ADV	_	_	2	advmod	2:advmod	_
+4	seuraavaa	seuraava	ADJ	_	Case=Par|Degree=Pos|Number=Sing	5	amod	5:amod	_
+5	ääntä	ääni	NOUN	_	Case=Par|Number=Sing	2	obj	2:obj	_
+6	ja	ja	CCONJ	_	_	7	cc	7:cc	_
+7	ärsyyntymään	ärsyyntyä	VERB	_	Case=Ill|InfForm=3|Number=Sing|VerbForm=Inf|Voice=Act	2	conj	2:conj	_
+8	yhä	yhä	ADV	_	_	9	advmod	9:advmod	_
+9	enemmän	enemmän	ADV	_	_	7	advmod	7:advmod	_
+10	sen	se	PRON	_	Case=Gen|Number=Sing|PronType=Dem	11	nsubj	11:nsubj	_
+11	tullessa	tulla	VERB	_	Case=Ine|InfForm=2|Number=Sing|VerbForm=Inf|Voice=Act	7	advcl	7:advcl	SpaceAfter=No
+12	.	.	PUNCT	_	_	1	punct	1:punct	_
+
+# sent_id = n05005016
+# parallel_id = pud/n05005016
+# text = Hän seisoo yksin yleisön edessä ja lopulta hänen täytyy tehdä parastaan saadakseen yleisön nauramaan.
+# text_en = He stands alone in front of the audience and, ultimately, he has to bring out the best of himself in order to make the audience laugh.
+1	Hän	hän	PRON	_	Case=Nom|Number=Sing|Person=3|PronType=Prs	2	nsubj	2:nsubj	_
+2	seisoo	seisoa	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	0:root	_
+3	yksin	yksin	ADV	_	_	2	advmod	2:advmod	_
+4	yleisön	yleisö	NOUN	_	Case=Gen|Number=Sing	2	obl	2:obl	_
+5	edessä	edessä	ADP	_	AdpType=Post	4	case	4:case	_
+6	ja	ja	CCONJ	_	_	10	cc	10:cc	_
+7	lopulta	lopulta	ADV	_	_	10	advmod	10:advmod	_
+8	hänen	hän	PRON	_	Case=Gen|Number=Sing|Person=3|PronType=Prs	10	nsubj	10:nsubj	_
+9	täytyy	täytyä	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	10	aux	10:aux	_
+10	tehdä	tehdä	VERB	_	InfForm=1|Number=Sing|VerbForm=Inf|Voice=Act	2	conj	2:conj	_
+11	parastaan	paras	ADJ	_	Case=Par|Degree=Pos|Number=Sing|Person[psor]=3	10	obj	10:obj	_
+12	saadakseen	saada	VERB	_	Case=Tra|InfForm=1|Number=Sing|Person[psor]=3|VerbForm=Inf|Voice=Act	10	advcl	10:advcl	_
+13	yleisön	yleisö	NOUN	_	Case=Gen|Number=Sing	14	nsubj	14:nsubj	_
+14	nauramaan	nauraa	VERB	_	Case=Ill|InfForm=3|Number=Sing|VerbForm=Inf|Voice=Act	12	xcomp:ds	12:xcomp:ds	SpaceAfter=No
+15	.	.	PUNCT	_	_	2	punct	2:punct	_
+
+# sent_id = n01062049
+# parallel_id = pud/n01062049
+# text = Sitten mainos loppuu.
+# text_en = Then the commercial ends.
+1	Sitten	sitten	ADV	_	_	3	advmod	3:advmod	_
+2	mainos	mainos	NOUN	_	Case=Nom|Number=Sing	3	nsubj	3:nsubj	_
+3	loppuu	loppua	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	0:root	SpaceAfter=No
+4	.	.	PUNCT	_	_	3	punct	3:punct	_
+
+# sent_id = n01026016
+# parallel_id = pud/n01026016
+# text = Shenzhenin liikennepoliisi on aiemminkin päätynyt epätavanomaisiin rangaistuksiin.
+# text_en = Shenzhen's traffic police have opted for unconventional penalties before.
+1	Shenzhenin	Shenzhen	PROPN	_	Case=Gen|Number=Sing	2	nmod:poss	2:nmod:poss	_
+2	liikennepoliisi	liikenne#poliisi	NOUN	_	Case=Nom|Number=Sing	5	nsubj	5:nsubj	_
+3	on	olla	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	5	aux	5:aux	_
+4	aiemminkin	aiemmin	ADV	_	Clitic=Kin	5	advmod	5:advmod	_
+5	päätynyt	päätyä	VERB	_	Case=Nom|Number=Sing|PartForm=Past|VerbForm=Part|Voice=Act	0	root	0:root	_
+6	epätavanomaisiin	epä#tavan#omainen	ADJ	_	Case=Ill|Degree=Pos|Derivation=Inen|Number=Plur	7	amod	7:amod	_
+7	rangaistuksiin	rangaistus	NOUN	_	Case=Ill|Number=Plur	5	obl	5:obl	SpaceAfter=No
+8	.	.	PUNCT	_	_	5	punct	5:punct	_
+
+# sent_id = w01149088
+# parallel_id = pud/w01149088
+# text = Ohjaajakollega Garth Jennings on Wrightin ystävä, ja hänellä on ollut pieniä roolisuorituksia Jenningsin elokuvissa Linnunradan käsikirja liftareille ja Son of Rambow.
+# text_en = Wright is a friend of fellow director Garth Jennings, and made cameos in his films The Hitchhiker's Guide to the Galaxy and Son of Rambow.
+1	Ohjaajakollega	ohjaaja#kollega	NOUN	_	Case=Nom|Number=Sing	2	compound:nn	2:compound:nn	_
+2	Garth	Garth	PROPN	_	Case=Nom|Number=Sing	6	nsubj:cop	6:nsubj:cop	_
+3	Jennings	Jennings	PROPN	_	Case=Nom|Number=Sing	2	flat:name	2:flat:name	_
+4	on	olla	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	6	cop	6:cop	_
+5	Wrightin	Wright	PROPN	_	Case=Gen|Number=Sing	6	nmod:poss	6:nmod:poss	_
+6	ystävä	ystävä	NOUN	_	Case=Nom|Number=Sing	0	root	0:root	SpaceAfter=No
+7	,	,	PUNCT	_	_	9	punct	9:punct	_
+8	ja	ja	CCONJ	_	_	9	cc	9:cc	_
+9	hänellä	hän	PRON	_	Case=Ade|Number=Sing|Person=3|PronType=Prs	6	conj	6:conj	_
+10	on	olla	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	9	aux	9:aux	_
+11	ollut	olla	AUX	_	Case=Nom|Number=Plur|PartForm=Past|VerbForm=Part|Voice=Pass	9	cop:own	9:cop:own	_
+12	pieniä	pieni	ADJ	_	Case=Par|Degree=Pos|Number=Plur	13	amod	13:amod	_
+13	roolisuorituksia	rooli#suoritus	NOUN	_	Case=Par|Number=Plur	9	nsubj:cop	9:nsubj:cop	_
+14	Jenningsin	Jennings	PROPN	_	Case=Gen|Number=Sing	15	nmod:poss	15:nmod:poss	_
+15	elokuvissa	elo#kuva	NOUN	_	Case=Ine|Number=Plur	9	obl	9:obl	_
+16	Linnunradan	Linnunrata	PROPN	_	Case=Gen|Number=Sing	17	nmod:poss	17:nmod:poss	_
+17	käsikirja	käsi#kirja	NOUN	_	Case=Nom|Number=Sing	15	appos	15:appos	_
+18	liftareille	liftari	NOUN	_	Case=All|Number=Plur	17	nmod	17:nmod	_
+19	ja	ja	CCONJ	_	_	20	cc	20:cc	_
+20	Son	Son	PROPN	_	Case=Nom|Number=Sing	17	conj	17:conj	_
+21	of	of	PROPN	_	Case=Nom|Number=Sing	20	flat:name	20:flat:name	_
+22	Rambow	Rambow	PROPN	_	Case=Nom|Number=Sing	20	flat:name	20:flat:name	SpaceAfter=No
+23	.	.	PUNCT	_	_	6	punct	6:punct	_
+
+# sent_id = w02002120
+# parallel_id = pud/w02002120
+# text = Tämä koskee yhtä kaupungin keskustan harvoista toisen maailmansodan lopun tuholta säästyneistä taloista.
+# text_en = This has to do with one of the few buildings in the city center that was spared from destruction by the end of the Second World War.
+1	Tämä	tämä	PRON	_	Case=Nom|Number=Sing|PronType=Dem	2	nsubj	2:nsubj	_
+2	koskee	koskea	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	0:root	_
+3	yhtä	yhtä	ADV	_	_	2	obj	2:obj	_
+4	kaupungin	kaupunki	NOUN	_	Case=Gen|Number=Sing	5	nmod:poss	5:nmod:poss	_
+5	keskustan	keskusta	NOUN	_	Case=Gen|Number=Sing	12	nmod:poss	12:nmod:poss	_
+6	harvoista	harva	PRON	_	Case=Ela|Number=Plur|PronType=Ind	12	det	12:det	_
+7	toisen	toinen	ADJ	_	Case=Gen|Derivation=Inen|Number=Sing|NumType=Ord	8	amod	8:amod	_
+8	maailmansodan	maailman#sota	NOUN	_	Case=Gen|Number=Sing	9	nmod:poss	9:nmod:poss	_
+9	lopun	loppu	NOUN	_	Case=Gen|Derivation=U|Number=Sing	10	nmod:poss	10:nmod:poss	_
+10	tuholta	tuho	NOUN	_	Case=Abl|Number=Sing	11	obl	11:obl	_
+11	säästyneistä	säästyä	VERB	_	Case=Ela|Number=Plur|PartForm=Past|VerbForm=Part|Voice=Act	12	acl	12:acl	_
+12	taloista	talo	NOUN	_	Case=Ela|Number=Plur	3	nmod	3:nmod	SpaceAfter=No
+13	.	.	PUNCT	_	_	2	punct	2:punct	_
+
+# sent_id = w01017046
+# parallel_id = pud/w01017046
+# text = Jälkimmäinen levitti islamia myös rannikkokaistaleelle, mutta suurimmalla osalla bantuista ei koskaan ollut kontaktia islamiin, ja he pysyivät afrikkalaisten perinteisten uskontojen tunnustajina.
+# text_en = The latter also spread Islam to the coastal belt, but most Bantu never had contact with Islam and remained African Traditional Religion adherents.
+1	Jälkimmäinen	jälkimmäinen	ADJ	_	Case=Nom|Degree=Pos|Derivation=Inen|Number=Sing	2	nsubj	2:nsubj	_
+2	levitti	levittää	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	0:root	_
+3	islamia	islam	NOUN	_	Case=Par|Number=Sing	2	obj	2:obj	_
+4	myös	myös	ADV	_	_	5	advmod	5:advmod	_
+5	rannikkokaistaleelle	rannikko#kaistale	NOUN	_	Case=All|Number=Sing	2	obl	2:obl	SpaceAfter=No
+6	,	,	PUNCT	_	_	9	punct	9:punct	_
+7	mutta	mutta	CCONJ	_	_	9	cc	9:cc	_
+8	suurimmalla	suuri	ADJ	_	Case=Ade|Degree=Sup|Number=Sing	9	amod	9:amod	_
+9	osalla	osa	NOUN	_	Case=Ade|Number=Sing	2	conj	2:conj	_
+10	bantuista	bantu	NOUN	_	Case=Ela|Number=Plur	9	nmod	9:nmod	_
+11	ei	ei	AUX	_	Number=Sing|Person=3|Polarity=Neg|VerbForm=Fin|Voice=Act	9	aux	9:aux	_
+12	koskaan	koskaan	ADV	_	_	9	advmod	9:advmod	_
+13	ollut	olla	AUX	_	Case=Nom|Number=Sing|PartForm=Past|VerbForm=Part|Voice=Act	9	cop:own	9:cop:own	_
+14	kontaktia	kontakti	NOUN	_	Case=Par|Number=Sing	9	nsubj:cop	9:nsubj:cop	_
+15	islamiin	islam	NOUN	_	Case=Ill|Number=Sing	14	nmod	14:nmod	SpaceAfter=No
+16	,	,	PUNCT	_	_	19	punct	19:punct	_
+17	ja	ja	CCONJ	_	_	19	cc	19:cc	_
+18	he	hän	PRON	_	Case=Nom|Number=Plur|Person=3|PronType=Prs	19	nsubj	19:nsubj	_
+19	pysyivät	pysyä	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	9	conj	9:conj	_
+20	afrikkalaisten	afrikkalainen	ADJ	_	Case=Gen|Degree=Pos|Derivation=Lainen|Number=Plur	22	amod	22:amod	_
+21	perinteisten	perinteinen	ADJ	_	Case=Gen|Degree=Pos|Derivation=Inen|Number=Plur	22	amod	22:amod	_
+22	uskontojen	uskonto	NOUN	_	Case=Gen|Number=Plur	23	nmod:poss	23:nmod:poss	_
+23	tunnustajina	tunnustaja	NOUN	_	Case=Ess|Derivation=Ja|Number=Plur	19	obl	19:obl	SpaceAfter=No
+24	.	.	PUNCT	_	_	2	punct	2:punct	_
+
+# newdoc id = n02052
+# sent_id = n02052023
+# parallel_id = pud/n02052023
+# text = Kristillisen uskon mukaan Jeesuksen viimeinen lepopaikka oli kalkkikiveen upotettu hauta.
+# text_en = According to Christian belief, a grave which had been embedded in the chalkstone was the last resting place of Jesus.
+1	Kristillisen	kristillinen	ADJ	_	Case=Gen|Degree=Pos|Derivation=Llinen|Number=Sing	2	amod	2:amod	_
+2	uskon	usko	NOUN	_	Case=Gen|Number=Sing	10	obl	10:obl	_
+3	mukaan	mukaan	ADP	_	AdpType=Post	2	case	2:case	_
+4	Jeesuksen	Jeesus	PROPN	_	Case=Gen|Number=Sing	6	nmod:poss	6:nmod:poss	_
+5	viimeinen	viimeinen	ADJ	_	Case=Nom|Degree=Pos|Derivation=Inen|Number=Sing	6	amod	6:amod	_
+6	lepopaikka	lepo#paikka	NOUN	_	Case=Nom|Number=Sing	10	nsubj:cop	10:nsubj:cop	_
+7	oli	olla	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	10	cop	10:cop	_
+8	kalkkikiveen	kalkki#kivi	NOUN	_	Case=Ill|Number=Sing	9	obl	9:obl	_
+9	upotettu	upottaa	VERB	_	Case=Nom|Number=Sing|PartForm=Past|VerbForm=Part|Voice=Pass	10	acl	10:acl	_
+10	hauta	hauta	NOUN	_	Case=Nom|Number=Sing	0	root	0:root	SpaceAfter=No
+11	.	.	PUNCT	_	_	10	punct	10:punct	_
+
+# newdoc id = n01067
+# sent_id = n01067014
+# parallel_id = pud/n01067014
+# text = Jokaisella näyttelyn kartalla on oma tarinansa, joista kaikki eivät ole todellisia.
+# text_en = Each map in the exhibition tells its own story, not all factual.
+1	Jokaisella	jokainen	PRON	_	Case=Ade|Number=Sing|PronType=Ind	3	det	3:det	_
+2	näyttelyn	näyttely	NOUN	_	Case=Gen|Number=Sing	3	nmod:poss	3:nmod:poss	_
+3	kartalla	kartta	NOUN	_	Case=Ade|Number=Sing	0	root	0:root	_
+4	on	olla	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	cop	3:cop	_
+5	oma	oma	ADJ	_	Case=Nom|Degree=Pos|Number=Sing	6	amod	6:amod	_
+6	tarinansa	tarina	NOUN	_	Case=Nom|Number=Sing|Person[psor]=3	3	nsubj:cop	3:nsubj:cop	SpaceAfter=No
+7	,	,	PUNCT	_	_	12	punct	12:punct	_
+8	joista	joka	PRON	_	Case=Ela|Number=Plur|PronType=Rel	9	nmod	9:nmod	_
+9	kaikki	kaikki	PRON	_	Case=Nom|Number=Sing|PronType=Ind	12	nsubj:cop	12:nsubj:cop	_
+10	eivät	ei	AUX	_	Number=Plur|Person=3|Polarity=Neg|VerbForm=Fin|Voice=Act	12	aux	12:aux	_
+11	ole	olla	AUX	_	Connegative=Yes|Mood=Ind|Tense=Pres|VerbForm=Fin	12	cop	12:cop	_
+12	todellisia	todellinen	ADJ	_	Case=Par|Degree=Pos|Derivation=Llinen|Number=Plur	6	acl:relcl	6:acl:relcl	SpaceAfter=No
+13	.	.	PUNCT	_	_	3	punct	3:punct	_
+
+# newdoc id = n05001
+# sent_id = n05001005
+# parallel_id = pud/n05001005
+# text = Madridin autonomisen hallituksen pääministeri, Cristina Cifuentes, edustaa konservatiivisimpia, kun taas puolueen johtajat, kuten alivaltiosihteeri Javier Maroto, edustavat edistysmielisimpiä.
+# text_en = The president of the Community of Madrid, Cristina Cifuentes, represents the most conservative, while leaders of the party, such as the Sectorial Under-Secretary, Javier Maroto, represent the most progressive.
+1	Madridin	Madrid	PROPN	_	Case=Gen|Number=Sing	3	nmod:poss	3:nmod:poss	_
+2	autonomisen	autonominen	ADJ	_	Case=Gen|Degree=Pos|Derivation=Inen|Number=Sing	3	amod	3:amod	_
+3	hallituksen	hallitus	NOUN	_	Case=Gen|Number=Sing	4	nmod:poss	4:nmod:poss	_
+4	pääministeri	pää#ministeri	NOUN	_	Case=Nom|Number=Sing	9	nsubj	9:nsubj	SpaceAfter=No
+5	,	,	PUNCT	_	_	6	punct	6:punct	_
+6	Cristina	Cristina	PROPN	_	Case=Nom|Number=Sing	4	appos	4:appos	_
+7	Cifuentes	Cifuentes	PROPN	_	Case=Nom|Number=Sing	6	flat:name	6:flat:name	SpaceAfter=No
+8	,	,	PUNCT	_	_	6	punct	6:punct	_
+9	edustaa	edustaa	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	0:root	_
+10	konservatiivisimpia	konservatiivinen	ADJ	_	Case=Par|Degree=Sup|Derivation=Inen|Number=Plur	9	obj	9:obj	SpaceAfter=No
+11	,	,	PUNCT	_	_	22	punct	22:punct	_
+12	kun	kun	ADV	_	_	22	mark	22:mark	_
+13	taas	taas	ADV	_	_	12	fixed	12:fixed	_
+14	puolueen	puolue	NOUN	_	Case=Gen|Number=Sing	15	nmod:poss	15:nmod:poss	_
+15	johtajat	johtaja	NOUN	_	Case=Nom|Derivation=Ja|Number=Plur	22	nsubj	22:nsubj	SpaceAfter=No
+16	,	,	PUNCT	_	_	19	punct	19:punct	_
+17	kuten	kuten	ADV	_	_	19	advmod	19:advmod	_
+18	alivaltiosihteeri	ali#valtio#sihteeri	NOUN	_	Case=Nom|Number=Sing	19	compound:nn	19:compound:nn	_
+19	Javier	Javier	PROPN	_	Case=Nom|Number=Sing	15	appos	15:appos	_
+20	Maroto	Maroto	PROPN	_	Case=Nom|Number=Sing	19	flat:name	19:flat:name	SpaceAfter=No
+21	,	,	PUNCT	_	_	19	punct	19:punct	_
+22	edustavat	edustaa	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	9	advcl	9:advcl	_
+23	edistysmielisimpiä	edistys#mielinen	ADJ	_	Case=Par|Degree=Sup|Derivation=Inen|Number=Plur	22	obj	22:obj	SpaceAfter=No
+24	.	.	PUNCT	_	_	9	punct	9:punct	_
+
+# sent_id = n01073023
+# parallel_id = pud/n01073023
+# text = Eikö heidän pyhä oikeutensa maailman parhaan mantteliin ollut enää oikeutettu?
+# text_en = Was their divine right to the mantle as the world’s best no longer warranted?
+1	Eikö	ei	AUX	_	Clitic=Ko|Number=Sing|Person=3|Polarity=Neg|VerbForm=Fin|Voice=Act	10	aux	10:aux	_
+2	heidän	hän	PRON	_	Case=Gen|Number=Plur|Person=3|PronType=Prs	4	nmod:poss	4:nmod:poss	_
+3	pyhä	pyhä	ADJ	_	Case=Nom|Degree=Pos|Number=Sing	4	amod	4:amod	_
+4	oikeutensa	oikeus	NOUN	_	Case=Gen|Number=Sing|Person[psor]=3	10	nsubj:cop	10:nsubj:cop	_
+5	maailman	maailma	NOUN	_	Case=Gen|Number=Sing	7	nmod:poss	7:nmod:poss	_
+6	parhaan	hyvä	ADJ	_	Case=Gen|Degree=Sup|Number=Sing	7	amod	7:amod	_
+7	mantteliin	mantteli	NOUN	_	Case=Ill|Number=Sing	4	nmod	4:nmod	_
+8	ollut	olla	AUX	_	Case=Nom|Number=Sing|PartForm=Past|VerbForm=Part|Voice=Act	10	cop	10:cop	_
+9	enää	enää	ADV	_	_	10	advmod	10:advmod	_
+10	oikeutettu	oikeuttaa	VERB	_	Case=Nom|Number=Sing|PartForm=Past|VerbForm=Part|Voice=Pass	0	root	0:root	SpaceAfter=No
+11	?	?	PUNCT	_	_	10	punct	10:punct	_
+
+# sent_id = w01135037
+# parallel_id = pud/w01135037
+# text = Vuonna 2012 hän tähditti elokuvaa Viiden vuoden kihlaus, jonka oli ohjannut Nicholas Stoller ja jossa vastanäyttelijänä oli Jason Segel.
+# text_en = She starred in the 2012 film The Five-Year Engagement, directed by Nicholas Stoller and co-starring Jason Segel.
+1	Vuonna	vuosi	NOUN	_	Case=Ess|Number=Sing	4	obl	4:obl	_
+2	2012	2012	NUM	_	NumType=Card	1	nummod	1:nummod	_
+3	hän	hän	PRON	_	Case=Nom|Number=Sing|Person=3|PronType=Prs	4	nsubj	4:nsubj	_
+4	tähditti	tähdittää	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	0:root	_
+5	elokuvaa	elo#kuva	NOUN	_	Case=Par|Number=Sing	4	obj	4:obj	_
+6	Viiden	viisi	NUM	_	Case=Gen|Number=Sing|NumType=Card	7	nummod	7:nummod	_
+7	vuoden	vuosi	NOUN	_	Case=Gen|Number=Sing	8	nmod:poss	8:nmod:poss	_
+8	kihlaus	kihlaus	NOUN	_	Case=Nom|Number=Sing	5	appos	5:appos	SpaceAfter=No
+9	,	,	PUNCT	_	_	12	punct	12:punct	_
+10	jonka	joka	PRON	_	Case=Gen|Number=Sing|PronType=Rel	12	obj	12:obj	_
+11	oli	olla	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	12	aux	12:aux	_
+12	ohjannut	ohjata	VERB	_	Case=Nom|Number=Sing|PartForm=Past|VerbForm=Part|Voice=Act	5	acl:relcl	5:acl:relcl	_
+13	Nicholas	Nicholas	PROPN	_	Case=Nom|Number=Sing	12	nsubj	12:nsubj	_
+14	Stoller	Stoller	PROPN	_	Case=Nom|Number=Sing	13	flat:name	13:flat:name	_
+15	ja	ja	CCONJ	_	_	17	cc	17:cc	_
+16	jossa	joka	PRON	_	Case=Ine|Number=Sing|PronType=Rel	17	obl	17:obl	_
+17	vastanäyttelijänä	vasta#näyttelijä	NOUN	_	Case=Ess|Derivation=Ja|Number=Sing	12	conj	12:conj	_
+18	oli	olla	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	17	cop	17:cop	_
+19	Jason	Jason	PROPN	_	Case=Nom|Number=Sing	17	nsubj:cop	17:nsubj:cop	_
+20	Segel	Segel	PROPN	_	Case=Nom|Number=Sing	19	flat:name	19:flat:name	SpaceAfter=No
+21	.	.	PUNCT	_	Case=Nom|Number=Sing	4	punct	4:punct	_
+
+# newdoc id = w03010
+# sent_id = w03010096
+# parallel_id = pud/w03010096
+# text = Päästäkseen pois kaiken keskeltä, Remit asuivat Sveitsissä suurimman osan kesästä 1947.
+# text_en = To get away from it all, the Remis resided in Switzerland for most of summer 1947.
+1	Päästäkseen	päästä	VERB	_	Case=Tra|InfForm=1|Number=Sing|Person[psor]=3|VerbForm=Inf|Voice=Act	7	advcl	7:advcl	_
+2	pois	pois	ADV	_	_	1	advmod	1:advmod	_
+3	kaiken	kaikki	PRON	_	Case=Gen|Number=Sing|PronType=Ind	1	obl	1:obl	_
+4	keskeltä	keskeltä	ADP	_	AdpType=Post	3	case	3:case	SpaceAfter=No
+5	,	,	PUNCT	_	_	1	punct	1:punct	_
+6	Remit	Remi	PROPN	_	Case=Nom|Number=Plur	7	nsubj	7:nsubj	_
+7	asuivat	asua	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	0:root	_
+8	Sveitsissä	Sveitsi	PROPN	_	Case=Ine|Number=Sing	7	obl	7:obl	_
+9	suurimman	suuri	ADJ	_	Case=Gen|Degree=Sup|Number=Sing	10	amod	10:amod	_
+10	osan	osa	NOUN	_	Case=Gen|Number=Sing	7	obl	7:obl	_
+11	kesästä	kesä	NOUN	_	Case=Ela|Number=Sing	10	nmod	10:nmod	_
+12	1947	1947	NUM	_	NumType=Card	11	nummod	11:nummod	SpaceAfter=No
+13	.	.	PUNCT	_	_	7	punct	7:punct	_
+
+# sent_id = n02044009
+# parallel_id = pud/n02044009
+# text = Australian avointen sensaation jälkeen 28-vuotias hävisi ensimmäisen kerran finaalipelissä Serena Williamsia vastaan.
+# text_en = After the sensation at the Australian Open, the 28 year-old lost for the first time in the final game against Serena Williams.
+1	Australian	Australia	PROPN	_	Case=Gen|Number=Sing	2	nmod:poss	2:nmod:poss	_
+2	avointen	avoin	ADJ	_	Case=Gen|Degree=Pos|Number=Plur	3	nmod:poss	3:nmod:poss	_
+3	sensaation	sensaatio	NOUN	_	Case=Gen|Number=Sing	6	obl	6:obl	_
+4	jälkeen	jälkeen	ADP	_	AdpType=Post	3	case	3:case	_
+5	28-vuotias	28#vuotias	ADJ	_	Case=Nom|Degree=Pos|Number=Sing	6	nsubj	6:nsubj	_
+6	hävisi	hävitä	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	0:root	_
+7	ensimmäisen	ensimmäinen	ADJ	_	Case=Gen|Derivation=Inen|Number=Sing|NumType=Ord	8	amod	8:amod	_
+8	kerran	kerran	ADV	_	_	6	obl	6:obl	_
+9	finaalipelissä	finaali#peli	NOUN	_	Case=Ine|Number=Sing	6	obl	6:obl	_
+10	Serena	Serena	PROPN	_	Case=Nom|Number=Sing	6	obl	6:obl	_
+11	Williamsia	Williams	PROPN	_	Case=Par|Number=Sing	10	flat:name	10:flat:name	_
+12	vastaan	vastaan	ADP	_	AdpType=Post	10	case	10:case	SpaceAfter=No
+13	.	.	PUNCT	_	_	6	punct	6:punct	_
+
+# sent_id = n01120010
+# parallel_id = pud/n01120010
+# text = Dossin tarinassa on myös odottamaton piirre, joka tekee siitä vielä vetoavamman.
+# text_en = Doss’s story also has an unlikely quality to it that makes it all the more appealing.
+1	Dossin	Doss	PROPN	_	Case=Gen|Number=Sing	2	nmod:poss	2:nmod:poss	_
+2	tarinassa	tarina	NOUN	_	Case=Ine|Number=Sing	0	root	0:root	_
+3	on	olla	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	2	cop	2:cop	_
+4	myös	myös	ADV	_	_	6	advmod	6:advmod	_
+5	odottamaton	odottamaton	ADJ	_	Case=Nom|Degree=Pos|Derivation=Ton|Number=Sing	6	amod	6:amod	_
+6	piirre	piirre	NOUN	_	Case=Nom|Number=Sing	2	nsubj:cop	2:nsubj:cop	SpaceAfter=No
+7	,	,	PUNCT	_	_	9	punct	9:punct	_
+8	joka	joka	PRON	_	Case=Nom|Number=Sing|PronType=Rel	9	nsubj	9:nsubj	_
+9	tekee	tehdä	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	6	acl:relcl	6:acl:relcl	_
+10	siitä	se	PRON	_	Case=Ela|Number=Sing|PronType=Dem	9	obl	9:obl	_
+11	vielä	vielä	ADV	_	_	9	advmod	9:advmod	_
+12	vetoavamman	vetoava	ADJ	_	Case=Gen|Degree=Cmp|Number=Sing	9	xcomp	9:xcomp	SpaceAfter=No
+13	.	.	PUNCT	_	_	2	punct	2:punct	_
+
+# sent_id = n01022005
+# parallel_id = pud/n01022005
+# text = Monet tiedemiehet sanovat, että Pariisin ilmastokokouksen tavoitteiden saavuttamiseen tarvitaan nyt teknologiaa, jolla poistetaan hiiltä ilmasta.
+# text_en = Many scientists say that technology to remove carbon from the air will now be needed to meet the Paris targets.
+1	Monet	moni	PRON	_	Case=Nom|Number=Plur|PronType=Ind	2	det	2:det	_
+2	tiedemiehet	tiede#mies	NOUN	_	Case=Nom|Number=Plur	3	nsubj	3:nsubj	_
+3	sanovat	sanoa	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	0:root	SpaceAfter=No
+4	,	,	PUNCT	_	_	10	punct	10:punct	_
+5	että	että	SCONJ	_	_	10	mark	10:mark	_
+6	Pariisin	Pariisi	PROPN	_	Case=Gen|Number=Sing	7	nmod:poss	7:nmod:poss	_
+7	ilmastokokouksen	ilmasto#kokous	NOUN	_	Case=Gen|Number=Sing	8	nmod:poss	8:nmod:poss	_
+8	tavoitteiden	tavoite	NOUN	_	Case=Gen|Number=Plur	9	nmod:gobj	9:nmod:gobj	_
+9	saavuttamiseen	saavuttaminen	NOUN	_	Case=Ill|Derivation=Minen|Number=Sing	10	obl	10:obl	_
+10	tarvitaan	tarvita	VERB	_	Mood=Ind|Tense=Pres|VerbForm=Fin|Voice=Pass	3	ccomp	3:ccomp	_
+11	nyt	nyt	ADV	_	_	10	advmod	10:advmod	_
+12	teknologiaa	teknologia	NOUN	_	Case=Par|Number=Sing	10	obj	10:obj	SpaceAfter=No
+13	,	,	PUNCT	_	_	15	punct	15:punct	_
+14	jolla	joka	PRON	_	Case=Ade|Number=Sing|PronType=Rel	15	obl	15:obl	_
+15	poistetaan	poistaa	VERB	_	Mood=Ind|Tense=Pres|VerbForm=Fin|Voice=Pass	12	acl:relcl	12:acl:relcl	_
+16	hiiltä	hiili	NOUN	_	Case=Par|Number=Sing	15	obj	15:obj	_
+17	ilmasta	ilma	NOUN	_	Case=Ela|Number=Sing	16	nmod	16:nmod	SpaceAfter=No
+18	.	.	PUNCT	_	_	3	punct	3:punct	_
+
+# newdoc id = n03004
+# sent_id = n03004003
+# parallel_id = pud/n03004003
+# text = Torstaina 3. marraskuuta Haute-Garonnen alueella sijaitsevan Saint-Gaudensin pormestari päätti hyllyttää vuonna 2014 hallituksen kanssa solmitun sopimuksen kaupunkikehityksestä.
+# text_en = On Thursday, the 3rd of November, the mayor of Saint-Gaudens (in the Haute-Garonne region) decided to suspend the urban development agreement with the government formed in 2014.
+1	Torstaina	torstai	NOUN	_	Case=Ess|Number=Sing	9	obl	9:obl	_
+2	3.	3.	ADJ	_	NumType=Ord	1	flat	1:flat	_
+3	marraskuuta	marraskuu	NOUN	_	Case=Par|Number=Sing	1	flat	1:flat	_
+4	Haute-Garonnen	Haute-Garonne	PROPN	_	Case=Gen|Number=Sing	5	nmod:poss	5:nmod:poss	_
+5	alueella	alue	NOUN	_	Case=Ade|Number=Sing	6	obl	6:obl	_
+6	sijaitsevan	sijaita	VERB	_	Case=Gen|Number=Sing|PartForm=Pres|VerbForm=Part|Voice=Act	7	acl	7:acl	_
+7	Saint-Gaudensin	Saint-Gaudens	PROPN	_	Case=Gen|Number=Sing	8	nmod:poss	8:nmod:poss	_
+8	pormestari	pormestari	NOUN	_	Case=Nom|Number=Sing	9	nsubj	9:nsubj	_
+9	päätti	päättää	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	0:root	_
+10	hyllyttää	hyllyttää	VERB	_	InfForm=1|Number=Sing|VerbForm=Inf|Voice=Act	9	xcomp	9:xcomp	_
+11	vuonna	vuosi	NOUN	_	Case=Ess|Number=Sing	15	obl	15:obl	_
+12	2014	2014	NUM	_	NumType=Card	11	nummod	11:nummod	_
+13	hallituksen	hallitus	NOUN	_	Case=Gen|Number=Sing	15	obl	15:obl	_
+14	kanssa	kanssa	ADP	_	AdpType=Post	13	case	13:case	_
+15	solmitun	solmia	VERB	_	Case=Gen|Number=Sing|PartForm=Past|VerbForm=Part|Voice=Pass	16	acl	16:acl	_
+16	sopimuksen	sopimus	NOUN	_	Case=Gen|Number=Sing	10	obj	10:obj	_
+17	kaupunkikehityksestä	kaupunki#kehitys	NOUN	_	Case=Ela|Number=Sing	16	nmod	16:nmod	SpaceAfter=No
+18	.	.	PUNCT	_	_	9	punct	9:punct	_
+
+# newdoc id = n02030
+# sent_id = n02030005
+# parallel_id = pud/n02030005
+# text = Kyseessä on poliittinen prosessi, ja olen päättänyt, etten ole paikalla, kerrottiin.
+# text_en = It is a political process and I have decided not to be present, so it was said.
+1	Kyseessä	kyse	NOUN	_	Case=Ine|Number=Sing	0	root	0:root	_
+2	on	olla	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	1	cop	1:cop	_
+3	poliittinen	poliittinen	ADJ	_	Case=Nom|Degree=Pos|Derivation=Inen|Number=Sing	4	amod	4:amod	_
+4	prosessi	prosessi	NOUN	_	Case=Nom|Number=Sing	1	nsubj:cop	1:nsubj:cop	SpaceAfter=No
+5	,	,	PUNCT	_	_	8	punct	8:punct	_
+6	ja	ja	CCONJ	_	_	8	cc	8:cc	_
+7	olen	olla	AUX	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	8	aux	8:aux	_
+8	päättänyt	päättää	VERB	_	Case=Nom|Number=Sing|PartForm=Past|VerbForm=Part|Voice=Act	1	conj	1:conj	SpaceAfter=No
+9	,	,	PUNCT	_	_	13	punct	13:punct	_
+10-11	etten	_	_	_	_	_	_	_	_
+10	että	että	SCONJ	_	_	13	mark	13:mark	_
+11	en	ei	AUX	_	Number=Sing|Person=1|Polarity=Neg|VerbForm=Fin|Voice=Act	13	aux	13:aux	_
+12	ole	olla	AUX	_	Connegative=Yes|Mood=Ind|Tense=Pres|VerbForm=Fin	13	cop	13:cop	_
+13	paikalla	paikalla	ADV	_	_	8	ccomp	8:ccomp	SpaceAfter=No
+14	,	,	PUNCT	_	_	15	punct	15:punct	_
+15	kerrottiin	kertoa	VERB	_	Mood=Ind|Tense=Past|VerbForm=Fin|Voice=Pass	1	parataxis	1:parataxis	SpaceAfter=No
+16	.	.	PUNCT	_	_	1	punct	1:punct	_
+
+# newdoc id = n01088
+# sent_id = n01088026
+# parallel_id = pud/n01088026
+# text = Mutta kun ehdotin, että hän pyytäisi Frankia mallikseen, hän nauraa.
+# text_en = But, when I suggest that she get Frank to model for her, she laughs.
+1	Mutta	mutta	CCONJ	_	_	12	cc	12:cc	_
+2	kun	kun	SCONJ	_	_	3	mark	3:mark	_
+3	ehdotin	ehdottaa	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Past|VerbForm=Fin|Voice=Act	12	advcl	12:advcl	SpaceAfter=No
+4	,	,	PUNCT	_	_	7	punct	7:punct	_
+5	että	että	SCONJ	_	_	7	mark	7:mark	_
+6	hän	hän	PRON	_	Case=Nom|Number=Sing|Person=3|PronType=Prs	7	nsubj	7:nsubj	_
+7	pyytäisi	pyytää	VERB	_	Mood=Cnd|Number=Sing|Person=3|VerbForm=Fin|Voice=Act	3	ccomp	3:ccomp	_
+8	Frankia	Frank	PROPN	_	Case=Par|Number=Sing	7	obj	7:obj	_
+9	mallikseen	malli	NOUN	_	Case=Tra|Number=Sing|Person[psor]=3	7	xcomp:ds	7:xcomp:ds	SpaceAfter=No
+10	,	,	PUNCT	_	_	7	punct	7:punct	_
+11	hän	hän	PRON	_	Case=Nom|Number=Sing|Person=3|PronType=Prs	12	nsubj	12:nsubj	_
+12	nauraa	nauraa	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	0:root	SpaceAfter=No
+13	.	.	PUNCT	_	_	12	punct	12:punct	_
+
+# sent_id = n01092025
+# parallel_id = pud/n01092025
+# text = Tähän liittyen yksi merkittävä päivä Marokossa tulee olemaan keskimmäinen lauantai, kun kehittyneet maat saavat julkisesti kuulustella toisiaan liittyen heidän suunnitelmiinsa ja tavoitteisiinsa.
+# text_en = On this, one diary point in Morocco will be the middle Saturday, when developed countries get to publicly question each other about their plans and ambitions.
+1	Tähän	tämä	PRON	_	Case=Ill|Number=Sing|PronType=Dem	2	obl	2:obl	_
+2	liittyen	liittyä	VERB	_	Case=Ins|InfForm=2|Number=Sing|VerbForm=Inf|Voice=Act	7	advcl	7:advcl	_
+3	yksi	yksi	NUM	_	Case=Nom|Number=Sing|NumType=Card	5	nummod	5:nummod	_
+4	merkittävä	merkittävä	ADJ	_	Case=Nom|Degree=Pos|Number=Sing	5	amod	5:amod	_
+5	päivä	päivä	NOUN	_	Case=Nom|Number=Sing	7	nsubj	7:nsubj	_
+6	Marokossa	Marokko	PROPN	_	Case=Ine|Number=Sing	7	obl	7:obl	_
+7	tulee	tulla	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	0:root	_
+8	olemaan	olla	AUX	_	Case=Ill|InfForm=3|Number=Sing|VerbForm=Inf|Voice=Act	10	cop	10:cop	_
+9	keskimmäinen	keskimmäinen	ADJ	_	Case=Nom|Degree=Pos|Derivation=Inen|Number=Sing	10	amod	10:amod	_
+10	lauantai	lauantai	NOUN	_	Case=Nom|Number=Sing	7	xcomp	7:xcomp	SpaceAfter=No
+11	,	,	PUNCT	_	_	15	punct	15:punct	_
+12	kun	kun	SCONJ	_	_	15	mark	15:mark	_
+13	kehittyneet	kehittynyt	ADJ	_	Case=Nom|Degree=Pos|Number=Plur	14	amod	14:amod	_
+14	maat	maa	NOUN	_	Case=Nom|Number=Plur	15	nsubj	15:nsubj	_
+15	saavat	saada	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	7	advcl	7:advcl	_
+16	julkisesti	julkisesti	ADV	_	Derivation=Sti	15	advmod	15:advmod	_
+17	kuulustella	kuulustella	VERB	_	InfForm=1|Number=Sing|VerbForm=Inf|Voice=Act	15	xcomp	15:xcomp	_
+18	toisiaan	toinen	PRON	_	Case=Par|Number=Plur|Person[psor]=3|PronType=Rcp	17	obj	17:obj	_
+19	liittyen	liittyä	VERB	_	Case=Ins|InfForm=2|Number=Sing|VerbForm=Inf|Voice=Act	17	advcl	17:advcl	_
+20	heidän	hän	PRON	_	Case=Gen|Number=Plur|Person=3|PronType=Prs	21	nmod:poss	21:nmod:poss	_
+21	suunnitelmiinsa	suunnitelma	NOUN	_	Case=Ill|Number=Plur|Person[psor]=3	19	obl	19:obl	_
+22	ja	ja	CCONJ	_	_	23	cc	23:cc	_
+23	tavoitteisiinsa	tavoite	NOUN	_	Case=Ill|Number=Plur|Person[psor]=3	21	conj	21:conj	SpaceAfter=No
+24	.	.	PUNCT	_	_	7	punct	7:punct	_
+
+# newdoc id = n01023
+# sent_id = n01023020
+# parallel_id = pud/n01023020
+# text = Se toteutettiin aivan Meksikon rannikon tuntumassa huhtikuun ja kesäkuun välillä.
+# text_en = It was conducted just off the Mexican coast from April to June.
+1	Se	se	PRON	_	Case=Nom|Number=Sing|PronType=Dem	2	obj	2:obj	_
+2	toteutettiin	toteuttaa	VERB	_	Mood=Ind|Tense=Past|VerbForm=Fin|Voice=Pass	0	root	0:root	_
+3	aivan	aivan	ADV	_	_	6	advmod	6:advmod	_
+4	Meksikon	Meksiko	PROPN	_	Case=Gen|Number=Sing	5	nmod:poss	5:nmod:poss	_
+5	rannikon	rannikko	NOUN	_	Case=Gen|Number=Sing	6	nmod:poss	6:nmod:poss	_
+6	tuntumassa	tuntuma	NOUN	_	Case=Ine|Number=Sing	2	obl	2:obl	_
+7	huhtikuun	huhtikuu	NOUN	_	Case=Gen|Number=Sing	2	obl	2:obl	_
+8	ja	ja	CCONJ	_	_	9	cc	9:cc	_
+9	kesäkuun	kesäkuu	NOUN	_	Case=Gen|Number=Sing	7	conj	7:conj	_
+10	välillä	välillä	ADP	_	AdpType=Post	7	case	7:case	SpaceAfter=No
+11	.	.	PUNCT	_	_	2	punct	2:punct	_
+
+# sent_id = w01146099
+# parallel_id = pud/w01146099
+# text = Oikea teologia pitäisi siis muotoilla sen tulevaisuuden tavoitteen valossa.
+# text_en = A proper theology would therefore have to be constructed in the light of its future goal.
+1	Oikea	oikea	ADJ	_	Case=Nom|Degree=Pos|Number=Sing	2	amod	2:amod	_
+2	teologia	teologia	NOUN	_	Case=Nom|Number=Sing	5	obj	5:obj	_
+3	pitäisi	pitää	AUX	_	Mood=Cnd|Number=Sing|Person=3|VerbForm=Fin|Voice=Act	5	aux	5:aux	_
+4	siis	siis	ADV	_	_	5	advmod	5:advmod	_
+5	muotoilla	muotoilla	VERB	_	InfForm=1|Number=Sing|VerbForm=Inf|Voice=Act	0	root	0:root	_
+6	sen	se	PRON	_	Case=Gen|Number=Sing|PronType=Dem	8	det	8:det	_
+7	tulevaisuuden	tulevaisuus	NOUN	_	Case=Gen|Derivation=Vs|Number=Sing	8	nmod:poss	8:nmod:poss	_
+8	tavoitteen	tavoite	NOUN	_	Case=Gen|Number=Sing	9	nmod:poss	9:nmod:poss	_
+9	valossa	valo	NOUN	_	Case=Ine|Number=Sing	5	obl	5:obl	SpaceAfter=No
+10	.	.	PUNCT	_	_	5	punct	5:punct	_
+
+# newdoc id = n01035
+# sent_id = n01035004
+# parallel_id = pud/n01035004
+# text = Huolimatta tänä aamuna julkaistusta kuvasta, Brittiläisen Kolumbian poliisi sanoo, että heillä on enemmän kysymyksiä kuin vastauksia liittyen ilmeisesti kodittomaan mieheen, jota syytetään teinitytön puukottamisesta kuoliaaksi tämän lukiossa Abbotsfordissa.
+# text_en = Despite the release of a photo this morning, police in B.C. say they have more questions than answers about an apparently homeless man charged in the fatal stabbing of a teen girl at her Abbotsford high school.
+1	Huolimatta	huolimatta	ADP	_	AdpType=Prep	5	case	5:case	_
+2	tänä	tämä	PRON	_	Case=Ess|Number=Sing|PronType=Dem	3	det	3:det	_
+3	aamuna	aamu	NOUN	_	Case=Ess|Number=Sing	4	obl	4:obl	_
+4	julkaistusta	julkaistu	VERB	_	Case=Ela|Number=Sing|PartForm=Past|VerbForm=Part|Voice=Pass	5	acl	5:acl	_
+5	kuvasta	kuva	NOUN	_	Case=Ela|Number=Sing	10	obl	10:obl	SpaceAfter=No
+6	,	,	PUNCT	_	_	10	punct	10:punct	_
+7	Brittiläisen	brittiläinen	ADJ	_	Case=Gen|Degree=Pos|Derivation=Lainen|Number=Sing	8	amod	8:amod	_
+8	Kolumbian	Kolumbia	PROPN	_	Case=Gen|Number=Sing	9	nmod:poss	9:nmod:poss	_
+9	poliisi	poliisi	NOUN	_	Case=Nom|Number=Sing	10	nsubj	10:nsubj	_
+10	sanoo	sanoa	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	0:root	SpaceAfter=No
+11	,	,	PUNCT	_	_	13	punct	13:punct	_
+12	että	että	SCONJ	_	_	13	mark	13:mark	_
+13	heillä	hän	PRON	_	Case=Ade|Number=Plur|Person=3|PronType=Prs	10	ccomp	10:ccomp	_
+14	on	olla	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	13	cop:own	13:cop:own	_
+15	enemmän	enemmän	ADV	_	_	16	advmod	16:advmod	_
+16	kysymyksiä	kysymys	NOUN	_	Case=Par|Number=Plur	13	nsubj:cop	13:nsubj:cop	_
+17	kuin	kuin	SCONJ	_	_	18	mark	18:mark	_
+18	vastauksia	vastaus	NOUN	_	Case=Par|Number=Plur	16	advcl	16:advcl	_
+19	liittyen	liittyä	VERB	_	Case=Ins|InfForm=2|Number=Sing|VerbForm=Inf|Voice=Act	16	advcl	16:advcl	_
+20	ilmeisesti	ilmeisesti	ADV	_	Derivation=Sti	21	advmod	21:advmod	_
+21	kodittomaan	koditon	ADJ	_	Case=Ill|Degree=Pos|Derivation=Ton|Number=Sing	22	amod	22:amod	_
+22	mieheen	mies	NOUN	_	Case=Ill|Number=Sing	19	obl	19:obl	SpaceAfter=No
+23	,	,	PUNCT	_	_	25	punct	25:punct	_
+24	jota	joka	PRON	_	Case=Par|Number=Sing|PronType=Rel	25	obj	25:obj	_
+25	syytetään	syyttää	VERB	_	Mood=Ind|Tense=Pres|VerbForm=Fin|Voice=Pass	22	acl:relcl	22:acl:relcl	_
+26	teinitytön	teini#tyttö	NOUN	_	Case=Gen|Number=Sing	27	nmod:gobj	27:nmod:gobj	_
+27	puukottamisesta	puukottaminen	NOUN	_	Case=Ela|Derivation=Minen|Number=Sing	25	obl	25:obl	_
+28	kuoliaaksi	kuoliaaksi	ADV	_	_	27	advmod	27:advmod	_
+29	tämän	tämä	PRON	_	Case=Gen|Number=Sing|PronType=Dem	30	det	30:det	_
+30	lukiossa	lukio	NOUN	_	Case=Ine|Number=Sing	27	nmod	27:nmod	_
+31	Abbotsfordissa	Abbotsford	PROPN	_	Case=Ine|Number=Sing	27	nmod	27:nmod	SpaceAfter=No
+32	.	.	PUNCT	_	_	10	punct	10:punct	_
+
+# sent_id = w02005029
+# parallel_id = pud/w02005029
+# text = Siellä on muistomerkki Martin Luther King Jr.:lle.
+# text_en = It contains a monument to Martin Luther King, Jr.
+1	Siellä	siellä	ADV	_	_	0	root	0:root	_
+2	on	olla	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	1	cop	1:cop	_
+3	muistomerkki	muisto#merkki	NOUN	_	Case=Nom|Number=Sing	1	nsubj:cop	1:nsubj:cop	_
+4	Martin	Martin	PROPN	_	Case=Nom|Number=Sing	3	nmod	3:nmod	_
+5	Luther	Luther	PROPN	_	Case=Nom|Number=Sing	4	flat:name	4:flat:name	_
+6	King	King	PROPN	_	Case=Nom|Number=Sing	4	flat:name	4:flat:name	_
+7	Jr.:lle	Jr.	PROPN	_	Abbr=Yes|Case=All|Number=Sing	4	flat:name	4:flat:name	SpaceAfter=No
+8	.	.	PUNCT	_	_	1	punct	1:punct	_
+
+# newdoc id = n01123
+# sent_id = n01123010
+# parallel_id = pud/n01123010
+# text = Mutta Cottonin synkät teot eivät johtuneet jonkinlaisesta tarpeesta tappaa.
+# text_en = But Cotton’s dark deeds did not occur due to some sort of compulsion to kill.
+1	Mutta	mutta	CCONJ	_	_	6	cc	6:cc	_
+2	Cottonin	Cotton	PROPN	_	Case=Gen|Number=Sing	4	nmod:poss	4:nmod:poss	_
+3	synkät	synkkä	ADJ	_	Case=Nom|Degree=Pos|Number=Plur	4	amod	4:amod	_
+4	teot	teko	NOUN	_	Case=Nom|Number=Plur	6	nsubj	6:nsubj	_
+5	eivät	ei	AUX	_	Number=Plur|Person=3|Polarity=Neg|VerbForm=Fin|Voice=Act	6	aux	6:aux	_
+6	johtuneet	johtua	VERB	_	Case=Nom|Number=Plur|PartForm=Past|VerbForm=Part|Voice=Act	0	root	0:root	_
+7	jonkinlaisesta	jonkinlainen	ADJ	_	Case=Ela|Degree=Pos|Derivation=Lainen|Number=Sing	8	amod	8:amod	_
+8	tarpeesta	tarve	NOUN	_	Case=Ela|Number=Sing	6	obl	6:obl	_
+9	tappaa	tappaa	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	8	acl	8:acl	SpaceAfter=No
+10	.	.	PUNCT	_	_	6	punct	6:punct	_
+
+# sent_id = n04001013
+# parallel_id = pud/n04001013
+# text = Tina Anselmi oli aina läheinen Catholic Union -liittouman kanssa, ja seurasi erityisesti opettajien ja tekstiilityöläisten oikeuksia.
+# text_en = Having always been close to the Catholic Union, Tina Anselmi attended particularly to the rights of textile workers and teachers.
+1	Tina	Tina	PROPN	_	Case=Nom|Number=Sing	5	nsubj:cop	5:nsubj:cop	_
+2	Anselmi	Anselmi	PROPN	_	Case=Nom|Number=Sing	1	flat:name	1:flat:name	_
+3	oli	olla	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	5	cop	5:cop	_
+4	aina	aina	ADV	_	_	5	advmod	5:advmod	_
+5	läheinen	läheinen	ADJ	_	Case=Nom|Degree=Pos|Derivation=Inen|Number=Sing	0	root	0:root	_
+6	Catholic	Catholic	PROPN	_	Case=Nom|Number=Sing	8	compound:nn	8:compound:nn	_
+7	Union	Union	PROPN	_	Case=Nom|Number=Sing	6	flat:name	6:flat:name	_
+8	-liittouman	liittouma	NOUN	_	Case=Gen|Number=Sing	5	obl	5:obl	_
+9	kanssa	kanssa	ADP	_	AdpType=Post	8	case	8:case	SpaceAfter=No
+10	,	,	PUNCT	_	_	12	punct	12:punct	_
+11	ja	ja	CCONJ	_	_	12	cc	12:cc	_
+12	seurasi	seurata	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	5	conj	5:conj	_
+13	erityisesti	erityisesti	ADV	_	Derivation=Sti	17	advmod	17:advmod	_
+14	opettajien	opettaja	NOUN	_	Case=Gen|Derivation=Ja|Number=Plur	17	nmod:poss	17:nmod:poss	_
+15	ja	ja	CCONJ	_	_	16	cc	16:cc	_
+16	tekstiilityöläisten	tekstiili#työläinen	NOUN	_	Case=Gen|Derivation=Lainen|Number=Plur	14	conj	14:conj	_
+17	oikeuksia	oikeus	NOUN	_	Case=Par|Number=Plur	12	obj	12:obj	SpaceAfter=No
+18	.	.	PUNCT	_	_	5	punct	5:punct	_
+
+# sent_id = n01129021
+# parallel_id = pud/n01129021
+# text = Tarpeeksi monta tällaista tapausta kiistanalaisella alueella johtaa kaaokseen vaalipäivänä.
+# text_en = Enough of those, in a highly contested area, will lead to chaos election day.
+1	Tarpeeksi	tarpeeksi	ADV	_	_	2	advmod	2:advmod	_
+2	monta	moni	PRON	_	Case=Par|Number=Sing|PronType=Ind	4	det	4:det	_
+3	tällaista	tällainen	ADJ	_	Case=Par|Derivation=Lainen|Number=Sing	4	amod	4:amod	_
+4	tapausta	tapaus	NOUN	_	Case=Par|Number=Sing	7	nsubj	7:nsubj	_
+5	kiistanalaisella	kiistan#alainen	ADJ	_	Case=Ade|Degree=Pos|Derivation=Inen|Number=Sing	6	amod	6:amod	_
+6	alueella	alue	NOUN	_	Case=Ade|Number=Sing	4	nmod	4:nmod	_
+7	johtaa	johtaa	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	0:root	_
+8	kaaokseen	kaaos	NOUN	_	Case=Ill|Number=Sing	7	obl	7:obl	_
+9	vaalipäivänä	vaali#päivä	NOUN	_	Case=Ess|Number=Sing	7	obl	7:obl	SpaceAfter=No
+10	.	.	PUNCT	_	_	7	punct	7:punct	_
+
+# sent_id = n01084036
+# parallel_id = pud/n01084036
+# text = Tämän avulla voisi teoriassa päästä käsiksi rahoihinsa koska vain haluaa.
+# text_en = With this, in theory, you are able to access your money whenever you like.
+1	Tämän	tämä	PRON	_	Case=Gen|Number=Sing|PronType=Dem	2	nmod:poss	2:nmod:poss	_
+2	avulla	apu	NOUN	_	Case=Ade|Derivation=U|Number=Sing	5	obl	5:obl	_
+3	voisi	voida	AUX	_	Mood=Cnd|Number=Sing|Person=3|VerbForm=Fin|Voice=Act	5	aux	5:aux	_
+4	teoriassa	teoria	NOUN	_	Case=Ine|Number=Sing	5	obl	5:obl	_
+5	päästä	päästä	VERB	_	InfForm=1|Number=Sing|VerbForm=Inf|Voice=Act	0	root	0:root	_
+6	käsiksi	käsiksi	ADV	_	_	5	compound:prt	5:compound:prt	_
+7	rahoihinsa	raha	NOUN	_	Case=Ill|Number=Plur|Person[psor]=3	5	obl	5:obl	_
+8	koska	koska	SCONJ	_	_	10	mark	10:mark	_
+9	vain	vain	ADV	_	_	10	advmod	10:advmod	_
+10	haluaa	haluta	VERB	_	Mood=Ind|Number=Sing|Person=0|Tense=Pres|VerbForm=Fin|Voice=Act	5	advcl	5:advcl	SpaceAfter=No
+11	.	.	PUNCT	_	_	5	punct	5:punct	_
+
+# sent_id = w01075040
+# parallel_id = pud/w01075040
+# text = Matalia ansioita henkeä kohti on ehdotettu syyksi valitukselle ja aseelliseen kapinaan yllyttäväksi.
+# text_en = Low per capita income has been proposed as a cause for grievance, prompting armed rebellion.
+1	Matalia	matala	ADJ	_	Case=Par|Degree=Pos|Number=Plur	2	amod	2:amod	_
+2	ansioita	ansio	NOUN	_	Case=Par|Number=Plur	6	obj	6:obj	_
+3	henkeä	henki	NOUN	_	Case=Par|Number=Sing	2	nmod	2:nmod	_
+4	kohti	kohti	ADP	_	AdpType=Post	3	case	3:case	_
+5	on	olla	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	6	aux:pass	6:aux:pass	_
+6	ehdotettu	ehdottaa	VERB	_	Case=Nom|Number=Sing|PartForm=Past|VerbForm=Part|Voice=Pass	0	root	0:root	_
+7	syyksi	syy	NOUN	_	Case=Tra|Number=Sing	6	xcomp:ds	6:xcomp:ds	_
+8	valitukselle	valitus	NOUN	_	Case=All|Number=Sing	7	nmod	7:nmod	_
+9	ja	ja	CCONJ	_	_	12	cc	12:cc	_
+10	aseelliseen	aseellinen	ADJ	_	Case=Ill|Degree=Pos|Derivation=Llinen|Number=Sing	11	amod	11:amod	_
+11	kapinaan	kapina	NOUN	_	Case=Ill|Number=Sing	12	obl	12:obl	_
+12	yllyttäväksi	yltyä	VERB	_	Case=Tra|Number=Sing|PartForm=Pres|VerbForm=Part|Voice=Pass	7	conj	7:conj	SpaceAfter=No
+13	.	.	PUNCT	_	_	6	punct	6:punct	_
+
+# newdoc id = n01101
+# sent_id = n01101003
+# parallel_id = pud/n01101003
+# text = Väliintulo on mahdollisesti Pekingin kauaskantoisin sitten vuoden 1997, jolloin Britannia luovutti Hong Kongin.
+# text_en = The intervention is potentially the most far-reaching by Beijing since the 1997 handover of Hong Kong from the UK.
+1	Väliintulo	väliintulo	NOUN	_	Case=Nom|Number=Sing	5	nsubj:cop	5:nsubj:cop	_
+2	on	olla	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	5	cop	5:cop	_
+3	mahdollisesti	mahdollisesti	ADV	_	Derivation=Sti	5	advmod	5:advmod	_
+4	Pekingin	Peking	PROPN	_	Case=Gen|Number=Sing	5	nmod:poss	5:nmod:poss	_
+5	kauaskantoisin	kauaskantoinen	ADJ	_	Case=Nom|Degree=Sup|Derivation=Inen|Number=Sing	0	root	0:root	_
+6	sitten	sitten	ADP	_	AdpType=Prep	7	case	7:case	_
+7	vuoden	vuosi	NOUN	_	Case=Gen|Number=Sing	5	nmod	5:nmod	_
+8	1997	1997	NUM	_	NumType=Card	7	nummod	7:nummod	SpaceAfter=No
+9	,	,	PUNCT	_	_	12	punct	12:punct	_
+10	jolloin	jolloin	ADV	_	_	12	advmod	12:advmod	_
+11	Britannia	Britannia	PROPN	_	Case=Nom|Number=Sing	12	nsubj	12:nsubj	_
+12	luovutti	luovuttaa	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	7	acl:relcl	7:acl:relcl	_
+13	Hong	Hong	PROPN	_	Case=Nom|Number=Sing	12	obj	12:obj	_
+14	Kongin	Kong	PROPN	_	Case=Gen|Number=Sing	13	flat:name	13:flat:name	SpaceAfter=No
+15	.	.	PUNCT	_	_	5	punct	5:punct	_
+
+# sent_id = n05008018
+# parallel_id = pud/n05008018
+# text = Aikaisen äänestyksen tulokset antavat ymmärtää, että tällä kertaa latinalaisamerikkalaiset tulevat äänestämään suuremmissa määrin, mutta on epäselvää, onko tällä lisäyksellä vaikutusta.
+# text_en = The early voting suggests that this time the Latin Americans will come out to vote in greater numbers, but it is unclear whether the increase will have an impact.
+1	Aikaisen	aikainen	ADJ	_	Case=Gen|Degree=Pos|Derivation=Inen|Number=Sing	2	amod	2:amod	_
+2	äänestyksen	äänestys	NOUN	_	Case=Gen|Number=Sing	3	nmod:poss	3:nmod:poss	_
+3	tulokset	tulos	NOUN	_	Case=Nom|Number=Plur	4	nsubj	4:nsubj	_
+4	antavat	antaa	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	0:root	_
+5	ymmärtää	ymmärtää	VERB	_	InfForm=1|Number=Sing|VerbForm=Inf|Voice=Act	4	xcomp:ds	4:xcomp:ds	SpaceAfter=No
+6	,	,	PUNCT	_	_	11	punct	11:punct	_
+7	että	että	SCONJ	_	_	11	mark	11:mark	_
+8	tällä	tämä	PRON	_	Case=Ade|Number=Sing|PronType=Dem	9	det	9:det	_
+9	kertaa	kerta	NOUN	_	Case=Par|Number=Sing	11	obl	11:obl	_
+10	latinalaisamerikkalaiset	latinalais#amerikkalainen	NOUN	_	Case=Nom|Derivation=Lainen|Number=Plur	11	nsubj	11:nsubj	_
+11	tulevat	tulla	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	5	ccomp	5:ccomp	_
+12	äänestämään	äänestää	VERB	_	Case=Ill|InfForm=3|Number=Sing|VerbForm=Inf|Voice=Act	11	xcomp	11:xcomp	_
+13	suuremmissa	suuri	ADJ	_	Case=Ine|Degree=Cmp|Number=Plur	14	amod	14:amod	_
+14	määrin	määrä	NOUN	_	Case=Ins|Number=Plur	12	obl	12:obl	SpaceAfter=No
+15	,	,	PUNCT	_	_	18	punct	18:punct	_
+16	mutta	mutta	CCONJ	_	_	18	cc	18:cc	_
+17	on	olla	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	18	cop	18:cop	_
+18	epäselvää	epä#selvä	ADJ	_	Case=Par|Degree=Pos|Number=Sing	11	conj	11:conj	SpaceAfter=No
+19	,	,	PUNCT	_	_	22	punct	22:punct	_
+20	onko	olla	AUX	_	Clitic=Ko|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	22	cop	22:cop	_
+21	tällä	tämä	PRON	_	Case=Ade|Number=Sing|PronType=Dem	22	det	22:det	_
+22	lisäyksellä	lisäys	NOUN	_	Case=Ade|Number=Sing	18	ccomp	18:ccomp	_
+23	vaikutusta	vaikutus	NOUN	_	Case=Par|Number=Sing	22	nsubj:cop	22:nsubj:cop	SpaceAfter=No
+24	.	.	PUNCT	_	_	4	punct	4:punct	_
+
+# sent_id = w05010027
+# parallel_id = pud/w05010027
+# text = Marcus Antonius luki Caesarin julistuksen, jossa käskynhaltija julistautui rauhan ystäväksi, 1. tammikuuta vuonna 49 eKr.
+# text_en = On the 1st January 49 BC, Marco Antonio read a declaration from Caesar in which the proconsul declared himself a friend of peace.
+1	Marcus	Marcus	PROPN	_	Case=Nom|Number=Sing	3	nsubj	3:nsubj	_
+2	Antonius	Antonius	PROPN	_	Case=Nom|Number=Sing	1	flat:name	1:flat:name	_
+3	luki	lukea	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	0:root	_
+4	Caesarin	Caesar	PROPN	_	Case=Gen|Number=Sing	5	nmod:poss	5:nmod:poss	_
+5	julistuksen	julistus	NOUN	_	Case=Gen|Number=Sing	3	obj	3:obj	SpaceAfter=No
+6	,	,	PUNCT	_	_	9	punct	9:punct	_
+7	jossa	joka	PRON	_	Case=Ine|Number=Sing|PronType=Rel	9	obl	9:obl	_
+8	käskynhaltija	käskyn#haltija	NOUN	_	Case=Nom|Derivation=Ja|Number=Sing	9	nsubj	9:nsubj	_
+9	julistautui	julistautua	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	5	acl:relcl	5:acl:relcl	_
+10	rauhan	rauha	NOUN	_	Case=Gen|Number=Sing	11	nmod:poss	11:nmod:poss	_
+11	ystäväksi	ystävä	NOUN	_	Case=Tra|Number=Sing	9	xcomp	9:xcomp	SpaceAfter=No
+12	,	,	PUNCT	_	_	13	punct	13:punct	_
+13	1.	1.	ADJ	_	NumType=Ord	9	obl	9:obl	_
+14	tammikuuta	tammikuu	NOUN	_	Case=Par|Number=Sing	13	flat	13:flat	_
+15	vuonna	vuosi	NOUN	_	Case=Ess|Number=Sing	13	flat	13:flat	_
+16	49	49	NUM	_	NumType=Card	13	flat	13:flat	_
+17	eKr.	eKr.	NOUN	_	Abbr=Yes	13	flat	13:flat	_
+
+# sent_id = w01065020
+# parallel_id = pud/w01065020
+# text = Kanaanilaisten kaupunki tuhoutui tulipalossa, oletettavasti egyptiläisfaarao Thutmosis III:n sotaretken jäljiltä.
+# text_en = The Canaanite city was destroyed in a fire, presumably in the wake of a campaign by the Egyptian pharaoh Thutmose III.
+1	Kanaanilaisten	kanaanilainen	NOUN	_	Case=Gen|Derivation=Lainen|Number=Plur	2	nmod:poss	2:nmod:poss	_
+2	kaupunki	kaupunki	NOUN	_	Case=Nom|Number=Sing	3	nsubj	3:nsubj	_
+3	tuhoutui	tuhoutua	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	0:root	_
+4	tulipalossa	tuli#palo	NOUN	_	Case=Ine|Number=Sing	3	obl	3:obl	SpaceAfter=No
+5	,	,	PUNCT	_	_	8	punct	8:punct	_
+6	oletettavasti	oletettavasti	ADV	_	Derivation=Sti	8	advmod	8:advmod	_
+7	egyptiläisfaarao	egyptiläinen#faarao	NOUN	_	Case=Nom|Number=Sing	8	compound:nn	8:compound:nn	_
+8	Thutmosis	Thutmosis	PROPN	_	Case=Nom|Number=Sing	3	conj	3:conj	_
+9	III:n	III	PROPN	_	Case=Gen|Number=Sing	8	flat:name	8:flat:name	_
+10	sotaretken	sota#retki	NOUN	_	Case=Gen|Number=Sing	11	nmod:poss	11:nmod:poss	_
+11	jäljiltä	jäljiltä	ADV	_	_	8	advmod	8:advmod	SpaceAfter=No
+12	.	.	PUNCT	_	_	3	punct	3:punct	_
+
+# sent_id = w01073075
+# parallel_id = pud/w01073075
+# text = Tähän mennessä hän oli ajatellut tulevaisuutta yhä enemmän ja enemmän.
+# text_en = By this time, he had been increasingly thinking about the future.
+1	Tähän	tämä	PRON	_	Case=Ill|Number=Sing|PronType=Dem	5	obl	5:obl	_
+2	mennessä	mennessä	ADP	_	AdpType=Post	1	case	1:case	_
+3	hän	hän	PRON	_	Case=Nom|Number=Sing|Person=3|PronType=Prs	5	nsubj	5:nsubj	_
+4	oli	olla	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	5	aux	5:aux	_
+5	ajatellut	ajatella	VERB	_	Case=Nom|Number=Sing|PartForm=Past|VerbForm=Part|Voice=Act	0	root	0:root	_
+6	tulevaisuutta	tulevaisuus	NOUN	_	Case=Par|Derivation=Vs|Number=Sing	5	obj	5:obj	_
+7	yhä	yhä	ADV	_	_	8	advmod	8:advmod	_
+8	enemmän	enemmän	ADV	_	_	5	advmod	5:advmod	_
+9	ja	ja	CCONJ	_	_	10	cc	10:cc	_
+10	enemmän	enemmän	ADV	_	_	8	conj	8:conj	SpaceAfter=No
+11	.	.	PUNCT	_	_	5	punct	5:punct	_
+
+# sent_id = w01030096
+# parallel_id = pud/w01030096
+# text = Euroopan suuret joet kuten Rein, Rhône, Inn, Ticino ja Po virtaavat Sveitsistä. Kaikkien niiden alkulähteet ovat Alpeilla ja ne virtaavat naapurimaihin ja lopulta laskevat Pohjanmereen, Välimereen, Adrianmereen ja Mustaanmereen.
+# text_en = Major European rivers flow from Switzerland, such as the Rhine, the Rhône, the Inn, the Ticino and the Po, all of which have headwaters in the Alps and flow into neighbouring countries, finally emptying into the North Sea, the Mediterranean Sea, the Adriatic Sea and the Black Sea.
+1	Euroopan	Eurooppa	PROPN	_	Case=Gen|Number=Sing	3	nmod:poss	3:nmod:poss	_
+2	suuret	suuri	ADJ	_	Case=Nom|Degree=Pos|Number=Plur	3	amod	3:amod	_
+3	joet	joki	NOUN	_	Case=Nom|Number=Plur	14	nsubj	14:nsubj	_
+4	kuten	kuten	ADV	_	_	5	advmod	5:advmod	_
+5	Rein	Rein	PROPN	_	Case=Nom|Number=Sing	3	appos	3:appos	SpaceAfter=No
+6	,	,	PUNCT	_	_	7	punct	7:punct	_
+7	Rhône	Rhône	PROPN	_	Case=Nom|Number=Sing	5	conj	5:conj	SpaceAfter=No
+8	,	,	PUNCT	_	_	9	punct	9:punct	_
+9	Inn	Inn	PROPN	_	Case=Nom|Number=Sing	5	conj	5:conj	SpaceAfter=No
+10	,	,	PUNCT	_	_	11	punct	11:punct	_
+11	Ticino	Ticino	PROPN	_	Case=Nom|Number=Sing	5	conj	5:conj	_
+12	ja	ja	CCONJ	_	_	13	cc	13:cc	_
+13	Po	Po	PROPN	_	Case=Nom|Number=Sing	5	conj	5:conj	_
+14	virtaavat	virrata	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	0:root	_
+15	Sveitsistä	Sveitsi	PROPN	_	Case=Ela|Number=Sing	14	obl	14:obl	SpaceAfter=No
+16	.	.	PUNCT	_	_	14	punct	14:punct	_
+17	Kaikkien	kaikki	PRON	_	Case=Gen|Number=Plur|PronType=Ind	18	det	18:det	_
+18	niiden	se	PRON	_	Case=Gen|Number=Plur|PronType=Dem	19	nmod:poss	19:nmod:poss	_
+19	alkulähteet	alku#lähde	NOUN	_	Case=Nom|Number=Plur	21	nsubj:cop	21:nsubj:cop	_
+20	ovat	olla	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	21	cop	21:cop	_
+21	Alpeilla	Alpit	NOUN	_	Case=Ade|Number=Plur	14	parataxis	14:parataxis	_
+22	ja	ja	CCONJ	_	_	24	cc	24:cc	_
+23	ne	se	PRON	_	Case=Nom|Number=Plur|PronType=Dem	24	nsubj	24:nsubj	_
+24	virtaavat	virrata	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	21	conj	21:conj	_
+25	naapurimaihin	naapuri#maa	NOUN	_	Case=Ill|Number=Plur	24	obl	24:obl	_
+26	ja	ja	CCONJ	_	_	28	cc	28:cc	_
+27	lopulta	lopulta	ADV	_	_	28	advmod	28:advmod	_
+28	laskevat	laskea	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	24	conj	24:conj	_
+29	Pohjanmereen	Pohjanmeri	PROPN	_	Case=Ill|Number=Sing	28	obl	28:obl	SpaceAfter=No
+30	,	,	PUNCT	_	_	31	punct	31:punct	_
+31	Välimereen	Välimeri	PROPN	_	Case=Ill|Number=Sing	29	conj	29:conj	SpaceAfter=No
+32	,	,	PUNCT	_	_	33	punct	33:punct	_
+33	Adrianmereen	Adrianmeri	PROPN	_	Case=Ill|Number=Sing	29	conj	29:conj	_
+34	ja	ja	CCONJ	_	_	35	cc	35:cc	_
+35	Mustaanmereen	Mustameri	PROPN	_	Case=Ill|Number=Sing	29	conj	29:conj	SpaceAfter=No
+36	.	.	PUNCT	_	_	21	punct	21:punct	_
+
+# sent_id = w01029083
+# parallel_id = pud/w01029083
+# text = Kristityt kirkot Luoteis-Euroopassa ja Ukrainassa käyttivät usein pajunoksia palmujen sijasta palmusunnuntain seremonioissa.
+# text_en = Christian churches in northwestern Europe and Ukraine often used willow branches in place of palms in the ceremonies on Palm Sunday.
+1	Kristityt	kristitty	ADJ	_	Case=Nom|Degree=Pos|Number=Plur	2	amod	2:amod	_
+2	kirkot	kirkko	NOUN	_	Case=Nom|Number=Plur	6	nsubj	6:nsubj	_
+3	Luoteis-Euroopassa	Luoteis-Euroopassa	PROPN	_	Case=Ine|Number=Sing	2	nmod	2:nmod	_
+4	ja	ja	CCONJ	_	_	5	cc	5:cc	_
+5	Ukrainassa	Ukraina	PROPN	_	Case=Ine|Number=Sing	3	conj	3:conj	_
+6	käyttivät	käyttää	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	0:root	_
+7	usein	usein	ADV	_	_	6	advmod	6:advmod	_
+8	pajunoksia	pajun#oksa	NOUN	_	Case=Par|Number=Plur	6	obj	6:obj	_
+9	palmujen	palmu	NOUN	_	Case=Gen|Number=Plur	6	obl	6:obl	_
+10	sijasta	sijasta	ADP	_	AdpType=Post	9	case	9:case	_
+11	palmusunnuntain	palmu#sunnuntai	NOUN	_	Case=Gen|Number=Sing	12	nmod:poss	12:nmod:poss	_
+12	seremonioissa	seremonia	NOUN	_	Case=Ine|Number=Plur	6	obl	6:obl	SpaceAfter=No
+13	.	.	PUNCT	_	_	6	punct	6:punct	_
+
+# sent_id = n01129017
+# parallel_id = pud/n01129017
+# text = Tiistaina tärkeintä on äänen antaminen, mutta se ei merkitse mitään, jos rekisteröitynyt äänestäjä ei ole listalla.
+# text_en = Tuesday is all about getting out the vote, but it means nothing if a registered voter isn't on the list.
+1	Tiistaina	tiistai	NOUN	_	Case=Ess|Number=Sing	2	obl	2:obl	_
+2	tärkeintä	tärkeä	ADJ	_	Case=Par|Degree=Sup|Number=Sing	0	root	0:root	_
+3	on	olla	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	2	cop	2:cop	_
+4	äänen	ääni	NOUN	_	Case=Gen|Number=Sing	5	nmod:gobj	5:nmod:gobj	_
+5	antaminen	antaminen	NOUN	_	Case=Nom|Derivation=Minen|Number=Sing	2	nsubj:cop	2:nsubj:cop	SpaceAfter=No
+6	,	,	PUNCT	_	_	10	punct	10:punct	_
+7	mutta	mutta	CCONJ	_	_	10	cc	10:cc	_
+8	se	se	PRON	_	Case=Nom|Number=Sing|PronType=Dem	10	nsubj	10:nsubj	_
+9	ei	ei	AUX	_	Number=Sing|Person=3|Polarity=Neg|VerbForm=Fin|Voice=Act	10	aux	10:aux	_
+10	merkitse	merkitä	VERB	_	Connegative=Yes|Mood=Ind|Tense=Pres|VerbForm=Fin	2	conj	2:conj	_
+11	mitään	mikään	PRON	_	Case=Par|Number=Sing|PronType=Ind	10	obj	10:obj	SpaceAfter=No
+12	,	,	PUNCT	_	_	18	punct	18:punct	_
+13	jos	jos	SCONJ	_	_	18	mark	18:mark	_
+14	rekisteröitynyt	rekisteröitynyt	VERB	_	Case=Nom|Number=Sing|PartForm=Past|VerbForm=Part|Voice=Act	15	acl	15:acl	_
+15	äänestäjä	äänestäjä	NOUN	_	Case=Nom|Derivation=Ja|Number=Sing	18	nsubj:cop	18:nsubj:cop	_
+16	ei	ei	AUX	_	Number=Sing|Person=3|Polarity=Neg|VerbForm=Fin|Voice=Act	18	aux	18:aux	_
+17	ole	olla	AUX	_	Connegative=Yes|Mood=Ind|Tense=Pres|VerbForm=Fin	18	cop	18:cop	_
+18	listalla	lista	NOUN	_	Case=Ade|Number=Sing	10	advcl	10:advcl	SpaceAfter=No
+19	.	.	PUNCT	_	_	2	punct	2:punct	_
+
+# newdoc id = n02041
+# sent_id = n02041014
+# parallel_id = pud/n02041014
+# text = Älypuhelinmallin tuotanto lakkautettiin kokonaan.
+# text_en = Production of the smartphone model was completely discontinued.
+1	Älypuhelinmallin	äly#puhelin#malli	NOUN	_	Case=Gen|Number=Sing	2	nmod:gobj	2:nmod:gobj	_
+2	tuotanto	tuotanto	NOUN	_	Case=Nom|Number=Sing	3	obj	3:obj	_
+3	lakkautettiin	lakkauttaa	VERB	_	Mood=Ind|Tense=Past|VerbForm=Fin|Voice=Pass	0	root	0:root	_
+4	kokonaan	kokonaan	ADV	_	_	3	advmod	3:advmod	SpaceAfter=No
+5	.	.	PUNCT	_	_	3	punct	3:punct	_
+
+# sent_id = n01024013
+# parallel_id = pud/n01024013
+# text = Tämän kokeen tulokset tuovat lisätukea sille, että rukolan siemeniä voidaan viedä kansainväliselle avaruusasemalle ja varastoida siellä kuuden kuukauden ajan ilman, että tällä on vaikutusta siemenien itävyyteen ja kasvamiseen Maassa.
+# text_en = The results from this experiment provides further support that rocket seeds can be flown and stored on the International Space Station for six months without having any significant impacts on their ability to germinate and grow on Earth.
+1	Tämän	tämä	PRON	_	Case=Gen|Number=Sing|PronType=Dem	2	det	2:det	_
+2	kokeen	koe	NOUN	_	Case=Gen|Number=Sing	3	nmod:poss	3:nmod:poss	_
+3	tulokset	tulos	NOUN	_	Case=Nom|Number=Plur	4	nsubj	4:nsubj	_
+4	tuovat	tuoda	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	0:root	_
+5	lisätukea	lisä#tuki	NOUN	_	Case=Par|Number=Sing	4	obj	4:obj	_
+6	sille	se	PRON	_	Case=All|Number=Sing|PronType=Dem	4	obl	4:obl	SpaceAfter=No
+7	,	,	PUNCT	_	_	12	punct	12:punct	_
+8	että	että	SCONJ	_	_	12	mark	12:mark	_
+9	rukolan	rukola	NOUN	_	Case=Gen|Number=Sing	10	nmod:poss	10:nmod:poss	_
+10	siemeniä	siemen	NOUN	_	Case=Par|Number=Plur	12	obj	12:obj	_
+11	voidaan	voida	AUX	_	Mood=Ind|Tense=Pres|VerbForm=Fin|Voice=Pass	12	aux	12:aux	_
+12	viedä	viedä	VERB	_	InfForm=1|Number=Sing|VerbForm=Inf|Voice=Act	6	ccomp	6:ccomp	_
+13	kansainväliselle	kansain#välinen	ADJ	_	Case=All|Degree=Pos|Derivation=Inen|Number=Sing	14	amod	14:amod	_
+14	avaruusasemalle	avaruus#asema	NOUN	_	Case=All|Number=Sing	12	obl	12:obl	_
+15	ja	ja	CCONJ	_	_	16	cc	16:cc	_
+16	varastoida	varastoida	VERB	_	InfForm=1|Number=Sing|VerbForm=Inf|Voice=Act	12	conj	12:conj	_
+17	siellä	siellä	ADV	_	_	16	advmod	16:advmod	_
+18	kuuden	kuusi	NUM	_	Case=Gen|Number=Sing|NumType=Card	19	nummod	19:nummod	_
+19	kuukauden	kuukausi	NOUN	_	Case=Gen|Number=Sing	20	nmod:poss	20:nmod:poss	_
+20	ajan	aika	NOUN	_	Case=Gen|Number=Sing	16	obl	16:obl	_
+21	ilman	ilman	ADV	_	_	12	advmod	12:advmod	SpaceAfter=No
+22	,	,	PUNCT	_	_	24	punct	24:punct	_
+23	että	että	SCONJ	_	_	24	mark	24:mark	_
+24	tällä	tämä	PRON	_	Case=Ade|Number=Sing|PronType=Dem	21	ccomp	21:ccomp	_
+25	on	olla	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	24	cop	24:cop	_
+26	vaikutusta	vaikutus	NOUN	_	Case=Par|Number=Sing	24	nsubj:cop	24:nsubj:cop	_
+27	siemenien	siemen	NOUN	_	Case=Gen|Number=Plur	28	nmod:gsubj	28:nmod:gsubj	_
+28	itävyyteen	itävyys	NOUN	_	Case=Ill|Number=Sing	26	nmod	26:nmod	_
+29	ja	ja	CCONJ	_	_	30	cc	30:cc	_
+30	kasvamiseen	kasvaminen	NOUN	_	Case=Ill|Derivation=Minen|Number=Sing	28	conj	28:conj	_
+31	Maassa	Maa	PROPN	_	Case=Ine|Number=Sing	28	nmod	28:nmod	SpaceAfter=No
+32	.	.	PUNCT	_	_	4	punct	4:punct	_
+
+# sent_id = n01063043
+# parallel_id = pud/n01063043
+# text = Äskettäisessä haastattelussa Zay ja Zaylon kuvailivat Knuck If You Buck -versionsa nauhoittamista kannettavalla kotitietokoneella.
+# text_en = In a recent interview, Zay and Zayion described recording their version of “Knuck If You Buck” on a home laptop.
+1	Äskettäisessä	äskettäinen	ADJ	_	Case=Ine|Degree=Pos|Derivation=Inen,Ttain|Number=Sing	2	amod	2:amod	_
+2	haastattelussa	haastattelu	NOUN	_	Case=Ine|Derivation=U|Number=Sing	6	obl	6:obl	_
+3	Zay	Zay	PROPN	_	Case=Nom|Number=Sing	6	nsubj	6:nsubj	_
+4	ja	ja	CCONJ	_	_	5	cc	5:cc	_
+5	Zaylon	Zaylon	PROPN	_	Case=Nom|Number=Sing	3	conj	3:conj	_
+6	kuvailivat	kuvailla	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	0:root	_
+7	Knuck	Knuck	PROPN	_	Case=Nom|Number=Sing	11	compound:nn	11:compound:nn	_
+8	If	If	PROPN	_	Case=Nom|Number=Sing	7	flat:name	7:flat:name	_
+9	You	You	PROPN	_	Case=Nom|Number=Sing	7	flat:name	7:flat:name	_
+10	Buck	Buck	PROPN	_	Case=Nom|Number=Sing	7	flat:name	7:flat:name	_
+11	-versionsa	versio	NOUN	_	Case=Gen|Number=Sing|Person[psor]=3	12	nmod:gobj	12:nmod:gobj	_
+12	nauhoittamista	nauhoittaminen	NOUN	_	Case=Par|Derivation=Minen|Number=Sing	6	obj	6:obj	_
+13	kannettavalla	kannettava	ADJ	_	Case=Ade|Degree=Pos|Number=Sing	14	amod	14:amod	_
+14	kotitietokoneella	koti#tieto#kone	NOUN	_	Case=Ade|Number=Sing	12	nmod	12:nmod	SpaceAfter=No
+15	.	.	PUNCT	_	_	6	punct	6:punct	_
+
+# newdoc id = n04005
+# sent_id = n04005003
+# parallel_id = pud/n04005003
+# text = Valtio antaa täysi-ikäisille 500 euroa, jotka tulee käyttää 31. joulukuuta 2017 mennessä.
+# text_en = Those of age will be offered 500 euros by the state, to be spent by 31st December 2017.
+1	Valtio	valtio	NOUN	_	Case=Nom|Number=Sing	2	nsubj	2:nsubj	_
+2	antaa	antaa	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	0:root	_
+3	täysi-ikäisille	täysi#ikäinen	ADJ	_	Case=All|Degree=Pos|Derivation=Inen|Number=Plur	2	obl	2:obl	_
+4	500	500	NUM	_	NumType=Card	5	nummod	5:nummod	_
+5	euroa	euro	NOUN	_	Case=Par|Number=Sing	2	obj	2:obj	SpaceAfter=No
+6	,	,	PUNCT	_	_	8	punct	8:punct	_
+7	jotka	joka	PRON	_	Case=Nom|Number=Plur|PronType=Rel	9	obj	9:obj	_
+8	tulee	tulla	VERB	_	Mood=Ind|Number=Sing|Person=0|Tense=Pres|VerbForm=Fin|Voice=Act	5	acl:relcl	5:acl:relcl	_
+9	käyttää	käyttää	VERB	_	InfForm=1|Number=Sing|VerbForm=Inf|Voice=Act	8	xcomp	8:xcomp	_
+10	31.	31.	ADJ	_	NumType=Ord	9	obl	9:obl	_
+11	joulukuuta	joulukuu	NOUN	_	Case=Par|Number=Sing	10	flat	10:flat	_
+12	2017	2017	NUM	_	NumType=Card	10	flat	10:flat	_
+13	mennessä	mennessä	ADP	_	AdpType=Post	10	case	10:case	SpaceAfter=No
+14	.	.	PUNCT	_	_	2	punct	2:punct	_
+
+# sent_id = w01134062
+# parallel_id = pud/w01134062
+# text = Vuonna 1955 Mishima aloitti painoharjoittelun, eikä hänen kolme kertaa viikossa tapahtuva harjoittelunsa keskeytynyt hänen elämänsä 15 viimeisen vuoden aikana.
+# text_en = In 1955, Mishima took up weight training and his workout regimen of three sessions per week was not disrupted for the final 15 years of his life.
+1	Vuonna	vuosi	NOUN	_	Case=Ess|Number=Sing	4	obl	4:obl	_
+2	1955	1955	NUM	_	NumType=Card	1	nummod	1:nummod	_
+3	Mishima	Mishima	PROPN	_	Case=Nom|Number=Sing	4	nsubj	4:nsubj	_
+4	aloitti	aloittaa	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	0:root	_
+5	painoharjoittelun	paino#harjoittelu	NOUN	_	Case=Gen|Derivation=U|Number=Sing	4	obj	4:obj	SpaceAfter=No
+6	,	,	PUNCT	_	_	14	punct	14:punct	_
+7	eikä	ei	AUX	_	Clitic=Ka|Number=Sing|Person=3|Polarity=Neg|VerbForm=Fin|Voice=Act	14	aux	14:aux	_
+8	hänen	hän	PRON	_	Case=Gen|Number=Sing|Person=3|PronType=Prs	13	nmod:poss	13:nmod:poss	_
+9	kolme	kolme	NUM	_	Case=Nom|Number=Sing|NumType=Card	10	nummod	10:nummod	_
+10	kertaa	kerta	NOUN	_	Case=Par|Number=Sing	12	obl	12:obl	_
+11	viikossa	viikko	NOUN	_	Case=Ine|Number=Sing	10	nmod	10:nmod	_
+12	tapahtuva	tapahtua	VERB	_	Case=Nom|Number=Sing|PartForm=Pres|VerbForm=Part|Voice=Act	13	acl	13:acl	_
+13	harjoittelunsa	harjoittelu	NOUN	_	Case=Gen|Derivation=U|Number=Sing|Person[psor]=3	14	nsubj	14:nsubj	_
+14	keskeytynyt	keskeytyä	VERB	_	Case=Nom|Number=Sing|PartForm=Past|VerbForm=Part|Voice=Act	4	conj	4:conj	_
+15	hänen	hän	PRON	_	Case=Gen|Number=Sing|Person=3|PronType=Prs	16	nmod:poss	16:nmod:poss	_
+16	elämänsä	elämä	NOUN	_	Case=Gen|Number=Sing|Person[psor]=3	19	nmod:poss	19:nmod:poss	_
+17	15	15	NUM	_	NumType=Card	19	nummod	19:nummod	_
+18	viimeisen	viimeinen	ADJ	_	Case=Gen|Degree=Pos|Derivation=Inen|Number=Sing	19	amod	19:amod	_
+19	vuoden	vuosi	NOUN	_	Case=Gen|Number=Sing	20	nmod:poss	20:nmod:poss	_
+20	aikana	aika	NOUN	_	Case=Ess|Number=Sing	14	obl	14:obl	SpaceAfter=No
+21	.	.	PUNCT	_	_	4	punct	4:punct	_
+
+# newdoc id = w01146
+# sent_id = w01146051
+# parallel_id = pud/w01146051
+# text = Bloch haluaa vakiinnuttaa toivon marxisminsa johtavana periaatteena, ja hän painottaa mystiseen perinteeseen olennaisesti kuuluvaa epäsuoraa humanismia.
+# text_en = Bloch is concerned to establish hope as the guiding principle of his Marxism and stresses the implied humanism inherent in mystical tradition.
+1	Bloch	Bloch	PROPN	_	Case=Nom|Number=Sing	2	nsubj	2:nsubj	_
+2	haluaa	haluta	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	0:root	_
+3	vakiinnuttaa	vakiinnuttaa	VERB	_	InfForm=1|Number=Sing|VerbForm=Inf|Voice=Act	2	xcomp	2:xcomp	_
+4	toivon	toivo	NOUN	_	Case=Gen|Number=Sing	3	obj	3:obj	_
+5	marxisminsa	marxismi	NOUN	_	Case=Gen|Number=Sing|Person[psor]=3	7	nmod:poss	7:nmod:poss	_
+6	johtavana	johtava	ADJ	_	Case=Ess|Degree=Pos|Number=Sing	7	amod	7:amod	_
+7	periaatteena	periaate	NOUN	_	Case=Ess|Number=Sing	3	obl	3:obl	SpaceAfter=No
+8	,	,	PUNCT	_	_	11	punct	11:punct	_
+9	ja	ja	CCONJ	_	_	11	cc	11:cc	_
+10	hän	hän	PRON	_	Case=Nom|Number=Sing|Person=3|PronType=Prs	11	nsubj	11:nsubj	_
+11	painottaa	painottaa	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	2	conj	2:conj	_
+12	mystiseen	mystinen	ADJ	_	Case=Ill|Degree=Pos|Derivation=Inen|Number=Sing	13	amod	13:amod	_
+13	perinteeseen	perinne	NOUN	_	Case=Ill|Number=Sing	15	obl	15:obl	_
+14	olennaisesti	olennaisesti	ADV	_	Derivation=Sti	15	advmod	15:advmod	_
+15	kuuluvaa	kuulua	VERB	_	Case=Par|Number=Sing|PartForm=Pres|VerbForm=Part|Voice=Act	17	acl	17:acl	_
+16	epäsuoraa	epä#suora	ADJ	_	Case=Par|Degree=Pos|Number=Sing	17	amod	17:amod	_
+17	humanismia	humanismi	NOUN	_	Case=Par|Number=Sing	11	obj	11:obj	SpaceAfter=No
+18	.	.	PUNCT	_	_	2	punct	2:punct	_
+
+# sent_id = n01084023
+# parallel_id = pud/n01084023
+# text = Samaan aikaan Bank of Scotlandin asiakkaat saavat 3 prosentin koron 3000-5000 punnan talletuksille, kun he lisäävät ilmaisen Vantage-vaihtoehdon tiliinsä.
+# text_en = Meanwhile, Bank of Scotland customers earn 3% on balances of £3,000-£5,000 when they add the free Vantage option to their account.
+1	Samaan	sama	PRON	_	Case=Ill|Number=Sing|PronType=Ind	2	det	2:det	_
+2	aikaan	aika	NOUN	_	Case=Ill|Number=Sing	7	obl	7:obl	_
+3	Bank	Bank	PROPN	_	Case=Nom|Number=Sing	6	nmod:poss	6:nmod:poss	_
+4	of	of	PROPN	_	Case=Nom|Number=Sing	3	flat:name	3:flat:name	_
+5	Scotlandin	Scotland	PROPN	_	Case=Gen|Number=Sing	3	flat:name	3:flat:name	_
+6	asiakkaat	asiakas	NOUN	_	Case=Nom|Number=Plur	7	nsubj	7:nsubj	_
+7	saavat	saada	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	0:root	_
+8	3	3	NUM	_	NumType=Card	9	nummod	9:nummod	_
+9	prosentin	prosentti	NOUN	_	Case=Gen|Number=Sing	10	nmod:poss	10:nmod:poss	_
+10	koron	korko	NOUN	_	Case=Gen|Number=Sing	7	obj	7:obj	_
+11	3000	3000	NUM	_	NumType=Card	13	compound	13:compound	SpaceAfter=No
+12	-	-	PUNCT	_	_	13	punct	13:punct	SpaceAfter=No
+13	5000	5000	NUM	_	NumType=Card	14	nummod	14:nummod	_
+14	punnan	punta	NOUN	_	Case=Gen|Number=Sing	15	nmod:poss	15:nmod:poss	_
+15	talletuksille	talletus	NOUN	_	Case=All|Number=Plur	7	obl	7:obl	SpaceAfter=No
+16	,	,	PUNCT	_	_	19	punct	19:punct	_
+17	kun	kun	SCONJ	_	_	19	mark	19:mark	_
+18	he	hän	PRON	_	Case=Nom|Number=Plur|Person=3|PronType=Prs	19	nsubj	19:nsubj	_
+19	lisäävät	lisätä	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	7	advcl	7:advcl	_
+20	ilmaisen	ilmainen	ADJ	_	Case=Gen|Degree=Pos|Derivation=Inen|Number=Sing	21	amod	21:amod	_
+21	Vantage-vaihtoehdon	Vantage#vaihtoehto	NOUN	_	Case=Gen|Number=Sing	19	obj	19:obj	_
+22	tiliinsä	tili	NOUN	_	Case=Ill|Number=Sing|Person[psor]=3	19	obl	19:obl	SpaceAfter=No
+23	.	.	PUNCT	_	_	7	punct	7:punct	_
+
+# newdoc id = w01060
+# sent_id = w01060037
+# parallel_id = pud/w01060037
+# text = Shen Kuo vakuutti Wang Anshin pian taidoillaan ja kyvyillään virkamiehenä ja hallituksen asiamiehenä.
+# text_en = Shen Kuo soon impressed Wang Anshi with his skills and abilities as an administrator and government agent.
+1	Shen	Shen	PROPN	_	Case=Nom|Number=Sing	3	nsubj	3:nsubj	_
+2	Kuo	Kuo	PROPN	_	Case=Nom|Number=Sing	1	flat:name	1:flat:name	_
+3	vakuutti	vakuuttaa	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	0:root	_
+4	Wang	Wang	PROPN	_	Case=Nom|Number=Sing	3	obj	3:obj	_
+5	Anshin	Anshi	PROPN	_	Case=Gen|Number=Sing	4	flat:name	4:flat:name	_
+6	pian	pian	ADV	_	_	3	advmod	3:advmod	_
+7	taidoillaan	taito	NOUN	_	Case=Ade|Number=Plur|Person[psor]=3	3	obl	3:obl	_
+8	ja	ja	CCONJ	_	_	9	cc	9:cc	_
+9	kyvyillään	kyky	NOUN	_	Case=Ade|Number=Plur|Person[psor]=3	7	conj	7:conj	_
+10	virkamiehenä	virka#mies	NOUN	_	Case=Ess|Number=Sing	7	nmod	7:nmod	_
+11	ja	ja	CCONJ	_	_	13	cc	13:cc	_
+12	hallituksen	hallitus	NOUN	_	Case=Gen|Number=Sing	13	nmod:poss	13:nmod:poss	_
+13	asiamiehenä	asia#mies	NOUN	_	Case=Ess|Number=Sing	10	conj	10:conj	SpaceAfter=No
+14	.	.	PUNCT	_	_	3	punct	3:punct	_
+
+# sent_id = n01074015
+# parallel_id = pud/n01074015
+# text = Etelä-Afrikka on lähellä tilannetta, josta ei ole enää paluuta, ja meidän täytyy pystyä vastaamaan heidän haluunsa.
+# text_en = South Africa are almost at the point of no return and we have to be able to match their desire.
+1	Etelä-Afrikka	Etelä-Afrikka	PROPN	_	Case=Nom|Number=Sing	4	nsubj:cop	4:nsubj:cop	_
+2	on	olla	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	cop	4:cop	_
+3	lähellä	lähellä	ADP	_	AdpType=Post	4	case	4:case	_
+4	tilannetta	tilanne	NOUN	_	Case=Par|Number=Sing	0	root	0:root	SpaceAfter=No
+5	,	,	PUNCT	_	_	6	punct	6:punct	_
+6	josta	joka	PRON	_	Case=Ela|Number=Sing|PronType=Rel	4	acl:relcl	4:acl:relcl	_
+7	ei	ei	AUX	_	Number=Sing|Person=3|Polarity=Neg|VerbForm=Fin|Voice=Act	6	aux	6:aux	_
+8	ole	olla	AUX	_	Connegative=Yes|Mood=Ind|Tense=Pres|VerbForm=Fin	6	cop	6:cop	_
+9	enää	enää	ADV	_	_	6	advmod	6:advmod	_
+10	paluuta	paluu	NOUN	_	Case=Par|Derivation=U|Number=Sing	6	nsubj:cop	6:nsubj:cop	SpaceAfter=No
+11	,	,	PUNCT	_	_	6	punct	6:punct	_
+12	ja	ja	CCONJ	_	_	15	cc	15:cc	_
+13	meidän	minä	PRON	_	Case=Gen|Number=Plur|Person=1|PronType=Prs	15	nsubj	15:nsubj	_
+14	täytyy	täytyä	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	15	aux	15:aux	_
+15	pystyä	pystyä	VERB	_	InfForm=1|Number=Sing|VerbForm=Inf|Voice=Act	4	conj	4:conj	_
+16	vastaamaan	vastata	VERB	_	Case=Ill|InfForm=3|Number=Sing|VerbForm=Inf|Voice=Act	15	xcomp	15:xcomp	_
+17	heidän	hän	PRON	_	Case=Gen|Number=Plur|Person=3|PronType=Prs	18	nmod:poss	18:nmod:poss	_
+18	haluunsa	halu	NOUN	_	Case=Ill|Derivation=U|Number=Sing|Person[psor]=3	16	obl	16:obl	SpaceAfter=No
+19	.	.	PUNCT	_	_	4	punct	4:punct	_
+
+# newdoc id = n01068
+# sent_id = n01068029
+# parallel_id = pud/n01068029
+# text = Vaalipiiri on North Kestevenin kunnan alueella, jossa 62 prosenttia äänestäjistä kannatti EU:sta lähtemistä.
+# text_en = The constituency is in the council area of North Kesteven, where 62% of voters backed leaving the EU.
+1	Vaalipiiri	vaali#piiri	NOUN	_	Case=Nom|Number=Sing	6	nsubj:cop	6:nsubj:cop	_
+2	on	olla	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	6	cop	6:cop	_
+3	North	North	PROPN	_	Case=Nom|Number=Sing	5	nmod:poss	5:nmod:poss	_
+4	Kestevenin	Kesteven	PROPN	_	Case=Gen|Number=Sing	3	flat:name	3:flat:name	_
+5	kunnan	kunta	NOUN	_	Case=Gen|Number=Sing	6	nmod:poss	6:nmod:poss	_
+6	alueella	alue	NOUN	_	Case=Ade|Number=Sing	0	root	0:root	SpaceAfter=No
+7	,	,	PUNCT	_	_	12	punct	12:punct	_
+8	jossa	joka	PRON	_	Case=Ine|Number=Sing|PronType=Rel	12	obl	12:obl	_
+9	62	62	NUM	_	NumType=Card	10	nummod	10:nummod	_
+10	prosenttia	prosentti	NOUN	_	Case=Par|Number=Sing	12	nsubj	12:nsubj	_
+11	äänestäjistä	äänestäjä	NOUN	_	Case=Ela|Derivation=Ja|Number=Plur	10	nmod	10:nmod	_
+12	kannatti	kannattaa	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	6	acl:relcl	6:acl:relcl	_
+13	EU:sta	EU	PROPN	_	Abbr=Yes|Case=Ela|Number=Sing	14	nmod	14:nmod	_
+14	lähtemistä	lähteminen	NOUN	_	Case=Par|Derivation=Minen|Number=Sing	12	obj	12:obj	SpaceAfter=No
+15	.	.	PUNCT	_	_	6	punct	6:punct	_
+

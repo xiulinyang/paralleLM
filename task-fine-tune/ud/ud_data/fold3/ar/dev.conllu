@@ -1,0 +1,2594 @@
+# newdoc id = n01033
+# sent_id = n01033012
+# parallel_id = pud/n01033012
+# text = ويظهر التحليل وجود صلة مباشرة بين عدد السجائر التي يدخنها المرء في حياته وعدد الطفرات التي أصابت الحمض النووي الريبي منقوص الأكسجين الخاص بالورم.
+# original_text = ويظهر التحليل وجود صلة مباشرة بين عدد السجائر التي يدخنها المرء في حياته وعدد الطفرات التي أصابت الحمض النووي الريبي منقوص الأكسجين الخاص بالورم.
+# text_en = The analysis shows a direct link between the number of cigarettes smoked in a lifetime and the number of mutations in tumour DNA.
+1	و	و	CCONJ	RP	_	2	cc	_	SpaceAfter=No
+2	يظهر	أَظهَر	VERB	VBC	Aspect=Imp|Gender=Masc|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	LId=أَظْهَر_1
+3	التحليل	تَحلِيل	NOUN	NN	Case=Nom|Definite=Def|Gender=Masc|Number=Sing	2	nsubj	_	LId=تَحْلِيل_1
+4	وجود	وُجُود	NOUN	NN	Case=Acc|Definite=Ind|Gender=Masc|Number=Sing	2	obj	_	LId=وُجُود_1
+5	صلة	صِلَة	NOUN	NN	Case=Gen|Definite=Ind|Gender=Fem|Number=Sing	4	nmod	_	LId=صِلَة_1
+6	مباشرة	مُبَاشِر	ADJ	JJ	Case=Gen|Definite=Ind|Gender=Fem|Number=Sing	5	amod	_	LId=مُباشِر_1
+7	بين	بَينَ	ADP	IN	_	8	case	_	LId=بَيْنَ_1
+8	عدد	عَدَد	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	5	nmod	_	LId=عَدَد_1
+9	السجائر	سِيجَارَة	NOUN	NN	Case=Gen|Definite=Def|Gender=Fem|Number=Plur	8	nmod	_	LId=سِيجارَة_1
+10	التي	الَّذِي	PRON	REL	Case=Gen|Gender=Fem|Number=Sing|PronType=Rel	11	obj	_	LId=الَّذِي_1
+11	يدخن	دَخَّن	VERB	VBC	Aspect=Imp|Gender=Masc|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	9	acl:relcl	_	LId=دَخَّن_1|SpaceAfter=No
+12	ها	هُوَ	PRON	PRP	Case=Acc|Gender=Fem|Number=Sing|Person=3|PronType=Prs	11	dep	_	_
+13	المرء	مَرء	NOUN	NN	Case=Nom|Definite=Def|Gender=Masc|Number=Sing	11	nsubj	_	LId=مَرْء_1
+14	في	فِي	ADP	IN	_	15	case	_	LId=فِي_1
+15	حيات	حَياة	NOUN	NN	Case=Gen|Definite=Def|Gender=Fem|Number=Sing	11	obl	_	LId=حَياة_1|SpaceAfter=No
+16	ه	هُوَ	PRON	PRP	Case=Gen|Gender=Masc|Number=Sing|Person=3|PronType=Prs	15	nmod	_	_
+17	و	وَ	CCONJ	CC	_	18	cc	_	SpaceAfter=No
+18	عدد	عَدَد	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	8	conj	_	LId=عَدَد_1
+19	الطفرات	طَفرَة	NOUN	NN	Case=Gen|Definite=Def|Gender=Fem|Number=Plur	18	nmod	_	LId=طَفْرَة_1
+20	التي	الَّذِي	PRON	REL	Case=Gen|Gender=Fem|Number=Sing|PronType=Rel	21	nsubj	_	LId=الَّذِي_1
+21	أصابت	أَصَاب	VERB	VBC	Aspect=Perf|Gender=Fem|Number=Sing|Person=3|Tense=Past|Voice=Act	19	acl:relcl	_	LId=أَصاب_1
+22	الحمض	حَمض	NOUN	NN	Case=Acc|Definite=Def|Gender=Masc|Number=Sing	21	obj	_	LId=حَمْض_1
+23	النووي	نَوَوِيّ	ADJ	JJ	Case=Acc|Definite=Def|Gender=Masc|Number=Sing	22	amod	_	LId=نَوَوِيّ_1
+24	الريبي	رِيبِيّ	ADJ	JJ	Case=Acc|Definite=Def|Gender=Masc|Number=Sing	22	amod	_	LId=رِيبِيّ_1
+25	منقوص	مَنقُوص	ADJ	JJ	Case=Acc|Definite=Ind|Gender=Masc|Number=Sing	22	amod	_	LId=مَنْقُوص_1
+26	الأكسجين	أُكسِجِين	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	25	obl	_	LId=أُكْسِجِين_1
+27	الخاص	خَاصّ	ADJ	VBN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	26	ccomp	_	LId=خاصّ_1
+28	ب	بِ	ADP	IN	_	29	case	_	SpaceAfter=No
+29	الورم	وَرَم	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	27	obl	_	LId=وَرَم_1|SpaceAfter=No
+30	.	.	PUNCT	.	_	2	punct	_	LId=._0
+
+# newdoc id = w01096
+# sent_id = w01096013
+# parallel_id = pud/w01096013
+# text = في آسيا ومنطقة المحيط الهادي, قتل ما بين 3 ملايين وأكثر من 10 ملايين مدني, غالبيتهم من الصينيين (يقدرون ب7,5 مليون), على يد قوات الاحتلال اليابانية.
+# original_text = في آسيا ومنطقة المحيط الهادي, قتل ما بين 3 ملايين وأكثر من 10 ملايين مدني, غالبيتهم من الصينيين (يقدرون بـ7,5 مليون), على يد قوات الاحتلال اليابانية.
+# text_en = In Asia and the Pacific, between 3 million and more than 10 million civilians, mostly Chinese (estimated at 7.5 million), were killed by the Japanese occupation forces.
+1	في	فِي	ADP	IN	_	2	case	_	LId=فِي_1
+2	آسيا	أَسيا	PROPN	NNP	Gender=Fem|Number=Sing	8	obl	_	LId=أَسْيا_1
+3	و	وَ	CCONJ	CC	_	4	cc	_	SpaceAfter=No
+4	منطقة	مِنطَقَة	NOUN	NN	Case=Gen|Definite=Def|Gender=Fem|Number=Sing	2	conj	_	LId=مِنْطَقَة_1
+5	المحيط	مُحِيط	PROPN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	4	nmod	_	LId=مُحِيط_1
+6	الهادي	هادِي	ADJ	JJ	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	5	amod	_	LId=هادِي_2|Proper=True|SpaceAfter=No
+7	,	,	PUNCT	,	_	2	punct	_	LId=,_0
+8	قتل	قَتَل	VERB	VBC	Aspect=Perf|Gender=Masc|Number=Sing|Person=3|Tense=Past|Voice=Pass	0	root	_	LId=قَتَل-ُ_1
+9	ما	مَا	PART	RP	_	12	compound:prt	_	LId=ما_1
+10	بين	بَينَ	ADP	IN	_	12	case	_	LId=بَيْنَ_1
+11	3	3	NUM	CD	_	12	nummod	_	LId=٣_0
+12	ملايين	مِليُون	NOUN	NN	Case=Gen|Definite=Ind|Number=Plur	8	obl	_	LId=مِلْيُون_1
+13	و	وَ	CCONJ	CC	_	14	cc	_	SpaceAfter=No
+14	أكثر	أَكثَر	ADJ	JJR	Case=Gen|Definite=Ind	12	conj	_	LId=أَكْثَر_2
+15	من	مِن	ADP	IN	_	17	case	_	LId=مِن_1
+16	10	10	NUM	CD	_	17	nummod	_	LId=١٠_0
+17	ملايين	ملايين	NUM	CD	Case=Gen|Number=Plur	14	obl	_	LId=مِلْيُون_1
+18	مدني	مَدَنِيّ	NOUN	NN	Case=Gen|Definite=Ind|Gender=Masc|Number=Sing	17	nmod	_	LId=مَدَنِيّ_1|SpaceAfter=No
+19	,	,	PUNCT	,	_	22	punct	_	LId=,_0
+20	غالبيت	غالِبِيَّة	PRON	PDEM	Case=Gen|Gender=Fem|Number=Sing|PronType=Dem	21	det	_	LId=غالِبِيَّة_1|SpaceAfter=No
+21	هم	هُوَ	PRON	PRP	Case=Gen|Gender=Masc|Number=Plur|Person=3|PronType=Prs	22	nsubj	_	_
+22	من	مِن	ADP	IN	_	12	advcl	_	LId=مِن_1
+23	الصينيين	صِينِيّ	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Plur	22	obj	_	LId=صِينِيّ_1
+24	(	(	PUNCT	(	_	25	punct	_	LId=(_0|SpaceAfter=No
+25	يقدرون	قَدَّر	VERB	VBC	Aspect=Imp|Gender=Masc|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Pass	23	advcl	_	LId=قَدَّر_1
+26	ب	بِ	ADP	IN	_	28	case	_	LId=بِ_1|SpaceAfter=No
+27	7,5	7,5	NUM	CD	_	28	nummod	_	LId=٧,٥_0
+28	مليون	مليون	NUM	CD	Case=Gen|Gender=Masc|Number=Sing	25	obl	_	LId=مِلْيُون_1|SpaceAfter=No
+29	)	)	PUNCT	)	_	25	punct	_	LId=)_0|SpaceAfter=No
+30	,	,	PUNCT	,	_	32	punct	_	LId=,_0
+31	على	عَلَى	ADP	IN	_	32	case	_	LId=عَلَى_1
+32	يد	يَد	NOUN	NN	Case=Gen|Definite=Def|Gender=Fem|Number=Sing	8	obl	_	LId=يَد_1
+33	قوات	قُوَّة	NOUN	NN	Case=Gen|Definite=Def|Gender=Fem|Number=Plur	32	nmod	_	LId=قُوَّة_1
+34	الاحتلال	اِحتِلَال	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	33	nmod	_	LId=ٱِحْتِلال_1
+35	اليابانية	يَابَانِيّ	ADJ	JJ	Case=Gen|Definite=Def|Gender=Fem|Number=Sing	33	amod	_	LId=يابانِيّ_1|SpaceAfter=No
+36	.	.	PUNCT	.	_	8	punct	_	LId=._0
+
+# newdoc id = n01020
+# sent_id = n01020017
+# parallel_id = pud/n01020017
+# text = بطبيعة الحال, ستعرض الصين هذا الأسبوع العديد من القطع العسكرية الأخرى, من مروحيات هجومية وطائرات مائية.
+# original_text = بطبيعة الحال, ستعرض الصين هذا الأسبوع العديد من القطع العسكرية الأخرى, من مروحيات هجومية وطائرات مائية.
+# text_en = Naturally China will be presenting plenty of other military hardware this week from attack helicopters to seaplanes.
+1	ب	بِ	ADP	IN	_	2	case	_	SpaceAfter=No
+2	طبيعة	طَبِيعَة	NOUN	NN	Case=Gen|Definite=Def|Gender=Fem|Number=Sing	6	obl	_	LId=طَبِيعَة_1
+3	الحال	حَال	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	2	nmod	_	LId=حال_1|SpaceAfter=No
+4	,	,	PUNCT	,	_	2	punct	_	LId=,_0
+5	س	سَ	PART	RP	_	6	compound:prt	_	SpaceAfter=No
+6	تعرض	عَرَض	VERB	VBC	Aspect=Imp|Gender=Masc|Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Fin|Voice=Act	0	root	_	LId=عَرَض-ِ_1
+7	الصين	صِين	PROPN	NNP	Gender=Fem|Number=Sing	6	nsubj	_	LId=صِين_1
+8	هذا	ه`ذا	PRON	PDEM	Case=Acc|Gender=Masc|Number=Sing|PronType=Dem	9	det	_	LId=هٰذا_1
+9	الأسبوع	أُسبُوع	ADV	RB	_	6	obl:tmod	_	LId=أُسْبُوع_1
+10	العديد	عَدِيد	NOUN	NN	Case=Acc|Definite=Def	6	obj	_	LId=عَدِيد_1
+11	من	مِن	ADP	IN	_	12	case	_	LId=مِن_1
+12	القطع	قِطعَة	NOUN	NN	Case=Gen|Definite=Def|Gender=Fem|Number=Plur	10	nmod	_	LId=قِطْعَة_1
+13	العسكرية	عَسكَرِيّ	ADJ	JJ	Case=Gen|Definite=Def|Gender=Fem|Number=Sing	12	amod	_	LId=عَسْكَرِيّ_1
+14	الأخرى	آخَر	ADJ	JJ	Case=Gen|Definite=Def|Gender=Fem|Number=Sing	12	amod	_	LId=أُخْرَى_1|SpaceAfter=No
+15	,	,	PUNCT	,	_	17	punct	_	LId=,_0
+16	من	مِن	ADP	IN	_	17	case	_	LId=مِن_1
+17	مروحيات	مِروَحِيَّة	NOUN	NN	Case=Gen|Definite=Ind|Gender=Fem|Number=Plur	12	nmod	_	LId=مِرْوَحِيَّة_1
+18	هجومية	هُجُومِيّ	ADJ	JJ	Case=Gen|Definite=Ind|Gender=Fem|Number=Sing	17	amod	_	LId=هُجُومِيّ_1
+19	و	وَ	CCONJ	CC	_	20	cc	_	SpaceAfter=No
+20	طائرات	طَائِرَة	NOUN	NN	Case=Gen|Definite=Ind|Gender=Fem|Number=Plur	17	conj	_	LId=طائِرَة_1
+21	مائية	مائِيّ	ADJ	JJ	Case=Gen|Definite=Ind|Gender=Fem|Number=Sing	20	amod	_	LId=مائِيّ_1|SpaceAfter=No
+22	.	.	PUNCT	.	_	6	punct	_	LId=._0
+
+# newdoc id = w01084
+# sent_id = w01084102
+# parallel_id = pud/w01084102
+# text = أدى هذا الاتصال بالغرب خلال القرن السادس عشر إلى فترة من النمو الاقتصادي الكبير مع إنشاء طرق التجارة المربحة.
+# original_text = أدى هذا الاتصال بالغرب خلال القرن السادس عشر إلى فترة من النمو الاقتصادي الكبير مع إنشاء طرق التجارة المربحة.
+# text_en = This contact with the West during the 16th century lead to a period of profound economic growth as lucrative trade routes were established.
+1	أدى	أَدَّى	VERB	VBC	Aspect=Perf|Gender=Masc|Number=Sing|Person=3|Tense=Past|Voice=Act	0	root	_	LId=أَدَّى_1
+2	هذا	ه`ذا	PRON	PDEM	Case=Nom|Gender=Masc|Number=Sing|PronType=Dem	3	det	_	LId=هٰذا_1
+3	الاتصال	اِتِّصَال	NOUN	NN	Case=Nom|Definite=Def|Gender=Masc|Number=Sing	1	obj	_	LId=ٱِتِّصال_1
+4	ب	بِ	ADP	IN	_	5	case	_	SpaceAfter=No
+5	الغرب	غَرب	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	3	nmod	_	LId=غَرْب_1
+6	خلال	خِلَالَ	ADP	IN	_	7	case	_	LId=خِلال_1
+7	القرن	قَرن	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	3	nmod	_	LId=قَرْن_1
+8	السادس	سَادِس	ADJ	JJ	Case=Gen|Definite=Def|Gender=Masc|Number=Sing|NumType=Ord	7	amod	_	Gloss=sixth|LId=سادِس_1
+9	عشر	عَشَر	ADJ	JJ	Case=Gen|Definite=Ind|Gender=Masc|Number=Sing|NumType=Ord	8	flat	_	Gloss=tenth|LId=عَشَر_1
+10	إلى	إِلَى	ADP	IN	_	11	case	_	LId=إِلَى_1
+11	فترة	فَترَة	NOUN	NN	Case=Gen|Definite=Ind|Gender=Fem|Number=Sing	1	obl	_	LId=فَتْرَة_1
+12	من	مِن	ADP	IN	_	13	case	_	LId=مِن_1
+13	النمو	نُمُوّ	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	11	nmod	_	LId=نُمُوّ_1
+14	الاقتصادي	اِقتِصَادِيّ	ADJ	JJ	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	13	amod	_	LId=ٱِقْتِصادِيّ_2
+15	الكبير	كَبِير	ADJ	JJ	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	13	amod	_	LId=كَبِير_1
+16	مع	مَعَ	ADP	IN	_	17	case	_	LId=مَع_1
+17	إنشاء	إِنشَاء	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	1	obl	_	LId=إِنْشاء_1
+18	طرق	طَرِيقَة	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Plur	17	nmod	_	LId=طَرِيق_1
+19	التجارة	تِجَارَة	NOUN	NN	Case=Gen|Definite=Def|Gender=Fem|Number=Sing	18	nmod	_	LId=تِجارَة_1
+20	المربحة	مُربِح	ADJ	JJ	Case=Gen|Definite=Def|Gender=Fem|Number=Sing	19	amod	_	LId=مُرْبِح_1|SpaceAfter=No
+21	.	.	PUNCT	.	_	1	punct	_	LId=._0
+
+# newdoc id = w01067
+# sent_id = w01067059
+# parallel_id = pud/w01067059
+# text = حكم خمس عشرة سنة فقط, ويدل على ذلك عدم اكتمال العديد من منشآته.
+# original_text = حكم خمس عشرة سنة فقط, ويدل على ذلك عدم اكتمال العديد من منشآته.
+# text_en = He reigned only fifteen years, which is evidenced by the incomplete nature of many of his constructions.
+1	حكم	حَكَم	VERB	VBC	Aspect=Perf|Gender=Masc|Number=Sing|Person=3|Tense=Past|Voice=Act	0	root	_	LId=حَكَم-ُ_1
+2	خمس	خمس	NUM	CD	Case=Acc|Gender=Masc|Number=Plur	4	nummod	_	LId=خَمْس_1
+3	عشرة	عشرة	NUM	CD	Case=Gen|Gender=Fem|Number=Plur	2	nummod	_	LId=عَشَر_1
+4	سنة	سَنَة	NOUN	NN	Case=Acc|Definite=Ind|Gender=Fem|Number=Sing	1	obl:tmod	_	LId=سَنَة_1
+5	فقط	فَقَط	ADV	RB	_	1	advmod	_	LId=فَقَط_1|SpaceAfter=No
+6	,	,	PUNCT	,	_	8	punct	_	LId=,_0
+7	و	وَ	CCONJ	CC	_	8	cc	_	SpaceAfter=No
+8	يدل	دَلّ	VERB	VBC	Aspect=Imp|Gender=Masc|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	1	conj	_	LId=دَلّ-ُ_1
+9	على	عَلَى	ADP	IN	_	10	case	_	LId=عَلَى_1
+10	ذلك	ذ`لِكَ	PRON	PDEM	Case=Gen|Gender=Masc|Number=Sing|PronType=Dem	8	obl	_	LId=ذٰلِكَ_1
+11	عدم	عَدَم	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	8	nsubj	_	LId=عَدَم_1
+12	اكتمال	ٱِكتِمال	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	11	nmod	_	LId=ٱِكْتِمال_1
+13	العديد	عَدِيد	NOUN	NN	Case=Gen|Definite=Def|Number=Sing	12	nmod	_	LId=عَدِيد_1
+14	من	مِن	ADP	IN	_	15	case	_	LId=مِن_1
+15	منشآت	مَنشَأ	NOUN	NN	Case=Gen|Definite=Def|Gender=Fem|Number=Plur	13	nmod	_	LId=مَنْشَأ_1|SpaceAfter=No
+16	ه	هُوَ	PRON	PRP	Case=Gen|Gender=Masc|Number=Sing|Person=3|PronType=Prs	15	nmod	_	SpaceAfter=No
+17	.	.	PUNCT	.	_	1	punct	_	LId=._0
+
+# newdoc id = n02011
+# sent_id = n02011003
+# parallel_id = pud/n02011003
+# text = بمساعدة بيانات بطاقة الخصم المباشر, حددت شرطة إسن أربعة أشخاص وقفوا مكتوفي الأيدي فيما كانوا يشاهدون متقاعداً يموت في أحد فروع المصرف.
+# original_text = بمساعدة بيانات بطاقة الخصم المباشر, حددت شرطة إسن أربعة أشخاص وقفوا مكتوفي الأيدي فيما كانوا يشاهدون متقاعدا يموت في أحد فروع المصرف.
+# text_en = With the help of debit card data, the Essen police are investigating four people who stood by and watched while a retiree died in a bank.
+1	ب	بِ	ADP	IN	_	2	case	_	SpaceAfter=No
+2	مساعدة	مُساعَدَة	NOUN	NN	Case=Gen|Definite=Def|Gender=Fem|Number=Sing	8	obl	_	LId=مُساعَدَة_1
+3	بيانات	بَيَان	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Plur	2	nmod	_	LId=بَيان_1
+4	بطاقة	بِطَاقَة	NOUN	NN	Case=Gen|Definite=Def|Gender=Fem|Number=Sing	3	nmod	_	LId=بِطاقَة_1
+5	الخصم	خَصم	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	4	nmod	_	LId=خَصْم_1
+6	المباشر	مُبَاشِر	ADJ	JJ	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	5	amod	_	LId=مُباشِر_1|SpaceAfter=No
+7	,	,	PUNCT	,	_	2	punct	_	LId=,_0
+8	حددت	حَدَّد	VERB	VBC	Aspect=Perf|Gender=Fem|Number=Sing|Person=3|Tense=Past|Voice=Act	0	root	_	LId=حَدَّد_1
+9	شرطة	شُرطَة	NOUN	NN	Case=Nom|Definite=Def|Gender=Fem|Number=Sing	8	nsubj	_	LId=شُرْطَة_1
+10	إسن	آسِن	PROPN	NNP	Gender=Fem|Number=Sing	9	nmod	_	LId=آسِن_1
+11	أربعة	أربعة	NUM	CD	Case=Acc|Gender=Fem|Number=Plur	12	nummod	_	LId=أَرْبَع_1
+12	أشخاص	شَخص	NOUN	NN	Case=Gen|Definite=Ind|Gender=Masc|Number=Plur	8	obj	_	LId=شَخْص_1
+13	وقفوا	وَقَف	VERB	VBC	Aspect=Perf|Gender=Masc|Number=Plur|Person=3|Tense=Past|Voice=Act	12	acl:relcl	_	LId=وَقَف-ِ_1
+14	مكتوفي	مَكتُوف	ADJ	VBN	Case=Acc|Definite=Def|Gender=Masc|Number=Plur|VerbForm=Part|Voice=Act	13	ccomp	_	LId=مَكْتُوف_1
+15	الأيدي	يَد	NOUN	NN	Case=Gen|Definite=Def|Gender=Fem|Number=Plur	14	obj	_	LId=يَد_1
+16	فيما	فِيما	ADP	IN	_	18	mark	_	LId=فِيما_1
+17	كانوا	كَان	AUX	VBC	Aspect=Perf|Gender=Masc|Number=Plur|Person=3|Tense=Past|Voice=Act	18	aux	_	LId=كان-ُ_1
+18	يشاهدون	شَاهَد	VERB	VBC	Aspect=Imp|Gender=Masc|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	13	advcl	_	LId=شاهَد_1
+19	متقاعداً	مُتَقاعِد	NOUN	NN	Case=Acc|Definite=Ind|Gender=Masc|Number=Sing	18	obj	_	LId=مُتَقاعِد_1
+20	يموت	مات	VERB	VBC	Aspect=Imp|Gender=Masc|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	19	acl:relcl	_	LId=مات-ُ_1
+21	في	فِي	ADP	IN	_	23	case	_	LId=فِي_1
+22	أحد	أَحَد	DET	PDT	Case=Gen|PronType=Ind	23	det	_	LId=أَحَد_1
+23	فروع	فَرع	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Plur	20	obl	_	LId=فَرْع_1
+24	المصرف	مَصرِف	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	23	nmod	_	LId=مَصْرَف_1|SpaceAfter=No
+25	.	.	PUNCT	.	_	8	punct	_	LId=._0
+
+# newdoc id = n01037
+# sent_id = n01037020
+# parallel_id = pud/n01037020
+# text = لكن الطبقة الوسطى المتنامية في الصين بدأت برفع الصوت عالياً بشكلٍ غير معتاد في شكواها بشأن الأجواء السامة في المدن مثل بكين, والتي تبرز يوماً بعد يوم من خلال الضباب الدخاني الخانق للرئة.
+# original_text = لكن الطبقة الوسطى المتنامية في الصين بدأت برفع الصوت عاليا بشكل غير معتاد في شكواها بشأن الأجواء السامة في المدن مثل بكين, والتي تبرز يوما بعد يوم من خلال الضباب الدخاني الخانق للرئة.
+# text_en = But China's growing middle class has been unusually vocal in its complaints about toxic air in cities like Beijing, which can see day after day of lung-choking smog.
+1	لكن	ل`كِنَّ	PART	RP	_	7	compound:prt	_	LId=لٰكِنَّ_1
+2	الطبقة	طَبَقَة	NOUN	NN	Case=Acc|Definite=Def|Gender=Fem|Number=Sing	7	nsubj	_	LId=طَبَقَة_1
+3	الوسطى	أَوسَط	ADJ	JJR	Case=Acc|Definite=Def|Gender=Fem|Number=Sing	2	amod	_	LId=أَوْسَط_1
+4	المتنامية	مُتَنامِي	ADJ	VBN	Case=Acc|Definite=Def|Gender=Fem|Number=Sing|VerbForm=Part|Voice=Act	2	ccomp	_	LId=مُتَنامِي_1
+5	في	فِي	ADP	IN	_	6	case	_	LId=فِي_1
+6	الصين	صِين	PROPN	NNP	Case=Gen|Gender=Fem|Number=Sing	4	obl	_	LId=صِين_1
+7	بدأت	بَدَأ	VERB	VBC	Aspect=Perf|Gender=Fem|Number=Sing|Person=3|Tense=Past|Voice=Act	0	root	_	LId=بَدَأ-َ_1
+8	ب	بِ	ADP	IN	_	9	case	_	SpaceAfter=No
+9	رفع	رَفع	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	7	obl	_	LId=رَفْع_1
+10	الصوت	صَوت	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	9	nmod	_	LId=صَوْت_1
+11	عالياً	عالِي	ADV	RB	_	9	advmod	_	LId=عالِي_1
+12	ب	بِ	ADP	IN	_	13	case	_	SpaceAfter=No
+13	شكلٍ	شَكل	NOUN	NN	Case=Gen|Definite=Ind|Gender=Masc|Number=Sing	9	nmod	_	LId=شَكْل_1
+14	غير	غَير	PART	RP	Polarity=Neg	15	advmod	_	LId=غَيْر_1
+15	معتاد	مُعتاد	ADJ	JJ	Case=Gen|Definite=Ind|Gender=Masc|Number=Sing	13	amod	_	LId=مُعْتاد_2
+16	في	فِي	ADP	IN	_	17	case	_	LId=فِي_1
+17	شكوا	شَكوَى	NOUN	NN	Case=Gen|Definite=Def|Gender=Fem|Number=Sing	7	obl	_	LId=شَكْوَى_1|SpaceAfter=No
+18	ها	هُوَ	PRON	PRP	Case=Gen|Gender=Fem|Number=Sing|Person=3|PronType=Prs	17	nmod	_	_
+19	ب	بِ	ADP	IN	_	20	case	_	SpaceAfter=No
+20	شأن	شَأن	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	17	nmod	_	LId=شَأْن_1
+21	الأجواء	جَوّ	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Plur	20	nmod	_	LId=جَوّ_1
+22	السامة	سامّ	ADJ	JJ	Case=Gen|Definite=Def|Gender=Fem|Number=Sing	21	amod	_	LId=سامّ_1
+23	في	فِي	ADP	IN	_	24	case	_	LId=فِي_1
+24	المدن	مَدِينَة	NOUN	NN	Case=Gen|Definite=Def|Gender=Fem|Number=Plur	21	nmod	_	LId=مَدِينَة_1
+25	مثل	مِثلَ	ADP	IN	_	26	case	_	LId=مِثْل_1
+26	بكين	بِكِين	PROPN	NNP	Gender=Masc|Number=Sing	24	nmod	_	LId=بِكِين_1|SpaceAfter=No
+27	,	,	PUNCT	,	_	30	punct	_	LId=,_0
+28	و	و	CCONJ	RP	_	30	cc	_	SpaceAfter=No
+29	التي	الَّذِي	PRON	REL	Case=Gen|Gender=Fem|Number=Sing|PronType=Rel	30	nsubj	_	LId=الَّذِي_1
+30	تبرز	بَرَز	VERB	VBC	Aspect=Imp|Gender=Fem|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	21	advcl	_	LId=بَرَز-ُ_1
+31	يوماً	يَوم	NOUN	NN	Case=Acc|Definite=Ind|Gender=Masc|Number=Sing	30	obj	_	LId=يَوْم_1
+32	بعد	بَعدَ	ADP	IN	_	33	case	_	LId=بَعْد_1
+33	يوم	يَوم	NOUN	NN	Case=Gen|Definite=Ind|Gender=Masc|Number=Sing	30	obl	_	LId=يَوْم_1
+34	من	مِن	ADP	IN	ExtPos=ADP	36	case	_	LId=مِن_1
+35	خلال	خِلَالَ	ADP	IN	_	34	fixed	_	LId=خِلال_1
+36	الضباب	ضَباب	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	30	obl	_	LId=ضَباب_1
+37	الدخاني	دخاني	ADJ	JJ	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	36	amod	_	LId=دخاني_0
+38	الخانق	خَانِق	ADJ	VBN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	36	ccomp	_	LId=خانِق_1
+39	ل	لِ	ADP	IN	_	40	case	_	SpaceAfter=No
+40	لرئة	رِئَة	NOUN	NN	Case=Gen|Definite=Def|Gender=Fem|Number=Sing	38	obl	_	LId=رِئَة_1|SpaceAfter=No
+41	.	.	PUNCT	.	_	7	punct	_	LId=._0
+
+# newdoc id = n03005
+# sent_id = n03005025
+# parallel_id = pud/n03005025
+# text = في الخطاب, اتهمت وزيرة العدل السابقة بريس هورتيفي بأنه "فاشي" و"وزير (أحمق) الداخلية" و"بلطجي".
+# original_text = في الخطاب, اتهمت وزيرة العدل السابقة بريس هورتيفي بأنه "فاشي" و"وزير (أحمق) الداخلية" و"بلطجي".
+# text_en = In the message, the former Minister for Justice accused Brice Hortefeux of being a 'fascist', 'Minister (moron) of the Interior' and a 'thug'.
+1	في	فِي	ADP	IN	_	2	case	_	LId=فِي_1
+2	الخطاب	خِطَاب	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	4	obl	_	LId=خِطاب_1|SpaceAfter=No
+3	,	,	PUNCT	,	_	2	punct	_	LId=,_0
+4	اتهمت	اِتَّهَم	VERB	VBC	Aspect=Perf|Gender=Fem|Number=Sing|Person=3|Tense=Past|Voice=Act	0	root	_	LId=ٱِتَّهَم_1
+5	وزيرة	وَزِيرَة	NOUN	NN	Case=Nom|Definite=Def|Gender=Fem|Number=Sing	4	nsubj	_	LId=وَزِير_1
+6	العدل	عَدل	PROPN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	5	nmod	_	LId=عَدْل_1
+7	السابقة	سَابِق	ADJ	JJ	Case=Nom|Definite=Def|Gender=Fem|Number=Sing	5	amod	_	LId=سابِق_1
+8	بريس	رَيِّس	PROPN	NNP	Gender=Masc|Number=Sing	4	obj	_	LId=رَيِّس_2
+9	هورتيفي	هورتيفي	PROPN	NNP	Gender=Masc|Number=Sing	8	flat	_	LId=هورتيفي_0
+10	ب	بِ	ADP	IN	_	14	case	_	SpaceAfter=No
+11	أن	أَنَّ	SCONJ	IN	_	14	mark	_	LId=أَنَّ_1|SpaceAfter=No
+12	ه	هُوَ	PRON	PRP	Case=Acc|Gender=Masc|Number=Sing|Person=3|PronType=Prs	14	nsubj	_	_
+13	"	"	PUNCT	``	_	14	punct	_	LId="_0|SpaceAfter=No
+14	فاشي	فاشِيّ	NOUN	NN	Case=Nom|Definite=Ind|Gender=Masc|Number=Sing	4	xcomp	_	LId=فاشِيّ_1|SpaceAfter=No
+15	"	"	PUNCT	''	_	14	punct	_	LId="_0
+16	و	وَ	CCONJ	CC	_	18	cc	_	LId=وَ_1|SpaceAfter=No
+17	"	"	PUNCT	``	_	18	punct	_	LId="_0|SpaceAfter=No
+18	وزير	وَزِير	NOUN	NN	Case=Nom|Definite=Def|Gender=Masc|Number=Sing	14	conj	_	LId=وَزِير_1
+19	(	(	PUNCT	(	_	20	punct	_	LId=(_0|SpaceAfter=No
+20	أحمق	أَحمَق	ADJ	JJ	Case=Nom|Definite=Ind|Gender=Masc|Number=Sing	18	amod	_	LId=أَحْمَق_2|SpaceAfter=No
+21	)	)	PUNCT	)	_	20	punct	_	LId=)_0
+22	الداخلية	داخِلِيّ	PROPN	NN	Case=Gen|Definite=Def|Gender=Fem|Number=Sing	18	nmod	_	LId=داخِلِيّ_1|SpaceAfter=No
+23	"	"	PUNCT	''	_	18	punct	_	LId="_0
+24	و	وَ	CCONJ	CC	_	26	cc	_	LId=وَ_1|SpaceAfter=No
+25	"	"	PUNCT	``	_	26	punct	_	LId="_0|SpaceAfter=No
+26	بلطجي	بَلطَجِيّ	ADJ	JJ	Case=Nom|Definite=Ind|Gender=Masc|Number=Sing	14	conj	_	LId=بَلْطَجِيّ_1|SpaceAfter=No
+27	"	"	PUNCT	''	_	26	punct	_	LId="_0|SpaceAfter=No
+28	.	.	PUNCT	.	_	4	punct	_	LId=._0
+
+# newdoc id = w02008
+# sent_id = w02008065
+# parallel_id = pud/w02008065
+# text = من الناحية التقنية, فإن طريقة طلي النحاس لديهم جديرة بالملاحظة.
+# original_text = من الناحية التقنية, فإن طريقة طلي النحاس لديهم جديرة بالملاحظة.
+# text_en = In addition, its process of gilding copper is technologically noteworthy.
+1	من	مِن	ADP	IN	_	2	case	_	LId=مِن_1
+2	الناحية	نَاحِيَة	NOUN	NN	Case=Gen|Definite=Def|Gender=Fem|Number=Sing	12	obl	_	LId=ناحِيَة_1
+3	التقنية	تَقنِيّ	ADJ	JJ	Case=Gen|Definite=Def|Gender=Fem|Number=Sing	2	amod	_	LId=تَقْنِيّ_1|SpaceAfter=No
+4	,	,	PUNCT	,	_	2	punct	_	LId=,_0
+5	ف	ف	PART	RP	_	12	compound:prt	_	SpaceAfter=No
+6	إن	إِنَّ	PART	RP	_	12	compound:prt	_	LId=إِنَّ_1
+7	طريقة	طَرِيقَة	NOUN	NN	Case=Acc|Definite=Def|Gender=Fem|Number=Sing	12	nsubj	_	LId=طَرِيقَة_1
+8	طلي	طَلي	NOUN	NN	Case=Gen|Definite=Def|Gender=Fem|Number=Plur	7	nmod	_	LId=طَلْي_1
+9	النحاس	نُحَاس	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	8	nmod	_	LId=نَحّاس_1
+10	لدي	لَدَى	ADP	IN	_	11	case	_	LId=لَدَى_1|SpaceAfter=No
+11	هم	هُوَ	PRON	PRP	Case=Gen|Gender=Masc|Number=Plur|Person=3|PronType=Prs	8	nmod	_	_
+12	جديرة	جَدِير	ADJ	JJ	Case=Nom|Definite=Ind|Gender=Fem|Number=Sing	0	root	_	LId=جَدِير_1
+13	ب	بِ	ADP	IN	_	14	case	_	SpaceAfter=No
+14	الملاحظة	مُلَاحَظَة	NOUN	NN	Case=Gen|Definite=Def|Gender=Fem|Number=Sing	12	obl	_	LId=مُلاحِظ_1|SpaceAfter=No
+15	.	.	PUNCT	.	_	12	punct	_	LId=._0
+
+# newdoc id = w01065
+# sent_id = w01065022
+# parallel_id = pud/w01065022
+# text = تضم رسائل تل العمارنة, التي تعود إلى القرن الرابع عشر قبل الميلاد, عشر رسائل من ملوك تل الجزر تقسم بالولاء للفرعون المصري.
+# original_text = تضم رسائل تل العمارنة, التي تعود إلى القرن الرابع عشر قبل الميلاد, عشر رسائل من ملوك تل الجزر تقسم بالولاء للفرعون المصري.
+# text_en = The Tell Amarna letters, dating from the 14th century BCE, include ten letters from the kings of Gezer swearing loyalty to the Egyptian pharaoh.
+1	تضم	ضَمّ	VERB	VBC	Aspect=Imp|Gender=Fem|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	LId=ضَمّ-ُ_1
+2	رسائل	رِسَالَة	NOUN	NN	Case=Nom|Definite=Def|Gender=Fem|Number=Plur	1	nsubj	_	LId=رِسالَة_1
+3	تل	تَلّ	PROPN	NNP	Case=Gen|Gender=Masc|Number=Sing	2	nmod	_	LId=تَلّ_1
+4	العمارنة	عمارنه	PROPN	NNP	Case=Gen|Gender=Fem|Number=Sing	3	nmod	_	LId=عمارنه_0|SpaceAfter=No
+5	,	,	PUNCT	,	_	7	punct	_	LId=,_0
+6	التي	الَّذِي	PRON	REL	Case=Nom|Gender=Fem|Number=Sing|PronType=Rel	7	nsubj	_	LId=الَّذِي_1
+7	تعود	عاد	VERB	VBC	Aspect=Imp|Gender=Fem|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	2	acl:relcl	_	LId=عاد-ُ_1
+8	إلى	إِلَى	ADP	IN	_	9	case	_	LId=إِلَى_1
+9	القرن	قَرن	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	7	obl	_	LId=قَرْن_1
+10	الرابع	رَابِع	ADJ	JJ	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	9	amod	_	LId=رابِع_1
+11	عشر	عشر	NUM	CD	Case=Gen|Gender=Masc|Number=Sing	10	nummod	_	LId=عَشَر_1
+12	قبل	قَبلَ	ADP	IN	_	13	case	_	LId=قَبْل_1
+13	الميلاد	مِيلَاد	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	9	nmod	_	LId=مِيلاد_1|SpaceAfter=No
+14	,	,	PUNCT	,	_	7	punct	_	LId=,_0
+15	عشر	عشر	NUM	CD	Case=Acc|Gender=Masc|Number=Plur	16	nummod	_	LId=عَشَر_1
+16	رسائل	رِسَالَة	NOUN	NN	Case=Gen|Definite=Ind|Gender=Fem|Number=Plur	1	obj	_	LId=رِسالَة_1
+17	من	مِن	ADP	IN	_	18	case	_	LId=مِن_1
+18	ملوك	مَلِك	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Plur	16	nmod	_	LId=مَلِك_2
+19	تل	تَلّ	PROPN	NN	Case=Gen|Definite=Def|Gender=Fem|Number=Sing	18	nmod	_	LId=تَلّ_2
+20	الجزر	جَزِيرَة	PROPN	NN	Case=Gen|Definite=Def|Gender=Fem|Number=Plur	19	nmod	_	LId=جَزِيرَة_1
+21	تقسم	قَسَّم	VERB	VBC	Aspect=Imp|Gender=Fem|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	16	acl:relcl	_	LId=قَسَّم_1
+22	ب	بِ	ADP	IN	_	23	case	_	SpaceAfter=No
+23	الولاء	وَلَاء	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	21	obl	_	LId=وَلاء_1
+24	ل	لِ	ADP	IN	_	25	case	_	SpaceAfter=No
+25	لفرعون	فِرعَون	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	23	nmod	_	LId=فِرْعَوْن_1
+26	المصري	مِصرِيّ	ADJ	JJ	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	25	amod	_	LId=مِصْرِيّ_1|SpaceAfter=No
+27	.	.	PUNCT	.	_	1	punct	_	LId=._0
+
+# newdoc id = w01002
+# sent_id = w01002075
+# parallel_id = pud/w01002075
+# text = ستستضيف مدينة كراسنويارسك الألعاب الأولمبية الجامعية الشتوية لعام 2019.
+# original_text = ستستضيف مدينة كراسنويارسك الألعاب الأولمبية الجامعية الشتوية لعام 2019.
+# text_en = The 2019 Winter Universiade will be hosted by Krasnoyarsk.
+1	س	سَ	PART	RP	_	2	compound:prt	_	SpaceAfter=No
+2	تستضيف	اِستَضَاف	VERB	VBC	Aspect=Imp|Gender=Fem|Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Fin|Voice=Act	0	root	_	LId=ٱِسْتَضاف_1
+3	مدينة	مَدِينَة	NOUN	NN	Case=Nom|Definite=Def|Gender=Fem|Number=Sing	2	nsubj	_	LId=مَدِينَة_1
+4	كراسنويارسك	كراسنويارسك	PROPN	NNP	Gender=Fem|Number=Sing	3	nmod	_	LId=كراسنويارسك_0
+5	الألعاب	لَعب	PROPN	NN	Case=Acc|Definite=Def|Gender=Fem|Number=Plur	2	obj	_	LId=لَعْب_1
+6	الأولمبية	أُولِمبِيّ	ADJ	JJ	Case=Acc|Definite=Def|Gender=Fem|Number=Sing	5	amod	_	LId=أُولِمْبِيّ_1|Proper=True
+7	الجامعية	جامِعِيّ	ADJ	JJ	Case=Acc|Definite=Def|Gender=Fem|Number=Sing	5	amod	_	LId=جامِعِيّ_1|Proper=True
+8	الشتوية	شَتَوِيّ	ADJ	JJ	Case=Acc|Definite=Def|Gender=Fem|Number=Sing	5	amod	_	LId=شَتَوِيّ_1|Proper=True
+9	ل	لِ	ADP	IN	_	10	case	_	SpaceAfter=No
+10	عام	عَام	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	5	nmod	_	LId=عام_1
+11	2019	2019	NUM	CD	_	10	nmod	_	LId=٢٠١٩_0|SpaceAfter=No
+12	.	.	PUNCT	.	_	2	punct	_	LId=._0
+
+# newdoc id = n01098
+# sent_id = n01098034
+# parallel_id = pud/n01098034
+# text = عدنا إلى القطار لنواصل رحلتنا جنوباً.
+# original_text = عدنا إلى القطار لنواصل رحلتنا جنوبا.
+# text_en = Back on the train, we continue southwards.
+1	عدنا	عاد	VERB	VBC	Aspect=Perf|Number=Plur|Person=1|Tense=Past|Voice=Act	0	root	_	LId=عاد-ُ_1
+2	إلى	إِلَى	ADP	IN	_	3	case	_	LId=إِلَى_1
+3	القطار	قِطَار	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	1	obl	_	LId=قِطار_1
+4	ل	لِ	ADP	IN	_	5	mark	_	SpaceAfter=No
+5	نواصل	واصَل	VERB	VBC	Aspect=Imp|Mood=Sub|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	1	advcl	_	LId=واصَل_1
+6	رحلت	رِحلَة	NOUN	NN	Case=Acc|Definite=Def|Gender=Fem|Number=Sing	5	obj	_	LId=رِحْلَة_1|SpaceAfter=No
+7	نا	هُوَ	PRON	PRP	Case=Gen|Number=Plur|Person=1|PronType=Prs	6	nmod	_	_
+8	جنوباً	جَنُوب	ADV	RB	_	5	advmod	_	LId=جَنُوب_1|SpaceAfter=No
+9	.	.	PUNCT	.	_	1	punct	_	LId=._0
+
+# newdoc id = n01150
+# sent_id = n01150051
+# parallel_id = pud/n01150051
+# text = يقول: "لن تفيد العمارة الأموات, لكنها ستساهم في إبقاء ذكراهم حية بين الأحياء".
+# original_text = يقول: "لن تفيد العمارة الأموات, لكنها ستساهم في إبقاء ذكراهم حية بين الأحياء".
+# text_en = "Architecture won't help deceased people, but it helps to keep their memories alive among the living," he says.
+1	يقول	قَال	VERB	VBC	Aspect=Imp|Gender=Masc|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	LId=قال-ُ_1|SpaceAfter=No
+2	:	:	PUNCT	:	_	5	punct	_	LId=:_0
+3	"	"	PUNCT	``	_	5	punct	_	LId="_0|SpaceAfter=No
+4	لن	لَن	PART	RP	Polarity=Neg	5	advmod	_	LId=لَنْ_1
+5	تفيد	أَفَاد	VERB	VBC	Aspect=Imp|Gender=Fem|Mood=Sub|Number=Sing|Person=3|Tense=Fut|VerbForm=Fin|Voice=Act	1	ccomp	_	LId=أَفاد_1
+6	العمارة	عَمارَة	NOUN	NN	Case=Nom|Definite=Def|Gender=Fem|Number=Sing	5	nsubj	_	LId=عَمارَة_1
+7	الأموات	أَمَة	NOUN	NN	Case=Acc|Definite=Def|Gender=Masc|Number=Plur	5	obj	_	LId=أَمَة_1|SpaceAfter=No
+8	,	,	PUNCT	,	_	12	punct	_	LId=,_0
+9	لكن	ل`كِنَّ	ADP	IN	_	12	mark	_	LId=لٰكِنَّ_1|SpaceAfter=No
+10	ها	هُوَ	PRON	PRP	Case=Acc|Gender=Fem|Number=Sing|Person=3|PronType=Prs	12	nsubj	_	_
+11	س	سَ	PART	RP	_	12	compound:prt	_	SpaceAfter=No
+12	تساهم	سَاهَم	VERB	VBC	Aspect=Imp|Gender=Fem|Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Fin|Voice=Act	5	advcl	_	LId=ساهَم_1
+13	في	فِي	ADP	IN	_	14	case	_	LId=فِي_1
+14	إبقاء	إِبقَاء	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	12	obl	_	LId=إِبْقاء_1
+15	ذكرا	ذِكرَى	VERB	NN	Case=Gen|Definite=Def|Gender=Fem|Number=Sing	14	nmod	_	LId=ذِكْرَى_1|SpaceAfter=No
+16	هم	هُوَ	PRON	PRP	Case=Gen|Gender=Masc|Number=Plur|Person=3|PronType=Prs	15	obl	_	_
+17	حية	حَيّ	ADJ	JJ	Case=Acc|Definite=Ind|Gender=Fem|Number=Sing	15	xcomp	_	LId=حَيّ_2
+18	بين	بَينَ	ADP	IN	_	19	case	_	LId=بَيْنَ_1
+19	الأحياء	حَيّ	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Plur	15	obl	_	LId=حَيّ_2|SpaceAfter=No
+20	"	"	PUNCT	''	_	5	punct	_	LId="_0|SpaceAfter=No
+21	.	.	PUNCT	.	_	1	punct	_	LId=._0
+
+# newdoc id = w03010
+# sent_id = w03010096
+# parallel_id = pud/w03010096
+# text = للابتعاد عن كل ذلك, أقام آل ريمي في سويسرا معظم صيف 1947.
+# original_text = للابتعاد عن كل ذلك, أقام آل ريمي في سويسرا معظم صيف 1947.
+# text_en = To get away from it all, the Remis resided in Switzerland for most of summer 1947.
+1	ل	لِ	ADP	IN	_	2	case	_	SpaceAfter=No
+2	لابتعاد	ٱِبتِعاد	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	7	obl	_	LId=ٱِبْتِعاد_1
+3	عن	عَن	ADP	IN	_	5	case	_	LId=عَن_1
+4	كل	كُلّ	DET	PDT	Case=Gen|PronType=Tot	5	det	_	LId=كُلّ_1
+5	ذلك	ذ`لِكَ	PRON	PDEM	Case=Gen|Gender=Masc|Number=Sing|PronType=Dem	2	nmod	_	LId=ذٰلِكَ_1|SpaceAfter=No
+6	,	,	PUNCT	,	_	2	punct	_	LId=,_0
+7	أقام	أَقَام	VERB	VBC	Aspect=Perf|Gender=Masc|Number=Sing|Person=3|Tense=Past|Voice=Act	0	root	_	LId=أَقام_1
+8	آل	آل	PROPN	NNP	Gender=Masc|Number=Sing	7	nsubj	_	LId=آل_1
+9	ريمي	رِيمِيّ	PROPN	NNP	Gender=Masc|Number=Sing	8	flat	_	LId=رِيمِيّ_1
+10	في	فِي	ADP	IN	_	11	case	_	LId=فِي_1
+11	سويسرا	سُوِيسرا	PROPN	NNP	Gender=Fem|Number=Sing	7	obl	_	LId=سُوِيسْرا_1
+12	معظم	مُعظَم	DET	PDT	Case=Acc|PronType=Ind	13	det	_	LId=مُعْظَم_1
+13	صيف	صَيف	ADV	RB	_	7	obl:tmod	_	LId=صَيْف_1
+14	1947	1947	NUM	CD	Case=Gen	13	obl	_	LId=١٩٤٧_0|SpaceAfter=No
+15	.	.	PUNCT	.	_	7	punct	_	LId=._0
+
+# newdoc id = n01129
+# sent_id = n01129017
+# parallel_id = pud/n01129017
+# text = الثلاثاء هو يوم الخروج للاقتراع, لكنه لن يعني شيئاً إذا لم يكن اسم الناخب المسجل مدرجاً على القوائم.
+# original_text = الثلاثاء هو يوم الخروج للاقتراع, لكنه لن يعني شيئا إذا لم يكن اسم الناخب المسجل مدرجا على القوائم.
+# text_en = Tuesday is all about getting out the vote, but it means nothing if a registered voter isn't on the list.
+1	الثلاثاء	ثُلاثاء	PROPN	NNP	Case=Nom|Gender=Masc|Number=Sing	3	nsubj	_	LId=ثُلاثاء_1
+2	هو	هُوَ	PRON	PRP	Gender=Masc|Number=Sing|Person=3|PronType=Prs	1	dep	_	LId=هُوَ_1
+3	يوم	يَوم	NOUN	NN	Case=Nom|Definite=Def|Gender=Masc|Number=Sing	0	root	_	LId=يَوْم_1
+4	الخروج	خُرُوج	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	3	nmod	_	LId=خُرُوج_1
+5	ل	لِ	ADP	IN	_	6	case	_	SpaceAfter=No
+6	لاقتراع	ٱِقتِراع	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	4	nmod	_	LId=ٱِقْتِراع_1|SpaceAfter=No
+7	,	,	PUNCT	,	_	11	punct	_	LId=,_0
+8	لكن	ل`كِنَّ	ADP	IN	_	11	mark	_	LId=لٰكِنَّ_1|SpaceAfter=No
+9	ه	هُوَ	PRON	PRP	Case=Acc|Gender=Masc|Number=Sing|Person=3|PronType=Prs	11	nsubj	_	_
+10	لن	لَن	PART	RP	Polarity=Neg	11	advmod	_	LId=لَنْ_1
+11	يعني	عَنَى	VERB	VBC	Aspect=Imp|Gender=Masc|Mood=Sub|Number=Sing|Person=3|Tense=Fut|VerbForm=Fin|Voice=Act	3	advcl	_	LId=عَنَى-ِ_1
+12	شيئاً	شَيء	NOUN	NN	Case=Acc|Definite=Ind|Gender=Masc|Number=Sing	11	obj	_	LId=شَيْء_1
+13	إذا	إِذا	ADP	IN	_	15	mark	_	LId=إِذا_1
+14	لم	لَم	PART	RP	Polarity=Neg	15	advmod	_	LId=لَمْ_1
+15	يكن	كَان	VERB	VBC	Aspect=Imp|Gender=Masc|Mood=Jus|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	11	advcl	_	LId=كان-ُ_1
+16	اسم	اِسم	NOUN	NN	Case=Nom|Definite=Def|Gender=Masc|Number=Sing	15	nsubj	_	LId=ٱِسْم_1
+17	الناخب	نَاخِب	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	16	nmod	_	LId=ناخِب_1
+18	المسجل	مُسَجَّل	ADJ	JJ	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	17	amod	_	LId=مُسَجَّل_1
+19	مدرجاً	مُدرَج	ADJ	VBN	Case=Acc|Definite=Ind|Gender=Masc|Number=Sing|Voice=Act	15	ccomp	_	LId=مُدْرَج_1
+20	على	عَلَى	ADP	IN	_	21	case	_	LId=عَلَى_1
+21	القوائم	قَائِمَة	NOUN	NN	Case=Gen|Definite=Def|Gender=Fem|Number=Plur	19	obl	_	LId=قائِمَة_2|SpaceAfter=No
+22	.	.	PUNCT	.	_	3	punct	_	LId=._0
+
+# newdoc id = n01074
+# sent_id = n01074026
+# parallel_id = pud/n01074026
+# text = لدينا فريقٌ رائع وإنها فرصةٌ بالنسبة إلينا لننطلق بسفينتنا.
+# original_text = لدينا فريق رائع وإنها فرصة بالنسبة إلينا لننطلق بسفينتنا.
+# text_en = We have a great squad and it is an opportunity for us to take the ship forward.
+1	لدي	لَدَى	ADP	IN	_	0	root	_	LId=لَدَى_1|SpaceAfter=No
+2	نا	هُوَ	PRON	PRP	Case=Gen|Number=Plur|Person=1|PronType=Prs	1	obj	_	_
+3	فريقٌ	فَرِيق	NOUN	NN	Case=Nom|Definite=Ind|Gender=Masc|Number=Sing	1	nsubj	_	LId=فَرِيق_1
+4	رائع	رَائِع	ADJ	JJ	Case=Nom|Definite=Ind|Gender=Masc|Number=Sing	3	amod	_	LId=رائِع_1
+5	و	وَ	CCONJ	CC	_	8	cc	_	SpaceAfter=No
+6	إن	إِنَّ	PART	RP	_	8	compound:prt	_	LId=إِنَّ_1|SpaceAfter=No
+7	ها	هُوَ	PRON	PRP	Case=Acc|Gender=Fem|Number=Sing|Person=3|PronType=Prs	8	nsubj	_	_
+8	فرصةٌ	فُرصَة	NOUN	NN	Case=Nom|Definite=Def|Gender=Fem|Number=Sing	1	conj	_	LId=فُرْصَة_1
+9	ب	بِ	ADP	IN	ExtPos=ADP	12	case	_	SpaceAfter=No
+10	النسبة	نِسبَة	NOUN	NN	Case=Gen|Definite=Def|Gender=Fem|Number=Sing	9	fixed	_	LId=نِسْبَة_1
+11	إلي	إِلَى	ADP	IN	_	9	fixed	_	LId=إِلَى_1|SpaceAfter=No
+12	نا	هُوَ	PRON	PRP	Case=Gen|Number=Plur|Person=1|PronType=Prs	8	nmod	_	_
+13	ل	لِ	ADP	IN	_	14	mark	_	SpaceAfter=No
+14	ننطلق	ٱِنطَلَق	VERB	VBC	Aspect=Imp|Mood=Sub|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	8	advcl	_	LId=ٱِنْطَلَق_1
+15	ب	بِ	ADP	IN	_	16	case	_	SpaceAfter=No
+16	سفينت	سَفِينَة	NOUN	NN	Case=Gen|Definite=Def|Gender=Fem|Number=Sing	14	obl	_	LId=سَفِينَة_1|SpaceAfter=No
+17	نا	هُوَ	PRON	PRP	Case=Gen|Number=Plur|Person=1|PronType=Prs	16	nmod	_	SpaceAfter=No
+18	.	.	PUNCT	.	_	1	punct	_	LId=._0
+
+# newdoc id = w05003
+# sent_id = w05003050
+# parallel_id = pud/w05003050
+# text = في ظل إدارته, تمت الموافقة على تصويت الإناث, وتم تقنين الأحزاب السياسية, وسمح لكل المنفيين بالعودة وأطلق سراح من تبقى من المعتقلين السياسيين.
+# original_text = في ظل إدارته, تمت الموافقة على تصويت الإناث, وتم تقنين الأحزاب السياسية, وسمح لكل المنفيين بالعودة وأطلق سراح من تبقى من المعتقلين السياسيين.
+# text_en = Under his administration, the female vote was approved, political parties were legalised, all of the exiled were allowed to return and the remaining political prisoners were freed.
+1	في	فِي	ADP	IN	_	2	case	_	LId=فِي_1
+2	ظل	ظِلّ	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	6	obl	_	LId=ظِلّ_1
+3	إدارت	إِدارَة	NOUN	NN	Case=Gen|Definite=Def|Gender=Fem|Number=Sing	2	nmod	_	LId=إِدارَة_1|SpaceAfter=No
+4	ه	هُوَ	PRON	PRP	Case=Gen|Gender=Masc|Number=Sing|Person=3|PronType=Prs	3	nmod	_	SpaceAfter=No
+5	,	,	PUNCT	,	_	2	punct	_	LId=,_0
+6	تمت	تَمّ	VERB	VBC	Aspect=Perf|Gender=Fem|Number=Sing|Person=3|Tense=Past|Voice=Act	0	root	_	LId=تَمّ-ِ_1
+7	الموافقة	مُوَافَقَة	NOUN	NN	Case=Nom|Definite=Def|Gender=Fem|Number=Sing	6	nsubj	_	LId=مُوافَقَة_1
+8	على	عَلَى	ADP	IN	_	9	case	_	LId=عَلَى_1
+9	تصويت	تَصوِيت	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	7	nmod	_	LId=تَصْوِيت_1
+10	الإناث	أُنثَى	NOUN	NN	Case=Gen|Definite=Def|Gender=Fem|Number=Plur	9	nmod	_	LId=أُنْثَى_1|SpaceAfter=No
+11	,	,	PUNCT	,	_	13	punct	_	LId=,_0
+12	و	وَ	CCONJ	CC	_	13	cc	_	SpaceAfter=No
+13	تم	تَمّ	VERB	VBC	Aspect=Perf|Gender=Masc|Number=Sing|Person=3|Tense=Past|Voice=Act	6	conj	_	LId=تَمّ-ِ_1
+14	تقنين	تَقنِين	NOUN	NN	Case=Nom|Definite=Def|Gender=Masc|Number=Sing	13	nsubj	_	LId=تَقْنِين_1
+15	الأحزاب	حِزب	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Plur	14	nmod	_	LId=حِزْب_1
+16	السياسية	سِيَاسِيّ	ADJ	JJ	Case=Gen|Definite=Def|Gender=Fem|Number=Sing	15	amod	_	LId=سِياسِيّ_1|SpaceAfter=No
+17	,	,	PUNCT	,	_	19	punct	_	LId=,_0
+18	و	وَ	CCONJ	CC	_	19	cc	_	SpaceAfter=No
+19	سمح	سَمَح	VERB	VBC	Aspect=Perf|Gender=Masc|Number=Sing|Person=3|Tense=Past|Voice=Pass	6	conj	_	LId=سَمَح-َ_1
+20	ل	لِ	ADP	IN	_	22	case	_	SpaceAfter=No
+21	كل	كُلّ	DET	PDT	Case=Gen|PronType=Tot	22	det	_	LId=كُلّ_1
+22	المنفيين	مَنفِيّ	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Plur	19	obl	_	LId=مَنْفِيّ_2
+23	ب	بِ	ADP	IN	_	24	case	_	SpaceAfter=No
+24	العودة	عَودَة	NOUN	NN	Case=Gen|Definite=Def|Gender=Fem|Number=Sing	19	obl	_	LId=عَوْدَة_1
+25	و	وَ	CCONJ	CC	_	26	cc	_	SpaceAfter=No
+26	أطلق	أَطلَق	VERB	VBC	Aspect=Perf|Gender=Masc|Number=Sing|Person=3|Tense=Past|Voice=Pass	6	conj	_	LId=أَطْلَق_1
+27	سراح	سَرَاح	NOUN	NN	Case=Nom|Definite=Ind|Gender=Masc|Number=Sing	26	nsubj:pass	_	LId=سَراح_1
+28	من	مِن	PRON	WP	Case=Gen|PronType=Rel	27	nmod	_	LId=مِن_1
+29	تبقى	تَبَقَّى	VERB	VBC	Aspect=Imp|Gender=Fem|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	28	acl:relcl	_	LId=تَبَقَّى_1
+30	من	مِن	ADP	IN	_	31	case	_	LId=مِن_1
+31	المعتقلين	مُعتَقَل	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Plur	29	obl	_	LId=مُعْتَقَل_1
+32	السياسيين	سِيَاسِيّ	ADJ	JJ	Case=Gen|Definite=Def|Gender=Masc|Number=Plur	31	amod	_	LId=سِياسِيّ_1|SpaceAfter=No
+33	.	.	PUNCT	.	_	6	punct	_	LId=._0
+
+# newdoc id = w04001
+# sent_id = w04001037
+# parallel_id = pud/w04001037
+# text = علاوةً على ذلك, فإن حدوث أعاصير في الجزيرة محتملٌ خلال الصيف.
+# original_text = علاوة على ذلك, فإن حدوث أعاصير في الجزيرة محتمل خلال الصيف.
+# text_en = Furthermore, the occurrence of hurricanes on the island is possible during the summer.
+1	علاوةً	عِلاوَة	NOUN	VBG	Case=Acc|Definite=Ind|Gender=Fem	11	advcl	_	LId=عِلاوَة_1
+2	على	عَلَى	ADP	IN	_	3	case	_	LId=عَلَى_1
+3	ذلك	ذ`لِكَ	PRON	PDEM	Case=Gen|Gender=Masc|Number=Sing|PronType=Dem	1	obl	_	LId=ذٰلِكَ_1|SpaceAfter=No
+4	,	,	PUNCT	,	_	1	punct	_	LId=,_0
+5	ف	ف	PART	RP	_	11	compound:prt	_	SpaceAfter=No
+6	إن	إِنَّ	PART	RP	_	11	compound:prt	_	LId=إِنَّ_1
+7	حدوث	حُدُوث	NOUN	NN	Case=Acc|Definite=Ind|Gender=Masc|Number=Sing	11	nsubj	_	LId=حُدُوث_1
+8	أعاصير	إِعصار	NOUN	NN	Case=Gen|Definite=Ind|Gender=Masc|Number=Plur	7	nmod	_	LId=إِعْصار_1
+9	في	فِي	ADP	IN	_	10	case	_	LId=فِي_1
+10	الجزيرة	جَزِيرَة	NOUN	NN	Case=Gen|Definite=Def|Gender=Fem|Number=Sing	8	nmod	_	LId=جَزِيرَة_1
+11	محتملٌ	مُحتَمَل	ADJ	JJ	Case=Nom|Definite=Ind|Gender=Masc|Number=Sing	0	root	_	LId=مُحْتَمَل_1
+12	خلال	خِلَالَ	ADP	IN	_	13	case	_	LId=خِلال_1
+13	الصيف	صَيف	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	11	obl	_	LId=صَيْف_1|SpaceAfter=No
+14	.	.	PUNCT	.	_	11	punct	_	LId=._0
+
+# newdoc id = w02009
+# sent_id = w02009025
+# parallel_id = pud/w02009025
+# text = عرف بالأمر في باريس واستمر في إذكاء الاستياء الذي بدأ بالفعل مع استمرار ارتفاع أسعار الخبز وانعدام المؤن.
+# original_text = عرف بالأمر في باريس واستمر في إذكاء الاستياء الذي بدأ بالفعل مع استمرار ارتفاع أسعار الخبز وانعدام المؤن.
+# text_en = The event was known about in Paris and caused more upset in a mood which was already charged by the persistently high price of bread and lack of provisions.
+1	عرف	عَرَف	VERB	VBC	Aspect=Perf|Gender=Masc|Number=Sing|Person=3|Tense=Past|Voice=Pass	0	root	_	LId=عَرَف-ِ_1
+2	ب	بِ	ADP	IN	_	3	case	_	SpaceAfter=No
+3	الأمر	أَمر	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	1	obl	_	LId=أَمْر_1
+4	في	فِي	ADP	IN	_	5	case	_	LId=فِي_1
+5	باريس	بارِيس	PROPN	NNP	Gender=Fem|Number=Sing	1	obl	_	LId=بارِيس_1
+6	و	وَ	CCONJ	CC	_	7	cc	_	SpaceAfter=No
+7	استمر	اِستَمَرّ	VERB	VBC	Aspect=Perf|Gender=Masc|Number=Sing|Person=3|Tense=Past|Voice=Act	1	conj	_	LId=ٱِسْتَمَرّ_1
+8	في	فِي	ADP	IN	_	9	case	_	LId=فِي_1
+9	إذكاء	إِذكاء	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	7	obl	_	LId=إِذْكاء_1
+10	الاستياء	اِستِيَاء	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	9	nmod	_	LId=ٱِسْتِياء_1
+11	الذي	الَّذِي	PRON	REL	Case=Gen|Gender=Masc|Number=Sing|PronType=Rel	12	nsubj	_	LId=الَّذِي_1
+12	بدأ	بَدَأ	VERB	VBC	Aspect=Perf|Gender=Masc|Number=Sing|Person=3|Tense=Past|Voice=Act	10	acl:relcl	_	LId=بَدَأ-َ_1
+13	ب	بِ	ADP	IN	_	14	case	_	SpaceAfter=No
+14	الفعل	فِعل	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	12	obl	_	LId=فِعْل_1
+15	مع	مَعَ	ADP	IN	_	16	case	_	LId=مَع_1
+16	استمرار	اِستِمرَار	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	12	obl	_	LId=ٱِسْتِمْرار_1
+17	ارتفاع	اِرتِفَاع	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	16	nmod	_	LId=ٱِرْتِفاع_1
+18	أسعار	سِعر	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Plur	17	nmod	_	LId=سِعْر_1
+19	الخبز	خُبز	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	18	nmod	_	LId=خُبْز_1
+20	و	وَ	CCONJ	CC	_	21	cc	_	SpaceAfter=No
+21	انعدام	اِنعِدَام	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	16	conj	_	LId=ٱِنْعِدام_1
+22	المؤن	مُؤنَة	NOUN	NN	Case=Gen|Definite=Def|Gender=Fem|Number=Plur	21	nmod	_	LId=مُؤْنَة_1|SpaceAfter=No
+23	.	.	PUNCT	.	_	1	punct	_	LId=._0
+
+# newdoc id = w03005
+# sent_id = w03005014
+# parallel_id = pud/w03005014
+# text = بدءاً من القرن التاسع قبل الميلاد, بدأت أولى النصوص الإغريقية بالظهور.
+# original_text = بدءا من القرن التاسع قبل الميلاد, بدأت أولى النصوص الإغريقية بالظهور.
+# text_en = From the 9th century BC, the first Greek texts began to appear.
+1	بدءاً	بَدء	NOUN	VBG	Case=Acc|Definite=Ind|Gender=Masc	8	advcl	_	LId=بَدْء_1
+2	من	مِن	ADP	IN	_	3	case	_	LId=مِن_1
+3	القرن	قَرن	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	1	obl	_	LId=قَرْن_1
+4	التاسع	تَاسِع	ADJ	JJ	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	3	amod	_	LId=تاسِع_1
+5	قبل	قَبلَ	ADP	IN	_	6	case	_	LId=قَبْل_1
+6	الميلاد	مِيلَاد	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	3	nmod	_	LId=مِيلاد_1|SpaceAfter=No
+7	,	,	PUNCT	,	_	1	punct	_	LId=,_0
+8	بدأت	بَدَأ	VERB	VBC	Aspect=Perf|Gender=Fem|Number=Sing|Person=3|Tense=Past|Voice=Act	0	root	_	LId=بَدَأ-َ_1
+9	أولى	أَوَّل	ADJ	JJ	Case=Nom|Definite=Ind|Gender=Fem|Number=Plur	8	nsubj	_	LId=أَوَّل_2
+10	النصوص	نَصّ	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Plur	9	obl	_	LId=نَصّ_1
+11	الإغريقية	إِغرِيقِيّ	ADJ	JJ	Case=Gen|Definite=Def|Gender=Fem|Number=Sing	10	amod	_	LId=إِغْرِيقِيّ_2
+12	ب	بِ	ADP	IN	_	13	case	_	SpaceAfter=No
+13	الظهور	ظُهُور	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	8	obl	_	LId=ظُهُور_1|SpaceAfter=No
+14	.	.	PUNCT	.	_	8	punct	_	LId=._0
+
+# newdoc id = n01055
+# sent_id = n01055047
+# parallel_id = pud/n01055047
+# text = على كل حال, الإنترنت ليس رفاهية, بل ضرورة.
+# original_text = على كل حال, الإنترنت ليس رفاهية, بل ضرورة.
+# text_en = After all, the internet is not a luxury; it is an essential tool.
+1	على	عَلَى	ADP	IN	_	3	case	_	LId=عَلَى_1
+2	كل	كُلّ	DET	PDT	Case=Gen|PronType=Tot	3	det	_	LId=كُلّ_1
+3	حال	حَال	NOUN	NN	Case=Gen|Definite=Ind|Gender=Masc|Number=Sing	7	nmod	_	LId=حال_1|SpaceAfter=No
+4	,	,	PUNCT	,	_	3	punct	_	LId=,_0
+5	الإنترنت	إِنتِرنِت	NOUN	NN	Definite=Def|Gender=Masc|Number=Sing	7	nsubj	_	LId=إِنْتِرْنِت_1
+6	ليس	لَيسَ	PART	RP	Polarity=Neg	7	advmod	_	LId=لَيْسَ_1
+7	رفاهية	رَفاهِيَّة	NOUN	NN	Case=Nom|Definite=Ind|Gender=Fem|Number=Sing	0	root	_	LId=رَفاهِيَّة_1|SpaceAfter=No
+8	,	,	PUNCT	,	_	10	punct	_	LId=,_0
+9	بل	بَل	CCONJ	CC	_	10	cc	_	LId=بَلْ_1
+10	ضرورة	ضَرُورَة	NOUN	NN	Case=Nom|Definite=Ind|Gender=Fem|Number=Sing	7	conj	_	LId=ضَرُورَة_1|SpaceAfter=No
+11	.	.	PUNCT	.	_	7	punct	_	LId=._0
+
+# newdoc id = w03010
+# sent_id = w03010100
+# parallel_id = pud/w03010100
+# text = خلال العطلة, دخل في علاقة خارج الزواج مع الفتاة الشابة, وقد اعترف بذلك بعد فترة وجيزة.
+# original_text = خلال العطلة, دخل في علاقة خارج الزواج مع الفتاة الشابة, وقد اعترف بذلك بعد فترة وجيزة.
+# text_en = During the holiday, he began an extra-marital affair with the young girl, which he admitted shortly after.
+1	خلال	خِلَالَ	ADP	IN	_	2	case	_	LId=خِلال_1
+2	العطلة	عُطلَة	NOUN	NN	Case=Gen|Definite=Def|Gender=Fem|Number=Sing	4	obl	_	LId=عُطْلَة_1|SpaceAfter=No
+3	,	,	PUNCT	,	_	2	punct	_	LId=,_0
+4	دخل	دَخَل	VERB	VBC	Aspect=Perf|Gender=Masc|Number=Sing|Person=3|Tense=Past|Voice=Act	0	root	_	LId=دَخَل-ُ_1
+5	في	فِي	ADP	IN	_	6	case	_	LId=فِي_1
+6	علاقة	عَلَاقَة	NOUN	NN	Case=Gen|Definite=Def|Gender=Fem|Number=Sing	4	obl	_	LId=عَلاقَة_1
+7	خارج	خَارِج	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	6	nmod	_	LId=خارِج_1
+8	الزواج	زَوَاج	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	7	nmod	_	LId=زَواج_1
+9	مع	مَعَ	ADP	IN	_	10	case	_	LId=مَع_1
+10	الفتاة	فَتَاة	NOUN	NN	Case=Gen|Definite=Def|Gender=Fem|Number=Sing	6	nmod	_	LId=فَتاة_1
+11	الشابة	شابَّة	ADJ	JJ	Case=Gen|Definite=Def|Gender=Fem|Number=Sing	10	amod	_	LId=شابَّة_1|SpaceAfter=No
+12	,	,	PUNCT	,	_	15	punct	_	LId=,_0
+13	و	وَ	CCONJ	CC	_	15	cc	_	SpaceAfter=No
+14	قد	قَد	PART	RP	_	15	compound:prt	_	LId=قَدْ_1
+15	اعترف	اِعتَرَف	VERB	VBC	Aspect=Perf|Gender=Masc|Number=Sing|Person=3|Tense=Past|Voice=Act	4	conj	_	LId=ٱِعْتَرَف_1
+16	ب	بِ	ADP	IN	_	17	case	_	SpaceAfter=No
+17	ذلك	ذ`لِكَ	PRON	PDEM	Case=Gen|Gender=Masc|Number=Sing|PronType=Dem	15	obl	_	LId=ذٰلِكَ_1
+18	بعد	بَعدَ	ADP	IN	_	19	case	_	LId=بَعْد_1
+19	فترة	فَترَة	NOUN	NN	Case=Gen|Definite=Ind|Gender=Fem|Number=Sing	15	obl	_	LId=فَتْرَة_1
+20	وجيزة	وَجِيز	ADJ	JJ	Case=Gen|Definite=Ind|Gender=Fem|Number=Sing	19	amod	_	LId=وَجِيز_1|SpaceAfter=No
+21	.	.	PUNCT	.	_	4	punct	_	LId=._0
+
+# newdoc id = w01048
+# sent_id = w01048090
+# parallel_id = pud/w01048090
+# text = منذ منتصف ستينيات القرن العشرين, ازدهر الاقتصاد الكوري الجنوبي بشكل هائل وتغير الهيكل الاقتصادي بشكلٍ جذري.
+# original_text = منذ منتصف ستينيات القرن العشرين, ازدهر الاقتصاد الكوري الجنوبي بشكل هائل وتغير الهيكل الاقتصادي بشكل جذري.
+# text_en = Since the 1960s, the South Korean economy has grown enormously and the economic structure was radically transformed.
+1	منذ	مُنذُ	ADP	IN	_	3	case	_	LId=مُنْذُ_1
+2	منتصف	مُنتَصَف	DET	PDT	Case=Gen|PronType=Ind	3	det	_	LId=مُنْتَصَف_1
+3	ستينيات	سِتِّينِيّ	NOUN	NN	Case=Gen|Definite=Def|Gender=Fem|Number=Plur	7	obl	_	LId=سِتِّينِيّ_1
+4	القرن	قَرن	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	3	nmod	_	LId=قَرْن_1
+5	العشرين	عِشرُون	ADJ	JJ	Case=Gen|Definite=Def|Gender=Masc|Number=Plur	4	amod	_	LId=عِشْرُون_1|SpaceAfter=No
+6	,	,	PUNCT	,	_	3	punct	_	LId=,_0
+7	ازدهر	ٱِزدَهَر	VERB	VBC	Aspect=Perf|Gender=Masc|Number=Sing|Person=3|Tense=Past|Voice=Act	0	root	_	LId=ٱِزْدَهَر_1
+8	الاقتصاد	اِقتِصَاد	NOUN	NN	Case=Nom|Definite=Def|Gender=Masc|Number=Sing	7	nsubj	_	LId=ٱِقْتِصاد_1
+9	الكوري	كُورِيّ	ADJ	JJ	Case=Nom|Definite=Def|Gender=Masc|Number=Sing	8	amod	_	LId=كُورِيّ_1
+10	الجنوبي	جَنُوبِيّ	ADJ	JJ	Case=Nom|Definite=Def|Gender=Masc|Number=Sing	8	amod	_	LId=جَنُوبِيّ_1
+11	ب	بِ	ADP	IN	_	12	case	_	SpaceAfter=No
+12	شكل	شَكل	NOUN	NN	Case=Gen|Definite=Ind|Gender=Masc|Number=Sing	7	obl	_	LId=شَكْل_1
+13	هائل	هَائِل	ADJ	JJ	Case=Gen|Definite=Ind|Gender=Masc|Number=Sing	12	amod	_	LId=هائِل_1
+14	و	وَ	CCONJ	CC	_	15	cc	_	SpaceAfter=No
+15	تغير	غَيَّر	VERB	VBC	Aspect=Perf|Gender=Masc|Number=Sing|Person=3|Tense=Past|Voice=Act	7	conj	_	LId=غَيَّر_1
+16	الهيكل	هَيكَل	NOUN	NN	Case=Nom|Definite=Def|Gender=Masc|Number=Sing	15	nsubj	_	LId=هَيْكَل_1
+17	الاقتصادي	اِقتِصَادِيّ	ADJ	JJ	Case=Nom|Definite=Def|Gender=Masc|Number=Sing	16	amod	_	LId=ٱِقْتِصادِيّ_2
+18	ب	بِ	ADP	IN	_	19	case	_	SpaceAfter=No
+19	شكلٍ	شَكل	NOUN	NN	Case=Gen|Definite=Ind|Gender=Masc|Number=Sing	15	obl	_	LId=شَكْل_1
+20	جذري	جِذرِيّ	ADJ	JJ	Case=Gen|Definite=Ind|Gender=Masc|Number=Sing	19	amod	_	LId=جِذْرِيّ_1|SpaceAfter=No
+21	.	.	PUNCT	.	_	7	punct	_	LId=._0
+
+# newdoc id = w05007
+# sent_id = w05007004
+# parallel_id = pud/w05007004
+# text = بالرغم من ذلك, لو تم القبول بالقانون الإنجليزي, لكان لبنات لويس الخامس وفيليب الخامس وكارلوس الرابع حقٌ بالمطالبة بالعرش أكثر من عمتهم إيزابيلا فرنسا.
+# original_text = بالرغم من ذلك, لو تم القبول بالقانون الإنجليزي, لكان لبنات لويس الخامس وفيليب الخامس وكارلوس الرابع حق بالمطالبة بالعرش أكثر من عمتهم إيزابيلا فرنسا.
+# text_en = Nonetheless, if the English law had been accepted, the daughters of Luis X, Felipe V and Carlos IV would have had more of a claim to the throne, above their aunt Isabella of France.
+1	ب	بِ	ADP	IN	ExtPos=ADP	4	case	_	SpaceAfter=No
+2	الرغم	رَغم	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	1	fixed	_	LId=رَغْم_1
+3	من	مِن	ADP	IN	_	1	fixed	_	LId=مِن_1
+4	ذلك	ذ`لِكَ	PRON	PDEM	Case=Gen|Gender=Masc|Number=Sing|PronType=Dem	14	obl	_	LId=ذٰلِكَ_1|SpaceAfter=No
+5	,	,	PUNCT	,	_	4	punct	_	LId=,_0
+6	لو	لَو	ADP	IN	_	7	mark	_	LId=لَوْ_1
+7	تم	تَمّ	VERB	VBC	Aspect=Perf|Gender=Masc|Number=Sing|Person=3|Tense=Past|Voice=Act	14	advcl	_	LId=تَمّ-ِ_1
+8	القبول	قُبُول	NOUN	NN	Case=Nom|Definite=Def|Gender=Masc|Number=Sing	7	nsubj	_	LId=قَبُول_1
+9	ب	بِ	ADP	IN	_	10	case	_	SpaceAfter=No
+10	القانون	قَانُون	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	8	nmod	_	LId=قانُون_1
+11	الإنجليزي	إِنجلِيزِيّ	ADJ	JJ	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	10	amod	_	LId=إِنْجلِيزِيّ_1|SpaceAfter=No
+12	,	,	PUNCT	,	_	7	punct	_	LId=,_0
+13	ل	ل	PART	RP	_	14	compound:prt	_	SpaceAfter=No
+14	كان	كَان	VERB	VBC	Aspect=Perf|Gender=Masc|Number=Sing|Person=3|Tense=Past|Voice=Act	0	root	_	LId=كان-ُ_1
+15	ل	لِ	ADP	IN	_	16	case	_	SpaceAfter=No
+16	بنات	بِنت	NOUN	NN	Case=Gen|Definite=Def|Gender=Fem|Number=Plur	14	obl	_	LId=بِنْت_1
+17	لويس	لُوِيس	PROPN	NNP	Gender=Masc|Number=Sing	16	nmod	_	LId=لُوِيس_1
+18	الخامس	خَامِس	ADJ	JJ	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	17	amod	_	LId=خامِس_1|Proper=True
+19	و	وَ	CCONJ	CC	_	20	cc	_	SpaceAfter=No
+20	فيليب	فِيلِيب	PROPN	NNP	Gender=Masc|Number=Sing	17	conj	_	LId=فِيلِيب_1
+21	الخامس	خَامِس	ADJ	JJ	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	20	amod	_	LId=خامِس_1|Proper=True
+22	و	وَ	CCONJ	CC	_	23	cc	_	SpaceAfter=No
+23	كارلوس	كارلُوس	PROPN	NNP	Gender=Masc|Number=Sing	17	conj	_	LId=كارْلُوس_1
+24	الرابع	رَابِع	ADJ	JJ	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	23	amod	_	LId=رابِع_1|Proper=True
+25	حقٌ	حَقّ	NOUN	NN	Case=Nom|Definite=Ind|Gender=Masc|Number=Sing	14	nsubj	_	LId=حَقّ_1
+26	ب	بِ	ADP	IN	_	27	case	_	SpaceAfter=No
+27	المطالبة	مُطَالَبَة	NOUN	NN	Case=Gen|Definite=Def|Gender=Fem|Number=Sing	25	nmod	_	LId=مُطالِب_1
+28	ب	بِ	ADP	IN	_	29	case	_	SpaceAfter=No
+29	العرش	عَرش	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	27	nmod	_	LId=عَرْش_1
+30	أكثر	أَكثَر	ADV	RB	_	14	advcl	_	LId=أَكْثَر_2
+31	من	مِن	ADP	IN	_	32	mark	_	LId=مِن_1
+32	عمت	عَمَّة	NOUN	NN	Case=Gen|Definite=Def|Gender=Fem|Number=Sing	30	obj	_	LId=عَمَّة_1|SpaceAfter=No
+33	هم	هُوَ	PRON	PRP	Case=Gen|Gender=Masc|Number=Plur|Person=3|PronType=Prs	32	nmod	_	_
+34	إيزابيلا	ايزابيلا	PROPN	NNP	Gender=Fem|Number=Sing	32	appos	_	LId=ايزابيلا_0
+35	فرنسا	فَرَنسا	PROPN	NNP	Gender=Fem|Number=Sing	34	nmod	_	LId=فَرَنْسا_1|SpaceAfter=No
+36	.	.	PUNCT	.	_	14	punct	_	LId=._0
+
+# newdoc id = w01112
+# sent_id = w01112060
+# parallel_id = pud/w01112060
+# text = اكتشف ديزني أن شركة يونيفرسال تملك حقوق الملكية الفكرية الخاصة بأوزوالد.
+# original_text = اكتشف ديزني أن شركة يونيفرسال تملك حقوق الملكية الفكرية الخاصة بأوزوالد.
+# text_en = Disney also found out that Universal owned the intellectual property rights to Oswald.
+1	اكتشف	اِكتَشَف	VERB	VBC	Aspect=Perf|Gender=Masc|Number=Sing|Person=3|Tense=Past|Voice=Act	0	root	_	LId=ٱِكْتَشَف_1
+2	ديزني	دِيزنِي	PROPN	NNP	Gender=Masc|Number=Sing	1	nsubj	_	LId=دِيزْنِي_1
+3	أن	أَنَّ	SCONJ	IN	_	6	mark	_	LId=أَنَّ_1
+4	شركة	شَرِكَة	NOUN	NN	Case=Acc|Definite=Def|Gender=Fem|Number=Sing	6	nsubj	_	LId=شَرِكَة_1
+5	يونيفرسال	يونيفرسال	PROPN	NNP	Gender=Fem|Number=Sing	4	nmod	_	LId=يونيفرسال_0
+6	تملك	مَلَك	VERB	VBC	Aspect=Imp|Gender=Fem|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	1	ccomp	_	LId=مَلَك-ِ_1
+7	حقوق	حَقّ	NOUN	NN	Case=Acc|Definite=Def|Gender=Masc|Number=Plur	6	obj	_	LId=حَقّ_1
+8	الملكية	مِلكِيَّة	NOUN	NN	Case=Gen|Definite=Def|Gender=Fem|Number=Sing	7	nmod	_	LId=مِلْكِيَّة_1
+9	الفكرية	فِكرِيّ	ADJ	JJ	Case=Gen|Definite=Def|Gender=Fem|Number=Sing	8	amod	_	LId=فِكْرِيّ_1
+10	الخاصة	خَاصّ	ADJ	VBN	Case=Acc|Definite=Def|Gender=Fem|Number=Sing|VerbForm=Part|Voice=Act	7	ccomp	_	LId=خاصّ_1
+11	ب	بِ	ADP	IN	_	12	case	_	SpaceAfter=No
+12	أوزوالد	اوزوالد	PROPN	NNP	Gender=Masc|Number=Sing	10	obl	_	LId=اوزوالد_0|SpaceAfter=No
+13	.	.	PUNCT	.	_	1	punct	_	LId=._0
+
+# newdoc id = n01050
+# sent_id = n01050014
+# parallel_id = pud/n01050014
+# text = تقول منظمة خدمات الدم الكندية (سي بي إس): "من الممكن للمرء أن يكون لديه مستويات طبيعية من خضاب الدم, لكن مع نقصٍ عام في الحديد".
+# original_text = تقول منظمة خدمات الدم الكندية (سي بي إس): "من الممكن للمرء أن يكون لديه مستويات طبيعية من خضاب الدم, لكن مع نقص عام في الحديد".
+# text_en = It's possible to have normal hemoglobin levels, but to have low iron stores overall, says Canadian Blood Services (CBS).
+1	تقول	قَال	VERB	VBC	Aspect=Imp|Gender=Fem|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	LId=قال-ُ_1
+2	منظمة	مُنَظَّمَة	NOUN	NN	Case=Nom|Definite=Def|Gender=Fem|Number=Sing	1	nsubj	_	LId=مُنَظَّمَة_1
+3	خدمات	خِدمَة	NOUN	NN	Case=Gen|Definite=Def|Gender=Fem|Number=Plur	2	nmod	_	LId=خِدْمَة_1
+4	الدم	دَم	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	3	nmod	_	LId=دَم_1
+5	الكندية	كَنَدِيّ	ADJ	JJ	Case=Nom|Definite=Def|Gender=Fem|Number=Sing	2	amod	_	LId=كَنَدِيّ_1
+6	(	(	PUNCT	(	_	7	punct	_	LId=(_0|SpaceAfter=No
+7	سي	سِي	PROPN	NNP	_	2	appos	_	LId=سِي_1
+8	بي	بِي	PROPN	NNP	_	7	flat	_	LId=بِي_1
+9	إس	إِس	PROPN	NNP	_	7	flat	_	LId=إِس_1|SpaceAfter=No
+10	)	)	PUNCT	)	_	7	punct	_	LId=)_0|SpaceAfter=No
+11	:	:	PUNCT	:	_	13	punct	_	LId=:_0
+12	"	"	PUNCT	``	_	13	punct	_	LId="_0|SpaceAfter=No
+13	من	مِن	ADP	IN	_	1	ccomp	_	LId=مِن_1
+14	الممكن	مُمكِن	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	13	obj	_	LId=مُمْكِن_1
+15	ل	لِ	ADP	IN	_	16	case	_	SpaceAfter=No
+16	لمرء	مَرء	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	14	nmod	_	LId=مَرْء_1
+17	أن	أَن	ADP	IN	_	18	mark	_	LId=أَنْ_1
+18	يكون	كَان	VERB	VBC	Aspect=Imp|Gender=Masc|Mood=Sub|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	13	csubj	_	LId=كان-ُ_1
+19	لدي	لَدَى	ADP	IN	_	20	case	_	LId=لَدَى_1|SpaceAfter=No
+20	ه	هُوَ	PRON	PRP	Case=Gen|Gender=Masc|Number=Sing|Person=3|PronType=Prs	18	obl	_	_
+21	مستويات	مُستَوَى	NOUN	NN	Case=Nom|Definite=Ind|Gender=Masc|Number=Plur	18	nsubj	_	LId=مُسْتَوَى_1
+22	طبيعية	طَبِيعِيّ	ADJ	JJ	Case=Nom|Definite=Ind|Gender=Fem|Number=Sing	21	amod	_	LId=طَبِيعِيّ_1
+23	من	مِن	ADP	IN	_	24	case	_	LId=مِن_1
+24	خضاب	خِضاب	NOUN	NN	Case=Gen|Definite=Def|Gender=Fem|Number=Plur	21	nmod	_	LId=خِضاب_1
+25	الدم	دَم	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	24	nmod	_	LId=دَم_1|SpaceAfter=No
+26	,	,	PUNCT	,	_	28	punct	_	LId=,_0
+27	لكن	ل`كِنَّ	ADP	IN	_	28	mark	_	LId=لٰكِنَّ_1
+28	مع	مَعَ	ADP	IN	_	18	advcl	_	LId=مَع_1
+29	نقصٍ	نَقص	NOUN	NN	Case=Gen|Definite=Ind|Gender=Masc|Number=Sing	28	obj	_	LId=نَقْص_1
+30	عام	عَامّ	ADJ	JJ	Case=Gen|Definite=Ind|Gender=Masc|Number=Sing	29	amod	_	LId=عامّ_1
+31	في	فِي	ADP	IN	_	32	case	_	LId=فِي_1
+32	الحديد	حَدِيد	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	29	nmod	_	LId=حَدِيد_1|SpaceAfter=No
+33	"	"	PUNCT	''	_	13	punct	_	LId="_0|SpaceAfter=No
+34	.	.	PUNCT	.	_	1	punct	_	LId=._0
+
+# newdoc id = n01003
+# sent_id = n01003007
+# parallel_id = pud/n01003007
+# text = الحد الأقصى المسموح به للشخص الواحد هو 5000 دولار.
+# original_text = الحد الأقصى المسموح به للشخص الواحد هو 5000 دولار.
+# text_en = $5,000 per person, the maximum allowed.
+1	الحد	حَدّ	NOUN	NN	Case=Nom|Definite=Def|Gender=Masc|Number=Sing	11	nsubj	_	LId=حَدّ_1
+2	الأقصى	أَقصَى	ADJ	JJR	Case=Nom|Definite=Def|Gender=Masc|Number=Sing	1	amod	_	LId=أَقْصَى_2
+3	المسموح	مَسمُوح	ADJ	VBN	Case=Nom|Definite=Def|Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	1	ccomp	_	LId=مَسْمُوح_1
+4	ب	بِ	ADP	IN	_	5	case	_	LId=بِ_1|SpaceAfter=No
+5	ه	هُوَ	PRON	PRP	Case=Gen|Gender=Masc|Number=Sing|Person=3|PronType=Prs	3	obl	_	_
+6	ل	لِ	ADP	IN	_	7	case	_	SpaceAfter=No
+7	لشخص	شَخص	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	3	obl	_	LId=شَخْص_1
+8	الواحد	وَاحِد	ADJ	JJ	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	7	amod	_	LId=واحِد_1
+9	هو	هُوَ	PRON	PRP	Gender=Masc|Number=Sing|Person=3|PronType=Prs	1	dep	_	LId=هُوَ_1
+10	5000	5000	NUM	CD	_	11	nummod	_	LId=٥٠٠٠_0
+11	دولار	دُولَار	NOUN	NN	Case=Gen|Definite=Ind|Gender=Masc|Number=Sing	0	root	_	LId=دُولار_1|SpaceAfter=No
+12	.	.	PUNCT	.	_	11	punct	_	LId=._0
+
+# newdoc id = w01049
+# sent_id = w01049066
+# parallel_id = pud/w01049066
+# text = كان منتزه أستراليا الملكي الوطني, الذي أنشئ عام 1879, ثاني منتزه وطني ينشأ رسمياً في العالم.
+# original_text = كان منتزه أستراليا الملكي الوطني, الذي أنشئ عام 1879, ثاني منتزه وطني ينشأ رسميا في العالم.
+# text_en = Australia's Royal National Park, established in 1879, was the world's second officially established national park.
+1	كان	كَان	AUX	VBC	Aspect=Perf|Gender=Masc|Number=Sing|Person=3|Tense=Past|Voice=Act	12	cop	_	LId=كان-ُ_1
+2	منتزه	مُنتَزَه	NOUN	NN	Case=Nom|Definite=Def|Gender=Masc|Number=Sing	12	nsubj	_	LId=مُنْتَزَه_1
+3	أستراليا	أُستُرالِيا	PROPN	NNP	Gender=Fem|Number=Sing	2	nmod	_	LId=أُسْتُرالِيا_1
+4	الملكي	مَلَكِيّ	ADJ	JJ	Case=Nom|Definite=Def|Gender=Masc|Number=Sing	2	amod	_	LId=مَلَكِيّ_1
+5	الوطني	وَطَنِيّ	ADJ	JJ	Case=Nom|Definite=Def|Gender=Masc|Number=Sing	2	amod	_	LId=وَطَنِيّ_1|SpaceAfter=No
+6	,	,	PUNCT	,	_	8	punct	_	LId=,_0
+7	الذي	الَّذِي	PRON	REL	Case=Nom|Gender=Masc|Number=Sing|PronType=Rel	8	nsubj:pass	_	LId=الَّذِي_1
+8	أنشئ	أَنشَأ	VERB	VBC	Aspect=Perf|Gender=Masc|Number=Sing|Person=3|Tense=Past|Voice=Pass	2	acl:relcl	_	LId=أَنْشَأ_1
+9	عام	عام	ADV	RB	_	8	obl:tmod	_	LId=عام_1
+10	1879	1879	NUM	CD	Case=Gen	9	obl	_	LId=١٨٧٩_0|SpaceAfter=No
+11	,	,	PUNCT	,	_	8	punct	_	LId=,_0
+12	ثاني	ثَانِي	ADJ	JJ	Case=Acc|Definite=Ind|Gender=Masc|Number=Sing	0	root	_	LId=ثانِي_1
+13	منتزه	مُنتَزَه	NOUN	NN	Case=Gen|Definite=Ind|Gender=Masc|Number=Sing	12	obl	_	LId=مُنْتَزَه_1
+14	وطني	وَطَنِيّ	ADJ	JJ	Case=Gen|Definite=Ind|Gender=Masc|Number=Sing	13	amod	_	LId=وَطَنِيّ_1
+15	ينشأ	أَنشَأ	VERB	VBC	Aspect=Imp|Gender=Masc|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Pass	13	acl:relcl	_	LId=أَنْشَأ_1
+16	رسمياً	رَسمِيّ	ADV	RB	_	15	advmod	_	LId=رَسْمِيّ_1
+17	في	فِي	ADP	IN	_	18	case	_	LId=فِي_1
+18	العالم	عالَم	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	15	obl	_	LId=عالَم_1|SpaceAfter=No
+19	.	.	PUNCT	.	_	12	punct	_	LId=._0
+
+# newdoc id = n03007
+# sent_id = n03007006
+# parallel_id = pud/n03007006
+# text = قدمت المنظمتان طعناً رفضته محكمة النقض في الثاني عشر من تشرين الأول.
+# original_text = قدمت المنظمتان طعنا رفضته محكمة النقض في الثاني عشر من تشرين الأول.
+# text_en = The two organisations launched an appeal which was thrown out by the Court of Cassation on the 12th of October.
+1	قدمت	قَدَّم	VERB	VBC	Aspect=Perf|Gender=Fem|Number=Sing|Person=3|Tense=Past|Voice=Act	0	root	_	LId=قَدَّم_1
+2	المنظمتان	مُنَظَّمَة	NOUN	NN	Case=Nom|Definite=Def|Gender=Fem|Number=Dual	1	nsubj	_	LId=مُنَظَّمَة_1
+3	طعناً	طَعن	NOUN	NN	Case=Acc|Definite=Ind|Gender=Masc|Number=Sing	1	obj	_	LId=طَعْن_1
+4	رفضت	رَفَض	VERB	VBC	Aspect=Perf|Gender=Fem|Number=Sing|Person=3|Tense=Past|Voice=Act	3	acl:relcl	_	LId=رَفَض-ُ_1|SpaceAfter=No
+5	ه	هُوَ	PRON	PRP	Case=Acc|Gender=Masc|Number=Sing|Person=3|PronType=Prs	4	obj	_	_
+6	محكمة	مَحكَمَة	PROPN	NN	Case=Nom|Definite=Def|Gender=Fem|Number=Sing	4	nsubj	_	LId=مَحْكَمَة_1
+7	النقض	نَقض	PROPN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	6	nmod	_	LId=نَقْض_1
+8	في	فِي	ADP	IN	_	9	case	_	LId=فِي_1
+9	الثاني	ثَانِي	ADJ	JJ	Case=Gen|Definite=Def|Number=Dual	4	obl	_	LId=ثانِي_1
+10	عشر	عشر	NUM	CD	Case=Gen|Gender=Masc|Number=Plur	9	nummod	_	LId=عَشَر_1
+11	من	مِن	ADP	IN	_	12	case	_	LId=مِن_1
+12	تشرين	تِشرِين	PROPN	NNP	Gender=Masc|Number=Sing	9	obl	_	LId=تِشْرِين_1
+13	الأول	أَوَّل	ADJ	JJ	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	12	amod	_	LId=أَوَّل_2|Proper=True|SpaceAfter=No
+14	.	.	PUNCT	.	_	1	punct	_	LId=._0
+
+# newdoc id = w01085
+# sent_id = w01085008
+# parallel_id = pud/w01085008
+# text = وفق معاهدة السلام, تنازلت إسبانيا للولايات المتحدة عن مستعمراتها في بورتوريكو وغوام والفلبين.
+# original_text = وفق معاهدة السلام, تنازلت إسبانيا للولايات المتحدة عن مستعمراتها في بورتوريكو وغوام والفلبين.
+# text_en = By the peace treaty Spain ceded to the United States its colonies of Puerto Rico, Guam, and the Philippines.
+1	وفق	وِفقَ	ADP	IN	_	2	case	_	LId=وِفْق_1
+2	معاهدة	مُعاهَدَة	PROPN	NN	Case=Gen|Definite=Def|Gender=Fem|Number=Sing	5	obl	_	LId=مُعاهَدَة_1
+3	السلام	سَلام	PROPN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	2	nmod	_	LId=سَلام_1|SpaceAfter=No
+4	,	,	PUNCT	,	_	2	punct	_	LId=,_0
+5	تنازلت	تَنَازَل	VERB	VBC	Aspect=Perf|Gender=Fem|Number=Sing|Person=3|Tense=Past|Voice=Act	0	root	_	LId=تَنازَل_1
+6	إسبانيا	إِسبانِيا	PROPN	NNP	Gender=Fem|Number=Sing	5	nsubj	_	LId=إِسْبانِيا_1
+7	ل	لِ	ADP	IN	_	8	case	_	SpaceAfter=No
+8	لولايات	وِلايَة	PROPN	NN	Case=Gen|Definite=Def|Gender=Fem|Number=Plur	5	obl	_	LId=وِلايَة_1
+9	المتحدة	مُتَّحِد	ADJ	JJ	Case=Gen|Definite=Def|Gender=Fem|Number=Sing	8	amod	_	LId=مُتَّحِد_1|Proper=True
+10	عن	عَن	ADP	IN	_	11	case	_	LId=عَن_1
+11	مستعمرات	مُستَعمَرَة	NOUN	NN	Case=Gen|Definite=Def|Gender=Fem|Number=Plur	5	obl	_	LId=مُسْتَعْمَرَة_1|SpaceAfter=No
+12	ها	هُوَ	PRON	PRP	Case=Gen|Gender=Fem|Number=Sing|Person=3|PronType=Prs	11	nmod	_	_
+13	في	فِي	ADP	IN	_	14	case	_	LId=فِي_1
+14	بورتوريكو	بُورتُورِيكُو	PROPN	NNP	Gender=Fem|Number=Sing	11	nmod	_	LId=بُورْتُورِيكُو_1
+15	و	وَ	CCONJ	CC	_	16	cc	_	SpaceAfter=No
+16	غوام	غوام	PROPN	NNP	Gender=Fem|Number=Sing	14	conj	_	LId=غوام_0
+17	و	وَ	CCONJ	CC	_	18	cc	_	SpaceAfter=No
+18	الفلبين	فِيلِيبِّين	PROPN	NNP	Gender=Fem|Number=Sing	14	conj	_	LId=فِيلِيبِّين_1|SpaceAfter=No
+19	.	.	PUNCT	.	_	5	punct	_	LId=._0
+
+# newdoc id = w01135
+# sent_id = w01135036
+# parallel_id = pud/w01135036
+# text = في ذلك العام أيضاً, ظهرت بشكلٍ وجيز في فيلم ديزني "الدمى المتحركة", كموظفة الاستقبال الخاصة بالآنسة بيغي.
+# original_text = في ذلك العام أيضا, ظهرت بشكل وجيز في فيلم ديزني "الدمى المتحركة", كموظفة الاستقبال الخاصة بالآنسة بيغي.
+# text_en = Also that year, she briefly appeared in Disney's The Muppets, as Miss Piggy's receptionist.
+1	في	فِي	ADP	IN	_	3	case	_	LId=فِي_1
+2	ذلك	ذ`لِكَ	PRON	PDEM	Case=Gen|Gender=Masc|Number=Sing|PronType=Dem	3	det	_	LId=ذٰلِكَ_1
+3	العام	عَام	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	6	obl	_	LId=عامّ_1
+4	أيضاً	أَيضًا	ADV	RB	_	3	advmod	_	LId=أَيْضاً_1|SpaceAfter=No
+5	,	,	PUNCT	,	_	3	punct	_	LId=,_0
+6	ظهرت	ظَهَر	VERB	VBC	Aspect=Perf|Gender=Fem|Number=Sing|Person=3|Tense=Past|Voice=Act	0	root	_	LId=ظَهَر-َ_1
+7	ب	بِ	ADP	IN	_	8	case	_	SpaceAfter=No
+8	شكلٍ	شَكل	NOUN	NN	Case=Gen|Definite=Ind|Gender=Masc|Number=Sing	6	obl	_	LId=شَكْل_1
+9	وجيز	وَجِيز	ADJ	JJ	Case=Gen|Definite=Ind|Gender=Masc|Number=Sing	8	amod	_	LId=وَجِيز_1
+10	في	فِي	ADP	IN	_	11	case	_	LId=فِي_1
+11	فيلم	فِيلم	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	6	obl	_	LId=فِيلْم_1
+12	ديزني	دِيزنِي	PROPN	NNP	Number=Sing	11	nmod	_	LId=دِيزْنِي_1
+13	"	"	PUNCT	''	_	14	punct	_	LId="_0|SpaceAfter=No
+14	الدمى	دُميَة	PROPN	NN	Case=Gen|Definite=Def|Gender=Fem|Number=Plur	11	appos	_	LId=دُمْيَة_1
+15	المتحركة	مُتَحَرِّك	ADJ	JJ	Case=Gen|Definite=Def|Gender=Fem|Number=Sing	14	amod	_	LId=مُتَحَرِّك_1|Proper=True|SpaceAfter=No
+16	"	"	PUNCT	''	_	14	punct	_	LId="_0|SpaceAfter=No
+17	,	,	PUNCT	,	_	19	punct	_	LId=,_0
+18	ك	كَ	ADP	IN	_	19	case	_	SpaceAfter=No
+19	موظفة	مُوَظَّف	NOUN	NN	Case=Gen|Definite=Def|Gender=Fem|Number=Sing	6	obl	_	LId=مُوَظَّف_2
+20	الاستقبال	اِستِقبَال	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	19	nmod	_	LId=ٱِسْتِقْبال_1
+21	الخاصة	خَاصّ	ADJ	VBN	Case=Gen|Definite=Def|Gender=Fem|Number=Sing|VerbForm=Part|Voice=Act	19	ccomp	_	LId=خاصّ_1
+22	ب	بِ	ADP	IN	_	23	case	_	SpaceAfter=No
+23	الآنسة	آنِسَة	NOUN	NN	Case=Gen|Definite=Def|Gender=Fem|Number=Sing	21	obl	_	LId=آنِسَة_1
+24	بيغي	بيغي	PROPN	NNP	Gender=Fem|Number=Sing	23	appos	_	LId=بيغي_0|SpaceAfter=No
+25	.	.	PUNCT	.	_	6	punct	_	LId=._0
+
+# newdoc id = w01050
+# sent_id = w01050071
+# parallel_id = pud/w01050071
+# text = كانت المنطقة التي حكمها بوغد خان هي تقريباً ما كان يدعى سابقاً بمنغوليا الخارجية خلال حكم سلالة تشينغ.
+# original_text = كانت المنطقة التي حكمها بوغد خان هي تقريبا ما كان يدعى سابقا بمنغوليا الخارجية خلال حكم سلالة تشينغ.
+# text_en = The area controlled by the Bogd Khaan was approximately that of the former Outer Mongolia during the Qing period.
+1	كانت	كَان	AUX	VBC	Aspect=Perf|Gender=Fem|Number=Sing|Person=3|Tense=Past|Voice=Act	10	aux	_	LId=كان-ُ_1
+2	المنطقة	مِنطَقَة	NOUN	NN	Case=Nom|Definite=Def|Gender=Fem|Number=Sing	10	nsubj	_	LId=مِنْطَقَة_1
+3	التي	الَّذِي	PRON	REL	Case=Nom|Gender=Fem|Number=Sing|PronType=Rel	4	obj	_	LId=الَّذِي_1
+4	حكم	حَكَم	NOUN	VBC	Aspect=Perf|Gender=Masc|Number=Sing|Person=3|Tense=Past|Voice=Act	2	acl:relcl	_	LId=حَكَم_2|SpaceAfter=No
+5	ها	هُوَ	PRON	PRP	Case=Acc|Gender=Fem|Number=Sing|Person=3|PronType=Prs	4	dep	_	_
+6	بوغد	وَغد	PROPN	NNP	Gender=Masc|Number=Sing	4	nsubj	_	LId=وَغْد_1
+7	خان	خان	PROPN	NNP	Gender=Masc|Number=Sing	6	flat	_	LId=خان_1
+8	هي	هُوَ	PRON	PRP	Gender=Fem|Number=Sing|Person=3|PronType=Prs	2	dep	_	LId=هِيَ_1
+9	تقريباً	تَقرِيب	ADV	RB	_	10	advmod	_	LId=تَقْرِيب_1
+10	ما	ما	PRON	WP	Case=Nom|PronType=Int	0	root	_	LId=ما_1
+11	كان	كَان	AUX	VBC	Aspect=Perf|Gender=Masc|Number=Sing|Person=3|Tense=Past|Voice=Act	12	aux	_	LId=كان-ُ_1
+12	يدعى	دَعَا	VERB	VBC	Aspect=Imp|Gender=Masc|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Pass	10	acl:relcl	_	LId=دَعا-ُ_1
+13	سابقاً	سابِق	ADV	RB	_	12	advmod	_	LId=سابِق_1
+14	ب	بِ	ADP	IN	_	15	case	_	SpaceAfter=No
+15	منغوليا	مُنغُولِيا	PROPN	NNP	Gender=Fem|Number=Sing	12	obl	_	LId=مُنْغُولِيا_1
+16	الخارجية	خَارِجِيّ	ADJ	JJ	Case=Gen|Definite=Def|Gender=Fem|Number=Sing	15	amod	_	LId=خارِجِيّ_1|Proper=True
+17	خلال	خِلَالَ	ADP	IN	_	18	case	_	LId=خِلال_1
+18	حكم	حُكم	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	12	obl	_	LId=حُكْم_1
+19	سلالة	سُلَالَة	NOUN	NN	Case=Gen|Definite=Def|Gender=Fem|Number=Sing	18	nmod	_	LId=سُلالَة_1
+20	تشينغ	تشينغ	PROPN	NNP	Gender=Masc|Number=Sing	19	nmod	_	LId=تشينغ_0|SpaceAfter=No
+21	.	.	PUNCT	.	_	10	punct	_	LId=._0
+
+# newdoc id = n01110
+# sent_id = n01110022
+# parallel_id = pud/n01110022
+# text = تستخدم الأموال المستثمرة في السندات الخاصة وفي الحسابات الأخرى في مصرف "ناشيونال سيفينغز آند إنفستمنتس" تسهم في الإنفاق الحكومي.
+# original_text = تستخدم الأموال المستثمرة في السندات الخاصة وفي الحسابات الأخرى في مصرف "ناشيونال سيفينغز آند إنفستمنتس" تسهم في الإنفاق الحكومي.
+# text_en = The money invested in Premium Bonds, and in other National Savings & Investments accounts, is used to help fund Government spending.
+1	تستخدم	اِستَخدَم	VERB	VBC	Aspect=Imp|Gender=Fem|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Pass	0	root	_	LId=ٱِسْتَخْدَم_1
+2	الأموال	مَال	NOUN	NN	Case=Nom|Definite=Def|Gender=Masc|Number=Plur	1	nsubj:pass	_	LId=مال_1
+3	المستثمرة	مُستَثمَر	ADJ	JJ	Case=Nom|Definite=Def|Gender=Fem|Number=Sing	2	amod	_	LId=مُسْتَثْمَر_1
+4	في	فِي	ADP	IN	_	5	case	_	LId=فِي_1
+5	السندات	سَنَد	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Plur	1	obl	_	LId=سَنَد_1
+6	الخاصة	خَاصّ	ADJ	JJ	Case=Gen|Definite=Def|Gender=Fem|Number=Sing	5	amod	_	LId=خاصّ_1
+7	و	وَ	CCONJ	CC	_	19	cc	_	SpaceAfter=No
+8	في	فِي	ADP	IN	_	9	case	_	LId=فِي_1
+9	الحسابات	حِسَاب	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Plur	19	obl	_	LId=حِساب_2
+10	الأخرى	آخَر	ADJ	JJ	Case=Gen|Definite=Def|Gender=Fem|Number=Sing	9	amod	_	LId=أُخْرَى_1
+11	في	فِي	ADP	IN	_	12	case	_	LId=فِي_1
+12	مصرف	مَصرِف	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	9	nmod	_	LId=مَصْرَف_1
+13	"	"	PUNCT	``	_	14	punct	_	LId="_0|SpaceAfter=No
+14	ناشيونال	ناشيونال	PROPN	NNP	Number=Sing	12	nmod	_	LId=ناشيونال_0
+15	سيفينغز	سيفينغز	PROPN	NNP	Number=Sing	14	flat	_	LId=سيفينغز_0
+16	آند	أَند	PROPN	NNP	Number=Sing	14	flat	_	LId=أَنْد_1
+17	إنفستمنتس	انفستمنتس	PROPN	NNP	Number=Sing	14	flat	_	LId=انفستمنتس_0|SpaceAfter=No
+18	"	"	PUNCT	''	_	14	punct	_	LId="_0
+19	تسهم	أَسهَم	VERB	VBC	Aspect=Imp|Gender=Fem|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	1	conj	_	LId=أَسْهَم_1
+20	في	فِي	ADP	IN	_	21	case	_	LId=فِي_1
+21	الإنفاق	إِنفَاق	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	19	obl	_	LId=إِنْفاق_1
+22	الحكومي	حُكُومِيّ	ADJ	JJ	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	21	amod	_	LId=حُكُومِيّ_1|SpaceAfter=No
+23	.	.	PUNCT	.	_	1	punct	_	LId=._0
+
+# newdoc id = n01015
+# sent_id = n01015036
+# parallel_id = pud/n01015036
+# text = وبحلول عام 2007, وفي عز رواجه (ورواج نايتلي ربما), كان الاسم من بين أكثر 50 اسماً رواجاً, وكان الأطفال الذين يحملون اسم Keira أكثر بثلاث مرات منمن يحملون اسم Kiera.
+# original_text = وبحلول عام 2007, وفي عز رواجه (ورواج نايتلي ربما), كان الاسم من بين أكثر 50 اسما رواجا, وكان الأطفال الذين يحملون اسم Keira أكثر بثلاث مرات ممن يحملون اسم Kiera.
+# text_en = And by 2007, at the height of its popularity (and, perhaps, Knightley's) it was a top 50 name, with three times more babies named Keira than Kiera.
+1	و	و	CCONJ	RP	_	19	cc	_	SpaceAfter=No
+2	ب	بِ	ADP	IN	_	3	case	_	SpaceAfter=No
+3	حلول	حَلّ	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	19	obl	_	LId=حَلّ_1
+4	عام	عَام	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	3	nmod	_	LId=عام_1
+5	2007	2007	NUM	CD	_	4	nmod	_	LId=٢٠٠٧_0|SpaceAfter=No
+6	,	,	PUNCT	,	_	9	punct	_	LId=,_0
+7	و	وَ	CCONJ	CC	_	9	cc	_	SpaceAfter=No
+8	في	فِي	ADP	IN	_	9	case	_	LId=فِي_1
+9	عز	عِزّ	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	3	conj	_	LId=عِزّ_2
+10	رواج	رَواج	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	9	nmod	_	LId=رَواج_1|SpaceAfter=No
+11	ه	هُوَ	PRON	PRP	Case=Gen|Gender=Masc|Number=Sing|Person=3|PronType=Prs	10	nmod	_	_
+12	(	(	PUNCT	(	_	14	punct	_	LId=(_0|SpaceAfter=No
+13	و	وَ	CCONJ	CC	_	14	cc	_	SpaceAfter=No
+14	رواج	رَواج	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	10	conj	_	LId=رَواج_1
+15	نايتلي	نايتلي	PROPN	NNP	Gender=Fem|Number=Sing	14	nmod	_	LId=نايتلي_0
+16	ربما	رُبَّما	ADV	RB	_	14	advmod	_	LId=رُبَّما_1|SpaceAfter=No
+17	)	)	PUNCT	)	_	14	punct	_	LId=)_0|SpaceAfter=No
+18	,	,	PUNCT	,	_	14	punct	_	LId=,_0
+19	كان	كَان	VERB	VBC	Aspect=Perf|Gender=Masc|Number=Sing|Person=3|Tense=Past|Voice=Act	0	root	_	LId=كان-ُ_1
+20	الاسم	اِسم	NOUN	NN	Case=Nom|Definite=Def|Gender=Masc|Number=Sing	19	nsubj	_	LId=ٱِسْم_1
+21	من	مِن	ADP	IN	ExtPos=ADP	25	case	_	LId=مِن_1
+22	بين	بَينَ	ADP	IN	_	21	fixed	_	LId=بَيْنَ_1
+23	أكثر	أَكثَر	DET	PDT	Case=Gen|PronType=Ind	25	det	_	LId=أَكْثَر_2
+24	50	50	NUM	CD	_	25	nummod	_	LId=٥٠_0
+25	اسماً	اِسم	NOUN	NN	Case=Acc|Definite=Ind|Gender=Masc|Number=Sing	19	obl	_	LId=ٱِسْم_1
+26	رواجاً	رَواج	NOUN	NN	Case=Acc|Definite=Ind|Gender=Masc|Number=Sing	25	nmod	_	LId=رَواج_1|SpaceAfter=No
+27	,	,	PUNCT	,	_	35	punct	_	LId=,_0
+28	و	وَ	CCONJ	CC	_	35	cc	_	SpaceAfter=No
+29	كان	كَان	AUX	VBC	Aspect=Perf|Gender=Masc|Number=Sing|Person=3|Tense=Past|Voice=Act	35	cop	_	LId=كان-ُ_1
+30	الأطفال	طِفل	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Plur	35	nsubj	_	LId=طِفْل_1
+31	الذين	الَّذِي	PRON	REL	Case=Gen|Gender=Masc|Number=Plur|PronType=Int	32	nsubj	_	LId=الَّذِي_1
+32	يحملون	حَمَل	VERB	VBC	Aspect=Imp|Gender=Masc|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	30	acl:relcl	_	LId=حَمَل-ِ_1
+33	اسم	اِسم	NOUN	NN	Case=Acc|Definite=Def|Gender=Masc|Number=Sing	32	obj	_	LId=ٱِسْم_1
+34	Keira	ٍeِرَ	PROPN	NNP	Gender=Fem|Number=Sing	33	nmod	_	LId=ٍeِرَ_0
+35	أكثر	أَكثَر	ADJ	JJR	Case=Acc|Definite=Ind	19	conj	_	LId=أَكْثَر_2
+36	ب	بِ	ADP	IN	_	38	case	_	SpaceAfter=No
+37	ثلاث	ثلاث	NUM	CD	Case=Gen|Gender=Masc|Number=Plur	38	nummod	_	LId=ثَلاث_1
+38	مرات	مَرَّة	NOUN	NN	Case=Gen|Definite=Ind|Gender=Fem|Number=Plur	35	obl	_	LId=مَرَّة_1
+39	من	مِن	ADP	IN	_	40	case	_	LId=مِن_1|SpaceAfter=No
+40	من	من	PRON	WP	Case=Gen|PronType=Rel	35	obl	_	_
+41	يحملون	حَمَل	VERB	VBC	Aspect=Imp|Gender=Masc|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	40	acl:relcl	_	LId=حَمَل-ِ_1
+42	اسم	اِسم	NOUN	NN	Case=Acc|Definite=Def|Gender=Masc|Number=Sing	41	obj	_	LId=ٱِسْم_1
+43	Kiera	ٍِeرَ	PROPN	NNP	Gender=Fem|Number=Sing	42	nmod	_	LId=ٍِeرَ_0|SpaceAfter=No
+44	.	.	PUNCT	.	_	19	punct	_	LId=._0
+
+# newdoc id = n01021
+# sent_id = n01021007
+# parallel_id = pud/n01021007
+# text = كتب جيسي لابروكا, مؤسس موقع "هاك فوروم" في رسالةٍ يشرح فيها سبب إقفال القسم: مجدداً للأسف, تفسد القلة الأمر على الكثرة.
+# original_text = كتب جيسي لابروكا, مؤسس موقع "هاك فوروم" في رسالة يشرح فيها سبب إقفال القسم: مجددا للأسف, تفسد القلة الأمر على الكثرة.
+# text_en = "Unfortunately once again the few ruin it for the many," wrote Jesse LaBrocca, founder of Hack Forums, in a message explaining why the section was being closed.
+1	كتب	كَتَب	VERB	VBC	Aspect=Perf|Gender=Masc|Number=Sing|Person=3|Tense=Past|Voice=Act	0	root	_	LId=كَتَب-ُ_1
+2	جيسي	جيسي	PROPN	NNP	Gender=Masc|Number=Sing	1	nsubj	_	LId=جيسي_0
+3	لابروكا	ابروكا	PROPN	NNP	Gender=Masc|Number=Sing	2	flat	_	LId=ابروكا_0|SpaceAfter=No
+4	,	,	PUNCT	,	_	5	punct	_	LId=,_0
+5	مؤسس	مُؤَسِّس	NOUN	NN	Case=Nom|Definite=Def|Gender=Masc|Number=Sing	2	appos	_	LId=مُؤَسِّس_1
+6	موقع	مَوقِع	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	5	nmod	_	LId=مَوْقِع_1
+7	"	"	PUNCT	``	_	8	punct	_	LId="_0|SpaceAfter=No
+8	هاك	هاكَ	PROPN	NNP	Number=Sing	6	nmod	_	LId=هاكَ_1
+9	فوروم	فوروم	PROPN	NNP	Number=Sing	8	flat	_	LId=فوروم_0|SpaceAfter=No
+10	"	"	PUNCT	''	_	8	punct	_	LId="_0
+11	في	فِي	ADP	IN	_	12	case	_	LId=فِي_1
+12	رسالةٍ	رِسالَة	NOUN	NN	Case=Gen|Definite=Ind|Gender=Fem|Number=Sing	1	obl	_	LId=رِسالَة_1
+13	يشرح	شَرَح	VERB	VBC	Aspect=Imp|Gender=Masc|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	12	acl:relcl	_	LId=شَرَح-َ_1
+14	في	فِي	ADP	IN	_	15	case	_	LId=فِي_1|SpaceAfter=No
+15	ها	هُوَ	PRON	PRP	Case=Gen|Gender=Fem|Number=Sing|Person=3|PronType=Prs	13	obl	_	_
+16	سبب	سَبَب	NOUN	NN	Case=Acc|Definite=Def|Gender=Masc|Number=Sing	13	obj	_	LId=سَبَب_1
+17	إقفال	إِقفال	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	16	nmod	_	LId=إِقْفال_1
+18	القسم	قِسم	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	17	nmod	_	LId=قِسْم_1|SpaceAfter=No
+19	:	:	PUNCT	:	_	24	punct	_	LId=:_0
+20	مجدداً	مُجَدِّد	ADV	RB	_	24	advmod	_	LId=مُجَدِّد_1
+21	ل	لِ	ADP	IN	_	22	case	_	SpaceAfter=No
+22	لأسف	أَسَف	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	24	obl	_	LId=أَسَف_1|SpaceAfter=No
+23	,	,	PUNCT	,	_	22	punct	_	LId=,_0
+24	تفسد	أَفسَد	VERB	VBC	Aspect=Imp|Gender=Fem|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	1	ccomp	_	LId=أَفْسَد_1
+25	القلة	قِلَّة	NOUN	NN	Case=Nom|Definite=Def|Gender=Fem|Number=Sing	24	nsubj	_	LId=قِلَّة_1
+26	الأمر	أَمر	NOUN	NN	Case=Acc|Definite=Def|Gender=Masc|Number=Sing	24	obj	_	LId=أَمْر_1
+27	على	عَلَى	ADP	IN	_	28	case	_	LId=عَلَى_1
+28	الكثرة	كَثرَة	NOUN	NN	Case=Gen|Definite=Def|Gender=Fem|Number=Sing	24	obl	_	LId=كَثْرَة_1|SpaceAfter=No
+29	.	.	PUNCT	.	_	1	punct	_	LId=._0
+
+# newdoc id = n05010
+# sent_id = n05010004
+# parallel_id = pud/n05010004
+# text = تلقت ماي انتقادات كبيرة لتجنبها الإعلام وعدم التجاوب معه بوضوح بعد الحكم القضائي بشأن انسحاب بريطانيا من الاتحاد الأوروبي.
+# original_text = تلقت ماي انتقادات كبيرة لتجنبها الإعلام وعدم التجاوب معه بوضوح بعد الحكم القضائي بشأن انسحاب بريطانيا من الاتحاد الأوروبي.
+# text_en = May has received great criticism for avoiding and not responding openly to the media after the judicial ruling on Brexit.
+1	تلقت	تَلَقَّى	VERB	VBC	Aspect=Perf|Gender=Fem|Number=Sing|Person=3|Tense=Past|Voice=Act	0	root	_	LId=تَلَقَّى_1
+2	ماي	ماي	PROPN	NNP	Gender=Fem|Number=Sing	1	nsubj	_	LId=ماي_1
+3	انتقادات	ٱِنتِقاد	VERB	NN	Case=Acc|Definite=Ind|Gender=Masc|Number=Plur	1	obj	_	LId=ٱِنْتِقاد_1
+4	كبيرة	كَبِير	ADJ	JJ	Case=Acc|Definite=Ind|Gender=Fem|Number=Sing	3	xcomp	_	LId=كَبِير_1
+5	ل	لِ	ADP	IN	_	6	case	_	SpaceAfter=No
+6	تجنب	تَجَنُّب	NOUN	VBG	Case=Gen|Definite=Def|Gender=Masc	1	obl	_	LId=تَجَنُّب_1|SpaceAfter=No
+7	ها	هُوَ	PRON	PRP	Case=Gen|Gender=Fem|Number=Sing|Person=3|PronType=Prs	6	nsubj	_	_
+8	الإعلام	إِعلَام	NOUN	NN	Case=Acc|Definite=Def|Gender=Masc|Number=Sing	6	obj	_	LId=إِعْلام_1
+9	و	وَ	CCONJ	CC	_	10	cc	_	SpaceAfter=No
+10	عدم	عَدَم	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	6	conj	_	LId=عَدَم_1
+11	التجاوب	تَجَاوُب	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	10	nmod	_	LId=تَجاوُب_1
+12	مع	مَعَ	ADP	IN	_	13	case	_	LId=مَع_1|SpaceAfter=No
+13	ه	هُوَ	PRON	PRP	Case=Gen|Gender=Masc|Number=Sing|Person=3|PronType=Prs	11	nmod	_	_
+14	ب	بِ	ADP	IN	_	15	case	_	SpaceAfter=No
+15	وضوح	وُضُوح	NOUN	NN	Case=Gen|Definite=Ind|Gender=Masc|Number=Sing	11	nmod	_	LId=وُضُوح_1
+16	بعد	بَعدَ	ADP	IN	_	17	case	_	LId=بَعْد_1
+17	الحكم	حُكم	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	1	obl	_	LId=حُكْم_1
+18	القضائي	قَضَائِيّ	ADJ	JJ	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	17	amod	_	LId=قَضائِيّ_1
+19	ب	بِ	ADP	IN	_	20	case	_	SpaceAfter=No
+20	شأن	شَأن	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	1	obl	_	LId=شَأْن_1
+21	انسحاب	اِنسِحَاب	NOUN	VBG	Case=Gen|Definite=Def|Gender=Masc	20	nmod	_	LId=ٱِنْسِحاب_1
+22	بريطانيا	برِيطانِيا	PROPN	NNP	Gender=Fem|Number=Sing	21	nsubj	_	LId=برِيطانِيا_1
+23	من	مِن	ADP	IN	_	24	case	_	LId=مِن_1
+24	الاتحاد	ٱِتِّحاد	PROPN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	21	nmod	_	LId=ٱِتِّحاد_1
+25	الأوروبي	أُورُوبِيّ	ADJ	JJ	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	24	amod	_	LId=أُورُبِّيّ_1|Proper=True|SpaceAfter=No
+26	.	.	PUNCT	.	_	1	punct	_	LId=._0
+
+# newdoc id = n01086
+# sent_id = n01086016
+# parallel_id = pud/n01086016
+# text = ينتهي بك المطاف إلى الاستماع بصورة أكثر حدة إلى الضوضاء التالية وتصبح أكثر غضباً عندما تبدأ.
+# original_text = ينتهي بك المطاف إلى الاستماع بصورة أكثر حدة إلى الضوضاء التالية وتصبح أكثر غضبا عندما تبدأ.
+# text_en = You end up listening more acutely for the next noise and getting more irritated when it comes.
+1	ينتهي	اِنتَهَى	VERB	VBC	Aspect=Imp|Gender=Masc|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	LId=ٱِنْتَهَى_1
+2	ب	بِ	ADP	IN	_	3	case	_	SpaceAfter=No
+3	ك	هُوَ	PRON	PRP	Case=Gen|Gender=Masc|Number=Sing|Person=2|PronType=Prs	1	obl	_	LId=بِ_1
+4	المطاف	مَطَاف	NOUN	NN	Case=Nom|Definite=Def|Gender=Masc|Number=Sing	1	nsubj	_	LId=مَطاف_1
+5	إلى	إِلَى	ADP	IN	_	6	case	_	LId=إِلَى_1
+6	الاستماع	اِستِمَاع	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	1	obl	_	LId=ٱِسْتِماع_1
+7	ب	بِ	ADP	IN	_	8	case	_	SpaceAfter=No
+8	صورة	صُورَة	NOUN	NN	Case=Gen|Definite=Ind|Gender=Fem|Number=Sing	6	nmod	_	LId=صُورَة_1
+9	أكثر	أَكثَر	ADJ	JJR	Case=Gen|Definite=Ind|Gender=Masc|Number=Sing	8	amod	_	LId=أَكْثَر_2
+10	حدة	حِدَّة	NOUN	NN	Case=Acc|Definite=Ind|Gender=Fem|Number=Sing	9	obl	_	LId=حِدَّة_1
+11	إلى	إِلَى	ADP	IN	_	12	case	_	LId=إِلَى_1
+12	الضوضاء	ضَوضاء	NOUN	NN	Case=Gen|Definite=Def|Gender=Fem|Number=Sing	6	nmod	_	LId=ضَوْضاء_1
+13	التالية	تَالِي	ADJ	JJ	Case=Gen|Definite=Def|Gender=Fem|Number=Sing	12	amod	_	LId=تالِي_1
+14	و	وَ	CCONJ	CC	_	15	cc	_	SpaceAfter=No
+15	تصبح	أَصبَح	VERB	VBC	Aspect=Imp|Gender=Fem|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	1	conj	_	LId=أَصْبَح_1
+16	أكثر	أَكثَر	ADJ	JJR	Case=Acc|Definite=Ind	15	xcomp	_	LId=أَكْثَر_2
+17	غضباً	غَضَب	NOUN	NN	Case=Acc|Definite=Ind|Gender=Masc|Number=Sing	15	obl	_	LId=غَضَب_1
+18	عندما	عِند	ADP	IN	_	19	mark	_	LId=عِنْد_1
+19	تبدأ	بَدَأ	VERB	VBC	Aspect=Imp|Gender=Fem|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	15	advcl	_	LId=بَدَأ-َ_1|SpaceAfter=No
+20	.	.	PUNCT	.	_	1	punct	_	LId=._0
+
+# newdoc id = n01108
+# sent_id = n01108005
+# parallel_id = pud/n01108005
+# text = توسعت أعمال البيع بالتجزئة والجملة مع حفاظ المتسوقين على تفاؤلهم, كما ازدهرت أيضاً شركات خدمات المستهلكين.
+# original_text = توسعت أعمال البيع بالتجزئة والجملة مع حفاظ المتسوقين على تفاؤلهم, كما ازدهرت أيضا شركات خدمات المستهلكين.
+# text_en = Retail and wholesale businesses expanded as shoppers remained upbeat, and consumer services companies also grew.
+1	توسعت	تَوَسَّع	VERB	VBC	Aspect=Perf|Gender=Fem|Number=Sing|Person=3|Tense=Past|Voice=Act	0	root	_	LId=تَوَسَّع_1
+2	أعمال	عَمَل	NOUN	NN	Case=Nom|Definite=Def|Gender=Masc|Number=Plur	1	nsubj	_	LId=عَمَل_1
+3	البيع	بَيع	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	2	nmod	_	LId=بَيْع_1
+4	ب	بِ	ADP	IN	_	5	case	_	SpaceAfter=No
+5	التجزئة	تَجزِئَة	NOUN	NN	Case=Gen|Definite=Def|Gender=Fem|Number=Sing	1	obl	_	LId=تَجْزِئَة_1
+6	و	وَ	CCONJ	CC	_	7	cc	_	SpaceAfter=No
+7	الجملة	جُملَة	NOUN	NN	Case=Gen|Definite=Def|Gender=Fem|Number=Sing	5	conj	_	LId=جُمْلَة_1
+8	مع	مَعَ	ADP	IN	_	9	case	_	LId=مَع_1
+9	حفاظ	حافِظ	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	1	obl	_	LId=حافِظ_1
+10	المتسوقين	متسوقين	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Plur	9	nmod	_	LId=متسوقين_0
+11	على	عَلَى	ADP	IN	_	12	case	_	LId=عَلَى_1
+12	تفاؤل	تَفاؤُل	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	9	nmod	_	LId=تَفاؤُل_1|SpaceAfter=No
+13	هم	هُوَ	PRON	PRP	Case=Gen|Gender=Masc|Number=Plur|Person=3|PronType=Prs	12	nmod	_	SpaceAfter=No
+14	,	,	PUNCT	,	_	16	punct	_	LId=,_0
+15	كما	كَما	ADP	IN	_	16	mark	_	LId=كَما_1
+16	ازدهرت	ٱِزدَهَر	VERB	VBC	Aspect=Perf|Gender=Fem|Number=Sing|Person=3|Tense=Past|Voice=Act	1	advcl	_	LId=ٱِزْدَهَر_1
+17	أيضاً	أَيضًا	ADV	RB	_	16	advmod	_	LId=أَيْضاً_1
+18	شركات	شَرِكَة	NOUN	NN	Case=Nom|Definite=Def|Gender=Fem|Number=Plur	16	nsubj	_	LId=شَرِكَة_1
+19	خدمات	خِدمَة	NOUN	NN	Case=Gen|Definite=Def|Gender=Fem|Number=Plur	18	nmod	_	LId=خِدْمَة_1
+20	المستهلكين	مُستَهلِك	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Plur	19	nmod	_	LId=مُسْتَهْلِك_1|SpaceAfter=No
+21	.	.	PUNCT	.	_	1	punct	_	LId=._0
+
+# newdoc id = w02007
+# sent_id = w02007032
+# parallel_id = pud/w02007032
+# text = في نيسان من عام 2012, أعرب رئيس الوزراء التركي إردوغان عن خطط حكومته لتخفيف العبء عن البوسفور من خلال إنشاء قناة إسطنبول الموازية له.
+# original_text = في نيسان من عام 2012, أعرب رئيس الوزراء التركي إردوغان عن خطط حكومته لتخفيف العبء عن البوسفور من خلال إنشاء قناة إسطنبول الموازية له.
+# text_en = In April 2012, the Turkish Minister President Erdogan announced his government's plans to free Bosphorus by building the Istanbul Canal parallel to it.
+1	في	فِي	ADP	IN	_	2	case	_	LId=فِي_1
+2	نيسان	نِيسان	PROPN	NNP	Case=Gen|Gender=Masc|Number=Sing	7	obl	_	LId=نِيسان_1
+3	من	مِن	ADP	IN	_	4	case	_	LId=مِن_1
+4	عام	عام	ADV	RB	_	2	nmod	_	LId=عام_1
+5	2012	2012	NUM	CD	Case=Gen	4	obl	_	LId=٢٠١٢_0|SpaceAfter=No
+6	,	,	PUNCT	,	_	2	punct	_	LId=,_0
+7	أعرب	أَعرَب	VERB	VBC	Aspect=Perf|Gender=Masc|Number=Sing|Person=3|Tense=Past|Voice=Act	0	root	_	LId=أَعْرَب_1
+8	رئيس	رَئِيس	NOUN	NN	Case=Nom|Definite=Def|Gender=Masc|Number=Sing	7	nsubj	_	LId=رَئِيس_1
+9	الوزراء	وَزِير	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Plur	8	nmod	_	LId=وَزِير_1
+10	التركي	تُركِيّ	ADJ	JJ	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	9	amod	_	LId=تُرْكِيّ_1
+11	إردوغان	أَردُوغان	PROPN	NNP	Gender=Masc|Number=Sing	8	appos	_	LId=أَرْدُوغان_1
+12	عن	عَن	ADP	IN	_	13	case	_	LId=عَن_1
+13	خطط	خُطَّة	NOUN	NN	Case=Gen|Definite=Def|Gender=Fem|Number=Plur	7	obl	_	LId=خُطَّة_1
+14	حكومت	حُكُومَة	NOUN	NN	Case=Gen|Definite=Def|Gender=Fem|Number=Sing	13	nmod	_	LId=حُكُومَة_1|SpaceAfter=No
+15	ه	هُوَ	PRON	PRP	Case=Gen|Gender=Masc|Number=Sing|Person=3|PronType=Prs	14	nmod	_	_
+16	ل	لِ	ADP	IN	_	17	case	_	SpaceAfter=No
+17	تخفيف	تَخفِيف	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	13	nmod	_	LId=تَخْفِيف_1
+18	العبء	عِبء	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	17	nmod	_	LId=عِبْء_1
+19	عن	عَن	ADP	IN	_	20	case	_	LId=عَن_1
+20	البوسفور	بُوسفُور	PROPN	NNP	Case=Gen|Gender=Fem|Number=Sing	18	nmod	_	LId=بُوسْفُور_1
+21	من	مِن	ADP	IN	ExtPos=ADP	23	case	_	LId=مِن_1
+22	خلال	خِلَالَ	ADP	IN	_	21	fixed	_	LId=خِلال_1
+23	إنشاء	إِنشَاء	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	17	nmod	_	LId=إِنْشاء_1
+24	قناة	قَناة	PROPN	NN	Case=Gen|Definite=Def|Gender=Fem|Number=Sing	23	nmod	_	LId=قَناة_1
+25	إسطنبول	إِسطانبُول	PROPN	NNP	Case=Gen|Gender=Fem|Number=Sing	24	nmod	_	LId=إِسْطانْبُول_1
+26	الموازية	مُوَازِي	ADJ	VBN	Case=Gen|Definite=Def|Gender=Fem|Number=Sing|VerbForm=Part|Voice=Act	24	ccomp	_	LId=مُوازِي_1
+27	ل	لِ	ADP	IN	_	28	case	_	LId=لِ-_1|SpaceAfter=No
+28	ه	هُوَ	PRON	PRP	Case=Gen|Gender=Masc|Number=Sing|Person=3|PronType=Prs	26	obl	_	SpaceAfter=No
+29	.	.	PUNCT	.	_	7	punct	_	LId=._0
+
+# newdoc id = w01130
+# sent_id = w01130102
+# parallel_id = pud/w01130102
+# text = سجل رافيرتي نسخة جديدة من أغنيته في فرقة هامبلبمز "لم أعجب أبوها على أية الأحوال" في ألبوم "فوق رأس" (1994).
+# original_text = سجل رافيرتي نسخة جديدة من أغنيته في فرقة هامبلبمز "لم أعجب أبوها على أية الأحوال" في ألبوم "فوق رأس" (1994).
+# text_en = Rafferty recorded a new version of his Humblebums song "Her Father Didn't Like Me Anyway" on the album Over My Head (1994).
+1	سجل	سَجَّل	VERB	VBC	Aspect=Perf|Gender=Masc|Number=Sing|Person=3|Tense=Past|Voice=Act	0	root	_	LId=سَجَّل_1
+2	رافيرتي	رافيرتي	PROPN	NNP	Number=Sing	1	nsubj	_	LId=رافيرتي_0
+3	نسخة	نُسخَة	NOUN	NN	Case=Acc|Definite=Ind|Gender=Fem|Number=Sing	1	obj	_	LId=نُسْخَة_1
+4	جديدة	جَدِيد	ADJ	JJ	Case=Acc|Definite=Ind|Gender=Fem|Number=Sing	3	amod	_	LId=جَدِيد_1
+5	من	مِن	ADP	IN	_	6	case	_	LId=مِن_1
+6	أغنيت	أُغنِيَة	NOUN	NN	Case=Gen|Definite=Def|Gender=Fem|Number=Sing	3	nmod	_	LId=أُغْنِيَة_1|SpaceAfter=No
+7	ه	هُوَ	PRON	PRP	Case=Gen|Gender=Masc|Number=Sing|Person=3|PronType=Prs	6	nmod	_	_
+8	في	فِي	ADP	IN	_	9	case	_	LId=فِي_1
+9	فرقة	فِرقَة	NOUN	NN	Case=Gen|Definite=Def|Gender=Fem|Number=Sing	1	obl	_	LId=فِرْقَة_1
+10	هامبلبمز	هامبلبمز	PROPN	NNP	Number=Sing	9	nmod	_	LId=هامبلبمز_0
+11	"	"	PUNCT	''	_	13	punct	_	LId="_0|SpaceAfter=No
+12	لم	لَم	PART	RP	Polarity=Neg	13	advmod	_	LId=لَمْ_1
+13	أعجب	أُعجِب	VERB	VBC	Aspect=Imp|Gender=Masc|Mood=Jus|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	6	appos	_	LId=أَعْجَب_1
+14	أبو	أَبُو	PROPN	NNP	Case=Acc|Gender=Masc|Number=Sing	13	obj	_	LId=أَب_1|SpaceAfter=No
+15	ها	هُوَ	PRON	PRP	Case=Gen|Gender=Fem|Number=Sing|Person=3|PronType=Prs	14	nmod	_	_
+16	على	عَلَى	ADP	IN	_	18	case	_	LId=عَلَى_1
+17	أية	أَيّ	DET	WDT	Case=Gen|PronType=Ind	18	det	_	LId=أَيّ_1
+18	الأحوال	حَال	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Plur	13	obl	_	LId=حال_1|SpaceAfter=No
+19	"	"	PUNCT	''	_	13	punct	_	LId="_0
+20	في	فِي	ADP	IN	_	21	case	_	LId=فِي_1
+21	ألبوم	بُوم	NOUN	NN	Definite=Def|Gender=Masc|Number=Sing	1	obl	_	LId=بُوم_1
+22	"	"	PUNCT	``	_	24	punct	_	LId="_0|SpaceAfter=No
+23	فوق	فَوقَ	ADP	IN	_	24	case	_	LId=فَوْق_1|Proper=True
+24	رأس	رَأس	PROPN	NN	Case=Gen|Definite=Ind|Gender=Masc|Number=Sing	21	nmod	_	LId=رَأْس_1|SpaceAfter=No
+25	"	"	PUNCT	''	_	24	punct	_	LId="_0
+26	(	(	PUNCT	(	_	27	punct	_	LId=(_0|SpaceAfter=No
+27	1994	1994	NUM	CD	_	1	obl:tmod	_	LId=١٩٩٤_0|SpaceAfter=No
+28	)	)	PUNCT	)	_	27	punct	_	LId=)_0|SpaceAfter=No
+29	.	.	PUNCT	.	_	1	punct	_	LId=._0
+
+# newdoc id = n01079
+# sent_id = n01079069
+# parallel_id = pud/n01079069
+# text = تتضمن جوائزه الأكثر غرابة جائزة السفير العالمي لهيئة الصحة والمستشفيات في مدينة نيويورك, ومقعد في كلية هارفرد للأعمال.
+# original_text = تتضمن جوائزه الأكثر غرابة جائزة السفير العالمي لهيئة الصحة والمستشفيات في مدينة نيويورك, ومقعد في كلية هارفرد للأعمال.
+# text_en = His more unusual accolades include global ambassador for New York City Health and Hospitals Corporation, and a place at Harvard Business School.
+1	تتضمن	تَضَمَّن	VERB	VBC	Aspect=Imp|Gender=Fem|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	LId=تَضَمَّن_1
+2	جوائز	جَائِزَة	NOUN	NN	Case=Nom|Definite=Def|Gender=Fem|Number=Plur	1	nsubj	_	LId=جائِزَة_1|SpaceAfter=No
+3	ه	هُوَ	PRON	PRP	Case=Gen|Gender=Masc|Number=Sing|Person=3|PronType=Prs	2	nmod	_	_
+4	الأكثر	أَكثَر	ADJ	JJR	Case=Nom|Definite=Def	2	amod	_	LId=أَكْثَر_2
+5	غرابة	غَرَابَة	NOUN	NN	Case=Acc|Definite=Ind|Gender=Fem|Number=Sing	4	obl	_	LId=غَرابَة_1
+6	جائزة	جَائِزَة	NOUN	NN	Case=Acc|Definite=Def|Gender=Fem|Number=Sing	1	obj	_	LId=جائِزَة_1
+7	السفير	سَفِير	PROPN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	6	nmod	_	LId=سَفِير_1
+8	العالمي	عَالَمِيّ	ADJ	JJ	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	7	amod	_	LId=عالَمِيّ_1|Proper=True
+9	ل	لِ	ADP	IN	_	10	case	_	Proper=True|SpaceAfter=No
+10	هيئة	هَيئَة	PROPN	NN	Case=Gen|Definite=Def|Gender=Fem|Number=Sing	6	nmod	_	LId=هَيْئَة_1
+11	الصحة	صِحَّة	PROPN	NN	Case=Gen|Definite=Def|Gender=Fem|Number=Sing	10	nmod	_	LId=صِحَّة_1
+12	و	وَ	CCONJ	CC	_	13	cc	_	Proper=True|SpaceAfter=No
+13	المستشفيات	مُستَشفَى	PROPN	NN	Case=Gen|Definite=Def|Gender=Fem|Number=Plur	11	conj	_	LId=مُسْتَشْفَى_1
+14	في	فِي	ADP	IN	_	15	case	_	LId=فِي_1
+15	مدينة	مَدِينَة	PROPN	NN	Case=Gen|Definite=Def|Gender=Fem|Number=Sing	10	nmod	_	LId=مَدِينَة_1
+16	نيويورك	نِيُويُورك	PROPN	NNP	Gender=Fem|Number=Sing	15	nmod	_	LId=نِيُويُورْك_1|SpaceAfter=No
+17	,	,	PUNCT	,	_	19	punct	_	LId=,_0
+18	و	وَ	CCONJ	CC	_	19	cc	_	SpaceAfter=No
+19	مقعد	مَقعَد	NOUN	NN	Case=Acc|Definite=Ind|Gender=Masc|Number=Sing	6	conj	_	LId=مَقْعَد_1
+20	في	فِي	ADP	IN	_	21	case	_	LId=فِي_1
+21	كلية	كُلِّيَّة	PROPN	NN	Case=Gen|Definite=Def|Gender=Fem|Number=Sing	19	nmod	_	LId=كُلِّيَّة_1
+22	هارفرد	هارفَرد	PROPN	NNP	Gender=Fem|Number=Sing	21	nmod	_	LId=هارْفَرْد_1
+23	ل	لِ	ADP	IN	_	24	case	_	Proper=True|SpaceAfter=No
+24	لأعمال	عَمَل	PROPN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Plur	21	nmod	_	LId=عَمَل_1|SpaceAfter=No
+25	.	.	PUNCT	.	_	1	punct	_	LId=._0
+
+# newdoc id = w01128
+# sent_id = w01128053
+# parallel_id = pud/w01128053
+# text = عام 2012, طرحت الفرقة الأيسلندية سيغور روس فيديو لأغنية "فيوغور بيانو", من بطولة لابوف, والتي ظهر فيها عارياً.
+# original_text = عام 2012, طرحت الفرقة الأيسلندية سيغور روس فيديو لأغنية "فيوغور بيانو", من بطولة لابوف, والتي ظهر فيها عاريا.
+# text_en = In June 2012, the Icelandic band Sigur Rós released a video for the song "Fjögur Píanó", starring LaBeouf, in which he appears nude.
+1	عام	عام	ADV	RB	_	4	obl:tmod	_	LId=عام_1
+2	2012	2012	NUM	CD	Case=Gen	1	obl	_	LId=٢٠١٢_0|SpaceAfter=No
+3	,	,	PUNCT	,	_	1	punct	_	LId=,_0
+4	طرحت	طَرَح	VERB	VBC	Aspect=Perf|Gender=Fem|Number=Sing|Person=3|Tense=Past|Voice=Act	0	root	_	LId=طَرَح-َ_1
+5	الفرقة	فِرقَة	NOUN	NN	Case=Nom|Definite=Def|Gender=Fem|Number=Sing	4	nsubj	_	LId=فِرْقَة_1
+6	الأيسلندية	إِيسلاندِيّ	ADJ	JJ	Case=Nom|Definite=Def|Gender=Fem|Number=Sing	5	amod	_	LId=إِيسلانْدِيّ_1
+7	سيغور	غار	PROPN	NNP	Number=Sing	5	appos	_	LId=غار-ُ_1
+8	روس	رُوس	PROPN	NNP	Number=Sing	7	flat	_	LId=رُوس_1
+9	فيديو	فِيدِيُو	NOUN	NN	Definite=Def|Gender=Masc|Number=Sing	4	obj	_	LId=فِيدْيُو_1
+10	ل	لِ	ADP	IN	_	11	case	_	SpaceAfter=No
+11	أغنية	أُغنِيَة	NOUN	NN	Case=Gen|Definite=Def|Gender=Fem|Number=Sing	9	nmod	_	LId=أُغْنِيَة_1
+12	"	"	PUNCT	``	_	13	punct	_	LId="_0|SpaceAfter=No
+13	فيوغور	يوغور	PROPN	NNP	Number=Sing	11	nmod	_	LId=يوغور_0
+14	بيانو	بِيانُو	PROPN	NN	Definite=Ind|Number=Sing	13	flat	_	LId=بِيانُو_1|SpaceAfter=No
+15	"	"	PUNCT	''	_	13	punct	_	LId="_0|SpaceAfter=No
+16	,	,	PUNCT	,	_	18	punct	_	LId=,_0
+17	من	مِن	ADP	IN	_	18	case	_	LId=مِن_1
+18	بطولة	بُطُولَة	NOUN	NN	Case=Gen|Definite=Def|Gender=Fem|Number=Sing	9	nmod	_	LId=بُطُولَة_1
+19	لابوف	لابوف	PROPN	NNP	Gender=Masc|Number=Sing	18	nmod	_	LId=لابوف_0|SpaceAfter=No
+20	,	,	PUNCT	,	_	18	punct	_	LId=,_0
+21	و	و	CCONJ	RP	_	23	cc	_	SpaceAfter=No
+22	التي	الَّذِي	PRON	REL	Case=Gen|Gender=Fem|Number=Sing|PronType=Rel	23	obl	_	LId=الَّذِي_1
+23	ظهر	ظَهَر	VERB	VBC	Aspect=Perf|Gender=Masc|Number=Sing|Person=3|Tense=Past|Voice=Act	9	advcl	_	LId=ظَهَر-َ_1
+24	في	فِي	ADP	IN	_	22	case	_	LId=فِي_1|SpaceAfter=No
+25	ها	هُوَ	PRON	PRP	Case=Gen|Gender=Fem|Number=Sing|Person=3|PronType=Prs	22	dep	_	_
+26	عارياً	عارِي	ADJ	JJ	Case=Acc|Definite=Ind|Gender=Masc|Number=Sing	23	advmod	_	LId=عارِي_1|SpaceAfter=No
+27	.	.	PUNCT	.	_	4	punct	_	LId=._0
+
+# newdoc id = n01140
+# sent_id = n01140012
+# parallel_id = pud/n01140012
+# text = في هولندا, اتخذت السلطات تدابير تكنولوجية بسيطة لتتبع الطائرات من دون طيار.
+# original_text = في هولندا, اتخذت السلطات تدابير تكنولوجية بسيطة لتتبع الطائرات من دون طيار.
+# text_en = In the Netherlands, authorities have taken a lower-tech approach to tracking drones.
+1	في	فِي	ADP	IN	_	2	case	_	LId=فِي_1
+2	هولندا	هُولاندا	PROPN	NNP	Gender=Fem|Number=Sing	4	obl	_	LId=هُولانْدا_1|SpaceAfter=No
+3	,	,	PUNCT	,	_	2	punct	_	LId=,_0
+4	اتخذت	اِتَّخَذ	VERB	VBC	Aspect=Perf|Gender=Fem|Number=Sing|Person=3|Tense=Past|Voice=Act	0	root	_	LId=ٱِتَّخَذ_1
+5	السلطات	سُلطَة	NOUN	NN	Case=Nom|Definite=Def|Gender=Fem|Number=Plur	4	nsubj	_	LId=سُلْطَة_1
+6	تدابير	تَدبِير	NOUN	NN	Case=Acc|Definite=Ind|Gender=Masc|Number=Plur	4	obj	_	LId=تَدْبِير_1
+7	تكنولوجية	تِكنُولُوجِيّ	ADJ	JJ	Case=Acc|Definite=Ind|Gender=Fem|Number=Sing	6	amod	_	LId=تِكْنُولُوجِيّ_1
+8	بسيطة	بَسِيط	ADJ	JJ	Case=Acc|Definite=Ind|Gender=Fem|Number=Sing	6	amod	_	LId=بَسِيط_1
+9	ل	لِ	ADP	IN	_	10	case	_	SpaceAfter=No
+10	تتبع	تَتَبُّع	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	6	nmod	_	LId=تَتَبُّع_1
+11	الطائرات	طَائِرَة	NOUN	NN	Case=Gen|Definite=Def|Gender=Fem|Number=Plur	10	nmod	_	LId=طائِرَة_1
+12	من	مِن	ADP	IN	ExtPos=ADP	14	case	_	LId=مِن_1
+13	دون	دُونَ	ADP	IN	_	12	fixed	_	LId=دُون_1
+14	طيار	طَيَّار	NOUN	NN	Case=Gen|Definite=Ind|Gender=Masc|Number=Sing	11	nmod	_	LId=طَيّار_1|SpaceAfter=No
+15	.	.	PUNCT	.	_	4	punct	_	LId=._0
+
+# newdoc id = w01117
+# sent_id = w01117029
+# parallel_id = pud/w01117029
+# text = كان آخر كتبها غير الروائية عن مارغريت دوغلاس, كونتيسة لينوكس.
+# original_text = كان آخر كتبها غير الروائية عن مارغريت دوغلاس, كونتيسة لينوكس.
+# text_en = Her latest non-fiction is about Margaret Douglas, Countess of Lennox.
+1	كان	كَان	VERB	VBC	Aspect=Perf|Gender=Masc|Number=Sing|Person=3|Tense=Past|Voice=Act	0	root	_	LId=كان-ُ_1
+2	آخر	آخَر	PRON	PDEM	Case=Nom|Gender=Masc|Number=Sing|PronType=Dem	3	det	_	LId=آخَر_1
+3	كتب	كِتَاب	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Plur	1	nsubj	_	LId=كَتَب-ُ_1|SpaceAfter=No
+4	ها	هُوَ	PRON	PRP	Case=Gen|Gender=Fem|Number=Sing|Person=3|PronType=Prs	3	nmod	_	_
+5	غير	غَير	PART	RP	Polarity=Neg	6	advmod	_	LId=غَيْر_1
+6	الروائية	رِوَائِيّ	ADJ	JJ	Case=Gen|Definite=Def|Gender=Fem|Number=Sing	3	amod	_	LId=رِوائِيّ_1
+7	عن	عَن	ADP	IN	_	8	case	_	LId=عَن_1
+8	مارغريت	مارغريت	PROPN	NNP	Gender=Fem|Number=Sing	3	nmod	_	LId=مارغريت_0
+9	دوغلاس	دُوغلاس	PROPN	NNP	Gender=Masc|Number=Sing	8	flat	_	LId=دُوغْلاس_1|SpaceAfter=No
+10	,	,	PUNCT	,	_	11	punct	_	LId=,_0
+11	كونتيسة	كونتيسه	NOUN	NN	Case=Gen|Definite=Def|Gender=Fem|Number=Sing	8	appos	_	LId=كونتيسه_0
+12	لينوكس	لينوكس	PROPN	NNP	Gender=Fem|Number=Sing	11	nmod	_	LId=لينوكس_0|SpaceAfter=No
+13	.	.	PUNCT	.	_	1	punct	_	LId=._0
+
+# newdoc id = n01137
+# sent_id = n01137010
+# parallel_id = pud/n01137010
+# text = لم أكن قد شاهدت الكثير من الحلقات حتى بدأ هاتفي بالوميض.
+# original_text = لم أكن قد شاهدت الكثير من الحلقات حتى بدأ هاتفي بالوميض.
+# text_en = I hadn't seen a lot of the episodes and then my phone started lighting up.
+1	لم	لَم	PART	RP	Polarity=Neg	4	advmod	_	LId=لَمْ_1
+2	أكن	كَان	AUX	VBC	Aspect=Imp|Mood=Jus|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	4	aux	_	LId=كان-ُ_1
+3	قد	قَد	PART	RP	_	4	compound:prt	_	LId=قَدْ_1
+4	شاهدت	شاهَد	VERB	VBC	Aspect=Perf|Number=Sing|Person=1|Tense=Past|Voice=Act	0	root	_	LId=شاهَد_1
+5	الكثير	كَثِير	NOUN	NN	Case=Acc|Definite=Def|Number=Sing	4	obj	_	LId=كَثِير_2
+6	من	مِن	ADP	IN	_	7	case	_	LId=مِن_1
+7	الحلقات	حَلقَة	NOUN	NN	Case=Gen|Definite=Def|Gender=Fem|Number=Plur	5	nmod	_	LId=حَلْقَة_1
+8	حتى	حَتَّى	ADP	IN	_	9	mark	_	LId=حَتَّى_1
+9	بدأ	بَدَأ	VERB	VBC	Aspect=Perf|Gender=Masc|Number=Sing|Person=3|Tense=Past|Voice=Act	4	advcl	_	LId=بَدَأ-َ_1
+10	هاتف	هَاتِف	NOUN	NN	Case=Nom|Definite=Def|Gender=Masc|Number=Sing	9	nsubj	_	LId=هاتِف_1|SpaceAfter=No
+11	ي	هُوَ	PRON	PRP	Case=Gen|Number=Sing|Person=1|PronType=Prs	10	nmod	_	_
+12	ب	بِ	ADP	IN	_	13	case	_	SpaceAfter=No
+13	الوميض	وَمِيض	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	9	obl	_	LId=وَمِيض_1|SpaceAfter=No
+14	.	.	PUNCT	.	_	4	punct	_	LId=._0
+
+# newdoc id = w01128
+# sent_id = w01128059
+# parallel_id = pud/w01128059
+# text = وصفته جريدة "سانت لويس بوست ديسباتش" بأنه أفضل أداء للابوف.
+# original_text = وصفته جريدة "سانت لويس بوست ديسباتش" بأنه أفضل أداء للابوف.
+# text_en = Louis Post Dispatch called it one of LaBeouf's best performances.
+1	وصفت	وَصَف	VERB	VBC	Aspect=Perf|Gender=Fem|Number=Sing|Person=3|Tense=Past|Voice=Act	0	root	_	LId=وَصَف-ِ_1|SpaceAfter=No
+2	ه	هُوَ	PRON	PRP	Case=Acc|Gender=Masc|Number=Sing|Person=3|PronType=Prs	1	obj	_	_
+3	جريدة	جَرِيدَة	NOUN	NN	Case=Nom|Definite=Def|Gender=Fem|Number=Sing	1	nsubj	_	LId=جَرِيدَة_1
+4	"	"	PUNCT	``	_	5	punct	_	LId="_0|SpaceAfter=No
+5	سانت	سانت	PROPN	NNP	Number=Sing	3	nmod	_	LId=سانت_1
+6	لويس	لُوِيس	PROPN	NNP	Gender=Masc|Number=Sing	5	flat	_	LId=لُوِيس_1
+7	بوست	بُوست	PROPN	NNP	Number=Sing	6	flat	_	LId=بُوسْت_1
+8	ديسباتش	ديسباتش	PROPN	NNP	Number=Sing	7	flat	_	LId=ديسباتش_0|SpaceAfter=No
+9	"	"	PUNCT	''	_	5	punct	_	LId="_0
+10	ب	بِ	ADP	IN	_	13	case	_	SpaceAfter=No
+11	أن	أَنَّ	SCONJ	IN	_	13	mark	_	LId=أَنَّ_1|SpaceAfter=No
+12	ه	هُوَ	PRON	PRP	Case=Acc|Gender=Masc|Number=Sing|Person=3|PronType=Prs	13	nsubj	_	_
+13	أفضل	أَفضَل	ADJ	JJR	Case=Nom|Definite=Ind	1	xcomp	_	LId=أَفْضَل_2
+14	أداء	أَدَاء	NOUN	NN	Case=Gen|Definite=Ind|Gender=Masc|Number=Sing	13	obl	_	LId=أَداء_1
+15	ل	لِ	ADP	IN	_	16	case	_	SpaceAfter=No
+16	لابوف	ابوف	PROPN	NNP	Gender=Masc|Number=Sing	14	nmod	_	LId=ابوف_0|SpaceAfter=No
+17	.	.	PUNCT	.	_	1	punct	_	LId=._0
+
+# newdoc id = w01117
+# sent_id = w01117009
+# parallel_id = pud/w01117009
+# text = بين عامي 1991 و1997, كانت تدير مدرسة للأطفال الذين يعانون صعوباتٍ في التعلم.
+# original_text = بين عامي 1991 و1997, كانت تدير مدرسة للأطفال الذين يعانون صعوبات في التعلم.
+# text_en = Between 1991 and 1997, she ran a school for children with learning disabilities.
+1	بين	بَينَ	ADP	IN	_	2	case	_	LId=بَيْنَ_1
+2	عامي	عَام	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Dual	8	obl	_	LId=عام_1
+3	1991	1991	NUM	CD	_	2	nmod	_	LId=١٩٩١_0
+4	و	وَ	CCONJ	CC	_	5	cc	_	LId=وَ_1|SpaceAfter=No
+5	1997	1997	NUM	CD	_	3	conj	_	LId=١٩٩٧_0|SpaceAfter=No
+6	,	,	PUNCT	,	_	2	punct	_	LId=,_0
+7	كانت	كَان	AUX	VBC	Aspect=Perf|Gender=Fem|Number=Sing|Person=3|Tense=Past|Voice=Act	8	aux	_	LId=كان-ُ_1
+8	تدير	أَدَار	VERB	VBC	Aspect=Imp|Gender=Fem|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	LId=أَدار_1
+9	مدرسة	مَدرَسَة	NOUN	NN	Case=Acc|Definite=Ind|Gender=Fem|Number=Sing	8	obj	_	LId=مَدْرَسَة_1
+10	ل	لِ	ADP	IN	_	11	case	_	SpaceAfter=No
+11	لأطفال	طِفل	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Plur	9	nmod	_	LId=طِفْل_1
+12	الذين	الَّذِي	PRON	REL	Case=Gen|Gender=Masc|Number=Plur|PronType=Int	13	nsubj	_	LId=الَّذِي_1
+13	يعانون	عَانَى	VERB	VBC	Aspect=Imp|Gender=Masc|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	11	acl:relcl	_	LId=عانَى_1
+14	صعوباتٍ	صُعُوبَة	NOUN	NN	Case=Acc|Definite=Ind|Gender=Fem|Number=Plur	13	obj	_	LId=صُعُوبَة_1
+15	في	فِي	ADP	IN	_	16	case	_	LId=فِي_1
+16	التعلم	تَعَلُّم	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	14	nmod	_	LId=تَعَلُّم_1|SpaceAfter=No
+17	.	.	PUNCT	.	_	8	punct	_	LId=._0
+
+# newdoc id = w01016
+# sent_id = w01016070
+# parallel_id = pud/w01016070
+# text = أحد الأمثلة الأخيرة على التحكم بالطقس كانت استعدادات الصين من أجل الألعاب الأولمبية الصيفية لعام 2008.
+# original_text = أحد الأمثلة الأخيرة على التحكم بالطقس كانت استعدادات الصين من أجل الألعاب الأولمبية الصيفية لعام 2008.
+# text_en = A recent example of weather control was China's preparation for the 2008 Summer Olympic Games.
+1	أحد	أَحَد	DET	PDT	Case=Nom|PronType=Ind	2	det	_	LId=أَحَد_1
+2	الأمثلة	مِثال	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Plur	9	nsubj	_	LId=مِثال_1
+3	الأخيرة	أَخِير	ADJ	JJ	Case=Gen|Definite=Def|Gender=Fem|Number=Sing	2	amod	_	LId=أَخِير_1
+4	على	عَلَى	ADP	IN	_	5	case	_	LId=عَلَى_1
+5	التحكم	تَحَكُّم	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	2	nmod	_	LId=تَحَكُّم_1
+6	ب	بِ	ADP	IN	_	7	case	_	SpaceAfter=No
+7	الطقس	طَقس	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	5	nmod	_	LId=طَقْس_1
+8	كانت	كَان	AUX	VBC	Aspect=Perf|Gender=Fem|Number=Sing|Person=3|Tense=Past|Voice=Act	9	cop	_	LId=كان-ُ_1
+9	استعدادات	اِستِعدَاد	NOUN	NN	Case=Nom|Definite=Def|Gender=Masc|Number=Plur	0	root	_	LId=ٱِسْتِعْداد_1
+10	الصين	صِين	PROPN	NNP	Case=Gen|Gender=Fem|Number=Sing	9	nmod	_	LId=صِين_1
+11	من	مِن	ADP	IN	_	12	case	_	LId=مِن_1
+12	أجل	أَجل	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	9	nmod	_	LId=أَجْل_1
+13	الألعاب	لَعب	PROPN	NN	Case=Gen|Definite=Def|Gender=Fem|Number=Plur	12	nmod	_	LId=لَعْب_1
+14	الأولمبية	أُولِمبِيّ	ADJ	JJ	Case=Gen|Definite=Def|Gender=Fem|Number=Sing	13	amod	_	LId=أُولِمْبِيّ_1|Proper=True
+15	الصيفية	صَيفِيّ	ADJ	JJ	Case=Gen|Definite=Def|Gender=Fem|Number=Sing	13	amod	_	LId=صَيْفِيّ_1|Proper=True
+16	ل	لِ	ADP	IN	_	17	case	_	SpaceAfter=No
+17	عام	عَام	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	13	nmod	_	LId=عام_1
+18	2008	2008	NUM	CD	_	17	nmod	_	LId=٢٠٠٨_0|SpaceAfter=No
+19	.	.	PUNCT	.	_	9	punct	_	LId=._0
+
+# newdoc id = n02069
+# sent_id = n02069039
+# parallel_id = pud/n02069039
+# text = قال دوندار أن الاعتقالات الحالية "استمرارٌ للتضييق علينا".
+# original_text = قال دوندار أن الاعتقالات الحالية "استمرار للتضييق علينا".
+# text_en = The current arrests are "a continuation of the shenanigans against us," said Dündar.
+1	قال	قَال	VERB	VBC	Aspect=Perf|Gender=Masc|Number=Sing|Person=3|Tense=Past|Voice=Act	0	root	_	LId=قال-ُ_1
+2	دوندار	دوندار	PROPN	NNP	Gender=Masc|Number=Sing	1	nsubj	_	LId=دوندار_0
+3	أن	أَنَّ	SCONJ	IN	_	7	mark	_	LId=أَنَّ_1
+4	الاعتقالات	اِعتِقَال	NOUN	NN	Case=Acc|Definite=Def|Gender=Masc|Number=Plur	7	nsubj	_	LId=ٱِعْتِقال_1
+5	الحالية	حَالِيّ	ADJ	JJ	Case=Acc|Definite=Def|Gender=Fem|Number=Sing	4	amod	_	LId=حالِيّ_1
+6	"	"	PUNCT	''	_	7	punct	_	LId="_0|SpaceAfter=No
+7	استمرارٌ	ٱِستِمرار	NOUN	NN	Case=Nom|Definite=Ind|Gender=Masc|Number=Sing	1	ccomp	_	LId=ٱِسْتِمْرار_1
+8	ل	لِ	ADP	IN	_	9	case	_	SpaceAfter=No
+9	لتضييق	تَضيِيق	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	7	nmod	_	LId=تَضْيِيق_1
+10	علي	عَلَى	ADP	IN	_	11	case	_	LId=عَلَى_1|SpaceAfter=No
+11	نا	هُوَ	PRON	PRP	Case=Gen|Number=Plur|Person=1|PronType=Prs	9	nmod	_	SpaceAfter=No
+12	"	"	PUNCT	''	_	7	punct	_	LId="_0|SpaceAfter=No
+13	.	.	PUNCT	.	_	1	punct	_	LId=._0
+
+# newdoc id = n01015
+# sent_id = n01015033
+# parallel_id = pud/n01015033
+# text = ويتجلى هذا بأبهى صوره عندما يكون اسم الشخص الشهير نادراً جداً في البداية.
+# original_text = ويتجلى هذا بأبهى صوره عندما يكون اسم الشخص الشهير نادرا جدا في البداية.
+# text_en = It's most obvious when a celebrity's name is initially quite rare.
+1	و	و	CCONJ	RP	_	2	cc	_	SpaceAfter=No
+2	يتجلى	تَجَلَّى	VERB	VBC	Aspect=Imp|Gender=Masc|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	LId=تَجَلَّى_1
+3	هذا	ه`ذا	PRON	PDEM	Case=Nom|Gender=Masc|Number=Sing|PronType=Dem	2	nsubj	_	LId=هٰذا_1
+4	ب	بِ	ADP	IN	_	5	case	_	SpaceAfter=No
+5	أبهى	أَبَه	ADJ	JJR	Case=Gen|Definite=Def	2	obl	_	LId=أَبَه_1
+6	صور	صُورَة	NOUN	NN	Case=Gen|Definite=Def|Gender=Fem|Number=Plur	5	obl	_	LId=صُورَة_1|SpaceAfter=No
+7	ه	هُوَ	PRON	PRP	Case=Gen|Gender=Masc|Number=Sing|Person=3|PronType=Prs	6	nmod	_	_
+8	عندما	عِند	ADP	IN	_	13	mark	_	LId=عِنْد_1
+9	يكون	كَان	AUX	VBC	Aspect=Imp|Gender=Masc|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	13	cop	_	LId=كان-ُ_1
+10	اسم	اِسم	NOUN	NN	Case=Nom|Definite=Def|Gender=Masc|Number=Sing	13	nsubj	_	LId=ٱِسْم_1
+11	الشخص	شَخص	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	10	nmod	_	LId=شَخْص_1
+12	الشهير	شَهِير	ADJ	JJ	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	11	amod	_	LId=شَهِير_1
+13	نادراً	نَادِر	ADJ	JJ	Case=Acc|Definite=Ind|Gender=Masc|Number=Sing	2	advcl	_	LId=نادِر_1
+14	جداً	جِدًّا	ADV	RB	_	13	advmod	_	LId=جِدّ_1
+15	في	فِي	ADP	IN	_	16	case	_	LId=فِي_1
+16	البداية	بِدَايَة	NOUN	NN	Case=Gen|Definite=Def|Gender=Fem|Number=Sing	13	obl	_	LId=بِدايَة_1|SpaceAfter=No
+17	.	.	PUNCT	.	_	2	punct	_	LId=._0
+
+# newdoc id = n05004
+# sent_id = n05004025
+# parallel_id = pud/n05004025
+# text = وماذا عن الأحزاب في ماذا, في الحقوق التاريخية؟
+# original_text = وماذا عن الأحزاب في ماذا, في الحقوق التاريخية؟
+# text_en = And what about the parties in what, in historical rights?
+1	و	و	CCONJ	RP	_	2	cc	_	SpaceAfter=No
+2	ماذا	ماذا	PRON	WP	Case=Nom|PronType=Int	0	root	_	LId=ماذا_1
+3	عن	عَن	ADP	IN	_	4	case	_	LId=عَن_1
+4	الأحزاب	حِزب	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Plur	2	nmod	_	LId=حِزْب_1
+5	في	فِي	ADP	IN	_	6	case	_	LId=فِي_1
+6	ماذا	ماذا	PRON	WP	Case=Gen|PronType=Int	4	nmod	_	LId=ماذا_1|SpaceAfter=No
+7	,	,	PUNCT	,	_	9	punct	_	LId=,_0
+8	في	فِي	ADP	IN	_	9	case	_	LId=فِي_1
+9	الحقوق	حَقّ	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Plur	4	nmod	_	LId=حَقّ_1
+10	التاريخية	تَارِيخِيّ	ADJ	JJ	Case=Gen|Definite=Def|Gender=Fem|Number=Sing	9	amod	_	LId=تارِيخِيّ_1|SpaceAfter=No
+11	؟	؟	PUNCT	.	_	2	punct	_	LId=?_0
+
+# newdoc id = w04002
+# sent_id = w04002048
+# parallel_id = pud/w04002048
+# text = عام 1928, أنشئ ملعب غولف بمساحة 90 هكتاراً في الجزء الشمالي الشرقي من الحديقة, بجوار مضمار السباق.
+# original_text = عام 1928, أنشئ ملعب غولف بمساحة 90 هكتارا في الجزء الشمالي الشرقي من الحديقة, بجوار مضمار السباق.
+# text_en = In 1928, a 90-hectare golf course was built in the north-eastern part of the park, next to the racetrack.
+1	عام	عام	ADV	RB	_	4	obl:tmod	_	LId=عام_1
+2	1928	1928	NUM	CD	Case=Gen	1	obl	_	LId=١٩٢٨_0|SpaceAfter=No
+3	,	,	PUNCT	,	_	1	punct	_	LId=,_0
+4	أنشئ	أَنشَأ	VERB	VBC	Aspect=Perf|Gender=Masc|Number=Sing|Person=3|Tense=Past|Voice=Pass	0	root	_	LId=أَنْشَأ_1
+5	ملعب	مَلعَب	NOUN	NN	Case=Nom|Definite=Ind|Gender=Masc|Number=Sing	4	nsubj:pass	_	LId=مَلْعَب_1
+6	غولف	غُولف	NOUN	NN	Case=Gen|Definite=Ind|Gender=Masc|Number=Sing	5	nmod	_	LId=غُولْف_2
+7	ب	بِ	ADP	IN	_	8	case	_	SpaceAfter=No
+8	مساحة	مِسَاحَة	NOUN	NN	Case=Gen|Definite=Ind|Gender=Fem|Number=Sing	4	obl	_	LId=مِساحَة_1
+9	90	90	NUM	CD	_	10	nummod	_	LId=٩٠_0
+10	هكتاراً	هِكتار	NOUN	NN	Case=Acc|Definite=Ind|Gender=Masc|Number=Sing	8	nmod	_	LId=هِكْتار_1
+11	في	فِي	ADP	IN	_	12	case	_	LId=فِي_1
+12	الجزء	جُزء	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	4	obl	_	LId=جُزْء_1
+13	الشمالي	شَمَالِيّ	ADJ	JJ	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	12	amod	_	LId=شَمالِيّ_1
+14	الشرقي	شَرقِيّ	ADJ	JJ	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	12	amod	_	LId=شَرْقِيّ_1
+15	من	مِن	ADP	IN	_	16	case	_	LId=مِن_1
+16	الحديقة	حَدِيقَة	NOUN	NN	Case=Gen|Definite=Def|Gender=Fem|Number=Sing	12	nmod	_	LId=حَدِيقَة_1|SpaceAfter=No
+17	,	,	PUNCT	,	_	19	punct	_	LId=,_0
+18	ب	بِ	ADP	IN	_	19	case	_	SpaceAfter=No
+19	جوار	جِوَار	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	4	obl	_	LId=جِوار_1
+20	مضمار	مِضمار	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	19	nmod	_	LId=مِضْمار_1
+21	السباق	سِبَاق	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	20	nmod	_	LId=سِباق_1|SpaceAfter=No
+22	.	.	PUNCT	.	_	4	punct	_	LId=._0
+
+# newdoc id = w01005
+# sent_id = w01005022
+# parallel_id = pud/w01005022
+# text = في نهاية المطاف, وبين عامي 512 و511 ق.م, أقر الملك المقدوني أمينتاس الأول بالهيمنة الأخمينية وسلم بلاده لتكون دولة تابعة للإمبراطورية الأخمينية الفارسية.
+# original_text = في نهاية المطاف, وبين عامي 512 و511 ق.م, أقر الملك المقدوني أمينتاس الأول بالهيمنة الأخمينية وسلم بلاده لتكون دولة تابعة للإمبراطورية الأخمينية الفارسية.
+# text_en = Eventually, in about 512-511 BC, the Macedonian king Amyntas I accepted the Achaemenid domination and surrendered his country as a vassal state to the Achaemenid Persia.
+1	في	فِي	ADP	IN	_	2	case	_	LId=فِي_1
+2	نهاية	نِهَايَة	NOUN	NN	Case=Gen|Definite=Def|Gender=Fem|Number=Sing	15	obl	_	LId=نِهايَة_1
+3	المطاف	مَطَاف	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	2	nmod	_	LId=مَطاف_1|SpaceAfter=No
+4	,	,	PUNCT	,	_	7	punct	_	LId=,_0
+5	و	وَ	CCONJ	CC	_	7	cc	_	SpaceAfter=No
+6	بين	بَينَ	ADP	IN	_	7	case	_	LId=بَيْنَ_1
+7	عامي	عَام	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Dual	2	conj	_	LId=عام_1
+8	512	512	NUM	CD	_	7	nmod	_	LId=٥١٢_0
+9	و	وَ	CCONJ	CC	_	10	cc	_	LId=وَ_1|SpaceAfter=No
+10	511	511	NUM	CD	_	8	conj	_	LId=٥١١_0
+11	ق	ق	ADP	IN	_	13	case	_	LId=ق_1|SpaceAfter=No
+12	.	.	PUNCT	.	_	11	punct	_	LId=._0|SpaceAfter=No
+13	م	م	NOUN	NN	Definite=Def	7	nmod	_	LId=م_1|SpaceAfter=No
+14	,	,	PUNCT	,	_	2	punct	_	LId=,_0
+15	أقر	أَقَرّ	VERB	VBC	Aspect=Perf|Gender=Masc|Number=Sing|Person=3|Tense=Past|Voice=Act	0	root	_	LId=أَقَرّ_1
+16	الملك	مَلِك	NOUN	NN	Case=Nom|Definite=Def|Gender=Masc|Number=Sing	15	nsubj	_	LId=مَلِك_2
+17	المقدوني	مَقدُونِيّ	ADJ	JJ	Case=Nom|Definite=Def|Gender=Masc|Number=Sing	16	amod	_	LId=مَقْدُونِيّ_2
+18	أمينتاس	امينتاس	PROPN	NNP	Gender=Masc|Number=Sing	16	appos	_	LId=امينتاس_0
+19	الأول	أَوَّل	ADJ	JJ	Case=Nom|Definite=Def|Gender=Masc|Number=Sing	18	amod	_	LId=أَوَّل_2|Proper=True
+20	ب	بِ	ADP	IN	_	21	case	_	SpaceAfter=No
+21	الهيمنة	هَيمَنَة	NOUN	NN	Case=Gen|Definite=Def|Gender=Fem|Number=Sing	15	obl	_	LId=هَيْمَنَة_1
+22	الأخمينية	اخمينيه	ADJ	JJ	Case=Gen|Definite=Def|Gender=Fem|Number=Sing	21	amod	_	LId=اخمينيه_0
+23	و	وَ	CCONJ	CC	_	24	cc	_	SpaceAfter=No
+24	سلم	سَلَّم	VERB	VBC	Aspect=Perf|Gender=Masc|Number=Sing|Person=3|Tense=Past|Voice=Act	15	conj	_	LId=سَلَّم_1
+25	بلاد	بَلَد	NOUN	NN	Case=Acc|Definite=Def|Gender=Masc|Number=Plur	24	obj	_	LId=بَلَد_1|SpaceAfter=No
+26	ه	هُوَ	PRON	PRP	Case=Gen|Gender=Masc|Number=Sing|Person=3|PronType=Prs	25	nmod	_	_
+27	ل	لِ	ADP	IN	_	29	mark	_	SpaceAfter=No
+28	تكون	كَان	AUX	VBC	Aspect=Imp|Gender=Fem|Mood=Sub|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	29	cop	_	LId=كان-ُ_1
+29	دولة	دَولَة	NOUN	NN	Case=Acc|Definite=Ind|Gender=Fem|Number=Sing	24	advcl	_	LId=دَوْلَة_1
+30	تابعة	تَابِع	ADJ	VBN	Case=Acc|Definite=Ind|Gender=Fem|Number=Sing|VerbForm=Part|Voice=Act	29	ccomp	_	LId=تابِع_1
+31	ل	لِ	ADP	IN	_	32	case	_	SpaceAfter=No
+32	لإمبراطورية	إِمبِراطُورِيَّة	PROPN	NN	Case=Gen|Definite=Def|Gender=Fem|Number=Sing	30	obl	_	LId=إِمْبِراطُورِيَّة_1
+33	الأخمينية	اخمينيه	ADJ	JJ	Case=Gen|Definite=Def|Gender=Fem|Number=Sing	32	amod	_	LId=اخمينيه_0|Proper=True
+34	الفارسية	فارِسِيّ	ADJ	JJ	Case=Gen|Definite=Def|Gender=Fem|Number=Sing	32	amod	_	LId=فارِسِيّ_1|Proper=True|SpaceAfter=No
+35	.	.	PUNCT	.	_	15	punct	_	LId=._0
+
+# newdoc id = w01101
+# sent_id = w01101046
+# parallel_id = pud/w01101046
+# text = تضمنت أولى اختراعات لامار إشارة مرور مطورة وقرص يذوب في الماء لصنع مشروبات غازية.
+# original_text = تضمنت أولى اختراعات لامار إشارة مرور مطورة وقرص يذوب في الماء لصنع مشروبات غازية.
+# text_en = Lamarr's earliest inventions include an improved traffic stoplight and a tablet that would dissolve in water to create a carbonated drink.
+1	تضمنت	تَضَمَّن	VERB	VBC	Aspect=Perf|Gender=Fem|Number=Sing|Person=3|Tense=Past|Voice=Act	0	root	_	LId=تَضَمَّن_1
+2	أولى	أَوَّل	ADJ	JJ	Case=Nom|Definite=Def|Gender=Fem|Number=Sing	1	nsubj	_	LId=أَوَّل_2
+3	اختراعات	ٱِختِراع	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Plur	2	obl	_	LId=ٱِخْتِراع_1
+4	لامار	أَمّار	PROPN	NNP	Gender=Fem|Number=Sing	3	nmod	_	LId=أَمّار_1
+5	إشارة	إِشَارَة	NOUN	NN	Case=Acc|Definite=Ind|Gender=Fem|Number=Sing	1	obj	_	LId=إِشارَة_1
+6	مرور	مُرُور	NOUN	NN	Case=Gen|Definite=Ind|Gender=Masc|Number=Sing	5	nmod	_	LId=مُرُور_1
+7	مطورة	مُطَوِّر	ADJ	JJ	Case=Acc|Definite=Ind|Gender=Fem|Number=Sing	5	amod	_	LId=مُطَوِّر_1
+8	و	وَ	CCONJ	CC	_	9	cc	_	SpaceAfter=No
+9	قرص	قُرص	NOUN	NN	Case=Acc|Definite=Ind|Gender=Masc|Number=Sing	5	conj	_	LId=قُرْص_1
+10	يذوب	ذاب	VERB	VBC	Aspect=Imp|Gender=Masc|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	9	acl:relcl	_	LId=ذاب-ُ_1
+11	في	فِي	ADP	IN	_	12	case	_	LId=فِي_1
+12	الماء	مَاء	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	10	obl	_	LId=ماء_1
+13	ل	لِ	ADP	IN	_	14	case	_	SpaceAfter=No
+14	صنع	صَنع	NOUN	NN	Case=Gen|Definite=Ind|Gender=Masc|Number=Sing	10	obl	_	LId=صَنْع_1
+15	مشروبات	مَشرُوب	NOUN	NN	Case=Gen|Definite=Ind|Gender=Masc|Number=Plur	14	nmod	_	LId=مَشْرُوب_1
+16	غازية	غازِيّ	ADJ	JJ	Case=Gen|Definite=Ind|Gender=Fem|Number=Sing	15	amod	_	LId=غازِيّ_1|SpaceAfter=No
+17	.	.	PUNCT	.	_	1	punct	_	LId=._0
+
+# newdoc id = n04008
+# sent_id = n04008007
+# parallel_id = pud/n04008007
+# text = أبلغ طلاب الجامعة الحرة الدولية للدراسات الاجتماعية أثناء اجتماعٍ انعقد في روما.
+# original_text = أبلغ طلاب الجامعة الحرة الدولية للدراسات الاجتماعية أثناء اجتماع انعقد في روما.
+# text_en = Students at LUISS University were told during the course of a meeting which took place in Rome.
+1	أبلغ	أَبلَغ	VERB	VBC	Aspect=Perf|Gender=Masc|Number=Sing|Person=3|Tense=Past|Voice=Pass	0	root	_	LId=أَبْلَغ_1
+2	طلاب	طَالِب	NOUN	NN	Case=Nom|Definite=Def|Gender=Masc|Number=Plur	1	nsubj:pass	_	LId=طالِب_1
+3	الجامعة	جامِعَة	PROPN	NN	Case=Gen|Definite=Def|Gender=Fem|Number=Sing	2	nmod	_	LId=جامِعَة_1
+4	الحرة	حُرّ	ADJ	JJ	Case=Gen|Definite=Def|Gender=Fem|Number=Sing	3	amod	_	LId=حُرّ_1|Proper=True
+5	الدولية	دُوَلِيّ	ADJ	JJ	Case=Gen|Definite=Def|Gender=Fem|Number=Sing	3	amod	_	LId=دُوَلِيّ_1|Proper=True
+6	ل	لِ	ADP	IN	_	7	case	_	Proper=True|SpaceAfter=No
+7	لدراسات	دِراسَة	PROPN	NN	Case=Gen|Definite=Def|Gender=Fem|Number=Plur	3	nmod	_	LId=دِراسَة_1
+8	الاجتماعية	اِجتِمَاعِيّ	ADJ	JJ	Case=Gen|Definite=Def|Gender=Fem|Number=Sing	7	amod	_	LId=ٱِجْتِماعِيّ_1|Proper=True
+9	أثناء	أَثنَاءَ	ADP	IN	_	10	case	_	LId=أَثْناءَ_1
+10	اجتماعٍ	ٱِجتِماع	NOUN	NN	Case=Gen|Definite=Ind|Gender=Masc|Number=Sing	1	obl	_	LId=ٱِجْتِماع_1
+11	انعقد	ٱِنعَقَد	VERB	VBC	Aspect=Perf|Gender=Masc|Number=Sing|Person=3|Tense=Past|Voice=Act	10	acl:relcl	_	LId=ٱِنْعَقَد_1
+12	في	فِي	ADP	IN	_	13	case	_	LId=فِي_1
+13	روما	رُوما	PROPN	NNP	Gender=Fem|Number=Sing	11	obl	_	LId=رُوما_1|SpaceAfter=No
+14	.	.	PUNCT	.	_	1	punct	_	LId=._0
+
+# newdoc id = w01078
+# sent_id = w01078013
+# parallel_id = pud/w01078013
+# text = يناقش على وجه التحديد في العديد من الفقرات التأثيرات الاجتماعية والثقافية السلبية للحرب على الإنسانية ذاتها.
+# original_text = يناقش على وجه التحديد في العديد من الفقرات التأثيرات الاجتماعية والثقافية السلبية للحرب على الإنسانية ذاتها.
+# text_en = It specifically discusses in several passages the socially and culturally degenerative effects of war on humanity itself.
+1	يناقش	نَاقَش	VERB	VBC	Aspect=Imp|Gender=Masc|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	LId=ناقَش_1
+2	على	عَلَى	ADP	IN	_	3	case	_	LId=عَلَى_1
+3	وجه	وَجه	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	1	obl	_	LId=وَجْه_1
+4	التحديد	تَحدِيد	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	3	nmod	_	LId=تَحْدِيد_1
+5	في	فِي	ADP	IN	_	6	case	_	LId=فِي_1
+6	العديد	عَدِيد	NOUN	NN	Case=Gen|Definite=Def|Number=Sing	1	obl	_	LId=عَدِيد_1
+7	من	مِن	ADP	IN	_	8	case	_	LId=مِن_1
+8	الفقرات	فَقرَة	NOUN	NN	Case=Gen|Definite=Def|Gender=Fem|Number=Plur	6	nmod	_	LId=فَقْرَة_1
+9	التأثيرات	تَأثِير	NOUN	NN	Case=Acc|Definite=Def|Gender=Masc|Number=Plur	1	obj	_	LId=تَأْثِير_1
+10	الاجتماعية	اِجتِمَاعِيّ	ADJ	JJ	Case=Acc|Definite=Def|Gender=Fem|Number=Sing	9	amod	_	LId=ٱِجْتِماعِيّ_1
+11	و	وَ	CCONJ	CC	_	12	cc	_	SpaceAfter=No
+12	الثقافية	ثَقَافِيّ	ADJ	JJ	Case=Acc|Definite=Def|Gender=Fem|Number=Sing	10	conj	_	LId=ثَقافِيّ_1
+13	السلبية	سَلبِيّ	ADJ	JJ	Case=Acc|Definite=Def|Gender=Fem|Number=Sing	9	amod	_	LId=سَلْبِيّ_1
+14	ل	لِ	ADP	IN	_	15	case	_	SpaceAfter=No
+15	لحرب	حَرب	NOUN	NN	Case=Gen|Definite=Def|Gender=Fem|Number=Sing	9	nmod	_	LId=حَرْب_1
+16	على	عَلَى	ADP	IN	_	17	case	_	LId=عَلَى_1
+17	الإنسانية	إِنسانِيَّة	NOUN	NN	Case=Gen|Definite=Def|Gender=Fem|Number=Sing	9	nmod	_	LId=إِنْسانِيَّة_1
+18	ذات	ذَات	NOUN	NN	Case=Gen|Definite=Def|Gender=Fem|Number=Sing	17	appos	_	LId=ذات_1|SpaceAfter=No
+19	ها	هُوَ	PRON	PRP	Case=Gen|Gender=Fem|Number=Sing|Person=3|PronType=Prs	18	nmod	_	SpaceAfter=No
+20	.	.	PUNCT	.	_	1	punct	_	LId=._0
+
+# newdoc id = n01039
+# sent_id = n01039039
+# parallel_id = pud/n01039039
+# text = ظهرت زوجة ترامب, ميلانيا ترامب, لأول مرة في الحملة منذ مؤتمر الحزب الجمهوري في تموز.
+# original_text = ظهرت زوجة ترامب, ميلانيا ترامب, لأول مرة في الحملة منذ مؤتمر الحزب الجمهوري في تموز.
+# text_en = Trump's wife, Melania Trump, made her first appearance on the trail since the Republican convention in July.
+1	ظهرت	ظَهَر	VERB	VBC	Aspect=Perf|Gender=Fem|Number=Sing|Person=3|Tense=Past|Voice=Act	0	root	_	LId=ظَهَر-َ_1
+2	زوجة	زَوجَة	NOUN	NN	Case=Nom|Definite=Def|Gender=Fem|Number=Sing	1	nsubj	_	LId=زَوْجَة_1
+3	ترامب	ترامب	PROPN	NNP	Number=Sing	2	nmod	_	LId=ترامب_0|SpaceAfter=No
+4	,	,	PUNCT	,	_	5	punct	_	LId=,_0
+5	ميلانيا	ميلانيا	PROPN	NNP	Gender=Fem|Number=Sing	2	appos	_	LId=ميلانيا_0
+6	ترامب	ترامب	PROPN	NNP	Gender=Masc|Number=Sing	5	flat	_	LId=ترامب_0|SpaceAfter=No
+7	,	,	PUNCT	,	_	9	punct	_	LId=,_0
+8	ل	لِ	ADP	IN	_	9	case	_	SpaceAfter=No
+9	أول	أَوَّل	ADJ	JJ	Case=Gen|Definite=Ind|Gender=Masc|Number=Sing	1	obl	_	LId=أَوَّل_2
+10	مرة	مَرَّة	NOUN	NN	Case=Gen|Definite=Ind|Gender=Fem|Number=Sing	9	obl	_	LId=مَرَّة_1
+11	في	فِي	ADP	IN	_	12	case	_	LId=فِي_1
+12	الحملة	حَملَة	NOUN	NN	Case=Gen|Definite=Def|Gender=Fem|Number=Sing	1	obl	_	LId=حَمْلَة_1
+13	منذ	مُنذُ	ADP	IN	_	14	case	_	LId=مُنْذُ_1
+14	مؤتمر	مُؤتَمَر	PROPN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	1	obl	_	LId=مُؤْتَمَر_1
+15	الحزب	حِزب	PROPN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	14	nmod	_	LId=حِزْب_1
+16	الجمهوري	جُمهُورِيّ	ADJ	JJ	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	15	amod	_	LId=جُمْهُورِيّ_1|Proper=True
+17	في	فِي	ADP	IN	_	18	case	_	LId=فِي_1
+18	تموز	تَمُّوز	PROPN	NNP	Gender=Masc|Number=Sing	14	nmod	_	LId=تَمُّوز_1|SpaceAfter=No
+19	.	.	PUNCT	.	_	1	punct	_	LId=._0
+
+# newdoc id = w01111
+# sent_id = w01111093
+# parallel_id = pud/w01111093
+# text = أعلن عن إفلاس وينستون في 4 تشرين الأول 1988 ومجدداً في 19 آذار 1993.
+# original_text = أعلن عن إفلاس وينستون في 4 تشرين الأول 1988 ومجددا في 19 آذار 1993.
+# text_en = Winstone was declared bankrupt on 4 October 1988 and again on 19 March 1993.
+1	أعلن	أَعلَن	VERB	VBC	Aspect=Perf|Gender=Masc|Number=Sing|Person=3|Tense=Past|Voice=Pass	0	root	_	LId=أَعْلَن_1
+2	عن	عَن	ADP	IN	_	3	case	_	LId=عَن_1
+3	إفلاس	إِفلَاس	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	1	obl	_	LId=إِفْلاس_1
+4	وينستون	وينستون	PROPN	NNP	Gender=Masc|Number=Sing	3	nmod	_	LId=وينستون_0
+5	في	فِي	ADP	IN	_	6	case	_	LId=فِي_1
+6	4	4	NUM	CD	_	1	obl	_	LId=٤_0
+7	تشرين	تِشرِين	PROPN	NNP	Gender=Masc|Number=Sing	6	obl:tmod	_	LId=تِشْرِين_1
+8	الأول	أَوَّل	ADJ	JJ	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	7	amod	_	LId=أَوَّل_2|Proper=True
+9	1988	1988	NUM	CD	_	7	nmod	_	LId=١٩٨٨_0
+10	و	وَ	CCONJ	CC	_	13	cc	_	SpaceAfter=No
+11	مجدداً	مُجَدِّد	ADV	RB	_	13	advmod	_	LId=مُجَدِّد_1
+12	في	فِي	ADP	IN	_	13	case	_	LId=فِي_1
+13	19	19	NUM	CD	_	6	conj	_	LId=١٩_0
+14	آذار	آذار	PROPN	NNP	Gender=Masc|Number=Sing	13	obl:tmod	_	LId=آذار_1
+15	1993	1993	NUM	CD	_	14	nmod	_	LId=١٩٩٣_0|SpaceAfter=No
+16	.	.	PUNCT	.	_	1	punct	_	LId=._0
+
+# newdoc id = w02004
+# sent_id = w02004065
+# parallel_id = pud/w02004065
+# text = ثمة نظريات مختلفة حول أسباب ترك المكان.
+# original_text = ثمة نظريات مختلفة حول أسباب ترك المكان.
+# text_en = There are different theories about the reasons for leaving the place.
+1	ثمة	ثَمَّةَ	ADV	RB	_	0	root	_	LId=ثَمَّةَ_1
+2	نظريات	نَظَرِيَّة	NOUN	NN	Case=Nom|Definite=Ind|Gender=Fem|Number=Plur	1	nsubj	_	LId=نَظَرِيَّة_1
+3	مختلفة	مُختَلِف	ADJ	JJ	Case=Nom|Definite=Ind|Gender=Fem|Number=Sing	2	amod	_	LId=مُخْتَلِف_1
+4	حول	حَولَ	ADP	IN	_	5	case	_	LId=حَوْل_1
+5	أسباب	سَبَب	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Plur	2	nmod	_	LId=سَبَب_1
+6	ترك	تَرك	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	5	nmod	_	LId=تَرْك_1
+7	المكان	مَكَان	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	6	nmod	_	LId=مَكان_1|SpaceAfter=No
+8	.	.	PUNCT	.	_	1	punct	_	LId=._0
+
+# newdoc id = n03006
+# sent_id = n03006028
+# parallel_id = pud/n03006028
+# text = تعرب نقابة "فورس أوفريير" عن أسفها على أن ملاحظاتها على محتوى الدليل لم تدرج, وقالت السيدة جيلار: "لم يجر أي تشاور حقيقي".
+# original_text = تعرب نقابة "فورس أوفريير" عن أسفها على أن ملاحظاتها على محتوى الدليل لم تدرج, وقالت السيدة جيلار: "لم يجر أي تشاور حقيقي".
+# text_en = The Force Ouvrière union regrets that its remarks on the content of the guide were not included: "There wasn't really any consultation," said Ms. Gillard.
+1	تعرب	أَعرَب	VERB	VBC	Aspect=Imp|Gender=Fem|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	LId=أَعْرَب_1
+2	نقابة	نِقَابَة	NOUN	NN	Case=Nom|Definite=Def|Gender=Fem|Number=Sing	1	nsubj	_	LId=نِقابَة_1
+3	"	"	PUNCT	``	_	4	punct	_	LId="_0|SpaceAfter=No
+4	فورس	وَرس	PROPN	NNP	Number=Sing	2	nmod	_	LId=وَرْس_1
+5	أوفريير	اوفريير	PROPN	NNP	Number=Sing	4	flat	_	LId=اوفريير_0|SpaceAfter=No
+6	"	"	PUNCT	''	_	4	punct	_	LId="_0
+7	عن	عَن	ADP	IN	_	8	case	_	LId=عَن_1
+8	أسف	أَسَف	NOUN	VBG	Case=Gen|Definite=Def|Gender=Masc	1	obl	_	LId=أَسَف_1|SpaceAfter=No
+9	ها	هُوَ	PRON	PRP	Case=Gen|Gender=Fem|Number=Sing|Person=3|PronType=Prs	8	nsubj	_	_
+10	على	عَلَى	ADP	IN	_	18	case	_	LId=عَلَى_1
+11	أن	أَنَّ	SCONJ	IN	_	18	mark	_	LId=أَنَّ_1
+12	ملاحظات	مُلاحَظَة	NOUN	NN	Case=Acc|Definite=Def|Gender=Fem|Number=Plur	18	nsubj:pass	_	LId=مُلاحَظَة_2|SpaceAfter=No
+13	ها	هُوَ	PRON	PRP	Case=Gen|Gender=Fem|Number=Sing|Person=3|PronType=Prs	12	nmod	_	_
+14	على	عَلَى	ADP	IN	_	15	case	_	LId=عَلَى_1
+15	محتوى	مُحتَوَى	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	12	nmod	_	LId=مُحْتَوَى_1
+16	الدليل	دَلِيل	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	15	nmod	_	LId=دَلِيل_1
+17	لم	لَم	PART	RP	Polarity=Neg	18	advmod	_	LId=لَمْ_1
+18	تدرج	أَدرَج	VERB	VBC	Aspect=Imp|Gender=Fem|Mood=Jus|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Pass	8	xcomp	_	LId=أَدْرَج_1|SpaceAfter=No
+19	,	,	PUNCT	,	_	21	punct	_	LId=,_0
+20	و	وَ	CCONJ	CC	_	21	cc	_	SpaceAfter=No
+21	قالت	قَال	VERB	VBC	Aspect=Perf|Gender=Fem|Number=Sing|Person=3|Tense=Past|Voice=Act	1	conj	_	LId=قال-ُ_1
+22	السيدة	سَيِّدَة	NOUN	NN	Case=Nom|Definite=Def|Gender=Fem|Number=Sing	21	nsubj	_	LId=سَيِّدَة_1
+23	جيلار	جيلار	PROPN	NNP	Gender=Fem|Number=Sing	22	appos	_	LId=جيلار_0|SpaceAfter=No
+24	:	:	PUNCT	:	_	27	punct	_	LId=:_0
+25	"	"	PUNCT	``	_	27	punct	_	LId="_0|SpaceAfter=No
+26	لم	لَم	PART	RP	Polarity=Neg	27	advmod	_	LId=لَمْ_1
+27	يجر	جَرَى	VERB	VBC	Aspect=Imp|Gender=Masc|Mood=Jus|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	21	ccomp	_	LId=جَرَى-ِ_1
+28	أي	أَيّ	DET	WDT	Case=Acc|PronType=Ind	29	det	_	LId=أَيّ_1
+29	تشاور	تَشاوُر	NOUN	NN	Case=Gen|Definite=Ind|Gender=Masc|Number=Sing	27	nsubj	_	LId=تَشاوُر_1
+30	حقيقي	حَقِيقِيّ	ADJ	JJ	Case=Gen|Definite=Ind|Gender=Masc|Number=Sing	29	amod	_	LId=حَقِيقِيّ_1|SpaceAfter=No
+31	"	"	PUNCT	''	_	27	punct	_	LId="_0|SpaceAfter=No
+32	.	.	PUNCT	.	_	1	punct	_	LId=._0
+
+# newdoc id = w01023
+# sent_id = w01023120
+# parallel_id = pud/w01023120
+# text = مهما كانت القواعد, كانت المنازلات عادةً ما تنتهي بموت أحد فحلي الخيل.
+# original_text = مهما كانت القواعد, كانت المنازلات عادة ما تنتهي بموت أحد فحلي الخيل.
+# text_en = Whatever the rules were, the fights often resulted in the death of one of the stallions.
+1	مهما	مَهما	ADP	IN	_	2	mark	_	LId=مَهْما_2
+2	كانت	كَان	VERB	VBC	Aspect=Perf|Gender=Fem|Number=Sing|Person=3|Tense=Past|Voice=Act	9	advcl	_	LId=كان-ُ_1
+3	القواعد	قَاعِدَة	NOUN	NN	Case=Nom|Definite=Def|Gender=Fem|Number=Plur	2	nsubj	_	LId=قاعِدَة_2|SpaceAfter=No
+4	,	,	PUNCT	,	_	2	punct	_	LId=,_0
+5	كانت	كَان	AUX	VBC	Aspect=Perf|Gender=Fem|Number=Sing|Person=3|Tense=Past|Voice=Act	9	aux	_	LId=كان-ُ_1
+6	المنازلات	مُنازَلَة	NOUN	NN	Case=Nom|Definite=Def|Gender=Fem|Number=Plur	9	nsubj	_	LId=مُنازَلَة_1
+7	عادةً	عادَة	ADV	RB	_	9	advmod	_	LId=عادَة_1
+8	ما	مَا	PART	RP	_	9	compound:prt	_	LId=ما_1
+9	تنتهي	اِنتَهَى	VERB	VBC	Aspect=Imp|Gender=Fem|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	LId=ٱِنْتَهَى_1
+10	ب	بِ	ADP	IN	_	11	case	_	SpaceAfter=No
+11	موت	مَوت	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	9	obl	_	LId=مَوْت_1
+12	أحد	أَحَد	DET	PDT	Case=Gen|PronType=Ind	13	det	_	LId=أَحَد_1
+13	فحلي	حَلي	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Dual	11	nmod	_	LId=حَلْي_1
+14	الخيل	خَيل	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	13	nmod	_	LId=خَيْل_1|SpaceAfter=No
+15	.	.	PUNCT	.	_	9	punct	_	LId=._0
+
+# newdoc id = w04004
+# sent_id = w04004059
+# parallel_id = pud/w04004059
+# text = خلال القرن الثالث عشر, استخدم بعض الكتاب اسم بوليا للدلالة على الجزء الجنوبي من شبه الجزيرة الإيطالية.
+# original_text = خلال القرن الثالث عشر, استخدم بعض الكتاب اسم بوليا للدلالة على الجزء الجنوبي من شبه الجزيرة الإيطالية.
+# text_en = During the thirteenth century, the name Apulia was used by some authors to signify the southern part of the Italian peninsula.
+1	خلال	خِلَالَ	ADP	IN	_	2	case	_	LId=خِلال_1
+2	القرن	قَرن	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	6	obl	_	LId=قَرْن_1
+3	الثالث	ثَالِث	ADJ	JJ	Case=Gen|Definite=Def|Gender=Masc|Number=Sing|NumType=Ord	2	amod	_	Gloss=third|LId=ثالِث_1
+4	عشر	عَشَر	ADJ	JJ	Case=Gen|Definite=Ind|Gender=Masc|Number=Plur|NumType=Ord	3	flat	_	Gloss=tenth|LId=عَشَر_1|SpaceAfter=No
+5	,	,	PUNCT	,	_	2	punct	_	LId=,_0
+6	استخدم	اِستَخدَم	VERB	VBC	Aspect=Perf|Gender=Masc|Number=Sing|Person=3|Tense=Past|Voice=Act	0	root	_	LId=ٱِسْتَخْدَم_1
+7	بعض	بَعض	DET	PDT	Case=Nom|PronType=Ind	8	det	_	LId=بَعْض_1
+8	الكتاب	كاتِب	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Plur	6	nsubj	_	LId=كاتِب_1
+9	اسم	اِسم	NOUN	NN	Case=Acc|Definite=Def|Gender=Masc|Number=Sing	6	obj	_	LId=ٱِسْم_1
+10	بوليا	بَولِيّ	PROPN	NNP	Gender=Fem|Number=Sing	9	nmod	_	LId=بَوْلِيّ_1
+11	ل	لِ	ADP	IN	_	12	case	_	SpaceAfter=No
+12	لدلالة	دَلالَة	NOUN	NN	Case=Gen|Definite=Def|Gender=Fem|Number=Sing	6	obl	_	LId=دَلالَة_1
+13	على	عَلَى	ADP	IN	_	14	case	_	LId=عَلَى_1
+14	الجزء	جُزء	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	12	nmod	_	LId=جُزْء_1
+15	الجنوبي	جَنُوبِيّ	ADJ	JJ	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	14	amod	_	LId=جَنُوبِيّ_1
+16	من	مِن	ADP	IN	_	17	case	_	LId=مِن_1
+17	شبه	شِبه	PROPN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	14	nmod	_	LId=شِبْه_1
+18	الجزيرة	جَزِيرَة	PROPN	NN	Case=Gen|Definite=Def|Gender=Fem|Number=Sing	17	nmod	_	LId=جَزِيرَة_1
+19	الإيطالية	إِيطَالِيّ	ADJ	JJ	Case=Gen|Definite=Def|Gender=Fem|Number=Sing	18	amod	_	LId=إِيطالِيّ_1|Proper=True|SpaceAfter=No
+20	.	.	PUNCT	.	_	6	punct	_	LId=._0
+
+# newdoc id = w01051
+# sent_id = w01051032
+# parallel_id = pud/w01051032
+# text = خلال استعجاله للاستيلاء على قادش, ارتكب رمسيس الثاني خطأً تكتيكياً فادحاً.
+# original_text = خلال استعجاله للاستيلاء على قادش, ارتكب رمسيس الثاني خطأ تكتيكيا فادحا.
+# text_en = In his haste to capture Kadesh, Ramesses II committed a major tactical error.
+1	خلال	خِلَالَ	ADP	IN	_	2	case	_	LId=خِلال_1
+2	استعجال	اِستِعجَال	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	9	obl	_	LId=ٱِسْتِعْجال_1|SpaceAfter=No
+3	ه	هُوَ	PRON	PRP	Case=Gen|Gender=Masc|Number=Sing|Person=3|PronType=Prs	2	nmod	_	_
+4	ل	لِ	ADP	IN	_	5	case	_	SpaceAfter=No
+5	لاستيلاء	ٱِستِيلاء	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	2	nmod	_	LId=ٱِسْتِيلاء_1
+6	على	عَلَى	ADP	IN	_	7	case	_	LId=عَلَى_1
+7	قادش	قادش	PROPN	NNP	Case=Gen|Gender=Fem|Number=Sing	5	nmod	_	LId=قادش_0|SpaceAfter=No
+8	,	,	PUNCT	,	_	2	punct	_	LId=,_0
+9	ارتكب	اِرتَكَب	VERB	VBC	Aspect=Perf|Gender=Masc|Number=Sing|Person=3|Tense=Past|Voice=Act	0	root	_	LId=ٱِرْتَكَب_1
+10	رمسيس	رَمسِيس	PROPN	NNP	Case=Nom|Gender=Masc|Number=Sing	9	nsubj	_	LId=رَمْسِيس_1
+11	الثاني	ثَانِي	ADJ	JJ	Case=Nom|Definite=Def|Gender=Masc|Number=Sing	10	amod	_	LId=ثانِي_1|Proper=True
+12	خطأً	خَطَأ	NOUN	NN	Case=Acc|Definite=Ind|Gender=Masc|Number=Sing	9	obj	_	LId=خَطَأ_1
+13	تكتيكياً	تَكتِيكِيّ	ADJ	JJ	Case=Acc|Definite=Ind|Gender=Masc|Number=Sing	12	amod	_	LId=تَكْتِيكِيّ_1
+14	فادحاً	فادِح	ADJ	JJ	Case=Acc|Definite=Ind|Gender=Masc|Number=Sing	12	amod	_	LId=فادِح_1|SpaceAfter=No
+15	.	.	PUNCT	.	_	9	punct	_	LId=._0
+
+# newdoc id = w01019
+# sent_id = w01019014
+# parallel_id = pud/w01019014
+# text = مناخ الساحل مشابهٌ لمناخ الصحراء الكبرى التي تحدها من الشمال, لكن بشكلٍ أقل حدة.
+# original_text = مناخ الساحل مشابه لمناخ الصحراء الكبرى التي تحدها من الشمال, لكن بشكل أقل حدة.
+# text_en = The Sahel's climate is similar to, but less extreme than, the climate of the Sahara desert located just to the north.
+1	مناخ	مُنَاخ	NOUN	NN	Case=Nom|Definite=Def|Gender=Masc|Number=Sing	3	nsubj	_	LId=مُناخ_1
+2	الساحل	سَاحِل	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	1	nmod	_	LId=ساحِل_1
+3	مشابهٌ	مُشابِه	ADJ	VBN	Case=Nom|Definite=Ind|Gender=Masc|Number=Sing|Voice=Act	0	root	_	LId=مُشابِه_1
+4	ل	لِ	ADP	IN	_	5	case	_	SpaceAfter=No
+5	مناخ	مُنَاخ	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	3	obl	_	LId=مُناخ_1
+6	الصحراء	صَحراء	PROPN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	5	nmod	_	LId=صَحْراء_1
+7	الكبرى	أَكبَر	ADJ	JJR	Case=Gen|Definite=Def|Gender=Fem|Number=Sing	6	amod	_	LId=أَكْبَر_2|Proper=True
+8	التي	الَّذِي	PRON	REL	Case=Gen|Gender=Fem|Number=Sing|PronType=Rel	9	obj	_	LId=الَّذِي_1
+9	تحد	أَحَدّ	VERB	VBC	Aspect=Imp|Gender=Fem|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	6	acl:relcl	_	LId=حَدّ-ُ_1|SpaceAfter=No
+10	ها	هُوَ	PRON	PRP	Case=Acc|Gender=Fem|Number=Sing|Person=3|PronType=Prs	9	dep	_	_
+11	من	مِن	ADP	IN	_	12	case	_	LId=مِن_1
+12	الشمال	شَمال	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	9	obl	_	LId=شَمال_1|SpaceAfter=No
+13	,	,	PUNCT	,	_	15	punct	_	LId=,_0
+14	لكن	ل`كِنَّ	ADP	IN	_	15	mark	_	LId=لٰكِنَّ_1
+15	ب	بِ	ADP	IN	_	9	advcl	_	SpaceAfter=No
+16	شكلٍ	شَكل	NOUN	NN	Case=Gen|Definite=Ind|Gender=Masc|Number=Sing	15	obj	_	LId=شَكْل_1
+17	أقل	أَقَلّ	ADJ	JJR	Case=Gen|Definite=Ind|Gender=Masc|Number=Sing	16	amod	_	LId=أَقَلّ_2
+18	حدة	حِدَّة	NOUN	NN	Case=Gen|Definite=Ind|Gender=Fem|Number=Sing	17	obl	_	LId=حِدَّة_1|SpaceAfter=No
+19	.	.	PUNCT	.	_	3	punct	_	LId=._0
+
+# newdoc id = n01119
+# sent_id = n01119011
+# parallel_id = pud/n01119011
+# text = من وجهة نظر المخرج أن الفيلم ما هو إلا توازنٌ هشٌ بين الهتافات العائلية الصاخبة والدراما الاجتماعية القاسية.
+# original_text = من وجهة نظر المخرج أن الفيلم ما هو إلا توازن هش بين الهتافات العائلية الصاخبة والدراما الاجتماعية القاسية.
+# text_en = From the director's point of view, the film is a precarious balancing act, between cheery family hijinks and hard-hitting social drama.
+1	من	مِن	ADP	IN	_	0	root	_	LId=مِن_1
+2	وجهة	وِجهَة	NOUN	NN	Case=Gen|Definite=Def|Gender=Fem|Number=Sing	1	obj	_	LId=وِجْهَة_1
+3	نظر	نَظَر	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	2	nmod	_	LId=نَظَر_1
+4	المخرج	مُخرِج	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	3	nmod	_	LId=مُخْرِج_1
+5	أن	أَنَّ	SCONJ	IN	_	10	mark	_	LId=أَنَّ_1
+6	الفيلم	فِيلم	NOUN	NN	Case=Acc|Definite=Def|Gender=Masc|Number=Sing	10	dislocated	_	LId=فِيلْم_1
+7	ما	مَا	PART	RP	_	10	compound:prt	_	LId=ما_1
+8	هو	هُوَ	PRON	PRP	Gender=Masc|Number=Sing|Person=3|PronType=Prs	10	nsubj	_	LId=هُوَ_1
+9	إلا	إِلَّا	PART	RP	_	10	compound:prt	_	LId=إِلّا_1
+10	توازنٌ	تَوازُن	NOUN	NN	Case=Nom|Definite=Ind|Gender=Masc|Number=Sing	1	csubj	_	LId=تَوازُن_1
+11	هشٌ	هَشّ	ADJ	JJ	Case=Nom|Definite=Ind|Gender=Masc|Number=Sing	10	amod	_	LId=هَشّ_1
+12	بين	بَينَ	ADP	IN	_	13	case	_	LId=بَيْنَ_1
+13	الهتافات	هُتاف	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Plur	10	nmod	_	LId=هُتاف_1
+14	العائلية	عَائِلِيّ	ADJ	JJ	Case=Gen|Definite=Def|Gender=Fem|Number=Sing	13	amod	_	LId=عائِلِيّ_1
+15	الصاخبة	صاخِب	ADJ	JJ	Case=Gen|Definite=Def|Gender=Fem|Number=Sing	13	amod	_	LId=صاخِب_1
+16	و	وَ	CCONJ	CC	_	17	cc	_	SpaceAfter=No
+17	الدراما	دِراما	NOUN	NN	Definite=Def|Gender=Fem|Number=Sing	13	conj	_	LId=دِراما_1
+18	الاجتماعية	اِجتِمَاعِيّ	ADJ	JJ	Case=Gen|Definite=Def|Gender=Fem|Number=Sing	17	amod	_	LId=ٱِجْتِماعِيّ_1
+19	القاسية	قَاسِي	ADJ	JJ	Case=Gen|Definite=Def|Gender=Fem|Number=Sing	17	amod	_	LId=قاسِي_1|SpaceAfter=No
+20	.	.	PUNCT	.	_	1	punct	_	LId=._0
+
+# newdoc id = n01017
+# sent_id = n01017005
+# parallel_id = pud/n01017005
+# text = لكن أحد خبراء السفريات نبه إلى أن الإنترنت خلال رحلات الطيران كان لا يعول عليه وكان من المستبعد أن يؤثر على اختيار المسافرين لشركات الطيران.
+# original_text = لكن أحد خبراء السفريات نبه إلى أن الإنترنت خلال رحلات الطيران كان لا يعول عليه وكان من المستبعد أن يؤثر على اختيار المسافرين لشركات الطيران.
+# text_en = But one travel expert warned in-flight internet was often unreliable and was unlikely to influence travellers' airline choices.
+1	لكن	ل`كِنَّ	PART	RP	_	5	compound:prt	_	LId=لٰكِنَّ_1
+2	أحد	أَحَد	DET	PDT	Case=Acc|PronType=Ind	3	det	_	LId=أَحَد_1
+3	خبراء	خَبِير	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Plur	5	nsubj	_	LId=خَبِير_1
+4	السفريات	سَفَرِيَّة	NOUN	NN	Case=Gen|Definite=Def|Gender=Fem|Number=Plur	3	nmod	_	LId=سَفَرِيَّة_1
+5	نبه	نَبَّه	VERB	VBC	Aspect=Perf|Gender=Masc|Number=Sing|Person=3|Tense=Past|Voice=Act	0	root	_	LId=نَبَّه_1
+6	إلى	إِلَى	ADP	IN	_	14	case	_	LId=إِلَى_1
+7	أن	أَنَّ	SCONJ	IN	_	14	mark	_	LId=أَنَّ_1
+8	الإنترنت	إِنتِرنِت	NOUN	NN	Definite=Def|Gender=Masc|Number=Sing	14	nsubj	_	LId=إِنْتِرْنِت_1
+9	خلال	خِلَالَ	ADP	IN	_	10	case	_	LId=خِلال_1
+10	رحلات	رِحلَة	NOUN	NN	Case=Gen|Definite=Def|Gender=Fem|Number=Plur	14	obl	_	LId=رِحْلَة_1
+11	الطيران	طَيَرَان	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	10	nmod	_	LId=طَيَران_1
+12	كان	كَان	AUX	VBC	Aspect=Perf|Gender=Masc|Number=Sing|Person=3|Tense=Past|Voice=Act	14	aux	_	LId=كان-ُ_1
+13	لا	لَا	PART	RP	Polarity=Neg	14	advmod	_	LId=لا_1
+14	يعول	عَال	VERB	VBC	Aspect=Imp|Gender=Masc|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	5	xcomp	_	LId=أَعْوَل_1
+15	علي	عَلَى	ADP	IN	_	16	case	_	LId=عَلَى_1|SpaceAfter=No
+16	ه	هُوَ	PRON	PRP	Case=Gen|Gender=Masc|Number=Sing|Person=3|PronType=Prs	14	obl	_	_
+17	و	وَ	CCONJ	CC	_	18	cc	_	SpaceAfter=No
+18	كان	كَان	VERB	VBC	Aspect=Perf|Gender=Masc|Number=Sing|Person=3|Tense=Past|Voice=Act	14	conj	_	LId=كان-ُ_1
+19	من	مِن	ADP	IN	_	20	case	_	LId=مِن_1
+20	المستبعد	مُستَبعَد	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	18	obl	_	LId=مُسْتَبْعَد_1
+21	أن	أَن	ADP	IN	_	22	mark	_	LId=أَنْ_1
+22	يؤثر	أَثَّر	VERB	VBC	Aspect=Imp|Gender=Masc|Mood=Sub|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	18	csubj	_	LId=أَثَّر_1
+23	على	عَلَى	ADP	IN	_	24	case	_	LId=عَلَى_1
+24	اختيار	اِختِيَار	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	22	obl	_	LId=ٱِخْتِيار_1
+25	المسافرين	مُسَافِر	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Plur	24	nmod	_	LId=مُسافِر_1
+26	ل	لِ	ADP	IN	_	27	case	_	SpaceAfter=No
+27	شركات	شَرِكَة	NOUN	NN	Case=Gen|Definite=Def|Gender=Fem|Number=Plur	24	nmod	_	LId=شَرِكَة_1
+28	الطيران	طَيَرَان	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	27	nmod	_	LId=طَيَران_1|SpaceAfter=No
+29	.	.	PUNCT	.	_	5	punct	_	LId=._0
+
+# newdoc id = w01122
+# sent_id = w01122031
+# parallel_id = pud/w01122031
+# text = صدرت أسطوانة "أحبك جداً جداً" في آب ووصلت إلى مصاف أفضل 50 أسطوانة, وطرحت الأغنية المنفردة "أرض مهتزة" في أيلول لكن غيير كانت في الولايات المتحدة.
+# original_text = صدرت أسطوانة "أحبك جدا جدا" في آب ووصلت إلى مصاف أفضل 50 أسطوانة, وطرحت الأغنية المنفردة "أرض مهتزة" في أيلول لكن غيير كانت في الولايات المتحدة.
+# text_en = Really Really Love You was released in August and reach the top 50; "Shaky Ground", the related single, appeared in September but Geyer was already in the US.
+1	صدرت	صَدَر	VERB	VBC	Aspect=Perf|Gender=Fem|Number=Sing|Person=3|Tense=Past|Voice=Act	0	root	_	LId=صَدَر-ُ_1
+2	أسطوانة	أُسطُوانَة	NOUN	NN	Case=Nom|Definite=Def|Gender=Fem|Number=Sing	1	nsubj	_	LId=أُسْطُوانَة_1
+3	"	"	PUNCT	``	_	4	punct	_	LId="_0|SpaceAfter=No
+4	أحب	أَحَبّ	VERB	VBC	Aspect=Imp|Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	2	nmod	_	LId=أَحَبّ_1|Proper=True|SpaceAfter=No
+5	ك	هُوَ	PRON	PRP	Case=Acc|Number=Sing|Person=2|PronType=Prs	4	obj	_	Proper=True
+6	جداً	جِدًّا	ADV	RB	_	4	advmod	_	LId=جِدّ_1|Proper=True
+7	جداً	جِدًّا	ADV	RB	_	4	advmod	_	LId=جِدّ_1|Proper=True|SpaceAfter=No
+8	"	"	PUNCT	''	_	4	punct	_	LId="_0
+9	في	فِي	ADP	IN	_	10	case	_	LId=فِي_1
+10	آب	آب	PROPN	NNP	Gender=Masc|Number=Sing	1	obl	_	LId=آب_1
+11	و	وَ	CCONJ	CC	_	12	cc	_	SpaceAfter=No
+12	وصلت	وَصَل	VERB	VBC	Aspect=Perf|Gender=Fem|Number=Sing|Person=3|Tense=Past|Voice=Act	1	conj	_	LId=وَصَل-ِ_1
+13	إلى	إِلَى	ADP	IN	_	14	case	_	LId=إِلَى_1
+14	مصاف	مَصَفّ	NOUN	NN	Case=Gen|Definite=Ind|Gender=Masc|Number=Sing	12	obl	_	LId=مَصَفّ_2
+15	أفضل	أَفضَل	ADJ	JJR	Case=Gen|Definite=Ind	14	nmod	_	LId=أَفْضَل_2
+16	50	50	NUM	CD	_	17	nummod	_	LId=٥٠_0
+17	أسطوانة	أُسطُوانَة	NOUN	NN	Case=Gen|Definite=Ind|Gender=Fem|Number=Sing	15	obl	_	LId=أُسْطُوانَة_1|SpaceAfter=No
+18	,	,	PUNCT	,	_	20	punct	_	LId=,_0
+19	و	وَ	CCONJ	CC	_	20	cc	_	SpaceAfter=No
+20	طرحت	طَرَح	VERB	VBC	Aspect=Perf|Gender=Fem|Number=Sing|Person=3|Tense=Past|Voice=Pass	1	conj	_	LId=طَرَح-َ_1
+21	الأغنية	أُغنِيَة	NOUN	NN	Case=Nom|Definite=Def|Gender=Fem|Number=Sing	20	nsubj:pass	_	LId=أُغْنِيَة_1
+22	المنفردة	مُنفَرِد	ADJ	JJ	Case=Nom|Definite=Def|Gender=Fem|Number=Sing	21	amod	_	LId=مُنْفَرِد_1
+23	"	"	PUNCT	``	_	24	punct	_	LId="_0|SpaceAfter=No
+24	أرض	أَرض	PROPN	NN	Case=Nom|Definite=Ind|Gender=Fem|Number=Sing	21	appos	_	LId=أَرْض_1
+25	مهتزة	مُهتَزّ	ADJ	JJ	Case=Nom|Definite=Ind|Gender=Fem|Number=Sing	24	amod	_	LId=مُهْتَزّ_1|Proper=True|SpaceAfter=No
+26	"	"	PUNCT	''	_	24	punct	_	LId="_0
+27	في	فِي	ADP	IN	_	28	case	_	LId=فِي_1
+28	أيلول	أَيلُول	PROPN	NNP	Gender=Masc|Number=Sing	20	obl	_	LId=أَيْلُول_1
+29	لكن	ل`كِنَّ	ADP	IN	_	31	mark	_	LId=لٰكِنَّ_1
+30	غيير	غيير	PROPN	NNP	Gender=Fem|Number=Sing	31	nsubj	_	LId=غيير_0
+31	كانت	كَان	VERB	VBC	Aspect=Perf|Gender=Fem|Number=Sing|Person=3|Tense=Past|Voice=Act	20	advcl	_	LId=كان-ُ_1
+32	في	فِي	ADP	IN	_	33	case	_	LId=فِي_1
+33	الولايات	وِلايَة	PROPN	NN	Case=Gen|Definite=Def|Gender=Fem|Number=Plur	31	obl	_	LId=وِلايَة_1
+34	المتحدة	مُتَّحِد	ADJ	JJ	Case=Gen|Definite=Def|Gender=Fem|Number=Sing	33	amod	_	LId=مُتَّحِد_1|Proper=True|SpaceAfter=No
+35	.	.	PUNCT	.	_	1	punct	_	LId=._0
+
+# newdoc id = w01029
+# sent_id = w01029049
+# parallel_id = pud/w01029049
+# text = كان السكان الأصليون في الأمريكيتين يعتمدون عليه كجزءٍ أساسيٍ من علاجاتهم الطبية.
+# original_text = كان السكان الأصليون في الأمريكيتين يعتمدون عليه كجزء أساسي من علاجاتهم الطبية.
+# text_en = Native Americans across the Americas relied on it as a staple of their medical treatments.
+1	كان	كَان	AUX	VBC	Aspect=Perf|Gender=Masc|Number=Sing|Person=3|Tense=Past|Voice=Act	6	aux	_	LId=كان-ُ_1
+2	السكان	سَاكِن	NOUN	NN	Case=Nom|Definite=Def|Gender=Masc|Number=Plur	6	nsubj	_	LId=ساكِن_1
+3	الأصليون	أَصلِيّ	ADJ	JJ	Case=Nom|Definite=Def|Gender=Masc|Number=Plur	2	amod	_	LId=أَصْلِيّ_1
+4	في	فِي	ADP	IN	_	5	case	_	LId=فِي_1
+5	الأمريكيتين	أَمرِيكِيّ	PROPN	NNP	Case=Gen|Gender=Fem|Number=Dual	2	nmod	_	LId=أَمْرِيكِيّ_1
+6	يعتمدون	ٱِعتَمَد	VERB	VBC	Aspect=Imp|Gender=Masc|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	LId=ٱِعْتَمَد_1
+7	علي	عَلَى	ADP	IN	_	8	case	_	LId=عَلَى_1|SpaceAfter=No
+8	ه	هُوَ	PRON	PRP	Case=Gen|Gender=Masc|Number=Sing|Person=3|PronType=Prs	6	obl	_	_
+9	ك	كَ	ADP	IN	_	10	case	_	SpaceAfter=No
+10	جزءٍ	جُزء	NOUN	NN	Case=Gen|Definite=Ind|Gender=Masc|Number=Sing	6	obl	_	LId=جُزْء_1
+11	أساسيٍ	أَساسِيّ	ADJ	JJ	Case=Gen|Definite=Ind|Gender=Masc|Number=Sing	10	amod	_	LId=أَساسِيّ_1
+12	من	مِن	ADP	IN	_	13	case	_	LId=مِن_1
+13	علاجات	عِلاج	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Plur	10	nmod	_	LId=عِلاج_1|SpaceAfter=No
+14	هم	هُوَ	PRON	PRP	Case=Gen|Gender=Masc|Number=Plur|Person=3|PronType=Prs	13	nmod	_	_
+15	الطبية	طِبِّيّ	ADJ	JJ	Case=Gen|Definite=Def|Gender=Fem|Number=Sing	13	amod	_	LId=طِبِّيّ_1|SpaceAfter=No
+16	.	.	PUNCT	.	_	6	punct	_	LId=._0
+
+# newdoc id = n04007
+# sent_id = n04007015
+# parallel_id = pud/n04007015
+# text = كما هو موضح, القرار من اختصاص البنك المركزي الأوروبي وسيكون من غير المناسب أن يتحدث البنك باسمه عبر استبعاد إمكانية النظر في بدائل أخرى.
+# original_text = كما هو موضح, القرار من اختصاص البنك المركزي الأوروبي وسيكون من غير المناسب أن يتحدث البنك باسمه عبر استبعاد إمكانية النظر في بدائل أخرى.
+# text_en = As stated, the decision is the prerogative of the ECB and would appear inappropriate for the Bank to speak on its behalf by excluding the possibility of looking at other alternatives.
+1	كما	كَما	ADP	IN	_	3	mark	_	LId=كَما_1
+2	هو	هُوَ	PRON	PRP	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	3	nsubj	_	LId=هُوَ_1
+3	موضح	مُوَضِّح	ADJ	JJ	Case=Nom|Definite=Ind|Gender=Masc|Number=Sing	6	advcl	_	LId=مُوَضِّح_1|SpaceAfter=No
+4	,	,	PUNCT	,	_	3	punct	_	LId=,_0
+5	القرار	قَرَار	NOUN	NN	Case=Nom|Definite=Def|Gender=Masc|Number=Sing	6	nsubj	_	LId=قَرار_1
+6	من	مِن	ADP	IN	_	0	root	_	LId=مِن_1
+7	اختصاص	ٱِختِصاص	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	6	obj	_	LId=ٱِخْتِصاص_1
+8	البنك	بَنك	PROPN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	7	nmod	_	LId=بَنْك_1
+9	المركزي	مَركَزِيّ	ADJ	JJ	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	8	amod	_	LId=مَرْكَزِيّ_1|Proper=True
+10	الأوروبي	أُورُوبِيّ	ADJ	JJ	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	8	amod	_	LId=أُورُبِّيّ_1|Proper=True
+11	و	وَ	CCONJ	CC	_	13	cc	_	SpaceAfter=No
+12	س	سَ	PART	RP	_	13	compound:prt	_	SpaceAfter=No
+13	يكون	كَان	VERB	VBC	Aspect=Imp|Gender=Masc|Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Fin|Voice=Act	6	conj	_	LId=كان-ُ_1
+14	من	مِن	ADP	IN	_	16	case	_	LId=مِن_1
+15	غير	غَير	PART	RP	Polarity=Neg	16	advmod	_	LId=غَيْر_1
+16	المناسب	مُناسِب	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	13	obl	_	LId=مُناسِب_1
+17	أن	أَن	ADP	IN	_	18	mark	_	LId=أَنْ_1
+18	يتحدث	تَحَدَّث	VERB	VBC	Aspect=Imp|Gender=Masc|Mood=Sub|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	13	csubj	_	LId=تَحَدَّث_1
+19	البنك	بَنك	NOUN	NN	Case=Nom|Definite=Def|Gender=Masc|Number=Sing	18	nsubj	_	LId=بَنْك_1
+20	ب	بِ	ADP	IN	_	21	case	_	SpaceAfter=No
+21	اسم	اِسم	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	18	obl	_	LId=ٱِسْم_1|SpaceAfter=No
+22	ه	هُوَ	PRON	PRP	Case=Gen|Gender=Masc|Number=Sing|Person=3|PronType=Prs	21	nmod	_	_
+23	عبر	عَبر	ADP	IN	_	24	case	_	LId=عَبْر_1
+24	استبعاد	اِستِبعَاد	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	18	obl	_	LId=ٱِسْتِبْعاد_1
+25	إمكانية	إِمكَانِيَّة	NOUN	NN	Case=Gen|Definite=Def|Gender=Fem|Number=Sing	24	nmod	_	LId=إِمْكانِيَّة_1
+26	النظر	نَظَر	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	25	nmod	_	LId=نَظَر_1
+27	في	فِي	ADP	IN	_	28	case	_	LId=فِي_1
+28	بدائل	بَدِيل	NOUN	NN	Case=Gen|Definite=Ind|Gender=Masc|Number=Plur	26	nmod	_	LId=بَدِيل_1
+29	أخرى	آخَر	ADJ	JJ	Case=Gen|Definite=Ind|Gender=Fem|Number=Sing	28	amod	_	LId=أُخْرَى_1|SpaceAfter=No
+30	.	.	PUNCT	.	_	6	punct	_	LId=._0
+
+# newdoc id = w01005
+# sent_id = w01005021
+# parallel_id = pud/w01005021
+# text = غزت القوات الأخمينية تراقيا والمدن الإغريقية الساحلية والبايونيين.
+# original_text = غزت القوات الأخمينية تراقيا والمدن الإغريقية الساحلية والبايونيين.
+# text_en = The Achaemenid troops conquered Thrace, the coastal Greek cities, and the Paeonians.
+1	غزت	غَزا	VERB	VBC	Aspect=Perf|Gender=Fem|Number=Sing|Person=3|Tense=Past|Voice=Act	0	root	_	LId=غَزا-ُ_1
+2	القوات	قُوَّة	NOUN	NN	Case=Nom|Definite=Def|Gender=Fem|Number=Plur	1	nsubj	_	LId=قُوَّة_1
+3	الأخمينية	اخمينيه	ADJ	JJ	Case=Nom|Definite=Def|Gender=Fem|Number=Sing	2	amod	_	LId=اخمينيه_0
+4	تراقيا	راقِي	PROPN	NNP	Gender=Fem|Number=Sing	1	obj	_	LId=راقِي_1
+5	و	وَ	CCONJ	CC	_	6	cc	_	SpaceAfter=No
+6	المدن	مَدِينَة	NOUN	NN	Case=Acc|Definite=Def|Gender=Fem|Number=Plur	4	conj	_	LId=مَدِينَة_1
+7	الإغريقية	إِغرِيقِيّ	ADJ	JJ	Case=Acc|Definite=Def|Gender=Fem|Number=Sing	6	amod	_	LId=إِغْرِيقِيّ_2
+8	الساحلية	سَاحِلِيّ	ADJ	JJ	Case=Acc|Definite=Def|Gender=Fem|Number=Sing	6	amod	_	LId=ساحِلِيّ_1
+9	و	وَ	CCONJ	CC	_	10	cc	_	SpaceAfter=No
+10	البايونيين	البايونيين	NOUN	NN	Case=Acc|Definite=Def|Gender=Masc|Number=Plur	4	conj	_	LId=البايونيين_0|SpaceAfter=No
+11	.	.	PUNCT	.	_	1	punct	_	LId=._0
+
+# newdoc id = n01077
+# sent_id = n01077018
+# parallel_id = pud/n01077018
+# text = أنا أيضاً أعاني مع كلمات المرور.
+# original_text = أنا أيضا أعاني مع كلمات المرور.
+# text_en = I also struggle with passwords.
+1	أنا	هُوَ	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	3	nsubj	_	LId=أَنا_1
+2	أيضاً	أَيضًا	ADV	RB	_	3	advmod	_	LId=أَيْضاً_1
+3	أعاني	عانَى	VERB	VBC	Aspect=Imp|Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	LId=عانَى_1
+4	مع	مَعَ	ADP	IN	_	5	case	_	LId=مَع_1
+5	كلمات	كَلِمَة	NOUN	NN	Case=Gen|Definite=Def|Gender=Fem|Number=Plur	3	obl	_	LId=كَلِمَة_1
+6	المرور	مُرُور	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	5	nmod	_	LId=مُرُور_1|SpaceAfter=No
+7	.	.	PUNCT	.	_	3	punct	_	LId=._0
+
+# newdoc id = n01147
+# sent_id = n01147026
+# parallel_id = pud/n01147026
+# text = تتيح تذكرة ساق "الفورمولا 1" دخول حاملها إلى الحفل في ذات اليوم.
+# original_text = تتيح تذكرة ساق "الفورمولا 1" دخول حاملها إلى الحفل في ذات اليوم.
+# text_en = An F1 ticket grants access to the concert on the same day.
+1	تتيح	أَتَاح	VERB	VBC	Aspect=Imp|Gender=Fem|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	LId=أَتاح_1
+2	تذكرة	تَذكِرَة	NOUN	NN	Case=Nom|Definite=Def|Gender=Fem|Number=Sing	1	nsubj	_	LId=تَذْكِرَة_1
+3	ساق	سَاق	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	2	nmod	_	LId=ساق_1
+4	"	"	PUNCT	``	_	5	punct	_	LId="_0|SpaceAfter=No
+5	الفورمولا	فُورمُولا	PROPN	NN	Definite=Def|Number=Sing	3	nmod	_	LId=فُورْمُولا_1
+6	1	1	NUM	CD	_	5	nummod	_	LId=١_0|Proper=True|SpaceAfter=No
+7	"	"	PUNCT	''	_	5	punct	_	LId="_0
+8	دخول	دُخُول	NOUN	NN	Case=Acc|Definite=Def|Gender=Masc|Number=Sing	1	obj	_	LId=دُخُول_1
+9	حامل	حَامِل	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	8	nmod	_	LId=حامِل_1|SpaceAfter=No
+10	ها	هُوَ	PRON	PRP	Case=Gen|Gender=Fem|Number=Sing|Person=3|PronType=Prs	9	nmod	_	_
+11	إلى	إِلَى	ADP	IN	_	12	case	_	LId=إِلَى_1
+12	الحفل	حَفل	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	8	nmod	_	LId=حَفْل_1
+13	في	فِي	ADP	IN	_	14	case	_	LId=فِي_1
+14	ذات	ذَات	NOUN	NN	Case=Gen|Definite=Def|Gender=Fem|Number=Sing	8	nmod	_	LId=ذات_1
+15	اليوم	يَوم	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	14	nmod	_	LId=يَوْم_1|SpaceAfter=No
+16	.	.	PUNCT	.	_	1	punct	_	LId=._0
+
+# newdoc id = w01074
+# sent_id = w01074088
+# parallel_id = pud/w01074088
+# text = بالرغم من أن رواية "جين بينغ مي", التي صدرت عام 1610, تتضمن مواد سابقة, فهي تظهر النزعة نحو التكوين المستقل والاهتمام بالسيكولوجيا.
+# original_text = بالرغم من أن رواية "جين بينغ مي", التي صدرت عام 1610, تتضمن مواد سابقة, فهي تظهر النزعة نحو التكوين المستقل والاهتمام بالسيكولوجيا.
+# text_en = Jin Ping Mei, published in 1610, although incorporating earlier material, marks the trend toward independent composition and concern with psychology.
+1	ب	بِ	ADP	IN	ExtPos=ADP	17	case	_	SpaceAfter=No
+2	الرغم	رَغم	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	1	fixed	_	LId=رَغْم_1
+3	من	مِن	ADP	IN	_	1	fixed	_	LId=مِن_1
+4	أن	أَنَّ	SCONJ	IN	_	17	mark	_	LId=أَنَّ_1
+5	رواية	رِوَايَة	NOUN	NN	Case=Acc|Definite=Def|Gender=Fem|Number=Sing	17	nsubj	_	LId=رِوايَة_1
+6	"	"	PUNCT	``	_	7	punct	_	LId="_0|SpaceAfter=No
+7	جين	جِين	PROPN	NNP	Gender=Masc|Number=Sing	5	nmod	_	LId=جِين_2
+8	بينغ	بينغ	PROPN	NNP	Gender=Masc|Number=Sing	7	flat	_	LId=بينغ_0
+9	مي	مَيّ	PROPN	NNP	Gender=Masc|Number=Sing	8	flat	_	LId=مَيّ_1|SpaceAfter=No
+10	"	"	PUNCT	''	_	7	punct	_	LId="_0|SpaceAfter=No
+11	,	,	PUNCT	,	_	13	punct	_	LId=,_0
+12	التي	الَّذِي	PRON	REL	Case=Gen|Gender=Fem|Number=Sing|PronType=Rel	13	nsubj	_	LId=الَّذِي_1
+13	صدرت	صَدَر	VERB	VBC	Aspect=Perf|Gender=Fem|Number=Sing|Person=3|Tense=Past|Voice=Act	5	acl:relcl	_	LId=صَدَر-ُ_1
+14	عام	عام	ADV	RB	_	13	obl:tmod	_	LId=عام_1
+15	1610	1610	NUM	CD	Case=Gen	14	obl	_	LId=١٦١٠_0|SpaceAfter=No
+16	,	,	PUNCT	,	_	13	punct	_	LId=,_0
+17	تتضمن	تَضَمَّن	VERB	VBC	Aspect=Imp|Gender=Fem|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	23	xcomp	_	LId=تَضَمَّن_1
+18	مواد	مَادَّة	NOUN	NN	Case=Acc|Definite=Ind|Gender=Fem|Number=Plur	17	obj	_	LId=مادَّة_1
+19	سابقة	سَابِق	ADJ	JJ	Case=Acc|Definite=Ind|Gender=Fem|Number=Sing	18	amod	_	LId=سابِق_1|SpaceAfter=No
+20	,	,	PUNCT	,	_	17	punct	_	LId=,_0
+21	ف	ف	PART	RP	_	23	compound:prt	_	SpaceAfter=No
+22	هي	هُوَ	PRON	PRP	Case=Nom|Gender=Fem|Number=Sing|Person=3|PronType=Prs	23	nsubj	_	LId=هِيَ_1
+23	تظهر	أَظهَر	VERB	VBC	Aspect=Imp|Gender=Fem|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	LId=أَظْهَر_1
+24	النزعة	نَزعَة	NOUN	NN	Case=Acc|Definite=Def|Gender=Fem|Number=Sing	23	obj	_	LId=نَزْعَة_1
+25	نحو	نَحوَ	ADP	IN	_	26	case	_	LId=نَحْو_1
+26	التكوين	تَكوِين	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	24	nmod	_	LId=تَكْوِين_1
+27	المستقل	مُستَقِلّ	ADJ	JJ	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	26	amod	_	LId=مُسْتَقِلّ_1
+28	و	وَ	CCONJ	CC	_	29	cc	_	SpaceAfter=No
+29	الاهتمام	اِهتِمَام	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	26	conj	_	LId=ٱِهْتِمام_1
+30	ب	بِ	ADP	IN	_	31	case	_	SpaceAfter=No
+31	السيكولوجيا	سِيكُولُوجِيا	NOUN	NN	Definite=Def|Gender=Masc|Number=Sing	29	nmod	_	LId=سِيكُولُوجِيا_1|SpaceAfter=No
+32	.	.	PUNCT	.	_	23	punct	_	LId=._0
+
+# newdoc id = n02050
+# sent_id = n02050052
+# parallel_id = pud/n02050052
+# text = الأمر واضح: يمكن للرجال تحمل مسؤوليات أكبر في مجال منع الحمل.
+# original_text = الأمر واضح: يمكن للرجال تحمل مسؤوليات أكبر في مجال منع الحمل.
+# text_en = It's clear: Men could have more responsibility in matters of contraception.
+1	الأمر	أَمر	NOUN	NN	Case=Nom|Definite=Def|Gender=Masc|Number=Sing	2	nsubj	_	LId=أَمْر_1
+2	واضح	وَاضِح	ADJ	JJ	Case=Nom|Definite=Ind|Gender=Masc|Number=Sing	0	root	_	LId=واضِح_1|SpaceAfter=No
+3	:	:	PUNCT	:	_	4	punct	_	LId=:_0
+4	يمكن	أَمكَن	VERB	VBC	Aspect=Imp|Gender=Masc|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	2	parataxis	_	LId=أَمْكَن_1
+5	ل	لِ	ADP	IN	_	6	case	_	SpaceAfter=No
+6	لرجال	رَجُل	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Plur	4	obl	_	LId=رَجُل_1
+7	تحمل	تَحَمُّل	NOUN	NN	Case=Nom|Definite=Ind|Gender=Masc|Number=Sing	4	nsubj	_	LId=حَمَل-ِ_1
+8	مسؤوليات	مَسؤُولِيَّة	NOUN	NN	Case=Gen|Definite=Ind|Gender=Fem|Number=Plur	7	nmod	_	LId=مَسْؤُولِيَّة_1
+9	أكبر	أَكبَر	ADJ	JJR	Case=Gen|Definite=Ind|Gender=Masc|Number=Sing	8	amod	_	LId=أَكْبَر_2
+10	في	فِي	ADP	IN	_	11	case	_	LId=فِي_1
+11	مجال	مَجَال	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	8	nmod	_	LId=مَجال_1
+12	منع	مَنع	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	11	nmod	_	LId=مَنْع_1
+13	الحمل	حَمَل	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	12	nmod	_	LId=حَمْل_1|SpaceAfter=No
+14	.	.	PUNCT	.	_	2	punct	_	LId=._0
+
+# newdoc id = w01085
+# sent_id = w01085007
+# parallel_id = pud/w01085007
+# text = حررت الولايات المتحدة كوبا (بعد احتلالها من قبل الجيش الأمريكي).
+# original_text = حررت الولايات المتحدة كوبا (بعد احتلالها من قبل الجيش الأمريكي).
+# text_en = The United States freed Cuba (after an occupation by the U.S. Army).
+1	حررت	حَرَّر	VERB	VBC	Aspect=Perf|Gender=Fem|Number=Sing|Person=3|Tense=Past|Voice=Act	0	root	_	LId=حَرَّر_1
+2	الولايات	وِلايَة	PROPN	NN	Case=Nom|Definite=Def|Gender=Fem|Number=Plur	1	nsubj	_	LId=وِلايَة_1
+3	المتحدة	مُتَّحِد	ADJ	JJ	Case=Nom|Definite=Def|Gender=Fem|Number=Sing	2	amod	_	LId=مُتَّحِد_1|Proper=True
+4	كوبا	كُوبا	PROPN	NNP	Gender=Fem|Number=Sing	1	obj	_	LId=كُوبا_1
+5	(	(	PUNCT	(	_	7	punct	_	LId=(_0|SpaceAfter=No
+6	بعد	بَعدَ	ADP	IN	_	7	case	_	LId=بَعْد_1
+7	احتلال	اِحتِلَال	NOUN	VBG	Case=Gen|Definite=Def|Gender=Masc	1	obl	_	LId=ٱِحْتِلال_1|SpaceAfter=No
+8	ها	هُوَ	PRON	PRP	Case=Gen|Gender=Fem|Number=Sing|Person=3|PronType=Prs	7	obj	_	_
+9	من	مِن	ADP	IN	ExtPos=ADP	11	case	_	LId=مِن_1
+10	قبل	قَبلَ	ADP	IN	_	9	fixed	_	LId=قِبَل_1
+11	الجيش	جَيش	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	7	nmod	_	LId=جَيْش_1
+12	الأمريكي	أَمرِيكِيّ	ADJ	JJ	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	11	amod	_	LId=أَمْرِيكِيّ_1|SpaceAfter=No
+13	)	)	PUNCT	)	_	7	punct	_	LId=)_0|SpaceAfter=No
+14	.	.	PUNCT	.	_	1	punct	_	LId=._0
+
+# newdoc id = w01127
+# sent_id = w01127071
+# parallel_id = pud/w01127071
+# text = كان ألبومها "وايلد وست" عام 1981 أحد أكثر ألبوماتها مبيعاً.
+# original_text = كان ألبومها "وايلد وست" عام 1981 أحد أكثر ألبوماتها مبيعا.
+# text_en = Her 1981 album Wild West was one of her biggest sellers.
+1	كان	كَان	AUX	VBC	Aspect=Perf|Gender=Masc|Number=Sing|Person=3|Tense=Past|Voice=Act	11	cop	_	LId=كان-ُ_1
+2	ألبوم	أَلبُوم	NOUN	NN	Case=Nom|Definite=Def|Gender=Masc|Number=Sing	11	nsubj	_	LId=أَلْبُوم_1|SpaceAfter=No
+3	ها	هُوَ	PRON	PRP	Case=Gen|Gender=Fem|Number=Sing|Person=3|PronType=Prs	2	nmod	_	_
+4	"	"	PUNCT	``	_	6	punct	_	LId="_0|SpaceAfter=No
+5	وايلد	ايلد	ADJ	JJ	Definite=Ind|Number=Sing	6	amod	_	LId=ايلد_0|Proper=True
+6	وست	سِتّ	PROPN	NN	Definite=Ind|Number=Sing	2	appos	_	LId=سِتّ_1|SpaceAfter=No
+7	"	"	PUNCT	''	_	6	punct	_	LId="_0
+8	عام	عام	ADV	RB	_	11	obl:tmod	_	LId=عام_1
+9	1981	1981	NUM	CD	Case=Gen	8	obl	_	LId=١٩٨١_0
+10	أحد	أَحَد	DET	PDT	Case=Acc|PronType=Ind	11	det	_	LId=أَحَد_1
+11	أكثر	أَكثَر	ADJ	JJR	Case=Gen|Definite=Def	0	root	_	LId=أَكْثَر_2
+12	ألبومات	أَلبُوم	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Plur	11	obl	_	LId=أَلْبُوم_1|SpaceAfter=No
+13	ها	هُوَ	PRON	PRP	Case=Gen|Gender=Fem|Number=Sing|Person=3|PronType=Prs	12	nmod	_	_
+14	مبيعاً	مَبِيع	NOUN	NN	Case=Acc|Definite=Ind|Gender=Masc|Number=Sing	11	obl	_	LId=مَبِيع_1|SpaceAfter=No
+15	.	.	PUNCT	.	_	11	punct	_	LId=._0
+
+# newdoc id = n01092
+# sent_id = n01092040
+# parallel_id = pud/n01092040
+# text = نقل عنه قوله: "إننا ندأب على التفكير بالسبل المتاحة للحد من الدعاوى القضائية لتقتصر فقط على أولئك الذين لديهم مكانة فعلية في أي مشروع".
+# original_text = نقل عنه قوله: "إننا ندأب على التفكير بالسبل المتاحة للحد من الدعاوى القضائية لتقتصر فقط على أولئك الذين لديهم مكانة فعلية في أي مشروع".
+# text_en = “We are actively thinking of possible ways to limit the scope of litigation to only those with a real standing in a project,” he was quoted as saying.
+1	نقل	نَقَل	VERB	VBC	Aspect=Perf|Gender=Masc|Number=Sing|Person=3|Tense=Past|Voice=Pass	0	root	_	LId=نَقَل-ُ_1
+2	عن	عَن	ADP	IN	_	3	case	_	LId=عَن_1|SpaceAfter=No
+3	ه	هُوَ	PRON	PRP	Case=Gen|Gender=Masc|Number=Sing|Person=3|PronType=Prs	1	obl	_	_
+4	قول	قَول	NOUN	NN	Case=Nom|Definite=Def|Gender=Masc|Number=Sing	1	nsubj:pass	_	LId=قَوْل_1|SpaceAfter=No
+5	ه	هُوَ	PRON	PRP	Case=Gen|Gender=Masc|Number=Sing|Person=3|PronType=Prs	4	nmod	_	SpaceAfter=No
+6	:	:	PUNCT	:	_	10	punct	_	LId=:_0
+7	"	"	PUNCT	``	_	10	punct	_	LId="_0|SpaceAfter=No
+8	إن	إِنَّ	ADP	IN	_	10	mark	_	LId=إِنَّ_1|SpaceAfter=No
+9	نا	هُوَ	PRON	PRP	Case=Acc|Number=Plur|Person=1|PronType=Prs	10	nsubj	_	_
+10	ندأب	دَأَب	VERB	VBC	Aspect=Imp|Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	4	ccomp	_	LId=دَأَب-َ_1
+11	على	عَلَى	ADP	IN	_	12	case	_	LId=عَلَى_1
+12	التفكير	تَفكِير	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	10	obl	_	LId=تَفْكِير_1
+13	ب	بِ	ADP	IN	_	14	case	_	SpaceAfter=No
+14	السبل	سَبِيل	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Plur	12	nmod	_	LId=سَبِيل_1
+15	المتاحة	مُتَاح	ADJ	VBN	Case=Gen|Definite=Def|Gender=Fem|Number=Sing|VerbForm=Part|Voice=Pass	14	ccomp	_	LId=مُتاح_1
+16	ل	لِ	ADP	IN	_	17	case	_	SpaceAfter=No
+17	لحد	حَدّ	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	15	obl	_	LId=حَدّ_1
+18	من	مِن	ADP	IN	_	19	case	_	LId=مِن_1
+19	الدعاوى	دَعوَى	NOUN	NN	Case=Gen|Definite=Def|Gender=Fem|Number=Plur	17	nmod	_	LId=دَعْوَى_1
+20	القضائية	قَضَائِيّ	ADJ	JJ	Case=Gen|Definite=Def|Gender=Fem|Number=Sing	19	amod	_	LId=قَضائِيّ_1
+21	ل	لِ	ADP	IN	_	22	mark	_	SpaceAfter=No
+22	تقتصر	اِقتَصَر	VERB	VBC	Aspect=Imp|Gender=Fem|Mood=Sub|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	10	advcl	_	LId=ٱِقْتَصَر_1
+23	فقط	فَقَط	ADV	RB	_	22	advmod	_	LId=فَقَط_1
+24	على	عَلَى	ADP	IN	_	25	case	_	LId=عَلَى_1
+25	أولئك	أُولائِكَ	PRON	PDEM	Case=Gen|Gender=Masc|Number=Plur|PronType=Dem	22	obl	_	LId=أُولائِكَ_1
+26	الذين	الَّذِي	PRON	REL	Case=Gen|Gender=Masc|Number=Plur|PronType=Int	27	obj	_	LId=الَّذِي_1
+27	لدي	لَدَى	ADP	IN	_	25	acl:relcl	_	LId=لَدَى_1|SpaceAfter=No
+28	هم	هُوَ	PRON	PRP	Case=Gen|Gender=Masc|Number=Plur|Person=3|PronType=Prs	27	nmod	_	_
+29	مكانة	مَكَانَة	NOUN	NN	Case=Nom|Definite=Ind|Gender=Fem|Number=Sing	27	nsubj	_	LId=مَكانَة_1
+30	فعلية	فِعلِيّ	ADJ	JJ	Case=Nom|Definite=Ind|Gender=Fem|Number=Sing	29	amod	_	LId=فِعْلِيّ_1
+31	في	فِي	ADP	IN	_	33	case	_	LId=فِي_1
+32	أي	أَيّ	DET	WDT	Case=Gen|PronType=Ind	33	det	_	LId=أَيّ_1
+33	مشروع	مَشرُوع	NOUN	NN	Case=Gen|Definite=Ind|Gender=Masc|Number=Sing	29	nmod	_	LId=مَشْرُوع_1|SpaceAfter=No
+34	"	"	PUNCT	''	_	10	punct	_	LId="_0|SpaceAfter=No
+35	.	.	PUNCT	.	_	1	punct	_	LId=._0
+
+# newdoc id = n01096
+# sent_id = n01096040
+# parallel_id = pud/n01096040
+# text = لكن يمكنهم على الأقل وضع شراك خادعة للردع والتشويش, وهذا مفهومٌ يعرف باسم "الدفاع النشط".
+# original_text = لكن يمكنهم على الأقل وضع شراك خادعة للردع والتشويش, وهذا مفهوم يعرف باسم "الدفاع النشط".
+# text_en = But they can at least lay booby-traps to confuse and deter – a concept known as “active defence”.
+1	لكن	ل`كِنَّ	PART	RP	_	2	compound:prt	_	LId=لٰكِنَّ_1
+2	يمكن	أَمكَن	VERB	VBC	Aspect=Imp|Gender=Masc|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	LId=أَمْكَن_1|SpaceAfter=No
+3	هم	هُوَ	PRON	PRP	Case=Acc|Gender=Masc|Number=Plur|Person=3|PronType=Prs	2	obj	_	_
+4	على	عَلَى	ADP	IN	_	5	case	_	LId=عَلَى_1
+5	الأقل	أَقَلّ	ADJ	JJR	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	2	obl	_	LId=أَقَلّ_2
+6	وضع	وَضع	NOUN	NN	Case=Nom|Definite=Ind|Gender=Masc|Number=Sing	2	nsubj	_	LId=وَضْع_1
+7	شراك	شِرَى	NOUN	NN	Case=Gen|Definite=Ind|Gender=Fem|Number=Plur	6	nmod	_	LId=شِرَى_1
+8	خادعة	خادِع	ADJ	JJ	Case=Gen|Definite=Ind|Gender=Fem|Number=Sing	7	amod	_	LId=خادِع_1
+9	ل	لِ	ADP	IN	_	10	case	_	SpaceAfter=No
+10	لردع	رَدع	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	7	nmod	_	LId=رَدْع_1
+11	و	وَ	CCONJ	CC	_	12	cc	_	SpaceAfter=No
+12	التشويش	تَشوِيش	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	10	conj	_	LId=تَشْوِيش_1|SpaceAfter=No
+13	,	,	PUNCT	,	_	17	punct	_	LId=,_0
+14	و	وَ	CCONJ	CC	_	17	cc	_	SpaceAfter=No
+15	هذا	ه`ذا	PRON	PDEM	Case=Nom|Gender=Masc|Number=Sing|PronType=Dem	16	det	_	LId=هٰذا_1
+16	مفهومٌ	مَفهُوم	NOUN	NN	Case=Nom|Definite=Ind|Gender=Masc|Number=Sing	17	nsubj:pass	_	LId=مَفْهُوم_2
+17	يعرف	عَرَف	VERB	VBC	Aspect=Imp|Gender=Masc|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Pass	2	conj	_	LId=عَرَف-ِ_1
+18	ب	بِ	ADP	IN	_	19	case	_	SpaceAfter=No
+19	اسم	اِسم	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	17	obl	_	LId=ٱِسْم_1
+20	"	"	PUNCT	``	_	21	punct	_	LId="_0|SpaceAfter=No
+21	الدفاع	دِفَاع	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	19	nmod	_	LId=دِفاع_1
+22	النشط	نَشِط	ADJ	JJ	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	21	amod	_	LId=نَشِط_1|SpaceAfter=No
+23	"	"	PUNCT	''	_	21	punct	_	LId="_0|SpaceAfter=No
+24	.	.	PUNCT	.	_	2	punct	_	LId=._0
+
+# newdoc id = n01003
+# sent_id = n01003013
+# parallel_id = pud/n01003013
+# text = لربما كان الزي الواجب ارتداؤه خانقاً زيادة عن اللزوم.
+# original_text = لربما كان الزي الواجب ارتداؤه خانقا زيادة عن اللزوم.
+# text_en = Maybe the dress code was too stuffy.
+1	ل	ل	PART	RP	_	8	compound:prt	_	SpaceAfter=No
+2	ربما	ربما	ADV	RB	_	8	advmod	_	LId=ربما_0
+3	كان	كَان	AUX	VBC	Aspect=Perf|Gender=Masc|Number=Sing|Person=3|Tense=Past|Voice=Act	8	cop	_	LId=كان-ُ_1
+4	الزي	زِيّ	NOUN	NN	Case=Nom|Definite=Def|Gender=Masc|Number=Sing	8	nsubj	_	LId=زِيّ_1
+5	الواجب	وَاجِب	ADJ	VBN	Case=Nom|Definite=Def|Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	4	ccomp	_	LId=واجِب_2
+6	ارتداؤ	ٱِرتِداء	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	5	nsubj	_	LId=ٱِرْتِداء_1|SpaceAfter=No
+7	ه	هُوَ	PRON	PRP	Case=Gen|Gender=Masc|Number=Sing|Person=3|PronType=Prs	6	nmod	_	_
+8	خانقاً	خانِق	ADJ	JJ	Case=Acc|Definite=Ind|Gender=Masc|Number=Sing	0	root	_	LId=خانِق_2
+9	زيادة	زِيَادَة	NOUN	VBG	Case=Acc|Definite=Ind|Gender=Fem	8	advcl	_	LId=زِيادَة_1
+10	عن	عَن	ADP	IN	_	11	case	_	LId=عَن_1
+11	اللزوم	لُزُوم	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	9	obl	_	LId=لُزُوم_1|SpaceAfter=No
+12	.	.	PUNCT	.	_	8	punct	_	LId=._0
+
+# newdoc id = n01138
+# sent_id = n01138007
+# parallel_id = pud/n01138007
+# text = كأحد أهم رجال نيغان (جيفري دين مورغان), لديه حرية التصرف في أمورٍ معينة.
+# original_text = كأحد أهم رجال نيغان (جيفري دين مورغان), لديه حرية التصرف في أمور معينة.
+# text_en = As one of Negan's (Jeffrey Dean Morgan) top guys, he's afforded certain freedoms.
+1	ك	كَ	ADP	IN	_	3	case	_	SpaceAfter=No
+2	أحد	أَحَد	DET	PDT	Case=Gen|PronType=Ind	3	det	_	LId=أَحَد_1
+3	أهم	أَهَمّ	ADJ	JJR	Case=Gen|Definite=Def	12	nmod	_	LId=أَهَمّ_2
+4	رجال	رَجُل	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Plur	3	obl	_	LId=رَجُل_1
+5	نيغان	نيغان	PROPN	NNP	Gender=Masc|Number=Sing	4	nmod	_	LId=نيغان_0
+6	(	(	PUNCT	(	_	7	punct	_	LId=(_0|SpaceAfter=No
+7	جيفري	جِيفرِي	PROPN	NNP	Gender=Masc|Number=Sing	5	appos	_	LId=جِيفْرِي_1
+8	دين	دِين	PROPN	NNP	Gender=Masc|Number=Sing	7	flat	_	LId=دِين_2
+9	مورغان	مورغان	PROPN	NNP	Gender=Masc|Number=Sing	8	flat	_	LId=مورغان_0|SpaceAfter=No
+10	)	)	PUNCT	)	_	7	punct	_	LId=)_0|SpaceAfter=No
+11	,	,	PUNCT	,	_	3	punct	_	LId=,_0
+12	لدي	لَدَى	ADP	IN	_	0	root	_	LId=لَدَى_1|SpaceAfter=No
+13	ه	هُوَ	PRON	PRP	Case=Gen|Gender=Masc|Number=Sing|Person=3|PronType=Prs	12	obj	_	_
+14	حرية	حُرِّيَّة	NOUN	NN	Case=Nom|Definite=Def|Gender=Fem|Number=Sing	12	nsubj	_	LId=حُرِّيَّة_1
+15	التصرف	تَصَرُّف	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	14	nmod	_	LId=تَصَرُّف_1
+16	في	فِي	ADP	IN	_	17	case	_	LId=فِي_1
+17	أمورٍ	أَمر	NOUN	NN	Case=Gen|Definite=Ind|Gender=Masc|Number=Plur	15	nmod	_	LId=أَمْر_1
+18	معينة	مُعَيَّن	ADJ	JJ	Case=Gen|Definite=Ind|Gender=Fem|Number=Sing	17	amod	_	LId=مُعَيَّن_1|SpaceAfter=No
+19	.	.	PUNCT	.	_	12	punct	_	LId=._0
+
+# newdoc id = w01040
+# sent_id = w01040102
+# parallel_id = pud/w01040102
+# text = مع بدء هبوب رياحٍ متواصلة, تبدأ الجزيئات الدقيقة الموجودة في الجزء الظاهر من الأرض بالاهتزاز.
+# original_text = مع بدء هبوب رياح متواصلة, تبدأ الجزيئات الدقيقة الموجودة في الجزء الظاهر من الأرض بالاهتزاز.
+# text_en = As a steady wind begins to blow, fine particles lying on the exposed ground begin to vibrate.
+1	مع	مَعَ	ADP	IN	_	2	case	_	LId=مَع_1
+2	بدء	بَدء	NOUN	NN	Case=Gen|Definite=Ind|Gender=Masc|Number=Sing	7	obl	_	LId=بَدْء_1
+3	هبوب	هُبُوب	NOUN	NN	Case=Gen|Definite=Ind|Gender=Masc|Number=Sing	2	nmod	_	LId=هُبُوب_1
+4	رياحٍ	رِيح	NOUN	NN	Case=Gen|Definite=Ind|Gender=Fem|Number=Plur	3	nmod	_	LId=رِيح_1
+5	متواصلة	مُتَوَاصِل	ADJ	JJ	Case=Gen|Definite=Ind|Gender=Fem|Number=Sing	4	amod	_	LId=مُتَواصِل_1|SpaceAfter=No
+6	,	,	PUNCT	,	_	2	punct	_	LId=,_0
+7	تبدأ	بَدَأ	VERB	VBC	Aspect=Imp|Gender=Fem|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	LId=بَدَأ-َ_1
+8	الجزيئات	جُزَيء	NOUN	NN	Case=Nom|Definite=Def|Gender=Masc|Number=Plur	7	nsubj	_	LId=جُزَيْء_1
+9	الدقيقة	دَقِيق	ADJ	JJ	Case=Nom|Definite=Def|Gender=Fem|Number=Sing	8	amod	_	LId=دَقِيقَة_1
+10	الموجودة	مَوجُود	ADJ	VBN	Case=Nom|Definite=Def|Gender=Fem|Number=Sing|VerbForm=Part|Voice=Pass	8	ccomp	_	LId=مَوْجُود_1
+11	في	فِي	ADP	IN	_	12	case	_	LId=فِي_1
+12	الجزء	جُزء	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	10	obl	_	LId=جُزْء_1
+13	الظاهر	ظاهِر	NOUN	VBN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	12	acl	_	LId=ظاهِر_1
+14	من	مِن	ADP	IN	_	15	case	_	LId=مِن_1
+15	الأرض	أَرض	NOUN	NN	Case=Gen|Definite=Def|Gender=Fem|Number=Sing	13	obl	_	LId=أَرْض_1
+16	ب	بِ	ADP	IN	_	17	case	_	SpaceAfter=No
+17	الاهتزاز	ٱِهتِزاز	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	7	obl	_	LId=ٱِهْتِزاز_1|SpaceAfter=No
+18	.	.	PUNCT	.	_	7	punct	_	LId=._0
+
+# newdoc id = w01050
+# sent_id = w01050067
+# parallel_id = pud/w01050067
+# text = مع سقوط سلالة تشينغ عام 1911, أعلنت منغوليا تحت حكم بوغد خان استقلالها.
+# original_text = مع سقوط سلالة تشينغ عام 1911, أعلنت منغوليا تحت حكم بوغد خان استقلالها.
+# text_en = With the fall of the Qing dynasty in 1911, Mongolia under the Bogd Khaan declared independence.
+1	مع	مَعَ	ADP	IN	_	2	case	_	LId=مَع_1
+2	سقوط	سُقُوط	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	8	obl	_	LId=سُقُوط_1
+3	سلالة	سُلَالَة	NOUN	NN	Case=Gen|Definite=Def|Gender=Fem|Number=Sing	2	nmod	_	LId=سُلالَة_1
+4	تشينغ	تشينغ	PROPN	NNP	Gender=Masc|Number=Sing	3	nmod	_	LId=تشينغ_0
+5	عام	عام	ADV	RB	_	2	nmod	_	LId=عام_1
+6	1911	1911	NUM	CD	Case=Gen	5	obl	_	LId=١٩١١_0|SpaceAfter=No
+7	,	,	PUNCT	,	_	2	punct	_	LId=,_0
+8	أعلنت	أَعلَن	VERB	VBC	Aspect=Perf|Gender=Fem|Number=Sing|Person=3|Tense=Past|Voice=Act	0	root	_	LId=أَعْلَن_1
+9	منغوليا	مُنغُولِيا	PROPN	NNP	Gender=Fem|Number=Sing	8	nsubj	_	LId=مُنْغُولِيا_1
+10	تحت	تَحتَ	ADP	IN	_	11	case	_	LId=تَحْتَ_1
+11	حكم	حُكم	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	8	obl	_	LId=حُكْم_1
+12	بوغد	وَغد	PROPN	NNP	Case=Gen|Gender=Masc|Number=Sing	11	nmod	_	LId=وَغْد_1
+13	خان	خان	PROPN	NNP	Case=Gen|Gender=Masc|Number=Sing	12	nmod	_	LId=خان_1
+14	استقلال	اِستِقلَال	NOUN	NN	Case=Acc|Definite=Def|Gender=Masc|Number=Sing	8	obj	_	LId=ٱِسْتِقْلال_1|SpaceAfter=No
+15	ها	هُوَ	PRON	PRP	Case=Gen|Gender=Fem|Number=Sing|Person=3|PronType=Prs	14	nmod	_	SpaceAfter=No
+16	.	.	PUNCT	.	_	8	punct	_	LId=._0
+
+# newdoc id = w01141
+# sent_id = w01141137
+# parallel_id = pud/w01141137
+# text = تعرضت بوشار لخسارة صادمة بثلاث مجموعات.
+# original_text = تعرضت بوشار لخسارة صادمة بثلاث مجموعات.
+# text_en = Bouchard suffered a shocking three-set loss.
+1	تعرضت	تَعَرَّض	VERB	VBC	Aspect=Perf|Gender=Fem|Number=Sing|Person=3|Tense=Past|Voice=Act	0	root	_	LId=تَعَرَّض_1
+2	بوشار	بوشار	PROPN	NNP	Gender=Masc|Number=Sing	1	nsubj	_	LId=بوشار_0
+3	ل	لِ	ADP	IN	_	4	case	_	SpaceAfter=No
+4	خسارة	خَسَارَة	NOUN	NN	Case=Gen|Definite=Ind|Gender=Fem|Number=Sing	1	obl	_	LId=خَسارَة_1
+5	صادمة	صادِم	ADJ	JJ	Case=Gen|Definite=Ind|Gender=Fem|Number=Sing	4	amod	_	LId=صادِم_1
+6	ب	بِ	ADP	IN	_	8	case	_	SpaceAfter=No
+7	ثلاث	ثلاث	NUM	CD	Case=Gen|Gender=Masc|Number=Plur	8	nummod	_	LId=ثَلاث_1
+8	مجموعات	مَجمُوعَة	NOUN	NN	Case=Gen|Definite=Ind|Gender=Fem|Number=Plur	4	nmod	_	LId=مَجْمُوعَة_1|SpaceAfter=No
+9	.	.	PUNCT	.	_	1	punct	_	LId=._0
+
+# newdoc id = n01119
+# sent_id = n01119017
+# parallel_id = pud/n01119017
+# text = وطبعاً هناك بوب, وهو مصدرٌ دائمٌ للترفيه.
+# original_text = وطبعا هناك بوب, وهو مصدر دائم للترفيه.
+# text_en = And, of course, there's Bob, a constant source of entertainment.
+1	و	و	CCONJ	RP	_	3	cc	_	SpaceAfter=No
+2	طبعاً	طَبع	ADV	RB	_	3	advmod	_	LId=طَبْع_1
+3	هناك	هُنَاكَ	ADV	RB	_	0	root	_	LId=هُناكَ_1
+4	بوب	بُوب	PROPN	NNP	_	3	nsubj	_	LId=بُوب_1|SpaceAfter=No
+5	,	,	PUNCT	,	_	8	punct	_	LId=,_0
+6	و	و	CCONJ	RP	_	8	cc	_	SpaceAfter=No
+7	هو	هُوَ	PRON	PRP	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	8	nsubj	_	LId=هُوَ_1
+8	مصدرٌ	مَصدَر	NOUN	NN	Case=Nom|Definite=Ind|Gender=Masc|Number=Sing	4	advcl	_	LId=مَصْدَر_1
+9	دائمٌ	دائِم	ADJ	JJ	Case=Nom|Definite=Ind|Gender=Masc|Number=Sing	8	amod	_	LId=دائِم_1
+10	ل	لِ	ADP	IN	_	11	case	_	SpaceAfter=No
+11	لترفيه	تَرفِيه	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	8	nmod	_	LId=تَرْفِيه_1|SpaceAfter=No
+12	.	.	PUNCT	.	_	3	punct	_	LId=._0
+
+# newdoc id = n04007
+# sent_id = n04007023
+# parallel_id = pud/n04007023
+# text = سوف يخضع للتقييم.
+# original_text = سوف يخضع للتقييم.
+# text_en = It will go for assessment.
+1	سوف	سَوفَ	PART	RP	_	2	compound:prt	_	LId=سَوْفَ_1
+2	يخضع	خَضَع	VERB	VBC	Aspect=Imp|Gender=Masc|Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Fin|Voice=Act	0	root	_	LId=خَضَع-َ_1
+3	ل	لِ	ADP	IN	_	4	case	_	SpaceAfter=No
+4	لتقييم	تَقيِيم	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	2	obl	_	LId=تَقْيِيم_1|SpaceAfter=No
+5	.	.	PUNCT	.	_	2	punct	_	LId=._0
+
+# newdoc id = w02006
+# sent_id = w02006036
+# parallel_id = pud/w02006036
+# text = منذ الستينيات, يشهد اقتصاد المدينة انخفاضاً حاداً.
+# original_text = منذ الستينيات, يشهد اقتصاد المدينة انخفاضا حادا.
+# text_en = Since the 1960s, the city's economy has been in steep decline.
+1	منذ	مُنذُ	ADP	IN	_	2	case	_	LId=مُنْذُ_1
+2	الستينيات	سِتِّينِيّ	NOUN	NN	Case=Gen|Definite=Def|Gender=Fem|Number=Plur	4	obl	_	LId=سِتِّينِيّ_1|SpaceAfter=No
+3	,	,	PUNCT	,	_	2	punct	_	LId=,_0
+4	يشهد	شَهِد	VERB	VBC	Aspect=Imp|Gender=Masc|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	LId=شَهِد-َ_1
+5	اقتصاد	اِقتِصَاد	NOUN	NN	Case=Nom|Definite=Def|Gender=Masc|Number=Sing	4	nsubj	_	LId=ٱِقْتِصاد_1
+6	المدينة	مَدِينَة	NOUN	NN	Case=Gen|Definite=Def|Gender=Fem|Number=Sing	5	nmod	_	LId=مَدِينَة_1
+7	انخفاضاً	اِنخِفَاض	NOUN	NN	Case=Acc|Definite=Ind|Gender=Masc|Number=Sing	4	obj	_	LId=ٱِنْخِفاض_1
+8	حاداً	حَادّ	ADJ	JJ	Case=Acc|Definite=Ind|Gender=Masc|Number=Sing	7	amod	_	LId=حادّ_2|SpaceAfter=No
+9	.	.	PUNCT	.	_	4	punct	_	LId=._0
+
+# newdoc id = w01144
+# sent_id = w01144031
+# parallel_id = pud/w01144031
+# text = قرر ألا يسعى إلى فترة ثالثة في الدورة الانتخابية التالية.
+# original_text = قرر ألا يسعى إلى فترة ثالثة في الدورة الانتخابية التالية.
+# text_en = He chose not to seek a third term in the following election cycle.
+1	قرر	قَرَّر	VERB	VBC	Aspect=Perf|Gender=Masc|Number=Sing|Person=3|Tense=Past|Voice=Act	0	root	_	LId=قَرَّر_1
+2	أ	أَنَّ	SCONJ	IN	_	4	mark	_	LId=أَنَّ_1|SpaceAfter=No
+3	لا	لَا	PART	RP	Polarity=Neg	4	advmod	_	_
+4	يسعى	سَعَى	VERB	VBC	Aspect=Imp|Gender=Masc|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	1	xcomp	_	LId=سَعَى-َ_1
+5	إلى	إِلَى	ADP	IN	_	6	case	_	LId=إِلَى_1
+6	فترة	فَترَة	NOUN	NN	Case=Gen|Definite=Ind|Gender=Fem|Number=Sing	4	obl	_	LId=فَتْرَة_1
+7	ثالثة	ثَالِث	ADJ	JJ	Case=Gen|Definite=Ind|Gender=Fem|Number=Sing	6	amod	_	LId=ثالِث_1
+8	في	فِي	ADP	IN	_	9	case	_	LId=فِي_1
+9	الدورة	دَورَة	NOUN	NN	Case=Gen|Definite=Def|Gender=Fem|Number=Sing	6	nmod	_	LId=دَوْرَة_1
+10	الانتخابية	اِنتِخَابِيّ	ADJ	JJ	Case=Gen|Definite=Def|Gender=Fem|Number=Sing	9	amod	_	LId=ٱِنْتِخابِيّ_1
+11	التالية	تَالِي	ADJ	JJ	Case=Gen|Definite=Def|Gender=Fem|Number=Sing	9	amod	_	LId=تالِي_1|SpaceAfter=No
+12	.	.	PUNCT	.	_	1	punct	_	LId=._0
+
+# newdoc id = n01133
+# sent_id = n01133022
+# parallel_id = pud/n01133022
+# text = قالت المتحدثة باسم هارلي-ديفيدسون أن الجداول الزمنية التي عرضتها وسائل الإعلام لعام 2017 أو 2020 ليست دقيقة.
+# original_text = قالت المتحدثة باسم هارلي-ديفيدسون أن الجداول الزمنية التي عرضتها وسائل الإعلام لعام 2017 أو 2020 ليست دقيقة.
+# text_en = A Harley-Davidson spokeswoman said timelines that have been floated in the media -- 2017 or 2020 -- aren't accurate.
+1	قالت	قَال	VERB	VBC	Aspect=Perf|Gender=Fem|Number=Sing|Person=3|Tense=Past|Voice=Act	0	root	_	LId=قال-ُ_1
+2	المتحدثة	مُتَحَدِّثَة	NOUN	NN	Case=Nom|Definite=Def|Gender=Fem|Number=Sing	1	nsubj	_	LId=مُتَحَدِّث_1
+3	ب	بِ	ADP	IN	_	4	case	_	SpaceAfter=No
+4	اسم	اِسم	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	2	nmod	_	LId=ٱِسْم_1
+5	هارلي	هارلي	PROPN	NNP	Number=Sing	4	nmod	_	LId=هارلي_0|SpaceAfter=No
+6	-	-	PUNCT	-	_	7	punct	_	LId=-_0|SpaceAfter=No
+7	ديفيدسون	ديفيدسون	PROPN	NNP	Number=Sing	5	flat	_	LId=ديفيدسون_0
+8	أن	أَنَّ	SCONJ	IN	_	22	mark	_	LId=أَنَّ_1
+9	الجداول	جَدوَل	NOUN	NN	Case=Acc|Definite=Def|Gender=Masc|Number=Plur	22	nsubj	_	LId=جَدْوَل_2
+10	الزمنية	زَمَنِيّ	ADJ	JJ	Case=Acc|Definite=Def|Gender=Fem|Number=Sing	9	amod	_	LId=زَمَنِيّ_1
+11	التي	الَّذِي	PRON	REL	Case=Acc|Gender=Fem|Number=Sing|PronType=Rel	12	obj	_	LId=الَّذِي_1
+12	عرضت	عَرَض	VERB	VBC	Aspect=Perf|Gender=Fem|Number=Sing|Person=3|Tense=Past|Voice=Act	9	acl:relcl	_	LId=عَرَض-ِ_1|SpaceAfter=No
+13	ها	هُوَ	PRON	PRP	Case=Acc|Gender=Fem|Number=Sing|Person=3|PronType=Prs	12	dep	_	_
+14	وسائل	وَسِيلَة	NOUN	NN	Case=Nom|Definite=Def|Gender=Fem|Number=Plur	12	nsubj	_	LId=وَسِيلَة_1
+15	الإعلام	إِعلَام	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	14	nmod	_	LId=إِعْلام_1
+16	ل	لِ	ADP	IN	_	17	case	_	SpaceAfter=No
+17	عام	عَام	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	9	nmod	_	LId=عام_1
+18	2017	2017	NUM	CD	_	17	nmod	_	LId=٢٠١٧_0
+19	أو	أَو	CCONJ	CC	_	20	cc	_	LId=أَوْ_1
+20	2020	2020	NUM	CD	_	18	conj	_	LId=٢٠٢٠_0
+21	ليست	لَيس	AUX	VBC	Aspect=Imp|Gender=Fem|Number=Sing|Person=3|Tense=Pres|Voice=Act	22	cop	_	LId=لَيْسَ_1
+22	دقيقة	دَقِيق	ADJ	JJ	Case=Acc|Definite=Ind|Gender=Fem|Number=Sing	1	ccomp	_	LId=دَقِيقَة_1|SpaceAfter=No
+23	.	.	PUNCT	.	_	1	punct	_	LId=._0
+
+# newdoc id = w01150
+# sent_id = w01150048
+# parallel_id = pud/w01150048
+# text = معاهدة لندن, التي وقعت في 30 أيار 1913, قسمت جزءاً كبيراً من الأراضي التي تطالب بها ألبانيا, بصرف النظر عن تركيبتها العرقية, بين حلفاء البلقان ما قلص من مساحة ألبانيا إلى مناطقها الوسطى.
+# original_text = معاهدة لندن, التي وقعت في 30 أيار 1913, قسمت جزءا كبيرا من الأراضي التي تطالب بها ألبانيا, بصرف النظر عن تركيبتها العرقية, بين حلفاء البلقان ما قلص من مساحة ألبانيا إلى مناطقها الوسطى.
+# text_en = The Treaty of London, signed on 30 May 1913, partitioned significant part of territory claimed by Albania, regardless its ethnic composition, between the Balkan allies reducing the territory of Albania to its central regions.
+1	معاهدة	مُعاهَدَة	PROPN	NN	Case=Nom|Definite=Ind|Gender=Fem|Number=Sing	11	nsubj	_	LId=مُعاهَدَة_1
+2	لندن	لَندَن	PROPN	NNP	Gender=Fem|Number=Sing	1	nmod	_	LId=لَنْدَن_1|SpaceAfter=No
+3	,	,	PUNCT	,	_	5	punct	_	LId=,_0
+4	التي	الَّذِي	PRON	REL	Case=Nom|Gender=Fem|Number=Sing|PronType=Rel	5	nsubj:pass	_	LId=الَّذِي_1
+5	وقعت	وَقَع	VERB	VBC	Aspect=Perf|Gender=Fem|Number=Sing|Person=3|Tense=Past|Voice=Pass	1	acl:relcl	_	LId=وَقَع-َ_1
+6	في	فِي	ADP	IN	_	7	case	_	LId=فِي_1
+7	30	30	NUM	CD	_	5	obl	_	LId=٣٠_0
+8	أيار	أَيّار	PROPN	NNP	Case=Gen|Gender=Masc|Number=Sing	7	obl:tmod	_	LId=أَيّار_1
+9	1913	1913	NUM	CD	_	8	nmod	_	LId=١٩١٣_0|SpaceAfter=No
+10	,	,	PUNCT	,	_	5	punct	_	LId=,_0
+11	قسمت	قَسَّم	VERB	VBC	Aspect=Perf|Gender=Fem|Number=Sing|Person=3|Tense=Past|Voice=Act	0	root	_	LId=قَسَم-ِ_1
+12	جزءاً	جُزء	NOUN	NN	Case=Acc|Definite=Ind|Gender=Masc|Number=Sing	11	obj	_	LId=جُزْء_1
+13	كبيراً	كَبِير	ADJ	JJ	Case=Acc|Definite=Ind|Gender=Masc|Number=Sing	12	amod	_	LId=كَبِير_1
+14	من	مِن	ADP	IN	_	15	case	_	LId=مِن_1
+15	الأراضي	أَرض	NOUN	NN	Case=Gen|Definite=Def|Gender=Fem|Number=Plur	12	nmod	_	LId=أَرْض_1
+16	التي	الَّذِي	PRON	REL	Case=Gen|Gender=Fem|Number=Sing|PronType=Rel	17	obl	_	LId=الَّذِي_1
+17	تطالب	طَالَب	VERB	VBC	Aspect=Imp|Gender=Fem|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	15	acl:relcl	_	LId=طالَب_1
+18	ب	بِ	ADP	IN	_	16	case	_	LId=بِ_1|SpaceAfter=No
+19	ها	هُوَ	PRON	PRP	Case=Gen|Gender=Fem|Number=Sing|Person=3|PronType=Prs	16	dep	_	_
+20	ألبانيا	أَلبانِيا	PROPN	NNP	Gender=Fem|Number=Sing	17	nsubj	_	LId=أَلْبانِيا_1|SpaceAfter=No
+21	,	,	PUNCT	,	_	23	punct	_	LId=,_0
+22	ب	بِ	ADP	IN	_	23	case	_	SpaceAfter=No
+23	صرف	صَرف	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	11	obl	_	LId=صَرْف_1
+24	النظر	نَظَر	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	23	nmod	_	LId=نَظَر_1
+25	عن	عَن	ADP	IN	_	26	case	_	LId=عَن_1
+26	تركيبت	تَركِيبَة	NOUN	NN	Case=Gen|Definite=Def|Gender=Fem|Number=Sing	24	nmod	_	LId=تَرْكِيبَة_1|SpaceAfter=No
+27	ها	هُوَ	PRON	PRP	Case=Gen|Gender=Fem|Number=Sing|Person=3|PronType=Prs	26	nmod	_	_
+28	العرقية	عِرقِيّ	ADJ	JJ	Case=Gen|Definite=Def|Gender=Fem|Number=Sing	26	amod	_	LId=عِرْقِيّ_1|SpaceAfter=No
+29	,	,	PUNCT	,	_	23	punct	_	LId=,_0
+30	بين	بَينَ	ADP	IN	_	31	case	_	LId=بَيْنَ_1
+31	حلفاء	حَلِيف	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Plur	11	obl	_	LId=حَلِيف_1
+32	البلقان	بَلقان	PROPN	NNP	Gender=Fem|Number=Sing	31	nmod	_	LId=بَلْقان_1
+33	ما	ما	PRON	WP	Case=Nom|PronType=Int	11	advcl	_	LId=ما_1
+34	قلص	قَلَّص	VERB	VBC	Aspect=Perf|Gender=Masc|Number=Sing|Person=3|Tense=Past|Voice=Act	33	acl:relcl	_	LId=قَلَّص_1
+35	من	مِن	ADP	IN	_	36	case	_	LId=مِن_1
+36	مساحة	مِسَاحَة	NOUN	NN	Case=Gen|Definite=Def|Gender=Fem|Number=Sing	34	obl	_	LId=مِساحَة_1
+37	ألبانيا	أَلبانِيا	PROPN	NNP	Gender=Fem|Number=Sing	36	nmod	_	LId=أَلْبانِيا_1
+38	إلى	إِلَى	ADP	IN	_	39	case	_	LId=إِلَى_1
+39	مناطق	مِنطَقَة	NOUN	NN	Case=Gen|Definite=Def|Gender=Fem|Number=Plur	34	obl	_	LId=مِنْطَقَة_1|SpaceAfter=No
+40	ها	هُوَ	PRON	PRP	Case=Gen|Gender=Fem|Number=Sing|Person=3|PronType=Prs	39	nmod	_	_
+41	الوسطى	أَوسَط	ADJ	JJR	Case=Gen|Definite=Def|Gender=Fem|Number=Sing	39	amod	_	LId=أَوْسَط_1|SpaceAfter=No
+42	.	.	PUNCT	.	_	11	punct	_	LId=._0
+
+# newdoc id = w01073
+# sent_id = w01073067
+# parallel_id = pud/w01073067
+# text = بالعودة إلى لاهور, ظهرت نحو 39 قصة في الجريدة الرسمية بين تشرين الثاني 1886 وحزيران 1887.
+# original_text = بالعودة إلى لاهور, ظهرت نحو 39 قصة في الجريدة الرسمية بين تشرين الثاني 1886 وحزيران 1887.
+# text_en = Back in Lahore, some thirty-nine stories appeared in the Gazette between November 1886 and June 1887.
+1	ب	بِ	ADP	IN	_	2	case	_	SpaceAfter=No
+2	العودة	عَودَة	NOUN	NN	Case=Gen|Definite=Def|Gender=Fem|Number=Sing	6	obl	_	LId=عَوْدَة_1
+3	إلى	إِلَى	ADP	IN	_	4	case	_	LId=إِلَى_1
+4	لاهور	لاهُور	PROPN	NNP	Gender=Fem|Number=Sing	2	nmod	_	LId=لاهُور_1|SpaceAfter=No
+5	,	,	PUNCT	,	_	2	punct	_	LId=,_0
+6	ظهرت	ظَهَر	VERB	VBC	Aspect=Perf|Gender=Fem|Number=Sing|Person=3|Tense=Past|Voice=Act	0	root	_	LId=ظَهَر-َ_1
+7	نحو	نَحو	ADV	RB	_	8	advmod	_	LId=نَحْو_1
+8	39	39	NUM	CD	_	9	nummod	_	LId=٣٩_0
+9	قصة	قِصَّة	NOUN	NN	Case=Acc|Definite=Ind|Gender=Fem|Number=Sing	6	nsubj	_	LId=قِصَّة_1
+10	في	فِي	ADP	IN	_	11	case	_	LId=فِي_1
+11	الجريدة	جَرِيدَة	NOUN	NN	Case=Gen|Definite=Def|Gender=Fem|Number=Sing	6	obl	_	LId=جَرِيدَة_1
+12	الرسمية	رَسمِيّ	ADJ	JJ	Case=Gen|Definite=Def|Gender=Fem|Number=Sing	11	amod	_	LId=رَسْمِيّ_1
+13	بين	بَينَ	ADP	IN	_	14	case	_	LId=بَيْنَ_1
+14	تشرين	تِشرِين	PROPN	NNP	Case=Gen|Gender=Masc|Number=Sing	6	obl	_	LId=تِشْرِين_1
+15	الثاني	ثَانِي	ADJ	JJ	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	14	amod	_	LId=ثانِي_1|Proper=True
+16	1886	1886	NUM	CD	_	14	nmod	_	LId=١٨٨٦_0
+17	و	وَ	CCONJ	CC	_	18	cc	_	SpaceAfter=No
+18	حزيران	حَزِيران	PROPN	NNP	Case=Gen|Gender=Masc|Number=Sing	14	conj	_	LId=حَزِيران_1
+19	1887	1887	NUM	CD	_	18	obl:tmod	_	LId=١٨٨٧_0|SpaceAfter=No
+20	.	.	PUNCT	.	_	6	punct	_	LId=._0
+
+# newdoc id = w01058
+# sent_id = w01058013
+# parallel_id = pud/w01058013
+# text = يعتقد أن آخر دورة ألعابٍ أولمبية أقيمت عام 393.
+# original_text = يعتقد أن آخر دورة ألعاب أولمبية أقيمت عام 393.
+# text_en = The last Olympic Games are believed to have been held in 393.
+1	يعتقد	اِعتَقَد	VERB	VBC	Aspect=Imp|Gender=Masc|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Pass	0	root	_	LId=ٱِعْتَقَد_1
+2	أن	أَنَّ	SCONJ	IN	_	7	mark	_	LId=أَنَّ_1
+3	آخر	آخِر	DET	PDT	Case=Acc|PronType=Ind	4	det	_	LId=آخِر_1
+4	دورة	دَورَة	NOUN	NN	Case=Gen|Definite=Ind|Gender=Fem|Number=Sing	7	nsubj:pass	_	LId=دَوْرَة_1
+5	ألعابٍ	لَعب	NOUN	NN	Case=Gen|Definite=Ind|Gender=Fem|Number=Plur	4	nmod	_	LId=لَعْب_1
+6	أولمبية	أُولِمبِيّ	ADJ	JJ	Case=Gen|Definite=Ind|Gender=Fem|Number=Sing	5	amod	_	LId=أُولِمْبِيّ_1
+7	أقيمت	أَقَام	VERB	VBC	Aspect=Perf|Gender=Fem|Number=Sing|Person=3|Tense=Past|Voice=Pass	1	csubj:pass	_	LId=أَقام_1
+8	عام	عام	ADV	RB	_	7	obl:tmod	_	LId=عام_1
+9	393	393	NUM	CD	Case=Gen	8	obl	_	LId=٣٩٣_0|SpaceAfter=No
+10	.	.	PUNCT	.	_	1	punct	_	LId=._0
+
+# newdoc id = n01073
+# sent_id = n01073023
+# parallel_id = pud/n01073023
+# text = هل بات حقهم الإلهي بارتداء عباءة أفضل فريقٍ في العالم غير مضمون؟
+# original_text = هل بات حقهم الإلهي بارتداء عباءة أفضل فريق في العالم غير مضمون؟
+# text_en = Was their divine right to the mantle as the world’s best no longer warranted?
+1	هل	هَل	PART	RP	_	14	compound:prt	_	LId=هَلْ_1
+2	بات	بات	VERB	VBC	Aspect=Perf|Gender=Masc|Number=Sing|Person=3|Tense=Past|Voice=Act	0	root	_	LId=بات-ِ_1
+3	حق	حَقّ	NOUN	NN	Case=Nom|Definite=Def|Gender=Masc|Number=Sing	2	nsubj	_	LId=حَقّ_1|SpaceAfter=No
+4	هم	هُوَ	PRON	PRP	Case=Gen|Gender=Masc|Number=Plur|Person=3|PronType=Prs	3	nmod	_	_
+5	الإلهي	إِل`هِيّ	ADJ	JJ	Case=Nom|Definite=Def|Gender=Masc|Number=Sing	3	amod	_	LId=إِلٰهِيّ_1
+6	ب	بِ	ADP	IN	_	7	case	_	SpaceAfter=No
+7	ارتداء	اِرتِدَاء	NOUN	NN	Case=Gen|Definite=Ind|Gender=Masc|Number=Sing	3	nmod	_	LId=ٱِرْتِداء_1
+8	عباءة	عَبايَة	NOUN	NN	Case=Gen|Definite=Ind|Gender=Fem|Number=Sing	7	nmod	_	LId=عَبايَة_1
+9	أفضل	أَفضَل	ADJ	JJR	Case=Gen|Definite=Ind	8	nmod	_	LId=أَفْضَل_2
+10	فريقٍ	فَرِيق	NOUN	NN	Case=Gen|Definite=Ind|Gender=Masc|Number=Sing	9	obl	_	LId=فَرِيق_1
+11	في	فِي	ADP	IN	_	12	case	_	LId=فِي_1
+12	العالم	عالَم	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	9	obl	_	LId=عالَم_1
+13	غير	غَير	PART	RP	Polarity=Neg	2	advmod	_	LId=غَيْر_1
+14	مضمون	مَضمُون	ADJ	JJ	Case=Gen|Definite=Ind|Gender=Masc|Number=Sing	2	xcomp	_	LId=مَضْمُون_1|SpaceAfter=No
+15	؟	؟	PUNCT	SYM	_	2	punct	_	LId=?_0
+
+# newdoc id = n01134
+# sent_id = n01134005
+# parallel_id = pud/n01134005
+# text = ارتفعت العقود الآجلة للأسهم الأمريكية بأكثر من 1% إلى جانب الأسواق الأوروبية.
+# original_text = ارتفعت العقود الآجلة للأسهم الأمريكية بأكثر من 1% إلى جانب الأسواق الأوروبية.
+# text_en = U.S. stock futures are surging by more than 1%, alongside European markets.
+1	ارتفعت	اِرتَفَع	VERB	VBC	Aspect=Perf|Gender=Fem|Number=Sing|Person=3|Tense=Past|Voice=Act	0	root	_	LId=ٱِرْتَفَع_1
+2	العقود	عَقد	NOUN	NN	Case=Nom|Definite=Def|Gender=Masc|Number=Plur	1	nsubj	_	LId=عَقْد_2
+3	الآجلة	آجِل	ADJ	JJ	Case=Nom|Definite=Def|Gender=Fem|Number=Sing	2	amod	_	LId=آجِل_1
+4	ل	لِ	ADP	IN	_	5	case	_	SpaceAfter=No
+5	لأسهم	سَهم	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Plur	2	nmod	_	LId=سَهْم_1
+6	الأمريكية	أَمرِيكِيّ	ADJ	JJ	Case=Gen|Definite=Def|Gender=Fem|Number=Sing	5	amod	_	LId=أَمْرِيكِيّ_1
+7	ب	بِ	ADP	IN	_	8	case	_	SpaceAfter=No
+8	أكثر	أَكثَر	ADJ	JJR	Case=Gen|Definite=Ind	1	obl	_	LId=أَكْثَر_2
+9	من	مِن	ADP	IN	_	10	case	_	LId=مِن_1
+10	1	1	NUM	CD	_	8	obl	_	LId=١_0|SpaceAfter=No
+11	%	%	SYM	SYM	_	10	dep	_	LId=%_0
+12	إلى	إِلَى	ADP	IN	_	13	case	_	LId=إِلَى_1
+13	جانب	جَانِب	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	1	obl	_	LId=جانِب_1
+14	الأسواق	سُوق	NOUN	NN	Case=Gen|Definite=Def|Gender=Fem|Number=Plur	13	nmod	_	LId=سُوق_1
+15	الأوروبية	أُورُوبِيّ	ADJ	JJ	Case=Gen|Definite=Def|Gender=Fem|Number=Sing	14	amod	_	LId=أُورُبِّيّ_1|SpaceAfter=No
+16	.	.	PUNCT	.	_	1	punct	_	LId=._0
+
+# newdoc id = n01029
+# sent_id = n01029006
+# parallel_id = pud/n01029006
+# text = تصدر سيغال عنواين الصحف عندما وصف تحرك روسيا في شبه جزيرة القرم عندما ضمتها عام 2014 بالمعقول جداً.
+# original_text = تصدر سيغال عنواين الصحف عندما وصف تحرك روسيا في شبه جزيرة القرم عندما ضمتها عام 2014 بالمعقول جدا.
+# text_en = Seagal made headlines when he described Russia's actions in Crimea, which it annexed in 2014, as "very reasonable".
+1	تصدر	أَصدَر	VERB	VBC	Aspect=Imp|Gender=Fem|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	LId=أَصْدَر_1
+2	سيغال	غالَى	PROPN	NNP	Gender=Masc|Number=Sing	1	nsubj	_	LId=غالَى_1
+3	عنواين	عنواين	NOUN	NN	Case=Acc|Definite=Def|Gender=Masc|Number=Plur	1	obj	_	LId=عنواين_0
+4	الصحف	صَحِيفَة	NOUN	NN	Case=Gen|Definite=Def|Gender=Fem|Number=Plur	3	nmod	_	LId=صَحِيفَة_1
+5	عندما	عِند	ADP	IN	_	6	mark	_	LId=عِنْد_1
+6	وصف	وَصَف	VERB	VBC	Aspect=Perf|Gender=Masc|Number=Sing|Person=3|Tense=Past|Voice=Act	1	advcl	_	LId=وَصَف-ِ_1
+7	تحرك	تَحَرُّك	NOUN	NN	Case=Acc|Definite=Def|Gender=Masc|Number=Sing	6	obj	_	LId=تَحَرُّك_1
+8	روسيا	رُوسِيا	PROPN	NNP	Gender=Fem|Number=Sing	7	nmod	_	LId=رُوسِيا_1
+9	في	فِي	ADP	IN	_	11	case	_	LId=فِي_1
+10	شبه	شِبه	DET	PDT	Case=Gen|PronType=Ind	11	det	_	LId=شِبْه_1
+11	جزيرة	جَزِيرَة	NOUN	NN	Case=Gen|Definite=Def|Gender=Fem|Number=Sing	7	nmod	_	LId=جَزِيرَة_1
+12	القرم	قَرم	PROPN	NNP	Case=Gen|Gender=Masc|Number=Sing	11	nmod	_	LId=قَرْم_1
+13	عندما	عِند	ADP	IN	_	14	mark	_	LId=عِنْد_1
+14	ضمت	ضَمّ	VERB	VBC	Aspect=Perf|Gender=Fem|Number=Sing|Person=3|Tense=Past|Voice=Act	6	advcl	_	LId=ضَمّ-ُ_1|SpaceAfter=No
+15	ها	هُوَ	PRON	PRP	Case=Acc|Gender=Fem|Number=Sing|Person=3|PronType=Prs	14	obj	_	_
+16	عام	عام	ADV	RB	_	14	obl:tmod	_	LId=عام_1
+17	2014	2014	NUM	CD	Case=Gen	16	obl	_	LId=٢٠١٤_0
+18	ب	بِ	ADP	IN	_	19	case	_	SpaceAfter=No
+19	المعقول	مَعقُول	NOUN	NN	Case=Gen|Definite=Def	6	obl	_	LId=مَعْقُول_1
+20	جداً	جِدًّا	ADV	RB	_	19	advmod	_	LId=جِدّ_1|SpaceAfter=No
+21	.	.	PUNCT	.	_	1	punct	_	LId=._0
+
+# newdoc id = n01034
+# sent_id = n01034060
+# parallel_id = pud/n01034060
+# text = وسوف يوجه ترودو تلك الدعوة إلى الرئيس الخامس والأربعين للولايات المتحدة بصرف النظر عنمن سيكون.
+# original_text = وسوف يوجه ترودو تلك الدعوة إلى الرئيس الخامس والأربعين للولايات المتحدة بصرف النظر عمن سيكون.
+# text_en = Trudeau will extend that invitation to the 45th president of the United States, whoever he or she may be.
+1	و	و	CCONJ	RP	_	3	cc	_	SpaceAfter=No
+2	سوف	سَوفَ	PART	RP	_	3	compound:prt	_	LId=سَوْفَ_1
+3	يوجه	وَجَّه	VERB	VBC	Aspect=Imp|Gender=Masc|Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Fin|Voice=Act	0	root	_	LId=وَجَّه_1
+4	ترودو	ترودو	PROPN	NNP	Gender=Masc|Number=Sing	3	nsubj	_	LId=ترودو_0
+5	تلك	ذ`لِكَ	PRON	PDEM	Case=Acc|Gender=Fem|Number=Sing|PronType=Rel	6	det	_	LId=ذٰلِكَ_1
+6	الدعوة	دَعوَة	NOUN	NN	Case=Acc|Definite=Def|Gender=Fem|Number=Sing	3	obj	_	LId=دَعْوَة_1
+7	إلى	إِلَى	ADP	IN	_	8	case	_	LId=إِلَى_1
+8	الرئيس	رَئِيس	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	3	obl	_	LId=رَئِيس_1
+9	الخامس	خَامِس	ADJ	JJ	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	8	amod	_	LId=خامِس_1
+10	و	وَ	CCONJ	CC	_	11	cc	_	SpaceAfter=No
+11	الأربعين	الأربعين	NUM	CD	Case=Gen|Gender=Masc|Number=Plur	9	conj	_	LId=أَرْبَعُون_1
+12	ل	لِ	ADP	IN	_	13	case	_	SpaceAfter=No
+13	لولايات	وِلايَة	PROPN	NN	Case=Gen|Definite=Def|Gender=Fem|Number=Plur	8	nmod	_	LId=وِلايَة_1
+14	المتحدة	مُتَّحِد	ADJ	JJ	Case=Gen|Definite=Def|Gender=Fem|Number=Sing	13	amod	_	LId=مُتَّحِد_1|Proper=True
+15	ب	بِ	ADP	IN	_	16	case	_	SpaceAfter=No
+16	صرف	صَرف	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	3	obl	_	LId=صَرْف_1
+17	النظر	نَظَر	NOUN	NN	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	16	nmod	_	LId=نَظَر_1
+18	عن	عَن	ADP	IN	_	19	case	_	LId=عَن_1|SpaceAfter=No
+19	من	من	PRON	WP	Case=Gen|PronType=Rel	17	nmod	_	_
+20	س	سَ	PART	RP	_	21	compound:prt	_	SpaceAfter=No
+21	يكون	كَان	VERB	VBC	Aspect=Imp|Gender=Masc|Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Fin|Voice=Act	19	acl:relcl	_	LId=كان-ُ_1|SpaceAfter=No
+22	.	.	PUNCT	.	_	3	punct	_	LId=._0
+

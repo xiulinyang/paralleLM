@@ -1,0 +1,1998 @@
+# sent_id = n04007015
+# parallel_id = pud/n04007015
+# text = Belirtildiği gibi, karar ECB'nin imtiyazındadır ve Bankanın diğer alternatifleri gözden geçirme şansını yok sayarak onun adına konuşması uygun olmaz.
+# text_en = As stated, the decision is the prerogative of the ECB and would appear inappropriate for the Bank to speak on its behalf by excluding the possibility of looking at other alternatives.
+1	Belirtildiği	Belirtil	NOUN	VN	Number=Sing|Number[psor]=Sing|Person[psor]=3|Polarity=Pos	6	advcl	_	_
+2	gibi	gibi	ADP	IN	_	1	case	_	SpaceAfter=No
+3	,	,	PUNCT	,	_	1	punct	_	_
+4	karar	karar	NOUN	NN	Case=Nom|Number=Sing	6	nsubj	_	_
+5	ECB'nin	ECB	PROPN	PROPN	Case=Gen|Number=Sing	6	nmod:poss	_	Proper=True
+6-7	imtiyazındadır	_	_	_	_	_	_	_	_
+6	imtiyazında	imtiyaz	NOUN	NN	Case=Loc|Number=Sing|Number[psor]=Sing|Person[psor]=3	0	root	_	_
+7	dır	i	AUX	AUX	Aspect=Perf|Mood=Gen|Number=Sing|Person=3|Tense=Pres	6	cop	_	_
+8	ve	ve	CCONJ	CCONJ	_	20	cc	_	_
+9	Bankanın	banka	NOUN	NN	Case=Gen|Number=Sing	19	nsubj	_	_
+10	diğer	diğer	DET	DT	Definite=Def|Polarity=Pos	11	det	_	_
+11	alternatifleri	alternatifi	NOUN	NN	Case=Acc|Number=Plur	13	obj	_	_
+12	gözden	göz	NOUN	NN	Case=Abl|Number=Sing	13	obl	_	_
+13	geçirme	geçir	VERB	VN	Aspect=Perf|Mood=Ind|Tense=Pres|VerbForm=Vnoun	14	nmod:poss	_	_
+14	şansını	şans	NOUN	NN	Case=Acc|Number=Sing|Number[psor]=Sing|Person[psor]=3	16	obj	_	_
+15	yok	yok	ADJ	JJ	Polarity=Neg	16	xcomp	_	_
+16	sayarak	say	VERB	CRB	Polarity=Pos	19	advcl	_	_
+17	onun	o	PRON	PRP$	Case=Gen|Number=Sing|Polarity=Pos	18	nmod:poss	_	_
+18	adına	ad	NOUN	NN	Case=Dat|Number=Sing|Number[psor]=Sing|Person[psor]=3	19	obl	_	_
+19	konuşması	konuş	VERB	VN	Aspect=Perf|Case=Nom|Mood=Ind|Number[psor]=Sing|Person[psor]=3|Tense=Pres|VerbForm=Vnoun	20	csubj	_	_
+20	uygun	uygun	ADJ	JJ	Number=Sing	6	conj	_	_
+21	olmaz	ol	AUX	VB	Aspect=Hab|Mood=Gen|Number=Sing|Person=3|Polarity=Neg|Tense=Pres	20	cop	_	SpaceAfter=No
+22	.	.	PUNCT	.	_	20	punct	_	_
+
+# sent_id = w01109036
+# parallel_id = pud/w01109036
+# text = Lenny, kadınlarla ilgili şanssızlık yaşayan sürekli bir bekar.
+# text_en = Lenny is a persistent bachelor who has poor luck with women.
+1	Lenny	Lenny	PROPN	PROPN	Case=Nom|Number=Sing	9	nsubj	_	Proper=True|SpaceAfter=No
+2	,	,	PUNCT	,	_	1	punct	_	_
+3	kadınlarla	kadın	NOUN	NN	Case=Ins|Number=Plur	4	obj	_	ToDo=nmod
+4	ilgili	ilgili	ADJ	JJ	Number=Sing	5	amod	_	_
+5	şanssızlık	şanssızlık	NOUN	NN	Number=Sing	6	obj	_	_
+6	yaşayan	yaşa	ADJ	VJ	Number=Sing|Polarity=Pos	9	acl	_	_
+7	sürekli	sürekli	ADJ	JJ	_	9	amod	_	_
+8	bir	bir	DET	DT	Definite=Ind|Polarity=Pos	9	det	_	_
+9	bekar	bekar	NOUN	NN	Number=Sing	0	root	_	SpaceAfter=No
+10	.	.	PUNCT	.	_	9	punct	_	_
+
+# sent_id = w01050069
+# parallel_id = pud/w01050069
+# text = Çin Cumhuriyeti Devlet Başkanı Yuan Shikai, yeni cumhuriyeti Çing'in mirasçısı olarak görüyordu.
+# text_en = Yuan Shikai, the President of the Republic of China, considered the new republic to be the successor of the Qing.
+1	Çin	Çin	PROPN	PROPN	Number=Sing	2	nmod:poss	_	Proper=True
+2	Cumhuriyeti	Cumhuriyet	NOUN	NN	Number=Sing|Number[psor]=Sing|Person[psor]=3	4	nmod:poss	_	Proper=True
+3	Devlet	devlet	NOUN	NN	Number=Sing	4	nmod:poss	_	Proper=True
+4	Başkanı	başkan	NOUN	NN	Number=Sing|Number[psor]=Sing|Person[psor]=3	13	nsubj	_	Proper=True
+5	Yuan	Yuan	PROPN	PROPN	Number=Sing	4	appos	_	Proper=True
+6	Shikai	Shikai	PROPN	PROPN	Case=Nom|Number=Sing	5	flat	_	Proper=True|SpaceAfter=No
+7	,	,	PUNCT	,	_	5	punct	_	_
+8	yeni	yeni	ADJ	JJ	Number=Sing	9	amod	_	_
+9	cumhuriyeti	cumhuriyet	NOUN	NN	Case=Acc|Number=Sing	13	obj	_	_
+10	Çing'in	Çing	PROPN	PROPN	Case=Gen|Number=Sing	11	nmod:poss	_	Proper=True
+11	mirasçısı	mirasçı	NOUN	NN	Number=Sing|Number[psor]=Sing|Person[psor]=3	13	advcl	_	_
+12	olarak	ol	AUX	CRB	Polarity=Pos	11	cop	_	_
+13	görüyordu	gör	VERB	VB	Aspect=Prog|Mood=Ind|Number=Sing|Person=3|Tense=Past	0	root	_	SpaceAfter=No
+14	.	.	PUNCT	.	_	13	punct	_	_
+
+# sent_id = w01065019
+# parallel_id = pud/w01065019
+# text = Bu megalitlerin kesin amacı tartışmalı olmakla birlikte M.Ö. 1600'de Orta Tunç Çağı'ndan bir Kenanlı "yüksek yer" oluşturmuş olabilirler.
+# text_en = The exact purpose of these megaliths is still debated, but they may have constituted a Canaanite "high place" from the Middle Bronze Age, ca. 1600 B.C.E.
+1	Bu	bu	DET	DT	Definite=Def|Polarity=Pos	2	det	_	_
+2	megalitlerin	megalit	NOUN	NN	Case=Gen|Number=Plur	4	nmod:poss	_	_
+3	kesin	kes	ADJ	JJ	Number=Sing	4	amod	_	_
+4	amacı	amaç	NOUN	NN	Case=Nom|Number=Sing|Number[psor]=Sing|Person[psor]=3	5	nsubj	_	_
+5	tartışmalı	_	VERB	JJ	Mood=Nec|Number=Sing|Person=3|Tense=Pres|VerbForm=Part	19	advcl	_	_
+6	olmakla	ol	AUX	VN	Aspect=Perf|Case=Ins|Mood=Ind|Tense=Pres|VerbForm=Vnoun	5	cop	_	_
+7	birlikte	birlikte	ADP	IN	_	5	case	_	_
+8	M.Ö.	M.Ö.	NOUN	NN	Number=Sing	9	amod	_	_
+9	1600'de	1600	NOUN	NN	Case=Loc|Number=Sing	19	obl	_	_
+10	Orta	orta	ADJ	JJ	Number=Sing	11	amod	_	_
+11	Tunç	Tunç	NOUN	NN	Number=Sing	12	nmod:poss	_	_
+12	Çağı'ndan	Çağı'n	NOUN	NN	Case=Abl|Number=Sing|Number[psor]=Sing|Person[psor]=3	17	obl	_	_
+13	bir	bir	DET	DT	Definite=Ind|Polarity=Pos	17	det	_	_
+14	Kenanlı	KenanlıCA	PROPN	PROPN	Number=Sing	17	amod	_	Proper=True
+15	"	"	PUNCT	``	_	17	punct	_	SpaceAfter=No
+16	yüksek	yüksek	ADJ	JJ	Number=Sing	17	amod	_	_
+17	yer	yer	NOUN	NN	Number=Sing	19	obj	_	SpaceAfter=No
+18	"	"	PUNCT	''	_	17	punct	_	_
+19	oluşturmuş	oluş	VERB	VB	Aspect=Perf|Evident=Nfh|Mood=Ind|Number=Sing|Person=3|Tense=Past|Voice=Cau	0	root	_	_
+20	olabilirler	ol	AUX	VB	Aspect=Hab|Mood=GenPot|Number=Plur|Person=3|Tense=Pres	19	cop	_	SpaceAfter=No
+21	.	.	PUNCT	.	_	19	punct	_	_
+
+# newdoc id = w01071
+# sent_id = w01071036
+# parallel_id = pud/w01071036
+# text = İki olgu bakımından önemlidir.
+# text_en = Its importance resides in two facts.
+1	İki	iki	NUM	CD	Number=Sing	2	nummod	_	_
+2	olgu	olgu	NOUN	NN	Number=Sing	3	nmod:poss	_	_
+3	bakımından	bakım	NOUN	NN	Case=Abl|Number=Sing|Number[psor]=Sing|Person[psor]=3	4	obl	_	_
+4-5	önemlidir	_	_	_	_	_	_	_	SpaceAfter=No
+4	önemli	önemli	ADJ	JJ	Number=Sing	0	root	_	_
+5	dir	i	AUX	AUX	Aspect=Perf|Mood=Gen|Number=Sing|Person=3|Tense=Pres	4	cop	_	_
+6	.	.	PUNCT	.	_	4	punct	_	_
+
+# sent_id = w01125036
+# parallel_id = pud/w01125036
+# text = George koyu bir dindardı ve saatlerce ibadet ederdi ancak kardeşleri aynı dindarlığı göstermiyordu.
+# text_en = George was deeply devout and spent hours in prayer, but his piety was not shared by his brothers.
+1	George	George	PROPN	PROPN	Case=Nom|Number=Sing	4	nsubj	_	Proper=True
+2	koyu	koyu	ADJ	JJ	Number=Sing	4	amod	_	_
+3	bir	bir	DET	DT	Definite=Ind|Polarity=Pos	4	det	_	_
+4-5	dindardı	_	_	_	_	_	_	_	_
+4	dindar	_	ADJ	JJ	Number=Sing	0	root	_	_
+5	dı	_	AUX	AUX	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past	4	cop	_	_
+6	ve	ve	CCONJ	CCONJ	_	8	cc	_	_
+7	saatlerce	saat	ADV	RB	_	8	advmod	_	_
+8	ibadet	ibadet	NOUN	NN	Number=Sing	4	conj	_	_
+9	ederdi	et	VERB	VB	Aspect=Hab|Mood=Gen|Number=Sing|Person=3|Tense=Past	8	compound:lvc	_	_
+10	ancak	ancak	ADV	RB	_	14	cc	_	_
+11	kardeşleri	kardeş	NOUN	NN	Case=Nom|Number=Plur|Number[psor]=Sing|Person[psor]=3	14	nsubj	_	_
+12	aynı	aynı	ADJ	JJ	Number=Sing	13	amod	_	_
+13	dindarlığı	dindarlık	NOUN	NN	Case=Acc|Number=Sing	14	obj	_	_
+14	göstermiyordu	göster	VERB	VB	Aspect=Prog|Mood=Ind|Number=Sing|Person=3|Polarity=Neg|Tense=Past	4	conj	_	SpaceAfter=No
+15	.	.	PUNCT	.	_	14	punct	_	_
+
+# sent_id = n02042028
+# parallel_id = pud/n02042028
+# text = Diğer taraftan Vine, altı saniyede sanattı.
+# text_en = On the other hand, Vine was art in six seconds.
+1	Diğer	diğer	DET	DT	Definite=Def|Polarity=Pos	2	det	_	_
+2	taraftan	taraf	NOUN	NN	Case=Abl|Number=Sing	7	obl	_	_
+3	Vine	vi	PROPN	PROPN	Case=Nom|Number=Sing|Number[psor]=Sing|Person[psor]=3	7	nsubj	_	Proper=True|SpaceAfter=No
+4	,	,	PUNCT	,	_	3	punct	_	_
+5	altı	altı	NUM	CD	Number=Sing	6	nummod	_	_
+6	saniyede	saniye	NOUN	NN	Case=Loc|Number=Sing	7	compound	_	_
+7-8	sanattı	_	_	_	_	_	_	_	SpaceAfter=No
+7	sanat	_	NOUN	NN	Number=Sing	0	root	_	_
+8	tı	_	AUX	AUX	Aspect=Perf|Mood=Gen|Number=Sing|Person=3|Tense=Pres	7	cop	_	_
+9	.	.	PUNCT	.	_	7	punct	_	_
+
+# sent_id = w01067103
+# parallel_id = pud/w01067103
+# text = Buna rağmen, ikisi de en azından Mısır'ın bir bölümünü tutmuştur.
+# text_en = Despite this, they both seem to have held at least parts of lower Egypt.
+1	Buna	bu	PRON	PRD	Case=Dat|Number=Sing|Polarity=Pos	11	obl	_	_
+2	rağmen	rağmen	ADP	IN	_	1	case	_	SpaceAfter=No
+3	,	,	PUNCT	,	_	1	punct	_	_
+4	ikisi	iki	NOUN	NN	Case=Nom|Number=Sing|Number[psor]=Sing|Person[psor]=3	11	nsubj	_	_
+5	de	de	ADV	RB	_	4	advmod:emph	_	_
+6	en	en	ADV	RB	_	7	advmod	_	_
+7	azından	az	NOUN	NN	Case=Abl|Number=Sing|Number[psor]=Sing|Person[psor]=2	11	obl	_	_
+8	Mısır'ın	Mısır	PROPN	PROPN	Case=Gen|Number=Sing	10	nmod:poss	_	Proper=True
+9	bir	bir	DET	DT	Definite=Ind|Polarity=Pos	10	det	_	_
+10	bölümünü	bölüm	NOUN	NN	Case=Acc|Number=Sing|Number[psor]=Sing|Person[psor]=3	11	obj	_	_
+11	tutmuştur	tut	VERB	VB	Aspect=Perf|Evident=Nfh|Mood=Gen|Number=Sing|Person=3|Tense=Past	0	root	_	SpaceAfter=No
+12	.	.	PUNCT	.	_	11	punct	_	_
+
+# newdoc id = n01040
+# sent_id = n01040028
+# parallel_id = pud/n01040028
+# text = Rai gibi öğrenciler, olay hakkında konuşmak için okuldaki danışmanlarla görüşüyordu, ama onu en çok rahatlatan şeyin arkadaşlarını görmek olduğunu söyledi.
+# text_en = Students like Rai have been meeting with counsellors at the school to talk about what happened, but she said the biggest comfort has come from seeing her friends.
+1	Rai	Rai	PROPN	PROPN	Number=Sing	3	amod	_	Proper=True
+2	gibi	gibi	ADP	IN	_	1	case	_	_
+3	öğrenciler	öğrenci	NOUN	NN	Case=Nom|Number=Plur	12	nsubj	_	SpaceAfter=No
+4	,	,	PUNCT	,	_	3	punct	_	_
+5	olay	olay	NOUN	NN	Number=Sing	6	nmod:poss	_	_
+6	hakkında	hak	NOUN	NN	Case=Loc|Number=Sing|Number[psor]=Sing|Person[psor]=3	7	obl	_	_
+7	konuşmak	konuş	VERB	VN	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Vnoun	12	advcl	_	_
+8	için	için	ADP	IN	_	7	case	_	_
+9-10	okuldaki	_	_	_	_	_	_	_	_
+9	okulda	okul	NOUN	NN	Case=Loc|Number=Sing	11	amod	_	_
+10	ki	ki	ADP	JJ	_	9	case	_	_
+11	danışmanlarla	danışman	NOUN	NN	Case=Ins|Number=Plur	12	obj	_	_
+12	görüşüyordu	görüş	VERB	VB	Aspect=Prog|Mood=Ind|Number=Sing|Person=3|Tense=Past	0	root	_	SpaceAfter=No
+13	,	,	PUNCT	,	_	23	punct	_	_
+14	ama	ama	CCONJ	CCONJ	_	23	cc	_	_
+15	onu	o	PRON	PRP	Case=Acc|Number=Sing|Polarity=Pos	18	obj	_	_
+16	en	en	ADV	RB	_	17	advmod	_	_
+17	çok	çok	ADV	RB	_	18	advmod	_	_
+18	rahatlatan	rahatla	ADJ	VJ	Number=Sing|Polarity=Pos	19	acl	_	_
+19	şeyin	şey	PRON	PRI	Case=Gen|Number=Sing	21	nsubj	_	_
+20	arkadaşlarını	arkadaş	NOUN	NN	Case=Acc|Number=Plur|Number[psor]=Sing|Person[psor]=3	21	obj	_	_
+21	görmek	gör	VERB	VN	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Vnoun	23	xcomp	_	_
+22	olduğunu	ol	AUX	VN	Case=Acc|Number=Sing|Number[psor]=Sing|Person[psor]=3|Polarity=Pos	21	cop	_	_
+23	söyledi	söyle	VERB	VB	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past	12	conj	_	SpaceAfter=No
+24	.	.	PUNCT	.	_	23	punct	_	_
+
+# newdoc id = n01105
+# sent_id = n01105003
+# parallel_id = pud/n01105003
+# text = Andy, Nisan ayında Monte Carlo'da Benoît Paire ile oynadığında durum kesinlikle böyleydi.
+# text_en = That was definitely the case for Andy when he played Benoît Paire in Monte Carlo in April.
+1	Andy	Andy	PROPN	PROPN	Case=Nom|Number=Sing	10	nsubj	_	Proper=True|SpaceAfter=No
+2	,	,	PUNCT	,	_	1	punct	_	_
+3	Nisan	Nisan	NOUN	NN	Number=Sing	4	nmod:poss	_	_
+4	ayında	ay	NOUN	NN	Case=Loc|Number=Sing|Number[psor]=Sing|Person[psor]=3	10	obl	_	_
+5	Monte	Mont	NOUN	NN	Number=Sing	10	obl	_	Proper=True
+6	Carlo'da	Carlo	PROPN	PROPN	Case=Loc|Number=Sing	5	flat	_	Proper=True
+7	Benoît	Benoît	PROPN	PROPN	Number=Sing	10	nmod	_	Proper=True
+8	Paire	Paire	PROPN	PROPN	Number=Sing	7	flat	_	Proper=True|ToDo=nmod
+9	ile	ile	ADP	IN	_	7	case	_	_
+10	oynadığında	oynadığ	NOUN	VN	Case=Loc|Number=Sing|Number[psor]=Sing|Person[psor]=3|Polarity=Pos	13	advcl	_	_
+11	durum	durum	NOUN	NN	Case=Nom|Number=Sing	13	nsubj	_	_
+12	kesinlikle	kesinlik	NOUN	NN	Case=Ins|Number=Sing	13	obl	_	_
+13-14	böyleydi	_	_	_	_	_	_	_	SpaceAfter=No
+13	böyle	böyle	ADJ	JJ	Number=Sing	0	root	_	_
+14	ydi	i	AUX	AUX	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past	13	cop	_	_
+15	.	.	PUNCT	.	_	13	punct	_	_
+
+# sent_id = n01068038
+# parallel_id = pud/n01068038
+# text = Vergi mükellefleri için cevap alma becerisi çok özlenecek.
+# text_en = His skill in getting answers for taxpayers will be sorely missed.
+1	Vergi	vergi	NOUN	NN	Number=Sing	2	nmod:poss	_	_
+2	mükellefleri	mükellef	NOUN	NN	Number=Plur	5	nmod	_	_
+3	için	için	ADP	IN	_	2	case	_	_
+4	cevap	cevap	NOUN	NN	Number=Sing	5	obj	_	_
+5	alma	al	VERB	VN	Aspect=Perf|Case=Nom|Mood=Ind|Tense=Pres|VerbForm=Vnoun	6	nmod:poss	_	_
+6	becerisi	becer	NOUN	NN	Number=Sing|Number[psor]=Sing|Person[psor]=3	8	nsubj	_	_
+7	çok	çok	ADV	RB	_	8	advmod	_	_
+8	özlenecek	özle	VERB	VB	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Fut|Voice=Pass	0	root	_	SpaceAfter=No
+9	.	.	PUNCT	.	_	8	punct	_	_
+
+# sent_id = w01057016
+# parallel_id = pud/w01057016
+# text = Daha sonraki çağlarda oyun yazarları, tarihçiler ve diğer entelektüeller Truva Savaşı'ndan esinlenerek eserler yaratacaktı.
+# text_en = In later ages playwrights, historians, and other intellectuals would create works inspired by the Trojan War.
+1	Daha	daha	ADV	RB	_	2	advmod	_	_
+2-3	sonraki	_	_	_	_	_	_	_	_
+2	sonra	sonra	ADV	RB	_	4	amod	_	_
+3	ki	ki	ADP	JJ	_	2	case	_	_
+4	çağlarda	çağ	NOUN	NN	Case=Loc|Number=Plur	16	obl	_	_
+5	oyun	oyun	NOUN	NN	Number=Sing	6	nmod:poss	_	_
+6	yazarları	yazar	NOUN	NN	Number=Plur|Number[psor]=Sing|Person[psor]=3	16	nsubj	_	SpaceAfter=No
+7	,	,	PUNCT	,	_	8	punct	_	_
+8	tarihçiler	tarihçi	NOUN	NN	Number=Plur	6	conj	_	_
+9	ve	ve	CCONJ	CCONJ	_	11	cc	_	_
+10	diğer	diğer	DET	DT	Definite=Def|Polarity=Pos	11	det	_	_
+11	entelektüeller	entelektüel	NOUN	NN	Case=Nom|Number=Plur	6	conj	_	_
+12	Truva	Truva	PROPN	PROPN	Number=Sing	13	nmod:poss	_	Proper=True
+13	Savaşı'ndan	Savaşı'n	NOUN	NN	Case=Abl|Number=Sing|Number[psor]=Sing|Person[psor]=3	14	obl	_	Proper=True
+14	esinlenerek	esinle	ADV	CRB	_	16	advcl	_	_
+15	eserler	eser	NOUN	NN	Number=Plur	16	obj	_	_
+16	yaratacaktı	yarat	VERB	VB	Aspect=Prosp|Mood=Ind|Number=Sing|Person=3|Tense=Past	0	root	_	SpaceAfter=No
+17	.	.	PUNCT	.	_	16	punct	_	_
+
+# newdoc id = n01137
+# sent_id = n01137003
+# parallel_id = pud/n01137003
+# text = Ünlüler, hayranlar ve hatta CNN muhabirleri bile bu tatilde "Stranger Things" karakterleri gibi giyiniyorlar.
+# text_en = Celebrities, fans and even CNN reporters are dressing up like "Stranger Things" characters this holiday.
+1	Ünlüler	Ünlü	NOUN	NN	Number=Plur	17	nsubj	_	SpaceAfter=No
+2	,	,	PUNCT	,	_	3	punct	_	_
+3	hayranlar	_	NOUN	NN	Number=Plur	1	conj	_	_
+4	ve	ve	CCONJ	CCONJ	_	7	cc	_	_
+5	hatta	hatta	ADV	RB	_	7	advmod	_	_
+6	CNN	Cnn	PROPN	PROPN	Number=Sing	7	nmod:poss	_	Proper=True
+7	muhabirleri	muhabir	NOUN	NN	Case=Nom|Number=Plur|Number[psor]=Sing|Person[psor]=3	1	conj	_	_
+8	bile	bile	ADV	RB	_	7	advmod:emph	_	_
+9	bu	bu	DET	DT	Definite=Def|Polarity=Pos	10	det	_	_
+10	tatilde	tatil	NOUN	NN	Case=Loc|Number=Sing	17	obl	_	_
+11	"	"	PUNCT	``	_	12	punct	_	SpaceAfter=No
+12	Stranger	Stranger	X	FW	_	15	nmod:poss	_	Proper=True
+13	Things	Things	X	FW	_	12	flat	_	Proper=True|SpaceAfter=No
+14	"	"	PUNCT	''	_	12	punct	_	_
+15	karakterleri	karakter	NOUN	NN	Number=Plur|Number[psor]=Sing|Person[psor]=3	17	obl	_	_
+16	gibi	gibi	ADP	IN	_	15	case	_	_
+17	giyiniyorlar	giyin	VERB	VB	Aspect=Prog|Mood=Ind|Number=Plur|Person=3|Tense=Pres	0	root	_	SpaceAfter=No
+18	.	.	PUNCT	.	_	17	punct	_	_
+
+# newdoc id = n01003
+# sent_id = n01003007
+# parallel_id = pud/n01003007
+# text = Maksimum miktar kişi başı 5.000 dolardır.
+# text_en = $5,000 per person, the maximum allowed.
+1	Maksimum	Maksimum	ADJ	JJ	Number=Sing	2	amod	_	_
+2	miktar	miktar	NOUN	NN	Case=Nom|Number=Sing	6	nsubj	_	_
+3	kişi	kişi	NOUN	NN	Number=Sing	4	nmod:poss	_	_
+4	başı	baş	NOUN	NN	Number=Sing|Number[psor]=Sing|Person[psor]=3	6	amod	_	_
+5	5.000	5.000	NUM	CD	Number=Sing	6	nummod	_	_
+6-7	dolardır	_	_	_	_	_	_	_	SpaceAfter=No
+6	dolar	do	NOUN	NN	Number=Sing	0	root	_	_
+7	dır	i	AUX	AUX	Aspect=Perf|Mood=Gen|Number=Sing|Person=3|Tense=Pres	6	cop	_	_
+8	.	.	PUNCT	.	_	6	punct	_	_
+
+# sent_id = n01144041
+# parallel_id = pud/n01144041
+# text = Yalnızca çamurlu ayakkabıları olan bir çocuktum.
+# text_en = I was just a boy with muddy shoes.
+1	Yalnızca	yalnızca	ADV	RB	_	6	advmod	_	_
+2	çamurlu	_	ADJ	JJ	Number=Sing	3	amod	_	_
+3	ayakkabıları	ayakkabı	NOUN	NN	Case=Nom|Number=Plur|Number[psor]=Sing|Person[psor]=3	4	nsubj	_	_
+4	olan	ol	ADJ	VJ	Number=Sing|Polarity=Pos	6	acl	_	_
+5	bir	bir	DET	DT	Definite=Ind|Polarity=Pos	6	det	_	_
+6-7	çocuktum	_	_	_	_	_	_	_	SpaceAfter=No
+6	çocuk	çocuk	NOUN	NN	Number=Sing	0	root	_	_
+7	tum	i	AUX	AUX	Aspect=Perf|Mood=Ind|Number=Sing|Person=1|Tense=Past	6	cop	_	_
+8	.	.	PUNCT	.	_	6	punct	_	_
+
+# sent_id = n01043014
+# parallel_id = pud/n01043014
+# text = Yıllık bütçesi 1,4 milyar dolardan fazladır ve 6.000'den fazla kişiyi istihdam etmektedir.
+# text_en = Its annual budget is more than $1.4 billion, and it employs more than 6,000 people.
+1	Yıllık	yıllık	NOUN	NN	Number=Sing	2	nmod:poss	_	_
+2	bütçesi	bütçe	NOUN	NN	Case=Nom|Number=Sing|Number[psor]=Sing|Person[psor]=3	6	nsubj	_	_
+3	1,4	1,4	NUM	CD	Number=Sing	4	nummod	_	_
+4	milyar	milyar	NUM	CD	Number=Sing	5	nummod	_	_
+5	dolardan	dolar	NOUN	NN	Case=Abl|Number=Sing	6	obl	_	_
+6-7	fazladır	_	_	_	_	_	_	_	_
+6	fazla	fazla	ADJ	JJ	Number=Sing	0	root	_	_
+7	dır	i	AUX	AUX	Aspect=Perf|Mood=Gen|Number=Sing|Person=3|Tense=Pres	6	cop	_	_
+8	ve	ve	CCONJ	CCONJ	_	12	cc	_	_
+9	6.000'den	_	NUM	NN	Case=Abl|Number=Sing|NumType=Ord	10	obl	_	_
+10	fazla	fazla	ADJ	JJ	Number=Sing	11	amod	_	_
+11	kişiyi	kişi	NOUN	NN	Case=Acc|Number=Sing	12	obj	_	_
+12	istihdam	istihdam	NOUN	NN	Number=Sing	6	conj	_	_
+13-14	etmektedir	_	_	_	_	_	_	_	SpaceAfter=No
+13	etmekte	_	VERB	VB	Aspect=Prog|Mood=Ind|Number=Sing|Person=3|Polite=Form|Tense=Pres	12	compound:lvc	_	_
+14	dir	_	AUX	AUX	Aspect=Perf|Mood=Gen|Number=Sing|Person=3|Tense=Pres	12	cop	_	_
+15	.	.	PUNCT	.	_	12	punct	_	_
+
+# sent_id = n01110008
+# parallel_id = pud/n01110008
+# text = Eğer böyle olsaydı, Primli Tahvillerin normal tasarruf hesaplarından farkı olmazdı.
+# text_en = If they did, Premium Bonds would be indistinguishable from ordinary savings accounts.
+1	Eğer	eğer	SCONJ	SCONJ	_	2	mark	_	_
+2	böyle	böyle	ADJ	JJ	Number=Sing	11	advcl	_	_
+3	olsaydı	ol	AUX	VB	Mood=Cnd|Number=Sing|Person=3|Tense=Past	2	cop	_	SpaceAfter=No
+4	,	,	PUNCT	,	_	2	punct	_	_
+5	Primli	Primli	ADJ	JJ	Number=Sing	6	amod	_	_
+6	Tahvillerin	Tahviller	NOUN	NN	Case=Gen|Number=Plur	10	nmod:poss	_	_
+7	normal	normal	ADJ	JJ	Number=Sing	9	amod	_	_
+8	tasarruf	tasarruf	NOUN	NN	Number=Sing	9	nmod:poss	_	_
+9	hesaplarından	hesap	NOUN	NN	Case=Abl|Number=Sing|Polarity=Pos	10	obl	_	_
+10	farkı	farkı	NOUN	NN	Case=Nom|Number=Sing|Number[psor]=Sing|Person[psor]=3	11	nsubj	_	_
+11	olmazdı	ol	VERB	VB	Aspect=Hab|Mood=Gen|Number=Sing|Person=3|Polarity=Neg|Tense=Past	0	root	_	SpaceAfter=No
+12	.	.	PUNCT	.	_	11	punct	_	_
+
+# newdoc id = w01137
+# sent_id = w01137050
+# parallel_id = pud/w01137050
+# text = Konsey'in Lord Başkanı Lord Halifax, Almanya'yı Kasım'da gizlice ziyaret edip Hitler ve diğer Alman yetkililerle bir araya geldi.
+# text_en = Lord Halifax, the Lord President of the Council, visited Germany privately in November and met Hitler and other German officials.
+1	Konsey'in	Konsey	NOUN	NN	Case=Gen|Number=Sing	3	nmod:poss	_	_
+2	Lord	Lord	NOUN	NN	Number=Sing	3	amod	_	_
+3	Başkanı	başkan	NOUN	NN	Number=Sing|Number[psor]=Sing|Person[psor]=3	19	nsubj	_	_
+4	Lord	Lord	NOUN	NN	Number=Sing	3	appos	_	Proper=True
+5	Halifax	_	PROPN	PROPN	Number=Sing	4	flat	_	Proper=True|SpaceAfter=No
+6	,	_	PUNCT	,	_	5	punct	_	_
+7	Almanya'yı	Almanya	PROPN	PROPN	Case=Acc|Number=Sing	10	obj	_	Proper=True
+8	Kasım'da	Kasım	NOUN	NN	Case=Loc|Number=Sing	10	obl	_	_
+9	gizlice	_	ADV	RB	_	10	advmod	_	_
+10	ziyaret	ziyaret	NOUN	NN	Number=Sing	19	advcl	_	_
+11	edip	et	ADV	CRB	_	10	compound:lvc	_	_
+12	Hitler	Hit	PROPN	PROPN	Number=Sing	19	obl	_	Proper=True
+13	ve	ve	CCONJ	CCONJ	_	16	cc	_	_
+14	diğer	diğer	DET	DT	Definite=Def|Polarity=Pos	16	det	_	_
+15	Alman	Alman	PROPN	PROPN	Number=Sing	16	amod	_	Proper=True
+16	yetkililerle	yetkili	NOUN	NN	Case=Ins|Number=Plur	12	conj	_	_
+17	bir	bir	DET	DT	Definite=Ind|Polarity=Pos	18	det	_	_
+18	araya	ara	NOUN	NN	Case=Dat|Number=Sing	19	obl	_	_
+19	geldi	gel	VERB	VB	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past	0	root	_	SpaceAfter=No
+20	.	.	PUNCT	.	_	19	punct	_	_
+
+# sent_id = n01062049
+# parallel_id = pud/n01062049
+# text = Ardından reklam biter.
+# text_en = Then the commercial ends.
+1	Ardından	ardından	ADV	RB	_	3	advmod	_	_
+2	reklam	reklam	NOUN	NN	Case=Nom|Number=Sing	3	nsubj	_	_
+3	biter	bit	VERB	VB	Aspect=Hab|Mood=Gen|Number=Sing|Person=3|Tense=Pres	0	root	_	SpaceAfter=No
+4	.	.	PUNCT	.	_	3	punct	_	_
+
+# sent_id = w01095092
+# parallel_id = pud/w01095092
+# text = İmparator Meiji'den önce, dönemin isimleri daha sık değiştirildi ve imparatorların ölümünden sonraki isimler farklı bir şekilde seçilirdi.
+# text_en = Prior to Emperor Meiji, the names of the eras were changed more frequently, and the posthumous names of the Emperors were chosen in a different manner.
+1	İmparator	İmparator	NOUN	NN	Number=Sing	9	obl	_	_
+2	Meiji'den	Meiji	PROPN	PROPN	Case=Abl|Number=Sing	1	appos	_	Proper=True
+3	önce	önce	ADP	IN	_	2	case	_	SpaceAfter=No
+4	,	,	PUNCT	,	_	2	punct	_	_
+5	dönemin	dönem	NOUN	NN	Case=Gen|Number=Sing	6	nmod:poss	_	_
+6	isimleri	isim	NOUN	NN	Case=Nom|Number=Plur	9	nsubj	_	_
+7	daha	daha	ADV	RB	_	8	advmod	_	_
+8	sık	sık	ADV	RB	_	9	advmod	_	_
+9	değiştirildi	değiştiril	VERB	VB	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|Voice=CauPass	0	root	_	_
+10	ve	ve	CCONJ	CCONJ	_	19	cc	_	_
+11	imparatorların	imparator	NOUN	NN	Case=Gen|Number=Plur	12	nmod:poss	_	_
+12	ölümünden	ölüm	NOUN	NN	Case=Abl|Number=Sing|Number[psor]=Sing|Person[psor]=3	13	nmod:poss	_	ToDo=nmod
+13-14	sonraki	_	_	_	_	_	_	_	_
+13	sonra	sonra	NOUN	NN	_	15	amod	_	_
+14	ki	ki	ADP	JJ	_	13	case	_	_
+15	isimler	isim	NOUN	NN	Case=Nom|Number=Plur	19	nsubj	_	_
+16	farklı	farklı	ADJ	JJ	Number=Sing	18	amod	_	_
+17	bir	bir	DET	DT	Definite=Ind|Polarity=Pos	18	det	_	_
+18	şekilde	şekil	NOUN	NN	Case=Loc|Number=Sing	19	obl	_	_
+19	seçilirdi	seçilir	VERB	VB	Aspect=Hab|Mood=Gen|Number=Sing|Person=3|Tense=Past|Voice=Pass	9	conj	_	SpaceAfter=No
+20	.	.	PUNCT	.	_	19	punct	_	_
+
+# newdoc id = w04009
+# sent_id = w04009042
+# parallel_id = pud/w04009042
+# text = Adam, kendisinin ve Walter'ın tahmin ettiği gibi, iki evren arasında bir savaşın geldiğini söylemiştir; bu nedenle, Olivia, diğerlerinin yanında, bir çocukken eğitim görmüştür.
+# text_en = The man told him that a war between the two universes is coming, as he and Walter had predicted; it is for this reason that Olivia, among others, was trained as a child.
+1	Adam	adam	PROPN	PROPN	Case=Nom|Number=Sing	16	nsubj	_	Proper=True|SpaceAfter=No
+2	,	,	PUNCT	,	_	1	punct	_	_
+3	kendisinin	kendi	PRON	PRR	Case=Gen|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=3|Reflex=Yes	6	nsubj	_	_
+4	ve	ve	CCONJ	CCONJ	_	5	cc	_	_
+5	Walter'ın	Walter	PROPN	PROPN	Case=Gen|Number=Sing	3	conj	_	Proper=True
+6	tahmin	tahmin	NOUN	NN	Number=Sing	16	advcl	_	_
+7	ettiği	et	NOUN	VN	Number=Sing|Number[psor]=Sing|Person[psor]=3|Polarity=Pos	6	compound:lvc	_	_
+8	gibi	gibi	ADP	IN	_	6	case	_	SpaceAfter=No
+9	,	,	PUNCT	,	_	6	punct	_	_
+10	iki	iki	NUM	CD	Number=Sing	11	nummod	_	_
+11	evren	evren	NOUN	NN	Number=Sing	12	nmod:poss	_	_
+12	arasında	ara	NOUN	NN	Case=Loc|Number=Sing|Number[psor]=Sing|Person[psor]=3	14	obl	_	_
+13	bir	bir	DET	DT	Definite=Ind|Polarity=Pos	14	det	_	_
+14	savaşın	savaş	NOUN	NN	Case=Gen|Number=Sing	15	nsubj	_	_
+15	geldiğini	gel	NOUN	VN	Case=Acc|Number=Sing|Number[psor]=Sing|Person[psor]=3|Polarity=Pos	16	ccomp	_	_
+16	söylemiştir	söyle	VERB	VB	Aspect=Perf|Evident=Nfh|Mood=Gen|Number=Sing|Person=3|Tense=Past	0	root	_	SpaceAfter=No
+17	;	;	PUNCT	,	_	30	punct	_	_
+18	bu	bu	DET	DT	Definite=Def|Polarity=Pos	19	det	_	_
+19	nedenle	neden	NOUN	NN	Case=Ins|Number=Sing	30	obl	_	SpaceAfter=No
+20	,	,	PUNCT	,	_	19	punct	_	_
+21	Olivia	Olivia	PROPN	PROPN	Case=Nom|Number=Sing	30	nsubj	_	Proper=True|SpaceAfter=No
+22	,	,	PUNCT	,	_	21	punct	_	_
+23	diğerlerinin	diğer	PRON	PRI	Case=Gen|Number=Plur|Number[psor]=Sing|Person[psor]=3|Polarity=Pos	24	nmod:poss	_	_
+24	yanında	yan	NOUN	NN	Case=Loc|Number=Sing|Number[psor]=Sing|Person[psor]=3	30	obl	_	SpaceAfter=No
+25	,	,	PUNCT	,	_	24	punct	_	_
+26	bir	bir	DET	DT	Definite=Ind|Polarity=Pos	27	det	_	_
+27-28	çocukken	_	_	_	_	_	_	_	_
+27	çocuk	çocuk	NOUN	NN	Number=Sing	30	advcl	_	_
+28	ken	i	AUX	AUX	Aspect=Perf|Mood=Ind|Tense=Pres|VerbForm=Conv	27	cop	_	_
+29	eğitim	eğitim	NOUN	NN	Number=Sing	30	obj	_	_
+30	görmüştür	gör	VERB	VB	Aspect=Perf|Evident=Nfh|Mood=Gen|Number=Sing|Person=3|Tense=Past	16	conj	_	SpaceAfter=No
+31	.	.	PUNCT	.	_	30	punct	_	_
+
+# sent_id = n02078011
+# parallel_id = pud/n02078011
+# text = İnsanlar gelişen emlak piyasası ve artan federal harcamalarda bir sarsıntı bekliyor.
+# text_en = One expects a bump from the booming real estate market and increasing federal expenditures.
+1	İnsanlar	insan	NOUN	NN	Case=Nom|Number=Plur	11	nsubj	_	_
+2	gelişen	geliş	ADJ	VJ	Number=Sing|Polarity=Pos	4	acl	_	_
+3	emlak	emlak	NOUN	NN	Number=Sing	4	nmod:poss	_	_
+4	piyasası	piyasa	NOUN	NN	Number=Sing|Number[psor]=Sing|Person[psor]=3	10	nmod:poss	_	_
+5	ve	ve	CCONJ	CCONJ	_	8	cc	_	_
+6	artan	art	ADJ	VJ	Number=Sing|Polarity=Pos	8	acl	_	_
+7	federal	federal	ADJ	JJ	Number=Sing	8	amod	_	_
+8	harcamalarda	harca	NOUN	VN	Case=Loc|Number=Plur|Polarity=Pos	4	conj	_	_
+9	bir	bir	DET	DT	Definite=Ind|Polarity=Pos	10	det	_	_
+10	sarsıntı	sarsıntı	NOUN	NN	Number=Sing	11	obj	_	_
+11	bekliyor	bekle	VERB	VB	Aspect=Prog|Mood=Ind|Number=Sing|Person=3|Tense=Pres	0	root	_	SpaceAfter=No
+12	.	.	PUNCT	.	_	11	punct	_	_
+
+# newdoc id = n05002
+# sent_id = n05002004
+# parallel_id = pud/n05002004
+# text = Son altı yıldır ilk kez işsizlik oranı yüzde 20'nin altına düştü ve bir yıl öncesine göre 600.000 kişi daha istihdam edildi.
+# text_en = For the first time in the last six years the rate of unemployment has dropped below 20%, and there are already 600,000 more people employed than there were a year ago.
+1	Son	son	ADJ	JJ	Number=Sing	3	amod	_	_
+2	altı	altı	NUM	CD	Number=Sing	3	nummod	_	_
+3	yıldır	_	ADV	RB	_	5	advmod	_	_
+4	ilk	ilk	ADJ	JJ	Number=Sing	5	amod	_	_
+5	kez	kez	NOUN	NN	Number=Sing	11	obl	_	_
+6	işsizlik	işsizlik	NOUN	NN	Number=Sing	7	nmod:poss	_	_
+7	oranı	oran	NOUN	NN	Case=Nom|Number=Sing|Number[psor]=Sing|Person[psor]=3	11	nsubj	_	_
+8	yüzde	yüz	NOUN	NN	Case=Loc|Number=Sing	9	amod	_	_
+9	20'nin	20	NOUN	NN	Case=Gen|Number=Sing	10	nmod:poss	_	_
+10	altına	alt	NOUN	NN	Case=Dat|Number=Sing|Number[psor]=Sing|Person[psor]=3	11	obl	_	_
+11	düştü	düş	VERB	VB	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past	0	root	_	_
+12	ve	ve	CCONJ	CCONJ	_	20	cc	_	_
+13	bir	bir	NUM	CD	Definite=Ind|Number=Sing|Polarity=Pos	14	nummod	_	_
+14	yıl	yıl	NOUN	NN	Number=Sing	15	nmod:poss	_	_
+15	öncesine	önce	NOUN	NN	Case=Dat|Number=Sing|Number[psor]=Sing|Person[psor]=3	20	obl	_	_
+16	göre	göre	ADP	IN	_	15	case	_	_
+17	600.000	600.000	NUM	CD	Number=Sing	18	nummod	_	_
+18	kişi	kişi	NOUN	NN	Case=Nom|Number=Sing	20	nsubj	_	_
+19	daha	daha	ADV	RB	_	18	advmod:emph	_	_
+20	istihdam	istihdam	NOUN	NN	Number=Sing	11	conj	_	_
+21	edildi	et	VERB	VB	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|Voice=Pass	20	compound:lvc	_	SpaceAfter=No
+22	.	.	PUNCT	.	_	20	punct	_	_
+
+# sent_id = w02015086
+# parallel_id = pud/w02015086
+# text = Rupertsberg manastırı, 1632'de Otuz Yıl Savaşı sırasında İsveç birliklerince yok edildi.
+# text_en = The Rupertsberg cloister was destroyed during the Thirty Years' War in 1632 by Swedish troops.
+1	Rupertsberg	Rupertsberg	PROPN	PROPN	Number=Sing	2	nmod:poss	_	Proper=True
+2	manastırı	manastır	NOUN	NN	Case=Nom|Number=Sing|Number[psor]=Sing|Person[psor]=3	11	nsubj	_	Proper=True|SpaceAfter=No
+3	,	,	PUNCT	,	_	2	punct	_	_
+4	1632'de	1632	NOUN	NN	Case=Loc|Number=Sing	11	obl	_	_
+5	Otuz	otuz	NUM	CD	Number=Sing	6	nummod	_	Proper=True
+6	Yıl	yıl	NOUN	NN	Number=Sing	7	nmod:poss	_	Proper=True
+7	Savaşı	savaş	NOUN	NN	Number=Sing|Number[psor]=Sing|Person[psor]=3	8	nmod:poss	_	Proper=True
+8	sırasında	sıra	NOUN	NN	Case=Loc|Number=Sing|Number[psor]=Sing|Person[psor]=3	11	obl	_	_
+9	İsveç	İsveç	PROPN	PROPN	Number=Sing	10	nmod:poss	_	Proper=True
+10	birliklerince	birliklerince	ADV	RB	_	11	advmod	_	_
+11	yok	yok	ADJ	JJ	Polarity=Neg	0	root	_	_
+12	edildi	et	VERB	VB	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|Voice=Pass	11	compound:lvc	_	SpaceAfter=No
+13	.	.	PUNCT	.	_	11	punct	_	_
+
+# sent_id = w02017061
+# parallel_id = pud/w02017061
+# text = Kıyafetlerin üzerindeki kan izleri, cinayet günü yapılan haberlerde anlatıldığı şekildeydi.
+# text_en = The traces of blood on the clothes were in the shape that they were reported to have by the news reports on the day of the murder.
+1	Kıyafetlerin	Kıyafet	NOUN	NN	Case=Gen|Number=Plur	2	nmod:poss	_	_
+2-3	üzerindeki	_	_	_	_	_	_	_	_
+2	üzerinde	üzer	NOUN	NN	Case=Loc|Number=Sing|Number[psor]=Sing|Person[psor]=3	5	amod	_	_
+3	ki	ki	ADP	JJ	_	2	case	_	_
+4	kan	kan	NOUN	NN	Number=Sing	5	nmod:poss	_	_
+5	izleri	iz	NOUN	NN	Case=Nom|Number=Plur|Number[psor]=Sing|Person[psor]=3	12	nsubj	_	SpaceAfter=No
+6	,	,	PUNCT	,	_	5	punct	_	_
+7	cinayet	cinayet	NOUN	NN	Number=Sing	8	nmod:poss	_	_
+8	günü	gün	NOUN	NN	Number=Sing|Number[psor]=Sing|Person[psor]=3	9	obl	_	_
+9	yapılan	yap	ADJ	VJ	Number=Sing|Polarity=Pos	10	acl	_	_
+10	haberlerde	haber	NOUN	NN	Case=Loc|Number=Plur	11	obl	_	_
+11	anlatıldığı	anlat	ADJ	VJ	Number=Sing|Number[psor]=Sing|Person[psor]=3|Polarity=Pos	12	acl	_	_
+12-13	şekildeydi	_	_	_	_	_	_	_	SpaceAfter=No
+12	şekilde	şekil	NOUN	NN	Case=Loc|Number=Sing	0	root	_	_
+13	ydi	i	AUX	AUX	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past	12	cop	_	_
+14	.	.	PUNCT	.	_	12	punct	_	_
+
+# sent_id = n01145012
+# parallel_id = pud/n01145012
+# text = Meksika'nın sonunda Brezilya Karnavalı ile yarışacağını umduğu bir etkinlik bu.
+# text_en = It's an event Mexico hopes will eventually rival the Carnival of Brazil.
+1	Meksika'nın	Meksika	PROPN	PROPN	Case=Gen|Number=Sing	7	nmod:poss	_	Proper=True
+2	sonunda	sonunda	ADV	RB	_	6	advmod	_	_
+3	Brezilya	Brezilya	PROPN	PROPN	Number=Sing	4	nmod:poss	_	Proper=True
+4	Karnavalı	Karnavalı	NOUN	NN	Number=Sing|Number[psor]=Sing|Person[psor]=3	6	nmod	_	Proper=True
+5	ile	ile	ADP	IN	_	4	case	_	_
+6	yarışacağını	yarış	NOUN	VN	Case=Acc|Number=Sing|Number[psor]=Sing|Person[psor]=3|Polarity=Pos	7	xcomp	_	_
+7	umduğu	um	ADJ	VJ	Number=Sing|Number[psor]=Sing|Person[psor]=3|Polarity=Pos	9	acl	_	_
+8	bir	bir	DET	DT	Definite=Ind|Polarity=Pos	9	det	_	_
+9	etkinlik	etkinlik	NOUN	NN	Number=Sing	0	root	_	_
+10	bu	bu	PRON	PRP	Case=Nom|Definite=Def|Number=Sing|Polarity=Pos	9	nsubj	_	SpaceAfter=No
+11	.	.	PUNCT	.	_	9	punct	_	_
+
+# newdoc id = w01066
+# sent_id = w01066003
+# parallel_id = pud/w01066003
+# text = Tayland doğum belgeleri, doğum tarihini, ayını ve saatini ve ardından haftanın gününü, ay tarihini ve uygulanabilir zodyak hayvanının adını kaydeder.
+# text_en = Thai birth certificates record the date, month and time of birth, followed by the day of the week, lunar date, and the applicable zodiac animal name.
+1	Tayland	Tayland	PROPN	PROPN	Number=Sing	3	nmod:poss	_	Proper=True
+2	doğum	doğum	NOUN	NN	Number=Sing	3	nmod:poss	_	_
+3	belgeleri	belge	NOUN	NN	Case=Nom|Number=Plur|Number[psor]=Sing|Person[psor]=3	23	nsubj	_	SpaceAfter=No
+4	,	,	PUNCT	,	_	3	punct	_	_
+5	doğum	doğum	NOUN	NN	Number=Sing	6	nmod:poss	_	_
+6	tarihini	tarih	NOUN	NN	Case=Acc|Number=Sing|Number[psor]=Sing|Person[psor]=3	23	obj	_	SpaceAfter=No
+7	,	,	PUNCT	,	_	8	punct	_	_
+8	ayını	ay	NOUN	NN	Case=Acc|Number=Sing|Number[psor]=Sing|Person[psor]=3	6	conj	_	_
+9	ve	ve	CCONJ	CCONJ	_	10	cc	_	_
+10	saatini	saat	NOUN	NN	Case=Acc|Number=Sing|Number[psor]=Sing|Person[psor]=3	6	conj	_	_
+11	ve	ve	CCONJ	CCONJ	_	14	cc	_	_
+12	ardından	ardından	ADV	RB	_	14	advmod	_	_
+13	haftanın	hafta	NOUN	NN	Case=Gen|Number=Sing	14	nmod:poss	_	_
+14	gününü	gün	NOUN	NN	Case=Acc|Number=Sing|Number[psor]=Sing|Person[psor]=3	6	conj	_	SpaceAfter=No
+15	,	,	PUNCT	,	_	17	punct	_	_
+16	ay	ay	NOUN	NN	Number=Sing	17	nmod:poss	_	_
+17	tarihini	tarih	NOUN	NN	Case=Acc|Number=Sing|Number[psor]=Sing|Person[psor]=3	6	conj	_	_
+18	ve	ve	CCONJ	CCONJ	_	22	cc	_	_
+19	uygulanabilir	uygulanab	VERB	VJ	Aspect=Hab|Mood=GenPot|Number=Sing|Person=3|Tense=Pres|VerbForm=Part|Voice=Pass	21	acl	_	_
+20	zodyak	zodyak	NOUN	NN	Number=Sing	21	nmod:poss	_	_
+21	hayvanının	hayvan	NOUN	NN	Case=Gen|Number=Sing|Number[psor]=Sing|Person[psor]=3	22	nmod:poss	_	_
+22	adını	ad	NOUN	NN	Case=Acc|Number=Sing|Number[psor]=Sing|Person[psor]=3	6	conj	_	_
+23	kaydeder	kaydet	VERB	VB	Aspect=Hab|Mood=Gen|Number=Sing|Person=3|Tense=Pres	0	root	_	SpaceAfter=No
+24	.	.	PUNCT	.	_	23	punct	_	_
+
+# sent_id = n01059019
+# parallel_id = pud/n01059019
+# text = Cumhuriyetçi iktisatçılar, bu verilerin partilerinin ekonomik politikada berbat olduğunun bir kanıtı olarak görülmemesine önem veriyor.
+# text_en = Republican economists caution against taking this data as proof that their party is lousy at economic policy.
+1	Cumhuriyetçi	cumhuriyetçi	NOUN	NN	Number=Sing	2	amod	_	_
+2	iktisatçılar	iktisatçı	NOUN	NN	Case=Nom|Number=Plur	16	nsubj	_	SpaceAfter=No
+3	,	,	PUNCT	,	_	2	punct	_	_
+4	bu	bu	DET	DT	Definite=Def|Polarity=Pos	5	det	_	_
+5	verilerin	veri	NOUN	NN	Case=Gen|Number=Plur	14	nsubj	_	_
+6	partilerinin	parti	NOUN	NN	Case=Gen|Number=Plur|Number[psor]=Sing|Person[psor]=3	9	nsubj	_	_
+7	ekonomik	ekonomik	ADJ	JJ	Number=Sing	8	amod	_	_
+8	politikada	politikada	NOUN	NN	Case=Loc|Number=Sing	9	obl	_	_
+9	berbat	berbat	ADJ	JJ	Number=Sing	12	nmod:poss	_	_
+10	olduğunun	ol	AUX	VN	Case=Gen|Number=Sing|Number[psor]=Sing|Person[psor]=3|Polarity=Pos	9	cop	_	_
+11	bir	bir	DET	DT	Definite=Ind|Polarity=Pos	12	det	_	_
+12	kanıtı	kanıt	NOUN	NN	Number=Sing|Number[psor]=Sing|Person[psor]=3	14	advcl	_	_
+13	olarak	ol	AUX	CRB	Polarity=Pos	12	cop	_	_
+14	görülmemesine	görülme	VERB	VN	Aspect=Perf|Case=Dat|Mood=Ind|Number[psor]=Sing|Person[psor]=3|Polarity=Neg|Tense=Pres|VerbForm=Vnoun	16	iobj	_	_
+15	önem	önem	NOUN	NN	Number=Sing	16	obj	_	_
+16	veriyor	ver	VERB	VB	Aspect=Prog|Mood=Ind|Number=Sing|Person=3|Tense=Pres	0	root	_	SpaceAfter=No
+17	.	.	PUNCT	.	_	16	punct	_	_
+
+# sent_id = w01105055
+# parallel_id = pud/w01105055
+# text = Çok yüksek açısal çözünürlük elde etmek için Alvarez'in dipol antenini kullanarak, GCA, zemin temelli radar operatörlerine, pilotlara sözlü talimatlar göndererek bir iniş uçağını piste kılavuzlamak için özel hassas ekranlar izlemesine olanak tanır.
+# text_en = Using Alvarez's dipole antenna to achieve a very high angular resolution, GCA allows ground-based radar operators watching special precision displays to guide a landing airplane to the runway by transmitting verbal commands to the pilot.
+1	Çok	çok	ADV	RB	_	2	advmod	_	_
+2	yüksek	yüksek	ADJ	JJ	Number=Sing	4	amod	_	_
+3	açısal	açısal	ADJ	JJ	Number=Sing	4	amod	_	_
+4	çözünürlük	çözünürlük	NOUN	NN	Number=Sing	5	obj	_	_
+5	elde	el	NOUN	NN	Case=Loc|Number=Sing	11	advcl	_	_
+6	etmek	et	VERB	VN	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Vnoun	5	compound:lvc	_	_
+7	için	için	ADP	IN	_	5	case	_	_
+8	Alvarez'in	Alvarez	PROPN	PROPN	Case=Gen|Number=Sing	10	nmod:poss	_	Proper=True
+9	dipol	dipol	ADJ	JJ	Number=Sing	10	amod	_	_
+10	antenini	anten	NOUN	NN	Case=Acc|Number=Sing|Number[psor]=Sing|Person[psor]=3	11	obj	_	_
+11	kullanarak	kullan	ADV	CRB	_	35	advcl	_	SpaceAfter=No
+12	,	,	PUNCT	,	_	11	punct	_	_
+13	GCA	GCA	PROPN	PROPN	Case=Nom|Number=Sing	35	nsubj	_	Proper=True|SpaceAfter=No
+14	,	,	PUNCT	,	_	13	punct	_	_
+15	zemin	ze	NOUN	NN	Number=Sing	16	nmod:poss	_	_
+16	temelli	temelli	ADJ	JJ	Number=Sing	18	amod	_	_
+17	radar	radar	NOUN	NN	Number=Sing	18	nmod:poss	_	_
+18	operatörlerine	operatör	NOUN	NN	Case=Dat|Number=Plur|Number[psor]=Sing|Person[psor]=3	23	iobj	_	SpaceAfter=No
+19	,	,	PUNCT	,	_	20	punct	_	_
+20	pilotlara	pilot	NOUN	NN	Case=Dat|Number=Plur	18	conj	_	_
+21	sözlü	_	ADJ	JJ	Number=Sing	22	amod	_	_
+22	talimatlar	talimat	NOUN	NN	Number=Plur	23	obj	_	_
+23	göndererek	gönder	ADV	CRB	_	28	advcl	_	_
+24	bir	bir	DET	DT	Definite=Ind|Polarity=Pos	26	det	_	_
+25	iniş	iniş	NOUN	VN	Number=Sing	26	nmod:poss	_	_
+26	uçağını	uçak	NOUN	NN	Case=Acc|Number=Sing|Number[psor]=Sing|Person[psor]=3	28	obj	_	_
+27	piste	pist	NOUN	NN	Case=Dat|Number=Sing	28	iobj	_	_
+28	kılavuzlamak	kılavuzla	VERB	VN	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Vnoun	33	advcl	_	_
+29	için	için	ADP	IN	_	28	case	_	_
+30	özel	özel	ADJ	JJ	Number=Sing	32	amod	_	_
+31	hassas	hassas	ADJ	JJ	Number=Sing	32	amod	_	_
+32	ekranlar	_	NOUN	NN	Number=Plur	33	obj	_	_
+33	izlemesine	izle	VERB	VN	Aspect=Perf|Case=Dat|Mood=Ind|Number[psor]=Sing|Person[psor]=3|Tense=Pres|VerbForm=Vnoun	35	iobj	_	_
+34	olanak	olanak	NOUN	NN	Number=Sing	35	obj	_	_
+35	tanır	tanı	VERB	VB	Aspect=Hab|Mood=Gen|Number=Sing|Person=3|Tense=Pres	0	root	_	SpaceAfter=No
+36	.	.	PUNCT	.	_	35	punct	_	_
+
+# sent_id = n01108015
+# parallel_id = pud/n01108015
+# text = Bununla birlikte, Hükumetin halen önemli bir bütçe açığı bulunduğundan, harcama kabiliyeti sınırlı olacaktır.
+# text_en = There will be limits to his ability to spend, however, as the Government is still running a substantial budget deficit.
+1	Bununla	bu	PRON	PRD	Case=Ins|Number=Sing|Polarity=Pos	14	obl	_	_
+2	birlikte	birlikte	ADP	IN	_	1	case	_	SpaceAfter=No
+3	,	,	PUNCT	,	_	1	punct	_	_
+4	Hükumetin	Hükumet	NOUN	NN	Case=Gen|Number=Sing	9	nmod:poss	_	_
+5	halen	halen	ADV	RB	_	10	advmod	_	_
+6	önemli	_	ADJ	JJ	Number=Sing	9	amod	_	_
+7	bir	bir	DET	DT	Definite=Ind|Polarity=Pos	9	det	_	_
+8	bütçe	bütçe	NOUN	NN	Number=Sing	9	nmod:poss	_	_
+9	açığı	açık	NOUN	NN	Case=Nom|Number=Sing	10	nsubj	_	_
+10	bulunduğundan	bulunduğun	NOUN	VN	Case=Abl|Number=Sing|Number[psor]=Sing|Person[psor]=3|Polarity=Pos	14	advcl	_	SpaceAfter=No
+11	,	,	PUNCT	,	_	10	punct	_	_
+12	harcama	harca	VERB	VN	Aspect=Perf|Case=Nom|Mood=Ind|Tense=Pres|VerbForm=Vnoun	13	nmod:poss	_	_
+13	kabiliyeti	kabiliyet	NOUN	NN	Case=Nom|Number=Sing|Number[psor]=Sing|Person[psor]=3	14	nsubj	_	_
+14	sınırlı	_	ADJ	JJ	Number=Sing	0	root	_	_
+15	olacaktır	ol	AUX	VB	Aspect=Perf|Mood=Gen|Number=Sing|Person=3|Tense=Fut	14	cop	_	SpaceAfter=No
+16	.	.	PUNCT	.	_	14	punct	_	_
+
+# newdoc id = w02013
+# sent_id = w02013015
+# parallel_id = pud/w02013015
+# text = Sanayi Devrimi, İngiltere'de diğer tüm ülkelerden daha önce gerçekleşti.
+# text_en = The Industrial Revolution took place in Great Britain earlier than in any other country.
+1	Sanayi	sanayi	NOUN	NN	Number=Sing	2	nmod:poss	_	Proper=True
+2	Devrimi	Devrim	NOUN	NN	Case=Nom|Number=Sing|Number[psor]=Sing|Person[psor]=3	10	nsubj	_	Proper=True|SpaceAfter=No
+3	,	,	PUNCT	,	_	2	punct	_	_
+4	İngiltere'de	İngiltere	PROPN	PROPN	Case=Loc|Number=Sing	10	obl	_	Proper=True
+5	diğer	diğer	DET	PDT	Definite=Def|Polarity=Pos	7	det	_	_
+6	tüm	tüm	DET	DT	Definite=Def|Polarity=Pos	7	det	_	_
+7	ülkelerden	ülke	NOUN	NN	Case=Abl|Number=Plur	9	obl	_	_
+8	daha	daha	ADV	RB	_	9	advmod	_	_
+9	önce	önce	ADV	RB	_	10	advmod	_	_
+10	gerçekleşti	gerçekleş	VERB	VB	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past	0	root	_	SpaceAfter=No
+11	.	.	PUNCT	.	_	10	punct	_	_
+
+# sent_id = n01055047
+# parallel_id = pud/n01055047
+# text = Sonuçta, internet bir lüks değil; hayati bir araç.
+# text_en = After all, the internet is not a luxury; it is an essential tool.
+1	Sonuçta	Sonuçta	NOUN	NN	Case=Loc|Number=Sing	5	obl	_	SpaceAfter=No
+2	,	,	PUNCT	,	_	1	punct	_	_
+3	internet	internet	NOUN	NN	Case=Nom|Number=Sing	5	nsubj	_	_
+4	bir	bir	DET	DT	Definite=Ind|Polarity=Pos	5	det	_	_
+5	lüks	lüks	NOUN	NN	Number=Sing	0	root	_	_
+6	değil	değil	AUX	NOMP	Mood=Ind|Number=Sing|Person=3|Polarity=Neg|Tense=Pres	5	aux	_	SpaceAfter=No
+7	;	;	PUNCT	,	_	10	punct	_	_
+8	hayati	hayati	ADJ	JJ	Number=Sing	10	amod	_	_
+9	bir	bir	DET	DT	Definite=Ind|Polarity=Pos	10	det	_	_
+10	araç	araç	NOUN	NN	Number=Sing	5	conj	_	SpaceAfter=No
+11	.	.	PUNCT	.	_	10	punct	_	_
+
+# newdoc id = n01068
+# sent_id = n01068029
+# parallel_id = pud/n01068029
+# text = Seçim bölgesi, seçmenlerin yüzde 62'si AB'den ayrılmayı destekleyen Kuzey Kesteven konsey bölgesindedir.
+# text_en = The constituency is in the council area of North Kesteven, where 62% of voters backed leaving the EU.
+1	Seçim	seçim	NOUN	NN	Number=Sing	2	nmod:poss	_	_
+2	bölgesi	bölge	NOUN	NN	Case=Nom|Number=Sing|Number[psor]=Sing|Person[psor]=3	13	nsubj	_	SpaceAfter=No
+3	,	,	PUNCT	,	_	2	punct	_	_
+4	seçmenlerin	seçmen	NOUN	NN	Case=Gen|Number=Plur	6	nmod:poss	_	_
+5	yüzde	yüz	NOUN	NN	Case=Loc|Number=Sing	6	nmod:poss	_	_
+6	62'si	62	NOUN	NN	Number=Sing|Number[psor]=Sing|Person[psor]=3	9	nsubj	_	_
+7	AB'den	AB'	PROPN	PROPN	Case=Abl|Number=Sing	8	obl	_	Proper=True
+8	ayrılmayı	ayrılma	VERB	VN	Aspect=Perf|Case=Acc|Mood=Ind|Tense=Pres|VerbForm=Vnoun	9	xcomp	_	_
+9	destekleyen	destekle	VERB	VJ	Mood=Ind|Tense=Pres|VerbForm=Part	13	acl	_	_
+10	Kuzey	kuzey	NOUN	NN	Number=Sing	13	nmod:poss	_	Proper=True
+11	Kesteven	Kesteven	PROPN	PROPN	Number=Sing	10	flat	_	Proper=True
+12	konsey	konsey	NOUN	NN	Number=Sing	13	nmod:poss	_	_
+13-14	bölgesindedir	_	_	_	_	_	_	_	SpaceAfter=No
+13	bölgesinde	bölge	NOUN	NN	Case=Loc|Number=Sing|Number[psor]=Sing|Person[psor]=3	0	root	_	_
+14	dir	i	AUX	AUX	Aspect=Perf|Mood=Gen|Number=Sing|Person=3|Tense=Pres	13	cop	_	_
+15	.	.	PUNCT	.	_	13	punct	_	_
+
+# newdoc id = n04003
+# sent_id = n04003043
+# parallel_id = pud/n04003043
+# text = Ünlü şarkı, Sheppard'ın "Geronimo" adlı şarkısı.
+# text_en = The hit song is "Geronimo" by Sheppard.
+1	Ünlü	ünlü	ADJ	JJ	Number=Sing	2	amod	_	_
+2	şarkı	şarkı	NOUN	NN	Case=Nom|Number=Sing	9	nsubj	_	SpaceAfter=No
+3	,	,	PUNCT	,	_	2	punct	_	_
+4	Sheppard'ın	Sheppard	PROPN	PROPN	Case=Gen|Number=Sing	9	nmod:poss	_	Proper=True
+5	"	"	PUNCT	``	_	6	punct	_	SpaceAfter=No
+6	Geronimo	Geronimo	PROPN	PROPN	Number=Sing	9	amod	_	Proper=True|SpaceAfter=No
+7	"	"	PUNCT	''	_	6	punct	_	_
+8	adlı	_	ADJ	JJ	Number=Sing	6	appos	_	_
+9	şarkısı	şarkı	NOUN	NN	Number=Sing|Number[psor]=Sing|Person[psor]=3	0	root	_	SpaceAfter=No
+10	.	.	PUNCT	.	_	9	punct	_	_
+
+# sent_id = w01033061
+# parallel_id = pud/w01033061
+# text = Soruşturma ve adaya yapılan seferler devam ediyor.
+# text_en = Investigation and expeditions to the island continue.
+1	Soruşturma	soruşturma	VERB	VN	Aspect=Perf|Case=Nom|Mood=Ind|Tense=Pres|VerbForm=Vnoun	6	nsubj	_	_
+2	ve	ve	CCONJ	CCONJ	_	5	cc	_	_
+3	adaya	ada	NOUN	NN	Case=Dat|Number=Sing	4	obl	_	_
+4	yapılan	yap	ADJ	VJ	Number=Sing|Polarity=Pos	5	acl	_	_
+5	seferler	sefer	NOUN	NN	Case=Nom|Number=Plur	1	conj	_	_
+6	devam	devam	NOUN	NN	Number=Sing	0	root	_	_
+7	ediyor	et	VERB	VB	Aspect=Prog|Mood=Ind|Number=Sing|Person=3|Tense=Pres	6	compound:lvc	_	SpaceAfter=No
+8	.	.	PUNCT	.	_	6	punct	_	_
+
+# sent_id = w01013096
+# parallel_id = pud/w01013096
+# text = Ayrıca Fince'den türetilip ayrı gelişim gösteren ve İsveç'te Meänkieli, Norveç'te ise Kven olarak bilinen diller de vardır.
+# text_en = There are also languages derived from Finnish, having evolved separately, known as Meänkieli in Sweden and Kven in Norway.
+1	Ayrıca	ayrıca	ADV	RB	_	18	advmod	_	_
+2	Fince'den	Fince	PROPN	PROPN	Case=Abl|Number=Sing	3	obl	_	Proper=True
+3	türetilip	türetilip	ADV	CRB	_	6	advcl	_	_
+4	ayrı	ayrı	ADJ	JJ	Number=Sing	5	amod	_	_
+5	gelişim	geliş	NOUN	NN	Number=Sing	6	obj	_	_
+6	gösteren	göster	ADJ	VJ	Number=Sing|Polarity=Pos	16	acl	_	_
+7	ve	ve	CCONJ	CCONJ	_	15	cc	_	_
+8	İsveç'te	İsveç	PROPN	PROPN	Case=Loc|Number=Sing	6	conj	_	orig_deprel=advmod|Proper=True
+9	Meänkieli	Meänkieli	PROPN	PROPN	Number=Sing	8	orphan	_	orig_deprel=advcl|Proper=True|SpaceAfter=No
+10	,	,	PUNCT	,	_	15	punct	_	_
+11	Norveç'te	Norveç	PROPN	PROPN	Case=Loc|Number=Sing	15	advcl	_	Proper=True
+12	ise	i	AUX	VB	Mood=Cnd|Number=Sing|Person=3|Polarity=Pos	11	cop	_	_
+13	Kven	Kven	PROPN	PROPN	Number=Sing	15	advcl	_	Proper=True
+14	olarak	ol	AUX	CRB	Polarity=Pos	13	cop	_	_
+15	bilinen	bil	ADJ	VJ	Number=Sing|Polarity=Pos	8	conj	_	_
+16	diller	dil	NOUN	NN	Case=Nom|Number=Plur	18	nsubj	_	_
+17	de	de	ADV	RB	_	16	advmod:emph	_	_
+18-19	vardır	_	_	_	_	_	_	_	SpaceAfter=No
+18	var	var	ADJ	JJ	Polarity=Pos	0	root	_	_
+19	dır	i	AUX	AUX	Aspect=Perf|Mood=Gen|Number=Sing|Person=3|Tense=Pres	18	cop	_	_
+20	.	.	PUNCT	.	_	18	punct	_	_
+
+# newdoc id = w01092
+# sent_id = w01092019
+# parallel_id = pud/w01092019
+# text = Çalışma prensipleriyle ilgili köklü bir değişiklik İskoç James Watt tarafından getirildi.
+# text_en = A fundamental change in working principles was brought about by Scotsman James Watt.
+1	Çalışma	çalış	VERB	VN	Aspect=Perf|Case=Nom|Mood=Ind|Tense=Pres|VerbForm=Vnoun	2	nmod:poss	_	_
+2	prensipleriyle	prensip	NOUN	NN	Case=Ins|Number=Plur|Number[psor]=Sing|Person[psor]=3	3	obj	_	ToDo=nmod
+3	ilgili	ilgili	ADJ	JJ	Number=Sing	6	amod	_	_
+4	köklü	köklü	ADJ	JJ	Number=Sing	6	amod	_	_
+5	bir	bir	DET	DT	Definite=Ind|Polarity=Pos	6	det	_	_
+6	değişiklik	değişiklik	NOUN	NN	Case=Nom|Number=Sing	11	nsubj	_	_
+7	İskoç	İskoç	PROPN	PROPN	Number=Sing	10	nmod:poss	_	Proper=True
+8	James	James	PROPN	PROPN	Number=Sing	7	flat	_	Proper=True
+9	Watt	Watt	PROPN	PROPN	Number=Sing	7	flat	_	Proper=True
+10	tarafından	taraf	NOUN	NN	Case=Abl|Number=Sing|Number[psor]=Sing|Person[psor]=3	11	obl	_	_
+11	getirildi	getir	VERB	VB	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|Voice=Pass	0	root	_	SpaceAfter=No
+12	.	.	PUNCT	.	_	11	punct	_	_
+
+# sent_id = w01040101
+# parallel_id = pud/w01040101
+# text = Toz fırtınaları genellikle çöllerin ortasından ziyade, daha ince materyallerin uçuştuğu çöl sınırlarında başlar.
+# text_en = Dust storms usually start in desert margins rather than the deserts themselves where the finer materials have already been blown away.
+1	Toz	toz	NOUN	NN	Number=Sing	2	nmod:poss	_	_
+2	fırtınaları	fırtına	NOUN	NN	Case=Nom|Number=Plur|Number[psor]=Sing|Person[psor]=3	14	nsubj	_	_
+3	genellikle	genellikle	ADV	RB	_	14	advmod	_	_
+4	çöllerin	_	NOUN	NN	Case=Gen|Number=Plur	5	nmod:poss	_	_
+5	ortasından	ortas	NOUN	NN	Case=Abl|Number=Sing|Number[psor]=Sing|Person[psor]=3	6	obl	_	_
+6	ziyade	ziyade	ADV	RB	_	13	advmod	_	SpaceAfter=No
+7	,	,	PUNCT	,	_	6	punct	_	_
+8	daha	daha	ADV	RB	_	9	advmod	_	_
+9	ince	ince	ADJ	JJ	Number=Sing	10	amod	_	_
+10	materyallerin	materyal	NOUN	NN	Case=Gen|Number=Plur	11	nmod:poss	_	_
+11	uçuştuğu	uçuş	ADJ	VJ	Number=Sing|Number[psor]=Sing|Person[psor]=3|Polarity=Pos	13	acl	_	_
+12	çöl	çöl	NOUN	NN	Number=Sing	13	nmod:poss	_	_
+13	sınırlarında	sınır	NOUN	NN	Case=Loc|Number=Plur|Number[psor]=Sing|Person[psor]=3	14	obl	_	_
+14	başlar	başla	VERB	VB	Aspect=Hab|Mood=Gen|Number=Sing|Person=3|Tense=Pres	0	root	_	SpaceAfter=No
+15	.	.	PUNCT	.	_	14	punct	_	_
+
+# sent_id = w05001045
+# parallel_id = pud/w05001045
+# text = Tema, Palma'da yaşayan çok sayıda ahdet etmiş Yahudi'den ötürü geleneksel olarak bilinçli seçilirdi.
+# text_en = Tradition has it that the theme was selected intentionally because of the great number of converted Jews who lived in Palma.
+1	Tema	Tema	NOUN	NN	Case=Nom|Number=Sing	14	nsubj	_	SpaceAfter=No
+2	,	,	PUNCT	,	_	1	punct	_	_
+3	Palma'da	Palma	PROPN	PROPN	Case=Loc|Number=Sing	4	obl	_	Proper=True
+4	yaşayan	yaşa	ADJ	VJ	Number=Sing|Polarity=Pos	9	acl	_	_
+5	çok	çok	ADV	RB	_	6	advmod	_	_
+6	sayıda	sayı	NOUN	NN	Case=Loc|Number=Sing	9	amod	_	_
+7	ahdet	ahdet	VERB	NN	Mood=Imp|Number=Sing|Person=2|Tense=Pres|VerbForm=Vnoun	9	acl	_	_
+8	etmiş	et	VERB	VJ	Aspect=Perf|Evident=Nfh|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Part	7	compound:lvc	_	_
+9	Yahudi'den	Yahudi	NOUN	NN	Case=Abl|Number=Sing	14	obl	_	_
+10	ötürü	ötürü	ADP	IN	_	9	case	_	_
+11	geleneksel	geleneksel	ADJ	JJ	Number=Sing	14	advcl	_	_
+12	olarak	ol	AUX	CRB	Polarity=Pos	11	cop	_	_
+13	bilinçli	bilinçli	ADJ	JJ	Number=Sing	14	advmod	_	_
+14	seçilirdi	seç	VERB	VB	Aspect=Hab|Mood=Gen|Number=Sing|Person=3|Tense=Past|Voice=Pass	0	root	_	SpaceAfter=No
+15	.	.	PUNCT	.	_	14	punct	_	_
+
+# sent_id = w03004107
+# parallel_id = pud/w03004107
+# text = Bununla birlikte, Pyrrhus güney İtalya'daki işleriyle ilgilenmek için Sicilya'yı terk etmek zorunda kalmıştır.
+# text_en = However, Pyrrhus was forced to leave Sicily in order to attend to business in southern Italy.
+1	Bununla	bu	PRON	PRI	Case=Ins|Number=Sing|Polarity=Pos	14	obl	_	ToDo=nmod
+2	birlikte	birlikte	ADP	IN	_	1	case	_	SpaceAfter=No
+3	,	,	PUNCT	,	_	1	punct	_	_
+4	Pyrrhus	Pyrrhus	PROPN	PROPN	Case=Nom|Number=Sing	14	nsubj	_	Proper=True
+5	güney	güney	NOUN	NN	Number=Sing	6	compound	_	_
+6-7	İtalya'daki	_	_	_	_	_	_	_	_
+6	İtalya'da	İtalya	PROPN	PROPN	Case=Loc|Number=Sing	8	amod	_	Proper=True
+7	ki	ki	ADP	JJ	_	6	case	_	_
+8	işleriyle	iş	NOUN	NN	Case=Ins|Number=Plur|Number[psor]=Sing|Person[psor]=3	9	obj	_	_
+9	ilgilenmek	ilgilen	VERB	VN	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Vnoun	14	advcl	_	_
+10	için	için	ADP	IN	_	9	case	_	_
+11	Sicilya'yı	Sicilya	PROPN	PROPN	Case=Acc|Number=Sing	12	obj	_	Proper=True
+12	terk	terk	NOUN	NN	Number=Sing	14	nmod:poss	_	_
+13	etmek	et	VERB	VN	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Vnoun	12	compound:lvc	_	_
+14	zorunda	zor	NOUN	NN	Case=Loc|Number=Sing|Number[psor]=Sing|Person[psor]=3	0	root	_	_
+15	kalmıştır	kal	VERB	VB	Aspect=Perf|Evident=Nfh|Mood=Gen|Number=Sing|Person=3|Tense=Past	14	compound:lvc	_	SpaceAfter=No
+16	.	.	PUNCT	.	_	14	punct	_	_
+
+# sent_id = w01009027
+# parallel_id = pud/w01009027
+# text = Muson, birkaç ay süren ve bir bölgeye yağmurlu mevsim getiren mevsimlik bir rüzgardır.
+# text_en = A monsoon is a seasonal prevailing wind which lasts for several months, ushering in a region's rainy season.
+1	Muson	Muson	NOUN	NN	Case=Nom|Number=Sing	14	nsubj	_	SpaceAfter=No
+2	,	,	PUNCT	,	_	1	punct	_	_
+3	birkaç	birkaç	DET	DT	Definite=Ind|Polarity=Pos	4	det	_	_
+4	ay	ay	NOUN	NN	Number=Sing	5	xcomp	_	_
+5	süren	sür	ADJ	VJ	Number=Sing|Polarity=Pos	14	acl	_	_
+6	ve	ve	CCONJ	CCONJ	_	11	cc	_	_
+7	bir	bir	DET	DT	Definite=Ind|Polarity=Pos	8	det	_	_
+8	bölgeye	bölge	NOUN	NN	Case=Dat|Number=Sing	11	iobj	_	_
+9	yağmurlu	_	ADJ	JJ	Number=Sing	10	amod	_	_
+10	mevsim	mevsim	NOUN	NN	Number=Sing	11	obj	_	_
+11	getiren	getir	ADJ	VJ	Number=Sing|Polarity=Pos	5	conj	_	_
+12	mevsimlik	mevsimlik	ADJ	JJ	Number=Sing	14	amod	_	_
+13	bir	bir	DET	DT	Definite=Ind|Polarity=Pos	14	det	_	_
+14-15	rüzgardır	_	_	_	_	_	_	_	SpaceAfter=No
+14	rüzgar	rüzgar	NOUN	NN	Number=Sing	0	root	_	_
+15	dır	i	AUX	AUX	Aspect=Perf|Mood=Gen|Number=Sing|Person=3|Tense=Pres	14	cop	_	_
+16	.	.	PUNCT	.	_	14	punct	_	_
+
+# sent_id = w02004065
+# parallel_id = pud/w02004065
+# text = Burayı terk etme nedenleri hakkında farklı teoriler var.
+# text_en = There are different theories about the reasons for leaving the place.
+1	Burayı	Buray	PRON	PRD	Case=Acc|Number=Sing|Polarity=Pos	2	obj	_	_
+2	terk	terk	NOUN	NN	Number=Sing	4	nmod:poss	_	_
+3	etme	et	VERB	VN	Aspect=Perf|Mood=Ind|Tense=Pres|VerbForm=Vnoun	2	compound:lvc	_	_
+4	nedenleri	neden	NOUN	NN	Number=Plur	5	nmod:poss	_	_
+5	hakkında	hak	NOUN	NN	Case=Loc|Number=Sing|Number[psor]=Sing|Person[psor]=3	8	obl	_	_
+6	farklı	farklı	ADJ	JJ	Number=Sing	7	amod	_	_
+7	teoriler	teori	NOUN	NN	Case=Nom|Number=Plur	8	nsubj	_	_
+8	var	var	ADJ	JJ	Polarity=Pos	0	root	_	SpaceAfter=No
+9	.	.	PUNCT	.	_	8	punct	_	_
+
+# newdoc id = n02030
+# sent_id = n02030005
+# parallel_id = pud/n02030005
+# text = Bu siyasi bir süreç ve ben bulunmamaya kararı verdim, demişti.
+# text_en = It is a political process and I have decided not to be present, so it was said.
+1	Bu	bu	PRON	PRI	Case=Nom|Definite=Def|Number=Sing|Polarity=Pos	4	nsubj	_	_
+2	siyasi	siyasi	ADJ	JJ	Number=Sing	4	amod	_	_
+3	bir	bir	DET	DT	Definite=Ind|Polarity=Pos	4	det	_	_
+4	süreç	süreç	NOUN	NN	Number=Sing	11	ccomp	_	_
+5	ve	ve	CCONJ	CCONJ	_	9	cc	_	_
+6	ben	ben	PRON	PRP	Case=Nom|Number=Sing|Person=1|Polarity=Pos	9	nsubj	_	_
+7	bulunmamaya	bulun	VERB	VN	Aspect=Perf|Case=Dat|Mood=Ind|Polarity=Neg|Tense=Pres|VerbForm=Vnoun	9	iobj	_	_
+8	kararı	karar	NOUN	NN	Number=Sing|Number[psor]=Sing|Person[psor]=3	9	obj	_	_
+9	verdim	ver	VERB	VB	Aspect=Perf|Mood=Ind|Number=Sing|Person=1|Tense=Past	4	conj	_	SpaceAfter=No
+10	,	,	PUNCT	,	_	9	punct	_	_
+11	demişti	de	VERB	VB	Aspect=Perf|Evident=Nfh|Mood=Ind|Number=Sing|Person=3|Tense=Pqp	0	root	_	SpaceAfter=No
+12	.	.	PUNCT	.	_	11	punct	_	_
+
+# newdoc id = w01002
+# sent_id = w01002008
+# parallel_id = pud/w01002008
+# text = Mineraller bakımından son derece zengin olup büyük miktarda altın ve pırlanta ile manganez, kurşun, çinko, nikel, kobalt ve molibden cevherlerini içerir.
+# text_en = It is exceptionally rich in minerals, containing large deposits of gold, diamonds, and ores of manganese, lead, zinc, nickel, cobalt and molybdenum.
+1	Mineraller	Mineral	NOUN	NN	Number=Plur	2	nmod:poss	_	_
+2	bakımından	bakım	NOUN	NN	Case=Abl|Number=Sing|Number[psor]=Sing|Person[psor]=3	5	obl	_	_
+3	son	son	ADJ	JJ	Number=Sing	4	amod	_	_
+4	derece	derece	NOUN	NN	Number=Sing	5	obl	_	_
+5	zengin	zengin	ADJ	JJ	Number=Sing	25	advcl	_	_
+6	olup	ol	AUX	CRB	Polarity=Pos	5	cop	_	_
+7	büyük	büyük	ADJ	JJ	Number=Sing	8	amod	_	_
+8	miktarda	miktarı	NOUN	NN	Case=Loc|Number=Sing	11	amod	_	_
+9	altın	alt	NOUN	NN	Number=Sing	25	obj	_	_
+10	ve	ve	CCONJ	CCONJ	_	11	cc	_	_
+11	pırlanta	pırlan	NOUN	NN	Number=Sing	9	conj	_	_
+12	ile	ile	CCONJ	CCONJ	_	24	cc	_	_
+13	manganez	manganez	NOUN	NN	Number=Sing	24	compound	_	SpaceAfter=No
+14	,	,	PUNCT	,	_	15	punct	_	_
+15	kurşun	kurşun	NOUN	NN	Number=Sing	13	conj	_	SpaceAfter=No
+16	,	,	PUNCT	,	_	15	punct	_	_
+17	çinko	çinko	NOUN	NN	Number=Sing	13	conj	_	SpaceAfter=No
+18	,	,	PUNCT	,	_	19	punct	_	_
+19	nikel	nikel	NOUN	NN	Number=Sing	13	conj	_	SpaceAfter=No
+20	,	,	PUNCT	,	_	19	punct	_	_
+21	kobalt	kobalt	NOUN	NN	Number=Sing	13	conj	_	_
+22	ve	ve	CCONJ	CCONJ	_	23	cc	_	_
+23	molibden	molib	NOUN	NN	Number=Sing	13	conj	_	_
+24	cevherlerini	cevher	NOUN	NN	Case=Acc|Number=Plur|Number[psor]=Sing|Person[psor]=3	9	conj	_	_
+25	içerir	içer	VERB	VB	Aspect=Hab|Mood=Gen|Number=Sing|Person=3|Tense=Pres	0	root	_	SpaceAfter=No
+26	.	.	PUNCT	.	_	25	punct	_	_
+
+# sent_id = w01069094
+# parallel_id = pud/w01069094
+# text = Akdeniz'deki Osmanlı İmparatorluğu'na karşı mücadelesi, Hollanda'daki isyancılara karşı uygulayabileceği askeri güce ciddi sınırlamalar getirdi.
+# text_en = Its struggle against the Ottoman Empire in the Mediterranean Sea put serious limits on the military power it could deploy against the rebels in the Netherlands.
+1-2	Akdeniz'deki	_	_	_	_	_	_	_	_
+1	Akdeniz'de	Akdeniz	PROPN	PROPN	Case=Loc|Number=Sing	4	amod	_	Proper=True
+2	ki	ki	ADP	JJ	_	1	case	_	_
+3	Osmanlı	OsmanlıCA	PROPN	PROPN	Number=Sing	4	nmod:poss	_	Proper=True
+4	İmparatorluğu'na	İmparatorluğu	NOUN	NN	Case=Dat|Number=Sing	6	nmod	_	Proper=True
+5	karşı	karşı	ADP	IN	_	4	case	_	_
+6	mücadelesi	mücadele	NOUN	NN	Case=Nom|Number=Sing|Number[psor]=Sing|Person[psor]=3	17	nsubj	_	SpaceAfter=No
+7	,	,	PUNCT	,	_	6	punct	_	_
+8-9	Hollanda'daki	_	_	_	_	_	_	_	_
+8	Hollanda'da	Hollanda	PROPN	PROPN	Case=Loc|Number=Sing	10	amod	_	Proper=True
+9	ki	ki	ADP	JJ	_	8	case	_	_
+10	isyancılara	isyancı	NOUN	NN	Case=Dat|Number=Plur	12	nmod	_	ToDo=nmod
+11	karşı	karşı	ADP	IN	_	10	case	_	_
+12	uygulayabileceği	uygulayabil	ADJ	VJ	Number=Sing|Number[psor]=Sing|Person[psor]=3|Polarity=Pos	14	acl	_	_
+13	askeri	askeri	ADJ	JJ	Number=Sing	14	amod	_	_
+14	güce	güç	NOUN	NN	Case=Dat|Number=Sing	17	iobj	_	_
+15	ciddi	ciddi	ADJ	JJ	Number=Sing	16	amod	_	_
+16	sınırlamalar	sınırla	NOUN	VN	Number=Plur|Polarity=Pos	17	obj	_	_
+17	getirdi	getir	VERB	VB	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past	0	root	_	SpaceAfter=No
+18	.	.	PUNCT	.	_	17	punct	_	_
+
+# sent_id = w01106052
+# parallel_id = pud/w01106052
+# text = Kongo isyancılar Kurtuluşu için Demokratik Güçler İttifakı, Nisan 1997'de Lubumbashi'yi ele geçirdi.
+# text_en = The Alliance of Democratic Forces for the Liberation of Congo rebels captured Lubumbashi in April 1997.
+1	Kongo	Kongo	PROPN	PROPN	Number=Sing	7	nmod:poss	_	Proper=True
+2	isyancılar	isyancı	NOUN	NN	Number=Plur	3	nmod:poss	_	Proper=True
+3	Kurtuluşu	Kurtuluşu	NOUN	VN	Number=Sing|Number[psor]=Sing|Person[psor]=3|Polarity=Pos	7	nmod	_	Proper=True
+4	için	için	ADP	IN	_	3	case	_	Proper=True
+5	Demokratik	demokratik	ADJ	JJ	Number=Sing	6	amod	_	Proper=True
+6	Güçler	Güç	NOUN	NN	Number=Plur	7	nmod:poss	_	_
+7	İttifakı	İttifakı	NOUN	NN	Case=Nom|Number=Sing|Number[psor]=Sing|Person[psor]=3	12	nsubj	_	Proper=True|SpaceAfter=No
+8	,	,	PUNCT	,	_	7	punct	_	_
+9	Nisan	Nisan	NOUN	NN	Number=Sing	10	compound	_	_
+10	1997'de	1997	NOUN	NN	Case=Loc|Number=Sing	12	obl	_	_
+11	Lubumbashi'yi	Lubumbashi	PROPN	PROPN	Case=Acc|Number=Sing	12	obj	_	Proper=True
+12	ele	el	NOUN	NN	Case=Dat|Number=Sing	0	root	_	_
+13	geçirdi	geçir	VERB	VB	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|Voice=Cau	12	compound	_	SpaceAfter=No
+14	.	.	PUNCT	.	_	12	punct	_	_
+
+# newdoc id = w05008
+# sent_id = w05008107
+# parallel_id = pud/w05008107
+# text = Ayrıca, Buenos Aires Şehri'nin federalleştirilmesini, ticari kanunun uzatılmasını ve orduya yeni generallerin atanmasını da ele almıştır.
+# text_en = He also discussed the federalization of the City of Buenos Aires, the extension of the commercial code and the appointment of new generals to the army.
+1	Ayrıca	ayrıca	ADV	RB	_	17	advmod	_	SpaceAfter=No
+2	,	,	PUNCT	,	_	1	punct	_	_
+3	Buenos	Buenos	PROPN	PROPN	Number=Sing	6	nsubj	_	Proper=True
+4	Aires	Aires	PROPN	PROPN	Number=Sing	3	flat	_	Proper=True
+5	Şehri'nin	Şehri	NOUN	NN	Case=Gen|Number=Sing|Number[psor]=Sing|Person[psor]=3	3	appos	_	_
+6	federalleştirilmesini	federalleştiril	VERB	VN	Aspect=Perf|Case=Acc|Mood=Ind|Number=Sing|Number[psor]=Sing|Person[psor]=3|Tense=Pres|VerbForm=Vnoun|Voice=CauPass	17	ccomp	_	SpaceAfter=No
+7	,	,	PUNCT	,	_	10	punct	_	_
+8	ticari	ticari	ADJ	JJ	Number=Sing	9	amod	_	_
+9	kanunun	kan	NOUN	NN	Case=Gen|Number=Sing	10	nsubj	_	_
+10	uzatılmasını	uzatıl	VERB	VN	Aspect=Perf|Case=Acc|Mood=Ind|Number[psor]=Sing|Person[psor]=3|Tense=Pres|VerbForm=Vnoun|Voice=Pass	6	conj	_	_
+11	ve	ve	CCONJ	CCONJ	_	15	cc	_	_
+12	orduya	ordu	NOUN	NN	Case=Dat|Number=Sing	15	iobj	_	_
+13	yeni	yeni	ADJ	JJ	Number=Sing	14	amod	_	_
+14	generallerin	general	NOUN	NN	Case=Gen|Number=Plur	15	nsubj	_	_
+15	atanmasını	ata	VERB	VN	Aspect=Perf|Case=Acc|Mood=Ind|Number[psor]=Sing|Person[psor]=3|Tense=Pres|VerbForm=Vnoun|Voice=Pass	6	conj	_	_
+16	da	da	ADV	RB	_	15	advmod:emph	_	_
+17	ele	el	NOUN	NN	Case=Dat|Number=Sing	0	root	_	_
+18	almıştır	al	VERB	VB	Aspect=Perf|Evident=Nfh|Mood=Gen|Number=Sing|Person=3|Tense=Past	17	compound	_	SpaceAfter=No
+19	.	.	PUNCT	.	_	17	punct	_	_
+
+# sent_id = w01144084
+# parallel_id = pud/w01144084
+# text = İyileşerek hastaneden 11 Nisan'da taburcu edildi ve bir suikast girişimi sırasında hayatta kalan görevdeki ilk ABD başkanı oldu.
+# text_en = He recovered and was released from the hospital on April 11, becoming the first serving U.S. president to survive being shot in an assassination attempt.
+1	İyileşerek	iyileşerek	VERB	CRB	Aspect=Perf|Mood=Ind|Tense=Pres|VerbForm=Conv	5	advcl	_	_
+2	hastaneden	hastane	NOUN	NN	Case=Abl|Number=Sing	5	obl	_	_
+3	11	11	NUM	CD	Number=Sing	4	nummod	_	_
+4	Nisan'da	Nisan	NOUN	NN	Case=Loc|Number=Sing	5	obl	_	_
+5	taburcu	taburcu	NOUN	NN	Number=Sing	0	root	_	_
+6	edildi	et	VERB	VB	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|Voice=Pass	5	compound:lvc	_	_
+7	ve	ve	CCONJ	CCONJ	_	18	cc	_	_
+8	bir	bir	DET	DT	Definite=Ind|Polarity=Pos	10	det	_	_
+9	suikast	suikast	NOUN	NN	Number=Sing	10	nmod:poss	_	_
+10	girişimi	giriş	NOUN	NN	Number=Sing|Number[psor]=Sing|Person[psor]=3	11	nmod:poss	_	_
+11	sırasında	sıra	NOUN	NN	Case=Loc|Number=Sing|Number[psor]=Sing|Person[psor]=3	13	obl	_	_
+12	hayatta	hayat	NOUN	NN	Case=Loc|Number=Sing	13	obl	_	_
+13	kalan	kal	ADJ	VJ	Number=Sing|Polarity=Pos	18	acl	_	_
+14-15	görevdeki	_	_	_	_	_	_	_	_
+14	görevde	görev	NOUN	NN	Case=Loc|Number=Sing	18	amod	_	_
+15	ki	ki	ADP	JJ	_	14	case	_	_
+16	ilk	ilk	ADJ	JJ	Number=Sing	18	amod	_	_
+17	ABD	Abd	PROPN	PROPN	Number=Sing	18	nmod:poss	_	Proper=True
+18	başkanı	başkan	NOUN	NN	Number=Sing|Number[psor]=Sing|Person[psor]=3	5	conj	_	_
+19	oldu	ol	AUX	VB	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past	18	cop	_	SpaceAfter=No
+20	.	.	PUNCT	.	_	18	punct	_	_
+
+# newdoc id = n01150
+# sent_id = n01150007
+# parallel_id = pud/n01150007
+# text = Ancak mimari, yaşayanlar ile ölüler arasında bir köprü oluşturabilir ve bir dereceye kadar sınırları bulanıklaştırabilir.
+# text_en = "But architecture can build a bridge between the living and the dead and, to some extent, blur the boundaries."
+1	Ancak	ancak	ADV	RB	_	10	advmod	_	_
+2	mimari	mimari	NOUN	NN	Case=Nom|Number=Sing	10	nsubj	_	SpaceAfter=No
+3	,	,	PUNCT	,	_	2	punct	_	_
+4	yaşayanlar	_	NOUN	VN	Number=Plur|Polarity=Pos	7	nmod:poss	_	_
+5	ile	ile	CCONJ	CCONJ	_	6	cc	_	_
+6	ölüler	ölü	NOUN	NN	Number=Plur	4	conj	_	_
+7	arasında	ara	NOUN	NN	Case=Loc|Number=Sing|Number[psor]=Sing|Person[psor]=3	10	obl	_	_
+8	bir	bir	DET	DT	Definite=Ind|Polarity=Pos	9	det	_	_
+9	köprü	köpr	NOUN	NN	Number=Sing	10	obj	_	_
+10	oluşturabilir	oluş	VERB	VB	Aspect=Hab|Mood=GenPot|Number=Sing|Person=3|Tense=Pres|Voice=Cau	0	root	_	_
+11	ve	ve	CCONJ	CCONJ	_	16	cc	_	_
+12	bir	bir	DET	DT	Definite=Ind|Polarity=Pos	13	det	_	_
+13	dereceye	derece	NOUN	NN	Case=Dat|Number=Sing	16	obl	_	_
+14	kadar	kadar	ADP	IN	_	13	case	_	_
+15	sınırları	sınır	NOUN	NN	Case=Acc|Number=Plur|Number[psor]=Sing	16	obj	_	_
+16	bulanıklaştırabilir	bulanıklaştır	VERB	VB	Aspect=Hab|Mood=GenPot|Number=Sing|Person=3|Tense=Pres|Voice=Cau	10	conj	_	SpaceAfter=No
+17	.	.	PUNCT	.	_	16	punct	_	_
+
+# sent_id = n01119012
+# parallel_id = pud/n01119012
+# text = Bir yanda, Pazar günü öğleden sonra izlemek için biçilmiş kaftan, samimi, içinizi ısıtacak bir film.
+# text_en = On one level, it works as an amiable, unpretentious heartwarmer that seems tailor-made for Sunday afternoon viewing.
+1	Bir	bir	DET	DT	Definite=Ind|Polarity=Pos	2	det	_	_
+2	yanda	yan	NOUN	NN	Case=Loc|Number=Sing	11	obl	_	SpaceAfter=No
+3	,	,	PUNCT	,	_	2	punct	_	_
+4	Pazar	Pazar	NOUN	NN	Number=Sing	5	nmod:poss	_	_
+5	günü	gün	NOUN	NN	Number=Sing|Number[psor]=Sing|Person[psor]=3	6	obl	_	_
+6	öğleden	öğle	NOUN	NN	Case=Abl|Number=Sing	8	obl	_	_
+7	sonra	sonra	ADP	IN	_	6	case	_	_
+8	izlemek	izle	VERB	VN	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Vnoun	11	advcl	_	_
+9	için	için	ADP	IN	_	8	case	_	_
+10	biçilmiş	biçil	VERB	VJ	Aspect=Perf|Evident=Nfh|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Part|Voice=Pass	11	acl	_	_
+11	kaftan	kaf	NOUN	NN	Number=Sing	0	root	_	SpaceAfter=No
+12	,	,	PUNCT	,	_	18	punct	_	_
+13	samimi	sam	ADJ	JJ	Number=Sing	18	amod	_	SpaceAfter=No
+14	,	,	PUNCT	,	_	13	punct	_	_
+15	içinizi	iç	NOUN	NN	Case=Acc|Number=Sing	16	obj	_	_
+16	ısıtacak	ısıt	ADJ	VJ	Number=Sing|Polarity=Pos	18	acl	_	_
+17	bir	bir	DET	DT	Definite=Ind|Polarity=Pos	18	det	_	_
+18	film	film	NOUN	NN	Number=Sing	11	appos	_	SpaceAfter=No
+19	.	.	PUNCT	.	_	18	punct	_	_
+
+# newdoc id = n01001
+# sent_id = n01001011
+# parallel_id = pud/n01001011
+# text = Obama'nın Özel Asistanı Kori Schulman Pazartesi günü yayınladığı blog yazısında "ABD'deki dijital dönüşümün büyük bir kısmı emsalsiz olsa da, başkanlık görevinin sorunsuz şekilde devredildiği görülmemiştir" dedi.
+# text_en = “While much of the digital transition is unprecedented in the United States, the peaceful transition of power is not,” Obama special assistant Kori Schulman wrote in a blog post Monday.
+1	Obama'nın	Obama	PROPN	PROPN	Case=Gen|Number=Sing	3	nmod:poss	_	Proper=True
+2	Özel	özel	ADJ	JJ	Number=Sing	3	amod	_	_
+3	Asistanı	Asistan	NOUN	NN	Number=Sing|Number[psor]=Sing|Person[psor]=3	4	nmod	_	_
+4	Kori	Kori	PROPN	PROPN	Number=Sing	30	nsubj	_	Proper=True
+5	Schulman	Schulman	PROPN	PROPN	Case=Nom|Number=Sing	4	flat	_	Proper=True
+6	Pazartesi	pazartesi	NOUN	NN	Number=Sing	7	nmod:poss	_	_
+7	günü	gün	NOUN	NN	Number=Sing|Number[psor]=Sing|Person[psor]=3	8	obl	_	_
+8	yayınladığı	yayınla	ADJ	VJ	Number=Sing|Number[psor]=Sing|Person[psor]=3|Polarity=Pos	10	acl	_	_
+9	blog	blog	NOUN	NN	Number=Sing	10	nmod:poss	_	_
+10	yazısında	yazı	NOUN	NN	Case=Loc|Number=Sing|Number[psor]=Sing|Person[psor]=3	30	obl	_	_
+11	"	"	PUNCT	``	_	28	punct	_	SpaceAfter=No
+12-13	ABD'deki	_	_	_	_	_	_	_	_
+12	ABD'de	ABD'	PROPN	PROPN	Case=Loc|Number=Sing	15	amod	_	Proper=True
+13	ki	ki	ADP	JJ	_	12	case	_	_
+14	dijital	dijital	ADJ	JJ	Number=Sing	15	amod	_	_
+15	dönüşümün	dönüş	NOUN	NN	Case=Gen|Number=Sing	18	nmod:poss	_	_
+16	büyük	büyük	ADJ	JJ	Number=Sing	18	amod	_	_
+17	bir	bir	DET	DT	Definite=Ind|Polarity=Pos	18	det	_	_
+18	kısmı	kısım	NOUN	NN	Case=Nom|Number=Sing|Number[psor]=Sing|Person[psor]=3	19	nsubj	_	_
+19	emsalsiz	emsalsiz	ADJ	JJ	Number=Sing	28	advcl	_	_
+20	olsa	ol	AUX	VB	Mood=Cnd|Number=Sing|Person=3|Tense=Pres	19	cop	_	_
+21	da	da	ADV	RB	_	19	advmod:emph	_	SpaceAfter=No
+22	,	,	PUNCT	,	_	19	punct	_	_
+23	başkanlık	başkanlık	NOUN	NN	Number=Sing	24	nmod:poss	_	_
+24	görevinin	görev	NOUN	NN	Case=Gen|Number=Sing|Number[psor]=Sing|Person[psor]=3	27	nmod:poss	_	_
+25	sorunsuz	sorunsuz	ADJ	JJ	Number=Sing	26	amod	_	_
+26	şekilde	şekil	NOUN	NN	Case=Loc|Number=Sing	27	obl	_	_
+27	devredildiği	devredil	NOUN	VN	Case=Nom|Number=Sing|Number[psor]=Sing|Person[psor]=3|Polarity=Pos	28	csubj	_	_
+28	görülmemiştir	görülme	VERB	VB	Aspect=Perf|Evident=Nfh|Mood=Gen|Number=Sing|Person=3|Polarity=Neg|Tense=Past|Voice=Pass	30	ccomp	_	SpaceAfter=No
+29	"	"	PUNCT	''	_	28	punct	_	_
+30	dedi	de	VERB	VB	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past	0	root	_	SpaceAfter=No
+31	.	.	PUNCT	.	_	30	punct	_	_
+
+# newdoc id = n01066
+# sent_id = n01066045
+# parallel_id = pud/n01066045
+# text = Vakıf, 2010 yılında, "Zettel's Traum'un" dizgi basımını yayımladı ve fotoğrafların taslak gibi göründüğü hissine kapılanlar bu engeli kaldırdı.
+# text_en = In 2010, the foundation released a typeset edition of “Zettel’s Traum,” removing the bar to entry for those who balked at the draft-like feel of the photo-offset.
+1	Vakıf	vakıf	NOUN	NN	Case=Nom|Number=Sing	12	nsubj	_	SpaceAfter=No
+2	,	,	PUNCT	,	_	1	punct	_	_
+3	2010	2010	NUM	CD	Number=Sing|NumType=Ord	4	nmod:poss	_	_
+4	yılında	yıl	NOUN	NN	Case=Loc|Number=Sing|Number[psor]=Sing|Person[psor]=3	12	obl	_	SpaceAfter=No
+5	,	,	PUNCT	,	_	4	punct	_	_
+6	"	"	PUNCT	``	_	7	punct	_	SpaceAfter=No
+7	Zettel's	Zettel's	PROPN	PROPN	Number=Sing	11	nmod:poss	_	Proper=True
+8	Traum'un	Traum	PROPN	PROPN	Case=Gen|Number=Sing	7	flat	_	Proper=True|SpaceAfter=No
+9	"	"	PUNCT	''	_	7	punct	_	_
+10	dizgi	dizgi	NOUN	NN	Number=Sing	11	nmod:poss	_	_
+11	basımını	basım	NOUN	NN	Case=Acc|Number=Sing|Number[psor]=Sing|Person[psor]=3	12	obj	_	_
+12	yayımladı	yayımla	VERB	VB	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past	0	root	_	_
+13	ve	ve	CCONJ	CCONJ	_	22	cc	_	_
+14	fotoğrafların	fotoğraf	NOUN	NN	Case=Gen|Number=Plur	17	nsubj	_	_
+15	taslak	taslak	NOUN	NN	Number=Sing	17	nmod	_	_
+16	gibi	gibi	ADP	IN	_	15	case	_	_
+17	göründüğü	görün	NOUN	VN	Number=Sing|Number[psor]=Sing|Person[psor]=3|Polarity=Pos	18	nmod:poss	_	_
+18	hissine	his	NOUN	NN	Case=Dat|Number=Sing|Number[psor]=Sing|Person[psor]=3	19	obl	_	_
+19	kapılanlar	kapılanla	NOUN	VN	Case=Nom|Number=Plur|Polarity=Pos	22	csubj	_	_
+20	bu	bu	DET	DT	Definite=Def|Polarity=Pos	21	det	_	_
+21	engeli	engel	NOUN	NN	Case=Acc|Number=Sing	22	obj	_	_
+22	kaldırdı	kal	VERB	VB	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past	12	conj	_	SpaceAfter=No
+23	.	.	PUNCT	.	_	22	punct	_	_
+
+# sent_id = w01045004
+# parallel_id = pud/w01045004
+# text = Gelişimin ilk yüzyılı boyunca, bölgedeki İspanyolların baskın konumu kesindi.
+# text_en = During the first century of development, Spanish dominance in the region remained undisputed.
+1	Gelişimin	Gelişim	NOUN	NN	Case=Gen|Number=Sing	3	nmod:poss	_	_
+2	ilk	ilk	ADJ	JJ	Number=Sing	3	amod	_	_
+3	yüzyılı	yüzyılı	NOUN	NN	Number=Sing|Number[psor]=Sing|Person[psor]=3	11	obl	_	_
+4	boyunca	boyunca	ADP	IN	Number[psor]=Sing|Person[psor]=3	3	case	_	SpaceAfter=No
+5	,	,	PUNCT	,	_	3	punct	_	_
+6-7	bölgedeki	_	_	_	_	_	_	_	_
+6	bölgede	bölge	NOUN	NN	Case=Loc|Number=Sing	8	amod	_	_
+7	ki	ki	ADP	JJ	_	6	case	_	_
+8	İspanyolların	İspanyol	PROPN	PROPN	Case=Gen|Number=Plur	10	nmod:poss	_	Proper=True
+9	baskın	baskı	ADJ	JJ	Number=Sing	10	amod	_	_
+10	konumu	konu	NOUN	NN	Case=Nom|Number=Sing|Number[psor]=Sing|Person[psor]=3	11	nsubj	_	_
+11-12	kesindi	_	_	_	_	_	_	_	SpaceAfter=No
+11	kesin	_	ADJ	JJ	Number=Sing	0	root	_	_
+12	di	_	AUX	AUX	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past	11	cop	_	_
+13	.	.	PUNCT	.	_	11	punct	_	_
+
+# newdoc id = n01045
+# sent_id = n01045010
+# parallel_id = pud/n01045010
+# text = Kılavuzlar, siyasetçilere ve siyasi partilere maddi yardım yaptıkları için kişiler ve kurumların hükumete ayrıcalıklı bir erişimi veya ayrıcalıklı erişim izlenimi olmaması gerektiğini yazar.
+# text_en = "There should be no preferential access to government, or appearance of preferential access, accorded to individuals or organizations because they have made financial contributions to politicians and political parties," the guidelines read.
+1	Kılavuzlar	Kılavuzlar	NOUN	NN	Number=Plur	24	nsubj	_	SpaceAfter=No
+2	,	,	PUNCT	,	_	1	punct	_	_
+3	siyasetçilere	siyasetçi	NOUN	NN	Case=Dat|Number=Plur	9	iobj	_	_
+4	ve	ve	CCONJ	CCONJ	_	6	cc	_	_
+5	siyasi	siyasi	ADJ	JJ	Number=Sing	6	amod	_	_
+6	partilere	parti	NOUN	NN	Case=Dat|Number=Plur	3	conj	_	_
+7	maddi	maddi	ADJ	JJ	Number=Sing	8	amod	_	_
+8	yardım	yardım	NOUN	NN	Number=Sing	9	obj	_	_
+9	yaptıkları	yap	NOUN	VN	Number=Sing|Number[psor]=Plur|Person[psor]=3|Polarity=Pos	22	advcl	_	_
+10	için	için	ADP	IN	_	9	case	_	_
+11	kişiler	kişi	NOUN	NN	Number=Plur	21	nmod:poss	_	_
+12	ve	ve	CCONJ	CCONJ	_	13	cc	_	_
+13	kurumların	kurum	NOUN	NN	Case=Gen|Number=Plur	11	conj	_	_
+14	hükumete	hükumet	NOUN	NN	Case=Dat|Number=Sing	17	iobj	_	_
+15	ayrıcalıklı	_	ADJ	JJ	Number=Sing	17	amod	_	_
+16	bir	bir	DET	DT	Definite=Ind|Polarity=Pos	17	det	_	_
+17	erişimi	erişim	NOUN	NN	Number=Sing|Number[psor]=Sing|Person[psor]=3	22	nsubj	_	_
+18	veya	veya	CCONJ	CCONJ	_	21	cc	_	_
+19	ayrıcalıklı	_	ADJ	JJ	Number=Sing	20	amod	_	_
+20	erişim	eriş	NOUN	NN	Number=Sing	21	nmod:poss	_	_
+21	izlenimi	izlenim	NOUN	NN	Number=Sing|Number[psor]=Sing|Person[psor]=3	17	conj	_	_
+22	olmaması	ol	VERB	VN	Aspect=Perf|Case=Nom|Mood=Ind|Number[psor]=Sing|Person[psor]=3|Tense=Pres|VerbForm=Vnoun	23	csubj	_	_
+23	gerektiğini	gerek	NOUN	VN	Case=Acc|Number=Sing|Number[psor]=Sing|Person[psor]=3|Polarity=Pos	24	xcomp	_	_
+24	yazar	yazar	VERB	VB	Number=Sing	0	root	_	SpaceAfter=No
+25	.	.	PUNCT	.	_	24	punct	_	_
+
+# sent_id = n01083035
+# parallel_id = pud/n01083035
+# text = Bu bağlamda, ticareti eleştirmek mantıklıdır.
+# text_en = In this context, railing against trade makes sense.
+1	Bu	bu	DET	DT	Definite=Def|Polarity=Pos	2	det	_	_
+2	bağlamda	bağla	NOUN	NN	Case=Loc|Number=Sing	6	obl	_	SpaceAfter=No
+3	,	,	PUNCT	,	_	2	punct	_	_
+4	ticareti	ticaret	NOUN	NN	Number=Sing|Number[psor]=Sing|Person[psor]=3	5	obj	_	_
+5	eleştirmek	eleştir	VERB	VN	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Vnoun	6	csubj	_	_
+6-7	mantıklıdır	_	_	_	_	_	_	_	SpaceAfter=No
+6	mantıklı	_	ADJ	JJ	Number=Sing	0	root	_	_
+7	dır	_	AUX	AUX	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past	6	cop	_	_
+8	.	.	PUNCT	.	_	6	punct	_	_
+
+# sent_id = n01087035
+# parallel_id = pud/n01087035
+# text = "Tropikal renkleri çok sevdim" dedi.
+# text_en = “I loved the tropical colours,” he says.
+1	"	"	PUNCT	``	_	5	punct	_	SpaceAfter=No
+2	Tropikal	Tropikal	ADJ	JJ	Number=Sing	3	amod	_	_
+3	renkleri	renk	NOUN	NN	Case=Acc|Number=Plur	5	obj	_	_
+4	çok	çok	ADV	RB	_	5	advmod	_	_
+5	sevdim	sev	VERB	VB	Aspect=Perf|Mood=Ind|Number=Sing|Person=1|Tense=Past	7	ccomp	_	SpaceAfter=No
+6	"	"	PUNCT	''	_	5	punct	_	_
+7	dedi	de	VERB	VB	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past	0	root	_	SpaceAfter=No
+8	.	.	PUNCT	.	_	7	punct	_	_
+
+# sent_id = w01115026
+# parallel_id = pud/w01115026
+# text = Daha sonra Kirriemuir'e döndü.
+# text_en = He then returned to Kirriemuir.
+1	Daha	daha	ADV	RB	_	2	advmod	_	_
+2	sonra	sonra	ADV	RB	_	4	advmod	_	_
+3	Kirriemuir'e	Kirriemuir	PROPN	PROPN	Case=Dat|Number=Sing	4	obl	_	Proper=True
+4	döndü	dön	VERB	VB	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past	0	root	_	SpaceAfter=No
+5	.	.	PUNCT	.	_	4	punct	_	_
+
+# newdoc id = w01129
+# sent_id = w01129019
+# parallel_id = pud/w01129019
+# text = Araba alevlerin içinde kalırken Kenseth uzaklaşıyordu.
+# text_en = The car burst into flames, and Kenseth walked away.
+1	Araba	araba	NOUN	NN	Case=Nom|Number=Sing	4	nsubj	_	_
+2	alevlerin	alevler	NOUN	NN	Case=Gen|Number=Plur	3	nmod:poss	_	_
+3	içinde	iç	NOUN	NN	Case=Loc|Number=Sing|Number[psor]=Sing|Person[psor]=3	4	obl	_	_
+4	kalırken	kal	ADV	CRB	_	6	advcl	_	_
+5	Kenseth	Kenseth	PROPN	PROPN	Case=Nom|Number=Sing	6	nsubj	_	Proper=True
+6	uzaklaşıyordu	uzaklaş	VERB	VB	Aspect=Prog|Mood=Ind|Number=Sing|Person=3|Tense=Past	0	root	_	SpaceAfter=No
+7	.	.	PUNCT	.	_	6	punct	_	_
+
+# newdoc id = w01041
+# sent_id = w01041046
+# parallel_id = pud/w01041046
+# text = Bununla birlikte, şehirleşme Tayland'da obezite gibi sorunlarda da büyük artışlara neden oldu.
+# text_en = However, in Thailand, urbanization has also resulted in massive increases in problems such as obesity.
+1	Bununla	bu	PRON	PRD	Case=Ins|Number=Sing|Polarity=Pos	12	obl	_	ToDo=nmod
+2	birlikte	birlikte	ADP	IN	_	1	case	_	SpaceAfter=No
+3	,	,	PUNCT	,	_	1	punct	_	_
+4	şehirleşme	şehirleş	VERB	VN	Aspect=Perf|Case=Nom|Mood=Ind|Number=Sing|Tense=Pres|VerbForm=Vnoun	12	nsubj	_	_
+5	Tayland'da	Tayland	PROPN	PROPN	Case=Loc|Number=Sing	12	obl	_	Proper=True
+6	obezite	obezite	NOUN	NN	Number=Sing	8	nmod	_	_
+7	gibi	gibi	ADP	IN	_	6	case	_	_
+8	sorunlarda	sorun	NOUN	NN	Case=Loc|Number=Plur	12	obl	_	_
+9	da	da	ADV	RB	_	8	advmod:emph	_	_
+10	büyük	büyük	ADJ	JJ	Number=Sing	11	amod	_	_
+11	artışlara	artış	NOUN	VN	Case=Dat|Number=Plur|Polarity=Pos	12	obj	_	_
+12	neden	ne	NOUN	NN	Number=Sing	0	root	_	_
+13	oldu	ol	AUX	VB	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past	12	cop	_	SpaceAfter=No
+14	.	.	PUNCT	.	_	12	punct	_	_
+
+# newdoc id = w01068
+# sent_id = w01068027
+# parallel_id = pud/w01068027
+# text = Aldrin 9 Eylül 2002'de, bir Japon çocuk televizyonunun mekân konusunda bir röportaj verme bahanesiyle bir Beverly Hills oteline gelmeye ikna edilmişti.
+# text_en = On September 9, 2002, Aldrin was lured to a Beverly Hills hotel on the pretext of being interviewed for a Japanese children's television show on the subject of space.
+1	Aldrin	Aldrin	PROPN	PROPN	Case=Nom|Number=Sing	21	nsubj	_	Proper=True
+2	9	9	NUM	CD	Number=Sing	3	nummod	_	_
+3	Eylül	eylül	NOUN	NN	Number=Sing	4	compound	_	_
+4	2002'de	2002	NOUN	NN	Case=Loc|Number=Sing	21	obl	_	SpaceAfter=No
+5	,	,	PUNCT	,	_	4	punct	_	_
+6	bir	bir	DET	DT	Definite=Ind|Polarity=Pos	9	det	_	_
+7	Japon	Japon	PROPN	PROPN	Number=Sing	9	amod	_	Proper=True
+8	çocuk	çocuk	NOUN	NN	Number=Sing	9	nmod:poss	_	_
+9	televizyonunun	televizyon	NOUN	NN	Case=Gen|Number=Sing|Number[psor]=Sing|Person[psor]=3	15	nmod:poss	_	_
+10	mekân	mekân	NOUN	NN	Number=Sing	11	nmod:poss	_	_
+11	konusunda	konu	NOUN	NN	Case=Loc|Number=Sing|Number[psor]=Sing|Person[psor]=3	13	compound	_	_
+12	bir	bir	DET	DT	Definite=Ind|Polarity=Pos	13	det	_	_
+13	röportaj	röportaj	NOUN	NN	Number=Sing	14	obj	_	_
+14	verme	ver	VERB	VN	Aspect=Perf|Case=Nom|Mood=Ind|Tense=Pres|VerbForm=Vnoun	15	nmod:poss	_	_
+15	bahanesiyle	bahanes	NOUN	NN	Case=Ins|Number=Sing|Number[psor]=Sing|Person[psor]=3	21	obl	_	_
+16	bir	bir	DET	DT	Definite=Ind|Polarity=Pos	19	det	_	_
+17	Beverly	Beverly	PROPN	PROPN	Number=Sing	19	nmod:poss	_	Proper=True
+18	Hills	Hills	PROPN	PROPN	Number=Sing	17	flat	_	Proper=True
+19	oteline	otel	NOUN	NN	Case=Dat|Number=Sing|Number[psor]=Sing|Person[psor]=3	20	obl	_	_
+20	gelmeye	gel	VERB	VN	Aspect=Perf|Case=Dat|Mood=Ind|Tense=Pres|VerbForm=Vnoun	21	ccomp	_	_
+21	ikna	ikna	NOUN	NN	Number=Sing	0	root	_	_
+22	edilmişti	et	VERB	VB	Aspect=Perf|Evident=Nfh|Mood=Ind|Number=Sing|Person=3|Tense=Pqp|Voice=Pass	21	compound:lvc	_	SpaceAfter=No
+23	.	.	PUNCT	.	_	21	punct	_	_
+
+# sent_id = n01139016
+# parallel_id = pud/n01139016
+# text = İnternet çalışmasının birimin sermaye harcamalarında başı çektiği söyleniyordu.
+# text_en = The Internet effort was said to be the main driver of capital expenditures for the unit.
+1	İnternet	İnternet	NOUN	NN	Number=Sing	2	nmod:poss	_	_
+2	çalışmasının	çalışmas	VERB	VN	Aspect=Perf|Case=Gen|Mood=Ind|Number[psor]=Sing|Person[psor]=3|Tense=Pres|VerbForm=Vnoun	6	nsubj	_	_
+3	birimin	birim	NOUN	NN	Case=Gen|Number=Sing	5	nmod:poss	_	_
+4	sermaye	sermaye	NOUN	NN	Number=Sing	5	nmod:poss	_	_
+5	harcamalarında	harcamalar	NOUN	VN	Case=Loc|Number=Plur|Number[psor]=Sing|Person[psor]=3|Polarity=Pos	6	obl	_	_
+6	başı	baş	NOUN	NN	Case=Acc|Number=Sing|Number[psor]=Sing|Person[psor]=3	8	csubj	_	_
+7	çektiği	çek	NOUN	VN	Case=Nom|Number=Sing|Number[psor]=Sing|Person[psor]=3|Polarity=Pos	6	compound	_	_
+8	söyleniyordu	söylene	VERB	VB	Aspect=Prog|Mood=Ind|Number=Sing|Person=3|Tense=Past|Voice=Pass	0	root	_	SpaceAfter=No
+9	.	.	PUNCT	.	_	8	punct	_	_
+
+# newdoc id = n01038
+# sent_id = n01038021
+# parallel_id = pud/n01038021
+# text = Guilbeault pek çok ülkenin ve özellikle de Brezilya, Güney Afrika, Hindistan ve Çin gibi büyük miktarlarda karbon salınımları yapmaya yeni başlayan ülkelerin karbon salınımının azaltılmasında rol almak için adım attığını söylüyor.
+# text_en = "We are seeing many, many countries and especially large new emitters like Brazil, South Africa, India and China stepping up to the plate in terms of playing a role in reducing emissions," said Guilbeault.
+1	Guilbeault	Guilbeault	PROPN	PROPN	Case=Nom|Number=Sing	33	nsubj	_	Proper=True
+2	pek	pek	ADV	RB	_	3	advmod	_	_
+3	çok	çok	ADJ	JJ	_	4	amod	_	_
+4	ülkenin	ülke	NOUN	NN	Case=Gen|Number=Sing	31	nsubj	_	_
+5	ve	ve	CCONJ	CCONJ	_	24	cc	_	_
+6	özellikle	özellikle	ADV	RB	_	24	advmod	_	_
+7	de	de	ADV	RB	_	6	advmod:emph	_	_
+8	Brezilya	Brezilya	PROPN	PROPN	Number=Sing	24	amod	_	Proper=True|SpaceAfter=No
+9	,	,	PUNCT	,	_	10	punct	_	_
+10	Güney	Güney	NOUN	NN	Number=Sing	8	conj	_	Proper=True
+11	Afrika	Afrika	PROPN	PROPN	Number=Sing	10	flat	_	Proper=True|SpaceAfter=No
+12	,	,	PUNCT	,	_	13	punct	_	_
+13	Hindistan	Hindistan	PROPN	PROPN	Number=Sing	8	conj	_	Proper=True
+14	ve	ve	CCONJ	CCONJ	_	15	cc	_	_
+15	Çin	Çin	PROPN	PROPN	Number=Sing	8	conj	_	Proper=True
+16	gibi	gibi	ADP	IN	_	8	case	_	_
+17	büyük	büyük	ADJ	JJ	Number=Sing	18	amod	_	_
+18	miktarlarda	miktarları	NOUN	NN	Case=Loc|Number=Plur	20	obl	_	_
+19	karbon	karbon	NOUN	NN	Number=Sing	20	nmod:poss	_	_
+20	salınımları	salınım	NOUN	NN	Number=Plur|Number[psor]=Sing|Person[psor]=3	21	obj	_	_
+21	yapmaya	yap	VERB	VN	Aspect=Perf|Case=Dat|Mood=Ind|Tense=Pres|VerbForm=Vnoun	23	obj	_	_
+22	yeni	yeni	ADV	RB	_	23	advmod	_	_
+23	başlayan	başla	ADJ	VJ	Number=Sing|Polarity=Pos	24	acl	_	_
+24	ülkelerin	ülke	NOUN	NN	Case=Gen|Number=Plur	4	conj	_	_
+25	karbon	karbon	NOUN	NN	Number=Sing	26	nmod:poss	_	_
+26	salınımının	salınım	NOUN	NN	Case=Gen|Number=Sing|Number[psor]=Sing|Person[psor]=3	27	nsubj	_	_
+27	azaltılmasında	azaltılmas	VERB	VN	Case=Loc|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=3|VerbForm=Vnoun|Voice=Cau	29	advcl	_	_
+28	rol	rol	NOUN	NN	Number=Sing	29	obj	_	_
+29	almak	al	VERB	VN	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Vnoun	31	xcomp	_	_
+30	için	için	ADP	IN	_	29	case	_	_
+31	adım	adım	NOUN	NN	Number=Sing	33	ccomp	_	_
+32	attığını	at	NOUN	VN	Case=Acc|Number=Sing|Number[psor]=Sing|Person[psor]=3|Polarity=Pos	31	compound	_	_
+33	söylüyor	söyle	VERB	VB	Aspect=Prog|Mood=Ind|Number=Sing|Person=3|Tense=Pres	0	root	_	SpaceAfter=No
+34	.	.	PUNCT	.	_	33	punct	_	_
+
+# newdoc id = n04005
+# sent_id = n04005003
+# parallel_id = pud/n04005003
+# text = Devlet yaşı tutanlara 31 Aralık 2017 tarihine kadar harcanmak üzere 500 avro verecek.
+# text_en = Those of age will be offered 500 euros by the state, to be spent by 31st December 2017.
+1	Devlet	devlet	NOUN	NN	Case=Nom|Number=Sing	13	nsubj	_	_
+2	yaşı	yaşı	NOUN	NN	Case=Nom|Number=Sing|Number[psor]=Sing|Person[psor]=3	3	nsubj	_	_
+3	tutanlara	tutan	NOUN	VN	Case=Dat|Number=Plur|Polarity=Pos	13	iobj	_	_
+4	31	31	NUM	CD	Number=Sing	5	nummod	_	_
+5	Aralık	Aralık	NOUN	NN	Number=Sing	6	compound	_	_
+6	2017	2017	NUM	CD	Number=Sing	7	compound	_	_
+7	tarihine	tarih	NOUN	NN	Case=Dat|Number=Sing|Number[psor]=Sing|Person[psor]=3	9	obl	_	_
+8	kadar	kadar	ADP	IN	_	7	case	_	_
+9	harcanmak	harcan	VERB	VN	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Vnoun	13	advcl	_	_
+10	üzere	üzere	ADP	IN	_	9	case	_	_
+11	500	500	NUM	CD	Number=Sing	12	nummod	_	_
+12	avro	avro	NOUN	NN	Number=Sing	13	obj	_	_
+13	verecek	ver	VERB	VB	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Fut	0	root	_	SpaceAfter=No
+14	.	.	PUNCT	.	_	13	punct	_	_
+
+# newdoc id = n01055
+# sent_id = n01055008
+# parallel_id = pud/n01055008
+# text = Bu CRTC oturumlarının amacı, endüstri paydaşları ve kamuoyundan gelen tepkilere cevap vermek.
+# text_en = The purpose of these CRTC hearings is to field responses from industry stakeholders and the public.
+1	Bu	bu	DET	DT	Definite=Def|Polarity=Pos	3	det	_	_
+2	CRTC	CRTC	PROPN	PROPN	Number=Sing	3	nmod:poss	_	Proper=True
+3	oturumlarının	oturum	NOUN	NN	Case=Gen|Number=Plur|Number[psor]=Sing|Person[psor]=3	4	nmod:poss	_	_
+4	amacı	amaç	NOUN	NN	Case=Nom|Number=Sing|Number[psor]=Sing|Person[psor]=3	13	nsubj	_	SpaceAfter=No
+5	,	,	PUNCT	,	_	4	punct	_	_
+6	endüstri	endüstri	NOUN	NN	Number=Sing	7	nmod:poss	_	_
+7	paydaşları	paydaş	NOUN	NN	Number=Plur|Number[psor]=Sing|Person[psor]=3	10	obl	_	_
+8	ve	ve	CCONJ	CCONJ	_	9	cc	_	_
+9	kamuoyundan	kamuoyun	NOUN	NN	Case=Abl|Number=Sing|Number[psor]=Sing|Person[psor]=3	7	conj	_	_
+10	gelen	gel	ADJ	VJ	Number=Sing|Polarity=Pos	11	acl	_	_
+11	tepkilere	_	NOUN	NN	Case=Dat|Number=Plur	13	iobj	_	_
+12	cevap	cevap	NOUN	NN	Number=Sing	13	obj	_	_
+13	vermek	ver	VERB	VN	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Vnoun	0	root	_	SpaceAfter=No
+14	.	.	PUNCT	.	_	13	punct	_	_
+
+# sent_id = w01137087
+# parallel_id = pud/w01137087
+# text = Çek sınır muhafızları Mayıs'ta sınır kontrolü için durmadan Çekoslovakya sınırını geçmeye çalışan iki Sudeten Alman çiftçisini vurdu.
+# text_en = In May, Czech border guards shot two Sudeten German farmers who were trying to cross the border into Czechoslovakia without stopping for border controls.
+1	Çek	çek	PROPN	PROPN	Number=Sing	3	amod	_	Proper=True
+2	sınır	sınır	NOUN	NN	Number=Sing	3	nmod:poss	_	_
+3	muhafızları	muhafız	NOUN	NN	Case=Nom|Number=Plur|Number[psor]=Sing|Person[psor]=3	17	nsubj	_	_
+4	Mayıs'ta	Mayıs	NOUN	NN	Case=Loc|Number=Sing	17	obl	_	_
+5	sınır	sınır	NOUN	NN	Number=Sing	6	nmod:poss	_	_
+6	kontrolü	kontrolü	NOUN	NN	Number=Sing|Number[psor]=Sing|Person[psor]=3	8	nmod	_	_
+7	için	için	ADP	IN	_	6	case	_	_
+8	durmadan	dur	VERB	CRB	Aspect=Perf|Mood=Ind|Polarity=Neg|Tense=Pres|VerbForm=Conv	11	advcl	_	_
+9	Çekoslovakya	Çekoslovakya	PROPN	PROPN	Number=Sing	10	nmod:poss	_	Proper=True
+10	sınırını	sınır	NOUN	NN	Case=Acc|Number=Sing|Number[psor]=Sing|Person[psor]=3	11	obj	_	_
+11	geçmeye	geç	VERB	VN	Aspect=Perf|Case=Dat|Mood=Ind|Tense=Pres|VerbForm=Vnoun	12	ccomp	_	_
+12	çalışan	çalış	ADJ	VJ	Number=Sing|Polarity=Pos	16	acl	_	_
+13	iki	iki	NUM	CD	Number=Sing	16	nummod	_	_
+14	Sudeten	Sude	PROPN	PROPN	Number=Sing	16	nmod:poss	_	Proper=True
+15	Alman	Alman	PROPN	PROPN	Number=Sing	14	flat	_	Proper=True
+16	çiftçisini	çiftçi	NOUN	NN	Case=Acc|Number=Sing|Number[psor]=Sing|Person[psor]=3	17	obj	_	_
+17	vurdu	vur	VERB	VB	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past	0	root	_	SpaceAfter=No
+18	.	.	PUNCT	.	_	17	punct	_	_
+
+# newdoc id = n01103
+# sent_id = n01103013
+# parallel_id = pud/n01103013
+# text = Hayali buradaki kariyerini sonlandırmak.
+# text_en = It is his dream to end his career here.
+1	Hayali	hayal	NOUN	NN	Case=Nom|Number=Sing|Number[psor]=Sing|Person[psor]=3	5	nsubj	_	_
+2-3	buradaki	_	_	_	_	_	_	_	_
+2	burada	bura	PRON	PRD	Case=Loc|Number=Sing|Polarity=Pos	4	amod	_	_
+3	ki	ki	ADP	JJ	_	2	case	_	_
+4	kariyerini	kariyer	NOUN	NN	Case=Acc|Number=Sing|Number[psor]=Sing|Person[psor]=3	5	obj	_	_
+5	sonlandırmak	sonlandır	VERB	VN	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Vnoun	0	root	_	SpaceAfter=No
+6	.	.	PUNCT	.	_	5	punct	_	_
+
+# sent_id = w01017046
+# parallel_id = pud/w01017046
+# text = İkincisi, İslam'ı kıyı kuşağına da yaymıştır ancak çoğu Bantu İslam ile hiç temas kurmamış ve Afrika Geleneksel Din mensubu olarak kalmışlardır.
+# text_en = The latter also spread Islam to the coastal belt, but most Bantu never had contact with Islam and remained African Traditional Religion adherents.
+1	İkincisi	ikinci	NOUN	NN	Case=Nom|Number=Sing|Number[psor]=Sing|Person[psor]=3	7	nsubj	_	SpaceAfter=No
+2	,	,	PUNCT	,	_	1	punct	_	_
+3	İslam'ı	İslam	PROPN	PROPN	Case=Acc|Number=Sing	7	obj	_	Proper=True
+4	kıyı	kıyı	NOUN	NN	Number=Sing	5	nmod:poss	_	_
+5	kuşağına	kuşak	NOUN	NN	Case=Dat|Number=Sing|Number[psor]=Sing|Person[psor]=3	7	iobj	_	_
+6	da	da	ADV	RB	_	5	advmod:emph	_	_
+7	yaymıştır	yay	VERB	VB	Aspect=Perf|Evident=Nfh|Mood=Gen|Number=Sing|Person=3|Tense=Past	0	root	_	_
+8	ancak	ancak	ADV	RB	_	14	cc	_	_
+9	çoğu	çoğu	DET	DT	Definite=Ind	10	det	_	_
+10	Bantu	Bant	PROPN	PROPN	Case=Nom|Number=Sing	14	nsubj	_	Proper=True
+11	İslam	İslam	PROPN	PROPN	Number=Sing	15	obj	_	Proper=True
+12	ile	ile	ADP	IN	_	11	case	_	_
+13	hiç	hiç	ADV	RB	_	15	advmod	_	_
+14	temas	temas	NOUN	NN	Number=Sing	7	conj	_	_
+15	kurmamış	kur	VERB	VB	Aspect=Perf|Evident=Nfh|Mood=Ind|Number=Sing|Person=3|Polarity=Neg|Tense=Past	14	compound	_	_
+16	ve	ve	CCONJ	CCONJ	_	22	cc	_	_
+17	Afrika	Afrika	PROPN	PROPN	Number=Sing	20	nmod:poss	_	Proper=True
+18	Geleneksel	Geleneksel	ADJ	JJ	Number=Sing	17	flat	_	Proper=True
+19	Din	din	NOUN	NN	Number=Sing	17	flat	_	Proper=True
+20	mensubu	mensup	NOUN	NN	Number=Sing|Number[psor]=Sing|Person[psor]=3	22	advcl	_	_
+21	olarak	ol	AUX	CRB	Polarity=Pos	20	cop	_	_
+22	kalmışlardır	_	VERB	VB	Aspect=Perf|Evident=Nfh|Mood=Gen|Number=Plur|Person=3|Tense=Past	7	conj	_	SpaceAfter=No
+23	.	.	PUNCT	.	_	22	punct	_	_
+
+# sent_id = w05001036
+# parallel_id = pud/w05001036
+# text = Apsisde üç paralel şapel ve payandalar arasında birçok yan şapel bulunmaktadır.
+# text_en = It has three parallel chapels at the apse and many lateral chapels between the buttresses.
+1	Apsisde	Apsis	NOUN	NN	Case=Loc|Number=Sing	11	obl	_	_
+2	üç	üç	NUM	CD	Number=Sing	4	nummod	_	_
+3	paralel	paralel	ADJ	JJ	Number=Sing	4	amod	_	_
+4	şapel	şapel	NOUN	NN	Number=Sing	11	nsubj	_	_
+5	ve	ve	CCONJ	CCONJ	_	10	cc	_	_
+6	payandalar	_	VERB	NN	Aspect=Hab|Mood=Gen|Number=Sing|Person=3|Tense=Pres|VerbForm=Vnoun	7	nmod:poss	_	_
+7	arasında	ara	NOUN	NN	Case=Loc|Number=Sing|Number[psor]=Sing|Person[psor]=3	10	obl	_	_
+8	birçok	birçok	DET	DT	Definite=Ind|Polarity=Pos	10	det	_	_
+9	yan	yan	ADJ	JJ	Number=Sing	10	amod	_	_
+10	şapel	şapel	NOUN	NN	Case=Nom|Number=Sing	4	conj	_	_
+11	bulunmaktadır	bulun	VERB	VB	Aspect=Prog|Mood=Gen|Number=Sing|Person=3|Tense=Pres	0	root	_	SpaceAfter=No
+12	.	.	PUNCT	.	_	11	punct	_	_
+
+# sent_id = n01089033
+# parallel_id = pud/n01089033
+# text = Wintour kendisi de kısaca görünüyor ve röportaj yapılmadan önce güneş gözlüğünü takarken görüntüleniyor.
+# text_en = Wintour herself appears briefly, and is filmed putting her sunglasses on before being interviewed.
+1	Wintour	Winto	PROPN	PROPN	Case=Nom|Number=Sing	5	nsubj	_	Proper=True
+2	kendisi	kendi	PRON	PRR	Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=3|Reflex=Yes	1	appos	_	_
+3	de	de	ADV	RB	_	2	advmod:emph	_	_
+4	kısaca	_	ADV	RB	_	5	advmod	_	_
+5	görünüyor	görün	VERB	VB	Aspect=Prog|Mood=Ind|Number=Sing|Person=3|Tense=Pres	0	root	_	_
+6	ve	ve	CCONJ	CCONJ	_	13	cc	_	_
+7	röportaj	röportaj	NOUN	NN	Case=Nom|Number=Sing	8	nsubj	_	_
+8	yapılmadan	yap	VERB	VN	Aspect=Perf|Mood=Ind|Polarity=Neg|Tense=Pres|VerbForm=Vnoun|Voice=Pass	13	advcl	_	_
+9	önce	önce	ADP	IN	_	8	case	_	_
+10	güneş	güneş	NOUN	NN	Number=Sing	11	nmod:poss	_	_
+11	gözlüğünü	gözlük	NOUN	NN	Case=Acc|Number=Sing|Number[psor]=Sing|Person[psor]=3	12	obj	_	_
+12	takarken	tak	ADV	CRB	_	13	advcl	_	_
+13	görüntüleniyor	görüntülen	VERB	VB	Aspect=Prog|Mood=Ind|Number=Sing|Person=3|Tense=Pres|Voice=Pass	5	conj	_	SpaceAfter=No
+14	.	.	PUNCT	.	_	13	punct	_	_
+
+# newdoc id = n01117
+# sent_id = n01117007
+# parallel_id = pud/n01117007
+# text = Uzun yıllar boyunca radyo ve televizyon haberleri ve güncel olaylarda çalıştı.
+# text_en = He worked on the news and current affairs side of radio and TV for decades.
+1	Uzun	uzun	ADJ	JJ	Number=Sing	2	amod	_	_
+2	yıllar	yıl	NOUN	NN	Number=Plur	11	obl	_	_
+3	boyunca	boyunca	ADP	IN	Number[psor]=Sing|Person[psor]=3	2	case	_	_
+4	radyo	radyo	NOUN	NN	Number=Sing	7	nmod:poss	_	_
+5	ve	ve	CCONJ	CCONJ	_	6	cc	_	_
+6	televizyon	televizyon	NOUN	NN	Number=Sing	4	conj	_	_
+7	haberleri	haber	NOUN	NN	Case=Acc|Number=Plur	11	obl	_	_
+8	ve	ve	CCONJ	CCONJ	_	10	cc	_	_
+9	güncel	güncel	ADJ	JJ	Number=Sing	10	amod	_	_
+10	olaylarda	olay	NOUN	NN	Case=Loc|Number=Plur	7	conj	_	_
+11	çalıştı	çalış	VERB	VB	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past	0	root	_	SpaceAfter=No
+12	.	.	PUNCT	.	_	11	punct	_	_
+
+# sent_id = w01075040
+# parallel_id = pud/w01075040
+# text = Kişi başına düşen gelirin düşük olması, silahlı isyana neden olan sıkıntıların bir nedeni olmuştur.
+# text_en = Low per capita income has been proposed as a cause for grievance, prompting armed rebellion.
+1	Kişi	kişi	NOUN	NN	Number=Sing	2	nmod:poss	_	_
+2	başına	baş	NOUN	NN	Case=Dat|Number=Sing|Number[psor]=Sing|Person[psor]=3	3	obl	_	_
+3	düşen	düş	ADJ	VJ	Number=Sing|Polarity=Pos	4	acl	_	_
+4	gelirin	gelir	NOUN	NN	Case=Gen|Number=Sing	5	nsubj	_	_
+5	düşük	düşük	ADJ	JJ	Number=Sing	14	csubj	_	_
+6	olması	ol	AUX	VN	Aspect=Perf|Case=Nom|Mood=Ind|Number[psor]=Sing|Person[psor]=3|Tense=Pres|VerbForm=Vnoun	5	cop	_	SpaceAfter=No
+7	,	,	PUNCT	,	_	5	punct	_	_
+8	silahlı	_	ADJ	JJ	Number=Sing	9	amod	_	_
+9	isyana	isyana	NOUN	NN	Case=Dat|Number=Sing	10	obj	_	_
+10	neden	neden	NOUN	NN	Number=Sing	12	acl	_	_
+11	olan	ol	ADJ	VJ	Number=Sing|Polarity=Pos	10	compound:lvc	_	_
+12	sıkıntıların	sıkıntı	NOUN	NN	Case=Gen|Number=Plur	14	nmod:poss	_	_
+13	bir	bir	DET	DT	Definite=Ind|Polarity=Pos	14	det	_	_
+14	nedeni	neden	NOUN	NN	Number=Sing|Number[psor]=Sing|Person[psor]=3	0	root	_	_
+15	olmuştur	ol	AUX	VB	Aspect=Perf|Evident=Nfh|Mood=Gen|Number=Sing|Person=3|Tense=Past	14	cop	_	SpaceAfter=No
+16	.	.	PUNCT	.	_	14	punct	_	_
+
+# sent_id = w01022092
+# parallel_id = pud/w01022092
+# text = Fiyordlar gibi, tatlı su gölleri de genellikle derindir.
+# text_en = Like fjords, freshwater lakes are often deep.
+1	Fiyordlar	Fiyord	NOUN	NN	Number=Plur	9	obl	_	_
+2	gibi	gibi	ADP	IN	_	1	case	_	SpaceAfter=No
+3	,	,	PUNCT	,	_	1	punct	_	_
+4	tatlı	tatlı	ADJ	JJ	Number=Sing	5	amod	_	_
+5	su	su	NOUN	NN	Number=Sing	6	nmod:poss	_	_
+6	gölleri	göl	NOUN	NN	Case=Nom|Number=Plur|Number[psor]=Sing|Person[psor]=3	9	nsubj	_	_
+7	de	de	ADV	RB	_	6	advmod:emph	_	_
+8	genellikle	genellikle	ADV	RB	_	9	advmod	_	_
+9-10	derindir	_	_	_	_	_	_	_	SpaceAfter=No
+9	derin	derin	ADJ	JJ	Number=Sing	0	root	_	_
+10	dir	i	AUX	AUX	Aspect=Perf|Mood=Gen|Number=Sing|Person=3|Tense=Pres	9	cop	_	_
+11	.	.	PUNCT	.	_	9	punct	_	_
+
+# newdoc id = w01098
+# sent_id = w01098043
+# parallel_id = pud/w01098043
+# text = Roma'daki otozomal verilere ilişkin genetik bir araştırmaya göre, Roma'daki Güney Asıllı soyun kaynağı Kuzey Batı Hindistan'dır.
+# text_en = According to a genetic study on autosomal data on Roma the source of Southasian Ancestry in Roma is North-West India.
+1-2	Roma'daki	_	_	_	_	_	_	_	_
+1	Roma'da	Roma	PROPN	PROPN	Case=Loc|Number=Sing	4	amod	_	Proper=True
+2	ki	ki	ADP	JJ	_	1	case	_	_
+3	otozomal	otozomal	ADJ	JJ	Number=Sing	4	amod	_	_
+4	verilere	veri	NOUN	NN	Case=Dat|Number=Plur	8	nmod	_	_
+5	ilişkin	ilişkin	ADP	IN	_	4	case	_	_
+6	genetik	genetik	NOUN	NN	Number=Sing	8	compound	_	_
+7	bir	bir	DET	DT	Definite=Ind|Polarity=Pos	8	det	_	_
+8	araştırmaya	araştır	VERB	VN	Aspect=Perf|Case=Dat|Mood=Ind|Tense=Pres|VerbForm=Vnoun	19	xcomp	_	_
+9	göre	göre	ADP	IN	_	8	case	_	SpaceAfter=No
+10	,	,	PUNCT	,	_	8	punct	_	_
+11-12	Roma'daki	_	_	_	_	_	_	_	_
+11	Roma'da	Roma	PROPN	PROPN	Case=Loc|Number=Sing	15	amod	_	Proper=True
+12	ki	ki	ADP	JJ	_	11	case	_	_
+13	Güney	Güney	NOUN	NN	Number=Sing	14	compound	_	_
+14	Asıllı	Asıllı	ADJ	JJ	Number=Sing	15	amod	_	_
+15	soyun	soy	VERB	NN	Mood=Imp|Number=Plur|Person=2|Tense=Pres|VerbForm=Vnoun	16	nmod:poss	_	_
+16	kaynağı	kaynak	NOUN	NN	Case=Nom|Number=Sing|Number[psor]=Sing|Person[psor]=3	19	nsubj	_	_
+17	Kuzey	kuzey	NOUN	NN	Number=Sing	18	compound	_	_
+18	Batı	Ba	NOUN	NN	Number=Sing	19	compound	_	_
+19	Hindistan	_	PROPN	PROPN	Number=Sing	0	root	_	Proper=True|SpaceAfter=No
+20	'dır	_	AUX	AUX	Aspect=Perf|Mood=Gen|Number=Sing|Person=3|Tense=Pres	19	cop	_	SpaceAfter=No
+21	.	.	PUNCT	.	_	19	punct	_	_
+
+# sent_id = w01007070
+# parallel_id = pud/w01007070
+# text = Polisinin bünyesinde, devriye ve gözetleme teknelerini işleten özel bir birim bulunur.
+# text_en = Its police includes a special unit which operates patrol and surveillance boats.
+1	Polisinin	Polis	NOUN	NN	Case=Gen|Number=Sing|Number[psor]=Sing|Person[psor]=3	2	nmod:poss	_	_
+2	bünyesinde	bünye	NOUN	NN	Case=Loc|Number=Sing|Number[psor]=Sing|Person[psor]=3	12	obl	_	SpaceAfter=No
+3	,	,	PUNCT	,	_	2	punct	_	_
+4	devriye	devri	NOUN	NN	Number=Sing	7	nmod:poss	_	_
+5	ve	ve	CCONJ	CCONJ	_	6	cc	_	_
+6	gözetleme	gözetlem	VERB	VN	Aspect=Perf|Case=Nom|Mood=Ind|Tense=Pres|VerbForm=Vnoun	4	conj	_	_
+7	teknelerini	tekne	NOUN	NN	Case=Acc|Number=Plur|Number[psor]=Sing|Person[psor]=3	8	obj	_	_
+8	işleten	işle	ADJ	VJ	Number=Sing|Polarity=Pos	11	acl	_	_
+9	özel	özel	ADJ	JJ	Number=Sing	11	amod	_	_
+10	bir	bir	DET	DT	Definite=Ind|Polarity=Pos	11	det	_	_
+11	birim	bi	NOUN	NN	Case=Nom|Number=Sing	12	nsubj	_	_
+12	bulunur	bulun	VERB	VB	Aspect=Hab|Mood=Gen|Number=Sing|Person=3|Tense=Pres	0	root	_	SpaceAfter=No
+13	.	.	PUNCT	.	_	12	punct	_	_
+
+# sent_id = n03007006
+# parallel_id = pud/n03007006
+# text = İki örgütün de talebiyle dava temyize gitmişti ve 12 Ekim'de Yargıtay temyizi reddetti.
+# text_en = The two organisations launched an appeal which was thrown out by the Court of Cassation on the 12th of October.
+1	İki	iki	NUM	CD	Number=Sing	2	nummod	_	_
+2	örgütün	örgüt	NOUN	NN	Case=Gen|Number=Sing	4	nmod:poss	_	_
+3	de	de	ADV	RB	_	2	advmod:emph	_	_
+4	talebiyle	talebi	NOUN	NN	Case=Ins|Number=Sing|Number[psor]=Sing|Person[psor]=3	7	obl	_	_
+5	dava	dava	NOUN	NN	Case=Nom|Number=Sing	7	nsubj	_	_
+6	temyize	temyiz	NOUN	NN	Case=Dat|Number=Sing	7	obl	_	_
+7	gitmişti	git	VERB	VB	Aspect=Perf|Evident=Nfh|Mood=Ind|Number=Sing|Person=3|Tense=Pqp	0	root	_	_
+8	ve	ve	CCONJ	CCONJ	_	13	cc	_	_
+9	12	12	NUM	CD	Number=Sing	10	nummod	_	_
+10	Ekim'de	Ekim	NOUN	NN	Case=Loc|Number=Sing	13	obl	_	_
+11	Yargıtay	Yargıtay	PROPN	PROPN	Case=Nom|Number=Sing	13	nsubj	_	Proper=True
+12	temyizi	temyiz	NOUN	NN	Case=Acc|Number=Sing	13	obj	_	_
+13	reddetti	reddet	VERB	VB	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past	7	conj	_	SpaceAfter=No
+14	.	.	PUNCT	.	_	13	punct	_	_
+
+# newdoc id = w01037
+# sent_id = w01037024
+# parallel_id = pud/w01037024
+# text = Kuzey Amerika ve Güney Amerika, yedi kıtalı modelde ayrı kıtalar olarak değerlendirilmektedir.
+# text_en = North America and South America are treated as separate continents in the seven-continent model.
+1	Kuzey	Kuzey	NOUN	NN	Number=Sing	2	compound	_	Proper=True
+2	Amerika	Amerika	PROPN	PROPN	Number=Sing	13	nsubj	_	Proper=True
+3	ve	ve	CCONJ	CCONJ	_	5	cc	_	_
+4	Güney	Güney	NOUN	NN	Number=Sing	5	compound	_	Proper=True
+5	Amerika	Amerika	PROPN	PROPN	Case=Nom|Number=Sing	2	conj	_	Proper=True|SpaceAfter=No
+6	,	,	PUNCT	,	_	5	punct	_	_
+7	yedi	yedi	NUM	CD	Number=Sing|NumType=Ord	8	nummod	_	_
+8	kıtalı	kıtalı	ADJ	JJ	Number=Sing	9	amod	_	_
+9	modelde	model	NOUN	NN	Case=Loc|Number=Sing	13	obl	_	_
+10	ayrı	ayrı	ADJ	JJ	Number=Sing	11	amod	_	_
+11	kıtalar	kıta	NOUN	NN	Number=Plur	13	advcl	_	_
+12	olarak	ol	AUX	CRB	Polarity=Pos	11	cop	_	_
+13	değerlendirilmektedir	değerlendiril	VERB	VB	Aspect=Prog|Mood=Gen|Number=Sing|Person=3|Tense=Pres|Voice=CauPass	0	root	_	SpaceAfter=No
+14	.	.	PUNCT	.	_	13	punct	_	_
+
+# sent_id = w05010024
+# parallel_id = pud/w05010024
+# text = Sezar o dönemde görev süresinin tamamlamış olan Curio tarafından Pompey'in eylemlerinden haberdar edilmiştir.
+# text_en = César was personally informed of Pompey's actions by Curio, who at that time had finished his term in office.
+1	Sezar	Sezar	PROPN	PROPN	Case=Nom|Number=Sing	12	nsubj	_	Proper=True
+2	o	o	DET	DT	Definite=Def|Polarity=Pos	3	det	_	_
+3	dönemde	dönem	NOUN	NN	Case=Loc|Number=Sing	12	obl	_	_
+4	görev	görev	NOUN	NN	Number=Sing	5	nmod:poss	_	_
+5	süresinin	süre	NOUN	NN	Case=Gen|Number=Sing|Number[psor]=Sing|Person[psor]=3	6	obj	_	_
+6	tamamlamış	tamamla	VERB	VB	Aspect=Perf|Evident=Nfh|Mood=Ind|Number=Sing|Person=3|Tense=Past	8	acl	_	_
+7	olan	ol	AUX	VJ	Number=Sing|Polarity=Pos	6	cop	_	_
+8	Curio	Curio	PROPN	PROPN	Number=Sing	9	nmod:poss	_	Proper=True
+9	tarafından	taraf	NOUN	NN	Case=Abl|Number=Sing|Number[psor]=Sing|Person[psor]=3	12	obl	_	_
+10	Pompey'in	Pompey	PROPN	PROPN	Case=Gen|Number=Sing	11	nmod:poss	_	Proper=True
+11	eylemlerinden	eylem	NOUN	NN	Case=Abl|Number=Plur|Number[psor]=Sing|Person[psor]=3	12	obj	_	_
+12	haberdar	haberdar	ADJ	JJ	Number=Sing	0	root	_	_
+13	edilmiştir	et	VERB	VB	Aspect=Perf|Evident=Nfh|Mood=Gen|Number=Sing|Person=3|Tense=Past|Voice=Pass	12	compound:lvc	_	SpaceAfter=No
+14	.	.	PUNCT	.	_	12	punct	_	_
+
+# sent_id = n02027019
+# parallel_id = pud/n02027019
+# text = Rusya, Ekim başında sözleşmenin askıya alındığını duyurdu.
+# text_en = Russia announced a suspension of the contract at the beginning of October.
+1	Rusya	Rusya	PROPN	PROPN	Case=Nom|Number=Sing	8	nsubj	_	Proper=True|SpaceAfter=No
+2	,	,	PUNCT	,	_	1	punct	_	_
+3	Ekim	Ekim	NOUN	NN	Number=Sing	4	nmod:poss	_	_
+4	başında	baş	NOUN	NN	Case=Loc|Number=Sing|Number[psor]=Sing|Person[psor]=3	8	obl	_	_
+5	sözleşmenin	sözleşme	NOUN	NN	Case=Gen|Number=Sing	7	nsubj	_	_
+6	askıya	askıya	NOUN	NN	Case=Dat|Number=Sing	7	obl	_	_
+7	alındığını	alın	NOUN	VN	Case=Acc|Number=Sing|Number[psor]=Sing|Person[psor]=3|Polarity=Pos	8	ccomp	_	_
+8	duyurdu	duy	VERB	VB	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past	0	root	_	SpaceAfter=No
+9	.	.	PUNCT	.	_	8	punct	_	_
+
+# newdoc id = n01015
+# sent_id = n01015033
+# parallel_id = pud/n01015033
+# text = Bu durum en çok şöhret sahibi bir ünlünün adı başlangıçta oldukça nadir rastlanan bir isim olduğunda belirgin hale gelir.
+# text_en = It's most obvious when a celebrity's name is initially quite rare.
+1	Bu	bu	DET	DT	Definite=Def|Polarity=Pos	2	det	_	_
+2	durum	durum	NOUN	NN	Case=Nom|Number=Sing	19	nsubj	_	_
+3	en	en	ADV	RB	_	4	advmod	_	_
+4	çok	çok	ADV	RB	_	19	advmod	_	_
+5	şöhret	şöhret	NOUN	NN	Number=Sing	6	obj	_	_
+6	sahibi	sahip	NOUN	NN	Number=Sing|Number[psor]=Sing|Person[psor]=3	8	nmod:poss	_	_
+7	bir	bir	DET	DT	Definite=Ind|Polarity=Pos	8	det	_	_
+8	ünlünün	ünlü	NOUN	NN	Case=Gen|Number=Sing	9	nmod:poss	_	_
+9	adı	ad	NOUN	NN	Case=Nom|Number=Sing|Number[psor]=Sing|Person[psor]=3	15	nsubj	_	_
+10	başlangıçta	başlangıç	NOUN	NN	Case=Loc|Number=Sing	15	obl	_	_
+11	oldukça	ol	ADV	CRB	_	12	advcl	_	_
+12	nadir	nadir	ADV	JJ	_	15	advmod	_	_
+13	rastlanan	rastla	VERB	VJ	Number=Sing|Polarity=Pos	15	acl	_	_
+14	bir	bir	DET	DT	Definite=Ind|Polarity=Pos	15	det	_	_
+15	isim	isim	NOUN	NN	Number=Sing	19	advcl	_	_
+16	olduğunda	ol	AUX	VN	Case=Loc|Number=Sing|Number[psor]=Sing|Person[psor]=3|Polarity=Pos	15	cop	_	_
+17	belirgin	belirgin	ADJ	JJ	Number=Sing	18	amod	_	_
+18	hale	hal	NOUN	NN	Case=Dat|Number=Sing	19	obl	_	_
+19	gelir	gel	VERB	VB	Aspect=Hab|Person=3|Person[psor]=3|Tense=Pres	0	root	_	SpaceAfter=No
+20	.	.	PUNCT	.	_	19	punct	_	_
+
+# newdoc id = w01107
+# sent_id = w01107013
+# parallel_id = pud/w01107013
+# text = Sağlığın bozulması Hitchcock hayatının son yirmi yılında üretimini azalttı.
+# text_en = Failing health reduced Hitchcock's output during the last two decades of his life.
+1	Sağlığın	Sağlık	NOUN	NN	Case=Gen|Number=Sing	2	nsubj	_	_
+2	bozulması	boz	VERB	VN	Aspect=Perf|Case=Nom|Mood=Ind|Number[psor]=Sing|Person[psor]=3|Tense=Pres|VerbForm=Vnoun|Voice=Pass	9	csubj	_	_
+3	Hitchcock	Hitchcock	PROPN	PROPN	Number=Sing	4	nmod:poss	_	Proper=True
+4	hayatının	hayat	NOUN	NN	Case=Gen|Number=Sing|Number[psor]=Sing|Person[psor]=3	7	nmod:poss	_	_
+5	son	son	ADJ	JJ	Number=Sing	7	amod	_	_
+6	yirmi	yirmi	NUM	CD	Number=Sing	7	nummod	_	_
+7	yılında	yıl	NOUN	NN	Case=Loc|Number=Sing|Number[psor]=Sing|Person[psor]=3	9	obl	_	_
+8	üretimini	üretim	NOUN	NN	Case=Acc|Number=Sing|Number[psor]=Sing|Person[psor]=3	9	obj	_	_
+9	azalttı	azal	VERB	VB	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|Voice=Cau	0	root	_	SpaceAfter=No
+10	.	.	PUNCT	.	_	9	punct	_	_
+
+# newdoc id = n03004
+# sent_id = n03004003
+# parallel_id = pud/n03004003
+# text = 3 Kasım Salı günü, Saint-Gaudens Belediye Başkanı 2014'te hükümetle birlikte oluşturulan kentsel gelişim anlaşmasını askıya alma kararı verdi.
+# text_en = On Thursday, the 3rd of November, the mayor of Saint-Gaudens (in the Haute-Garonne region) decided to suspend the urban development agreement with the government formed in 2014.
+1	3	3	NUM	CD	Number=Sing	2	nummod	_	_
+2	Kasım	kasım	NOUN	NN	Number=Sing	3	compound	_	_
+3	Salı	salı	NOUN	NN	Number=Sing	4	nmod:poss	_	_
+4	günü	gün	NOUN	NN	Number=Sing|Number[psor]=Sing|Person[psor]=3	21	obl	_	SpaceAfter=No
+5	,	,	PUNCT	,	_	4	punct	_	_
+6	Saint	Saint	PROPN	PROPN	Number=Sing	10	nmod:poss	_	Proper=True|SpaceAfter=No
+7	-	-	PUNCT	-	_	8	punct	_	SpaceAfter=No
+8	Gaudens	Gaudens	PROPN	PROPN	Number=Sing	6	flat	_	Proper=True
+9	Belediye	Belediye	NOUN	NN	Number=Sing	10	nmod:poss	_	_
+10	Başkanı	başkan	NOUN	NN	Case=Nom|Number=Sing|Number[psor]=Sing|Person[psor]=3	21	nsubj	_	_
+11	2014'te	2014	NOUN	NN	Case=Loc|Number=Sing	14	obl	_	_
+12	hükümetle	hükümet	NOUN	NN	Case=Ins|Number=Sing	14	nmod	_	ToDo=nmod
+13	birlikte	birlikte	ADP	IN	_	12	case	_	_
+14	oluşturulan	oluşturul	ADJ	VJ	Number=Sing|Polarity=Pos	17	acl	_	_
+15	kentsel	kentsel	ADJ	JJ	Number=Sing	16	amod	_	_
+16	gelişim	geliş	NOUN	NN	Number=Sing	17	nmod:poss	_	_
+17	anlaşmasını	anlaş	NOUN	VN	Case=Acc|Number=Sing|Number[psor]=Sing|Person[psor]=3	19	xcomp	_	_
+18	askıya	askı	NOUN	NN	Case=Dat|Number=Sing	19	obl	_	_
+19	alma	al	VERB	VN	Aspect=Perf|Mood=Ind|Tense=Pres|VerbForm=Vnoun	20	nmod:poss	_	_
+20	kararı	karar	NOUN	NN	Number=Sing|Number[psor]=Sing|Person[psor]=3	21	obj	_	_
+21	verdi	ver	VERB	VB	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past	0	root	_	SpaceAfter=No
+22	.	.	PUNCT	.	_	21	punct	_	_
+
+# sent_id = w05002032
+# parallel_id = pud/w05002032
+# text = Orta Andlar, okyanus kabuğunun yutulmasıyla oluşan ve "Andes de tipo andino" olarak adlandırılan yapıya aittir.
+# text_en = The central Andes belong to the so-called 'Andes de tipo andino' which were formed by the subduction of the oceanic crust.
+1	Orta	orta	NOUN	NN	Number=Sing	18	nsubj	_	Proper=True
+2	Andlar	Andlar	PROPN	PROPN	Case=Nom|Number=Plur	1	flat	_	Proper=True|SpaceAfter=No
+3	,	,	PUNCT	,	_	2	punct	_	_
+4	okyanus	okyanus	NOUN	NN	Number=Sing	5	nmod:poss	_	_
+5	kabuğunun	kabuk	NOUN	NN	Case=Gen|Number=Sing|Number[psor]=Sing|Person[psor]=3	6	nsubj	_	_
+6	yutulmasıyla	yutulma	VERB	VN	Aspect=Perf|Case=Ins|Mood=Ind|Number[psor]=Sing|Person[psor]=3|Tense=Pres|VerbForm=Vnoun|Voice=Cau	7	advcl	_	_
+7	oluşan	oluş	ADJ	VJ	Number=Sing|Polarity=Pos	17	acl	_	_
+8	ve	ve	CCONJ	CCONJ	_	16	cc	_	_
+9	"	"	PUNCT	``	_	10	punct	_	SpaceAfter=No
+10	Andes	Andes	PROPN	PROPN	Number=Sing	16	advcl	_	Proper=True
+11	de	de	X	FW	_	10	flat	_	Proper=True
+12	tipo	tipo	X	FW	_	10	flat	_	Proper=True
+13	andino	andino	X	FW	_	10	flat	_	Proper=True|SpaceAfter=No
+14	"	"	PUNCT	''	_	10	punct	_	_
+15	olarak	ol	AUX	CRB	Polarity=Pos	10	cop	_	_
+16	adlandırılan	adlandır	ADJ	VJ	Number=Sing|Polarity=Pos	7	conj	_	_
+17	yapıya	yapı	NOUN	NN	Case=Dat|Number=Sing	18	obj	_	_
+18-19	aittir	_	_	_	_	_	_	_	SpaceAfter=No
+18	ait	ait	ADJ	JJ	Number=Sing	0	root	_	_
+19	tir	i	AUX	AUX	Aspect=Perf|Mood=Gen|Number=Sing|Person=3|Tense=Pres	18	cop	_	_
+20	.	.	PUNCT	.	_	18	punct	_	_
+
+# sent_id = n01064113
+# parallel_id = pud/n01064113
+# text = Caplan geriye dönük oy vermeyi, "Nil taşmayınca firavunu öldürmekten daha mantıklı değil." yorumunu yapan iki bilim insanından alıntı yaparak eleştirdi.
+# text_en = Caplan dismisses retrospective voting, quoting a pair of scholars who call it “no more rational than killing the pharaoh when the Nile does not flood.”
+1	Caplan	Caplan	PROPN	PROPN	Case=Nom|Number=Sing	24	nsubj	_	Proper=True
+2	geriye	geri	NOUN	NN	Case=Dat|Number=Sing	3	obl	_	_
+3	dönük	dönük	ADJ	VJ	Number=Sing	5	acl	_	_
+4	oy	oy	NOUN	NN	Number=Sing	5	obj	_	_
+5	vermeyi	ver	VERB	VN	Aspect=Perf|Case=Acc|Mood=Ind|Tense=Pres|VerbForm=Vnoun	13	csubj	_	SpaceAfter=No
+6	,	,	PUNCT	,	_	5	punct	_	_
+7	"	"	PUNCT	``	_	13	punct	_	SpaceAfter=No
+8	Nil	Nil	PROPN	PROPN	Case=Nom|Number=Sing	9	nsubj	_	Proper=True
+9	taşmayınca	taşmayınca	ADV	CRB	_	13	advcl	_	_
+10	firavunu	firav	NOUN	NN	Number=Sing|Number[psor]=Sing|Person[psor]=3	11	obj	_	_
+11	öldürmekten	öldür	VERB	VN	Aspect=Perf|Case=Abl|Mood=Ind|Tense=Pres|VerbForm=Vnoun|Voice=Cau	13	obl	_	_
+12	daha	daha	ADV	RB	_	13	advmod	_	_
+13	mantıklı	mantıklı	ADJ	JJ	Number=Sing	17	nmod:poss	_	_
+14	değil	değil	AUX	NOMP	Mood=Ind|Number=Sing|Person=3|Polarity=Neg|Tense=Pres	13	aux	_	SpaceAfter=No
+15	.	_	PUNCT	.	_	13	punct	_	SpaceAfter=No
+16	"	_	PUNCT	''	_	13	punct	_	_
+17	yorumunu	yorum	NOUN	NN	Case=Acc|Number=Sing|Number[psor]=Sing|Person[psor]=3	18	obj	_	_
+18	yapan	yap	ADJ	VJ	Number=Sing|Polarity=Pos	21	acl	_	_
+19	iki	iki	NUM	CD	Number=Sing|NumType=Ord	21	nummod	_	_
+20	bilim	bilim	NOUN	NN	Number=Sing	21	nmod:poss	_	_
+21	insanından	insan	NOUN	NN	Case=Abl|Number=Sing|Number[psor]=Sing|Person[psor]=3	23	obl	_	_
+22	alıntı	alın	NOUN	NN	Number=Sing	23	obj	_	_
+23	yaparak	yap	ADV	CRB	_	24	advcl	_	_
+24	eleştirdi	eleştir	VERB	VB	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past	0	root	_	SpaceAfter=No
+25	.	.	PUNCT	.	_	24	punct	_	_
+
+# sent_id = n01017010
+# parallel_id = pud/n01017010
+# text = Şirket, BBC'ye yolculardan erişim ücreti talep edip etmeyeceklerine karar vermenin hava yolu şirketlerine bırakılacağını söyledi.
+# text_en = The company told the BBC it would be the responsibility of each airline brand to decide whether to charge passengers an access fee.
+1	Şirket	şirket	NOUN	NN	Case=Nom|Number=Sing	16	nsubj	_	SpaceAfter=No
+2	,	,	PUNCT	,	_	1	punct	_	_
+3	BBC'ye	BBC	PROPN	PROPN	Case=Dat|Number=Sing	16	iobj	_	Proper=True
+4	yolculardan	yolcu	NOUN	NN	Case=Abl|Number=Plur	7	obl	_	_
+5	erişim	eriş	NOUN	NN	Number=Sing	6	nmod:poss	_	_
+6	ücreti	ücret	NOUN	NN	Number=Sing|Number[psor]=Sing|Person[psor]=3	7	obj	_	_
+7	talep	talep	NOUN	NN	Number=Sing	10	obj	_	_
+8	edip	et	ADV	CRB	_	7	advcl	_	_
+9	etmeyeceklerine	etme	NOUN	VN	Case=Dat|Number=Plur|Number[psor]=Plur|Person[psor]=3|Polarity=Neg	7	compound:lvc	_	_
+10	karar	karar	NOUN	NN	Number=Sing	15	nsubj	_	_
+11	vermenin	ver	VERB	VN	Aspect=Perf|Case=Gen|Mood=Ind|Tense=Pres|VerbForm=Vnoun	10	compound	_	_
+12	hava	hava	NOUN	NN	Number=Sing	13	nmod:poss	_	_
+13	yolu	yol	NOUN	NN	Number=Sing|Number[psor]=Sing|Person[psor]=3	14	nmod:poss	_	_
+14	şirketlerine	şirket	NOUN	NN	Case=Dat|Number=Plur|Number[psor]=Sing|Person[psor]=3	15	iobj	_	_
+15	bırakılacağını	bırak	NOUN	VN	Case=Acc|Number=Sing|Number[psor]=Sing|Person[psor]=3|Polarity=Pos	16	xcomp	_	_
+16	söyledi	söyle	VERB	VB	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past	0	root	_	SpaceAfter=No
+17	.	.	PUNCT	.	_	16	punct	_	_
+
+# newdoc id = w01109
+# sent_id = w01109009
+# parallel_id = pud/w01109009
+# text = Bir bölüm boyunca, usta bir gitarist olduğu gösterildi.
+# text_en = During one episode, he is shown to be an adept guitar player.
+1	Bir	bir	DET	DT	Definite=Ind|Polarity=Pos	2	det	_	_
+2	bölüm	bölüm	NOUN	NN	Number=Sing	9	obl	_	_
+3	boyunca	boyunca	ADP	IN	Number[psor]=Sing|Person[psor]=3	2	case	_	SpaceAfter=No
+4	,	,	PUNCT	,	_	2	punct	_	_
+5	usta	usta	NOUN	NN	Number=Sing	7	amod	_	_
+6	bir	bir	DET	DT	Definite=Ind|Polarity=Pos	7	det	_	_
+7	gitarist	gitarist	NOUN	NN	Number=Sing	9	csubj	_	_
+8	olduğu	ol	AUX	VN	Case=Nom|Number=Sing|Number[psor]=Sing|Person[psor]=3|Polarity=Pos	7	cop	_	_
+9	gösterildi	göster	VERB	VB	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|Voice=Pass	0	root	_	SpaceAfter=No
+10	.	.	PUNCT	.	_	9	punct	_	_
+
+# sent_id = w01053031
+# parallel_id = pud/w01053031
+# text = Herod'un o sırada Kudüs'te olduğu düşünülürse, Pilatus İsa'yı yargılanması için Herod'a göndermeye karar vermiştir.
+# text_en = Given that Herod was in Jerusalem at that time, Pilate decided to send Jesus to Herod to be tried.
+1	Herod'un	Herod	PROPN	PROPN	Case=Gen|Number=Sing	5	nsubj	_	Proper=True
+2	o	o	DET	DT	Definite=Def|Polarity=Pos	3	det	_	_
+3	sırada	sıra	NOUN	NN	Case=Loc|Number=Sing	5	obl	_	_
+4	Kudüs'te	Kudüs	PROPN	PROPN	Case=Loc|Number=Sing	5	obl	_	Proper=True
+5	olduğu	ol	NOUN	VN	Case=Nom|Number=Sing|Number[psor]=Sing|Person[psor]=3|Polarity=Pos	6	csubj	_	_
+6	düşünülürse	düşünülür	VERB	VB	Aspect=Hab|Mood=CndGen|Number=Sing|Person=3|Tense=Pres|Voice=Pass	15	advcl	_	SpaceAfter=No
+7	,	,	PUNCT	,	_	6	punct	_	_
+8	Pilatus	Pilatus	PROPN	PROPN	Case=Nom|Number=Sing	15	nsubj	_	Proper=True
+9	İsa'yı	İsa	PROPN	PROPN	Case=Acc|Number=Sing	13	obj	_	Proper=True
+10	yargılanması	yargılan	VERB	VN	Aspect=Perf|Case=Nom|Mood=Ind|Number[psor]=Sing|Person[psor]=3|Tense=Pres|VerbForm=Vnoun|Voice=Pass	13	xcomp	_	_
+11	için	için	ADP	IN	_	10	case	_	_
+12	Herod'a	Herod	PROPN	PROPN	Case=Dat|Number=Sing	13	iobj	_	Proper=True
+13	göndermeye	gönder	VERB	VN	Aspect=Perf|Case=Dat|Mood=Ind|Tense=Pres|VerbForm=Vnoun	15	ccomp	_	_
+14	karar	karar	NOUN	NN	Number=Sing	15	obj	_	_
+15	vermiştir	ver	VERB	VB	Aspect=Perf|Evident=Nfh|Mood=Gen|Number=Sing|Person=3|Tense=Past	0	root	_	SpaceAfter=No
+16	.	.	PUNCT	.	_	15	punct	_	_
+
+# sent_id = w01113046
+# parallel_id = pud/w01113046
+# text = Ayrıca 2013'te beş ve 2014'te dört geleneksel pazar inşa edip yeniledi.
+# text_en = He also built and renovated five traditional markets in 2013 and four traditional markets in 2014.
+1	Ayrıca	ayrıca	ADV	RB	_	11	advmod	_	_
+2	2013'te	2013	NOUN	NN	Case=Loc|Number=Sing	3	obl	_	orig_deprel=obl:tmod
+3	beş	beş	NUM	CD	Number=Sing|NumType=Ord	8	nummod	_	orig_deprel=nummod
+4	ve	ve	CCONJ	CCONJ	_	6	cc	_	ToDo=cc-after-conj
+5	2014'te	2014	NOUN	NN	Case=Loc|Number=Sing	8	obl	_	_
+6	dört	dört	NUM	CD	Number=Sing	3	conj	_	_
+7	geleneksel	geleneksel	ADJ	JJ	Number=Sing	8	amod	_	_
+8	pazar	pazar	NOUN	NN	Case=Nom|Number=Sing	11	obj	_	_
+9	inşa	inşa	NOUN	NN	Number=Sing	11	advcl	_	_
+10	edip	et	ADV	CRB	_	9	compound:lvc	_	_
+11	yeniledi	yenile	VERB	VB	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past	0	root	_	SpaceAfter=No
+12	.	.	PUNCT	.	_	11	punct	_	_
+
+# sent_id = w01028069
+# parallel_id = pud/w01028069
+# text = Kansas'taki olaylara verilen ulusal tepkiler ülkenin ne kadar derinden bölündüğünü göstermiştir.
+# text_en = National reaction to the events in Kansas demonstrated how deeply divided the country had become.
+1-2	Kansas'taki	_	_	_	_	_	_	_	_
+1	Kansas'ta	Kansas	PROPN	PROPN	Case=Loc|Number=Sing	3	amod	_	Proper=True
+2	ki	ki	ADP	JJ	_	1	case	_	_
+3	olaylara	olay	NOUN	NN	Case=Dat|Number=Plur	4	iobj	_	_
+4	verilen	ver	ADJ	VJ	Number=Sing|Polarity=Pos	6	acl	_	_
+5	ulusal	ulusal	ADJ	JJ	Number=Sing	6	amod	_	_
+6	tepkiler	tepki	NOUN	NN	Case=Nom|Number=Plur	12	nsubj	_	_
+7	ülkenin	ülke	NOUN	NN	Case=Gen|Number=Sing	11	nsubj	_	_
+8	ne	ne	PRON	WP	Number=Sing|PronType=Int	10	obl	_	_
+9	kadar	kadar	ADP	IN	_	8	case	_	_
+10	derinden	derin	NOUN	NN	Case=Abl|Number=Sing|Number[psor]=Sing|Person[psor]=2	11	obl	_	_
+11	bölündüğünü	bölündük	NOUN	VN	Case=Acc|Number=Sing|Number[psor]=Sing|Person[psor]=3|Polarity=Pos	12	ccomp	_	_
+12	göstermiştir	göster	VERB	VB	Aspect=Perf|Evident=Nfh|Mood=Gen|Number=Sing|Person=3|Tense=Past	0	root	_	SpaceAfter=No
+13	.	.	PUNCT	.	_	12	punct	_	_
+
+# sent_id = w01127096
+# parallel_id = pud/w01127096
+# text = O zamana kadar, abartılı harcamaları ve yatırımcılarının yaptığı bir dizi kötü yatırım onu neredeyse meteliksiz bıraktı.
+# text_en = By this time, extravagant spending and a string of bad investments by her investors had left her nearly broke.
+1	O	o	DET	DT	Definite=Def|Polarity=Pos	2	det	_	_
+2	zamana	zaman	NOUN	NN	Case=Dat|Number=Sing	16	obl	_	_
+3	kadar	kadar	ADP	IN	_	2	case	_	SpaceAfter=No
+4	,	,	PUNCT	,	_	2	punct	_	_
+5	abartılı	abartılı	ADJ	JJ	Number=Sing	6	amod	_	_
+6	harcamaları	harca	VERB	VN	Aspect=Perf|Case=Nom|Mood=Ind|Number[psor]=Plur|Person[psor]=3|Tense=Pres|VerbForm=Vnoun	16	nsubj	_	_
+7	ve	ve	CCONJ	CCONJ	_	13	cc	_	_
+8	yatırımcılarının	yatırımcı	NOUN	NN	Case=Gen|Number=Plur	9	nsubj	_	_
+9	yaptığı	yap	ADJ	VJ	Number=Sing|Number[psor]=Sing|Person[psor]=3|Polarity=Pos	13	acl	_	_
+10	bir	bir	DET	DT	Definite=Ind|Polarity=Pos	11	det	_	_
+11	dizi	dizi	NOUN	NN	Number=Sing	13	amod	_	_
+12	kötü	kötü	ADJ	JJ	Number=Sing	13	amod	_	_
+13	yatırım	yat	NOUN	NN	Case=Nom|Number=Sing	6	conj	_	_
+14	onu	o	PRON	PRP	Case=Acc|Number=Sing|Polarity=Pos	16	obj	_	_
+15	neredeyse	neredeyse	ADV	RB	_	16	advmod	_	_
+16	meteliksiz	meteliksiz	ADJ	JJ	Number=Sing	0	root	_	_
+17	bıraktı	bırak	VERB	VB	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past	16	compound	_	SpaceAfter=No
+18	.	.	PUNCT	.	_	16	punct	_	_
+
+# sent_id = w01142031
+# parallel_id = pud/w01142031
+# text = Gaunt'lı John, 1399'da öldü.
+# text_en = John of Gaunt died in 1399.
+1	Gaunt'lı	_	PROPN	PROPN	Number=Sing	5	nsubj	_	Proper=True
+2	John	John	PROPN	PROPN	Case=Nom|Number=Sing	1	flat	_	Proper=True|SpaceAfter=No
+3	,	,	PUNCT	,	_	1	punct	_	_
+4	1399'da	1399	NOUN	NN	Case=Loc|Number=Sing	5	obl	_	_
+5	öldü	öl	VERB	VB	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past	0	root	_	SpaceAfter=No
+6	.	.	PUNCT	.	_	5	punct	_	_
+
+# newdoc id = w02018
+# sent_id = w02018030
+# parallel_id = pud/w02018030
+# text = Weiss, Köln ve Bremen şehirlerinden gelen edebiyat ödülleri ile onurlandırıldı.
+# text_en = Weiss was honored with the literature prizes from the cities of Cologne and Bremen.
+1	Weiss	Weiss	PROPN	PROPN	Case=Nom|Number=Sing	11	nsubj	_	Proper=True|SpaceAfter=No
+2	,	,	PUNCT	,	_	1	punct	_	_
+3	Köln	Köln	PROPN	PROPN	Number=Sing	7	obl	_	Proper=True
+4	ve	ve	CCONJ	CCONJ	_	5	cc	_	_
+5	Bremen	Bremen	PROPN	PROPN	Number=Sing	3	conj	_	Proper=True
+6	şehirlerinden	şehir	NOUN	NN	Case=Abl|Number=Plur|Number[psor]=Sing|Person[psor]=3	3	appos	_	_
+7	gelen	gel	ADJ	VJ	Number=Sing|Polarity=Pos	9	acl	_	_
+8	edebiyat	edebiyat	NOUN	NN	Number=Sing	9	nmod:poss	_	_
+9	ödülleri	ödül	NOUN	NN	Number=Plur|Number[psor]=Sing|Person[psor]=3	11	obl	_	_
+10	ile	ile	ADP	IN	_	9	case	_	_
+11	onurlandırıldı	onurlandır	VERB	VB	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|Voice=CauPass	0	root	_	SpaceAfter=No
+12	.	.	PUNCT	.	_	11	punct	_	_
+
+# sent_id = w01039058
+# parallel_id = pud/w01039058
+# text = Brisbane büyüdükçe, nehrin durumu giderek kötüleşti ve açık bir kanalizasyon ve çöplük haline geldi.
+# text_en = As Brisbane grew, the condition of the river worsened until at its worst it was no more than an open sewer and waste dump.
+1	Brisbane	Brisbane	PROPN	PROPN	Case=Nom|Number=Sing	2	nsubj	_	Proper=True
+2	büyüdükçe	büyüdükçe	ADV	CRB	_	7	advcl	_	SpaceAfter=No
+3	,	,	PUNCT	,	_	2	punct	_	_
+4	nehrin	nehir	NOUN	NN	Case=Gen|Number=Sing	5	nmod:poss	_	_
+5	durumu	durum	NOUN	NN	Case=Nom|Number=Sing|Number[psor]=Sing|Person[psor]=3	7	nsubj	_	_
+6	giderek	git	ADV	CRB	_	7	advcl	_	_
+7	kötüleşti	kötüleş	VERB	VB	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past	0	root	_	_
+8	ve	ve	CCONJ	CCONJ	_	15	cc	_	_
+9	açık	açık	ADJ	JJ	Number=Sing	11	amod	_	_
+10	bir	bir	DET	DT	Definite=Ind|Polarity=Pos	11	det	_	_
+11	kanalizasyon	kanalizasyon	NOUN	NN	Number=Sing	14	nmod:poss	_	_
+12	ve	ve	CCONJ	CCONJ	_	13	cc	_	_
+13	çöplük	çöplük	NOUN	NN	Number=Sing	11	conj	_	_
+14	haline	hal	NOUN	NN	Case=Dat|Number=Sing|Number[psor]=Sing|Person[psor]=3	15	obl	_	_
+15	geldi	gel	VERB	VB	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past	7	conj	_	SpaceAfter=No
+16	.	.	PUNCT	.	_	15	punct	_	_
+
+# newdoc id = w01063
+# sent_id = w01063048
+# parallel_id = pud/w01063048
+# text = Tanrılar günlük yaşamın pratik ihtiyaçlarını belirgin bir şekilde temsil ederken bunlar ritüelleri ve teklifleri titizlikle inceleyip uygun gördü.
+# text_en = The gods represented distinctly the practical needs of daily life, and they were scrupulously accorded the rites and offerings considered proper.
+1	Tanrılar	tanrılar	NOUN	NN	Number=Plur	9	nsubj	_	_
+2	günlük	günlük	ADJ	JJ	Number=Sing	3	amod	_	_
+3	yaşamın	yaşam	NOUN	NN	Case=Gen|Number=Sing	5	nmod:poss	_	_
+4	pratik	pratik	ADJ	JJ	Number=Sing	5	amod	_	_
+5	ihtiyaçlarını	ihtiyaç	NOUN	NN	Case=Acc|Number=Plur|Number[psor]=Sing|Person[psor]=3	9	obj	_	_
+6	belirgin	belirgin	ADJ	JJ	Number=Sing	8	amod	_	_
+7	bir	bir	DET	DT	Definite=Ind|Polarity=Pos	8	det	_	_
+8	şekilde	şekil	NOUN	NN	Case=Loc|Number=Sing	9	obl	_	_
+9	temsil	temsil	NOUN	NN	Number=Sing	17	advcl	_	_
+10	ederken	et	VERB	CRB	Aspect=Hab|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Conv	9	advcl	_	_
+11	bunlar	bu	PRON	PRD	Case=Nom|Number=Plur|Polarity=Pos	17	nsubj	_	_
+12	ritüelleri	ritüel	NOUN	NN	Case=Acc|Number=Plur	17	obj	_	_
+13	ve	ve	CCONJ	CCONJ	_	14	cc	_	_
+14	teklifleri	teklif	NOUN	NN	Case=Acc|Number=Plur	12	conj	_	_
+15	titizlikle	titizlik	NOUN	NN	Case=Ins|Number=Sing	16	obl	_	_
+16	inceleyip	incele	ADV	CRB	_	17	advcl	_	_
+17	uygun	uygun	ADJ	JJ	Number=Sing	0	root	_	_
+18	gördü	gör	VERB	VB	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past	17	compound	_	SpaceAfter=No
+19	.	.	PUNCT	.	_	17	punct	_	_
+
+# sent_id = n04007018
+# parallel_id = pud/n04007018
+# text = Eski bakanın partiden ayrılma kararının ardında Mps'ye gönderilen notta böyle yazıyordu.
+# text_en = This is what has been written in a note to Mps after the decision of the ex-minister to leave the party.
+1	Eski	eski	ADJ	JJ	Number=Sing	2	amod	_	_
+2	bakanın	bakan	NOUN	NN	Case=Gen|Number=Sing	5	nmod:poss	_	_
+3	partiden	parti	NOUN	NN	Case=Abl|Number=Sing	4	obl	_	_
+4	ayrılma	ayrıl	VERB	VN	Aspect=Perf|Mood=Ind|Tense=Pres|VerbForm=Vnoun	5	nmod:poss	_	_
+5	kararının	karar	NOUN	NN	Case=Gen|Number=Sing|Number[psor]=Sing|Person[psor]=3	6	nmod:poss	_	_
+6	ardında	art	NOUN	NN	Case=Loc|Number=Sing|Number[psor]=Sing|Person[psor]=3	8	obl	_	_
+7	Mps'ye	Mps	X	FW	Case=Dat	8	iobj	_	Proper=True
+8	gönderilen	gönder	ADJ	VJ	Number=Sing|Polarity=Pos	9	acl	_	_
+9	notta	not	NOUN	NN	Case=Loc|Number=Sing	11	obl	_	_
+10	böyle	böyle	ADV	RB	_	11	advmod	_	_
+11	yazıyordu	yaz	VERB	VB	Aspect=Prog|Mood=Ind|Number=Sing|Person=3|Tense=Past	0	root	_	SpaceAfter=No
+12	.	.	PUNCT	.	_	11	punct	_	_
+
+# sent_id = n01097041
+# parallel_id = pud/n01097041
+# text = Birkaç tanesine rastladım.
+# text_en = I spotted a few.
+1	Birkaç	birkaç	DET	DT	Definite=Ind|Polarity=Pos	2	det	_	_
+2	tanesine	tane	NOUN	NN	Case=Dat|Number=Sing|Number[psor]=Sing|Person[psor]=3	3	obl	_	_
+3	rastladım	rastla	VERB	VB	Aspect=Perf|Mood=Ind|Number=Sing|Person=1|Tense=Past	0	root	_	SpaceAfter=No
+4	.	.	PUNCT	.	_	3	punct	_	_
+

@@ -1,0 +1,747 @@
+{"pairID": "1018", "promptID": "340", "sentence1": "恩，我有一个女儿，她18个月了。", "sentence2": "我有很多孩子。", "label": "contradiction", "genre": "telephone"}
+{"pairID": "1019", "promptID": "340", "sentence1": "恩，我有一个女儿，她18个月了。", "sentence2": "我有一个孩子，一个18个月大的女儿。", "label": "entailment", "genre": "telephone"}
+{"pairID": "1020", "promptID": "340", "sentence1": "恩，我有一个女儿，她18个月了。", "sentence2": "我想要更多孩子。", "label": "neutral", "genre": "telephone"}
+{"pairID": "1048", "promptID": "350", "sentence1": "你还好吧，你的丈夫看到了你的体恤衫后他会怎么想。", "sentence2": "你丈夫喜欢你的T恤吗？", "label": "entailment", "genre": "telephone"}
+{"pairID": "1049", "promptID": "350", "sentence1": "你还好吧，你的丈夫看到了你的体恤衫后他会怎么想。", "sentence2": "你的姐姐怎么看待你的裙子？", "label": "contradiction", "genre": "telephone"}
+{"pairID": "1050", "promptID": "350", "sentence1": "你还好吧，你的丈夫看到了你的体恤衫后他会怎么想。", "sentence2": "你的T恤非常好。", "label": "neutral", "genre": "telephone"}
+{"pairID": "1120", "promptID": "374", "sentence1": "你会在野外露营吗?", "sentence2": "你有没有参加关于荒野的营地？", "label": "entailment", "genre": "telephone"}
+{"pairID": "1121", "promptID": "374", "sentence1": "你会在野外露营吗?", "sentence2": "你去过室内营地吗？", "label": "contradiction", "genre": "telephone"}
+{"pairID": "1122", "promptID": "374", "sentence1": "你会在野外露营吗?", "sentence2": "我以为你去了营地。", "label": "neutral", "genre": "telephone"}
+{"pairID": "1126", "promptID": "376", "sentence1": "布瑞恩在德克萨斯布兰诺，你今天过得如何？", "sentence2": "玛丽，你好吗？", "label": "contradiction", "genre": "telephone"}
+{"pairID": "1127", "promptID": "376", "sentence1": "布瑞恩在德克萨斯布兰诺，你今天过得如何？", "sentence2": "你今天过得怎么样？", "label": "entailment", "genre": "telephone"}
+{"pairID": "1128", "promptID": "376", "sentence1": "布瑞恩在德克萨斯布兰诺，你今天过得如何？", "sentence2": "德克萨斯州普莱诺是一个很棒的地方。", "label": "neutral", "genre": "telephone"}
+{"pairID": "1138", "promptID": "380", "sentence1": "我的天呐，他为一只鹦鹉付了一千八百美元，这简直令人难以置信", "sentence2": "他偷走了鹦鹉。", "label": "contradiction", "genre": "telephone"}
+{"pairID": "1139", "promptID": "380", "sentence1": "我的天呐，他为一只鹦鹉付了一千八百美元，这简直令人难以置信", "sentence2": "我无法相信他为一只鹦鹉付了$1800。", "label": "entailment", "genre": "telephone"}
+{"pairID": "1140", "promptID": "380", "sentence1": "我的天呐，他为一只鹦鹉付了一千八百美元，这简直令人难以置信", "sentence2": "鹦鹉很漂亮，颜色多样。", "label": "neutral", "genre": "telephone"}
+{"pairID": "1186", "promptID": "396", "sentence1": "我害怕，嗯，我想他的名字是Anderson，是那位以独立候选人身份竞选对抗里根的绅士", "sentence2": "安德森击败了里根", "label": "contradiction", "genre": "telephone"}
+{"pairID": "1187", "promptID": "396", "sentence1": "我害怕，嗯，我想他的名字是Anderson，是那位以独立候选人身份竞选对抗里根的绅士", "sentence2": "安德森作为一名独立竞选人对抗里根。", "label": "entailment", "genre": "telephone"}
+{"pairID": "1188", "promptID": "396", "sentence1": "我害怕，嗯，我想他的名字是Anderson，是那位以独立候选人身份竞选对抗里根的绅士", "sentence2": "还有其他独立门票也可行。", "label": "neutral", "genre": "telephone"}
+{"pairID": "1189", "promptID": "397", "sentence1": "哦，我明白了，哦，国家不需要它，这有点这有点太不寻常了，不是吗", "sentence2": "即使没有要求，也应该做。", "label": "neutral", "genre": "telephone"}
+{"pairID": "1190", "promptID": "397", "sentence1": "哦，我明白了，哦，国家不需要它，这有点这有点太不寻常了，不是吗", "sentence2": "奇怪的是国家不对其作要求。", "label": "entailment", "genre": "telephone"}
+{"pairID": "1191", "promptID": "397", "sentence1": "哦，我明白了，哦，国家不需要它，这有点这有点太不寻常了，不是吗", "sentence2": "这是有道理的，国家需要它。", "label": "contradiction", "genre": "telephone"}
+{"pairID": "1219", "promptID": "407", "sentence1": "开火的是一个，是一个塑料自动武器", "sentence2": "这是一种由塑料制成的自动武器。", "label": "entailment", "genre": "telephone"}
+{"pairID": "1220", "promptID": "407", "sentence1": "开火的是一个，是一个塑料自动武器", "sentence2": "它比金属武器更耐用。", "label": "neutral", "genre": "telephone"}
+{"pairID": "1221", "promptID": "407", "sentence1": "开火的是一个，是一个塑料自动武器", "sentence2": "这把武器是用硬纸板制作的。", "label": "contradiction", "genre": "telephone"}
+{"pairID": "1246", "promptID": "416", "sentence1": "彼此阻拦", "sentence2": "当然, 要走出对方的方式。", "label": "contradiction", "genre": "telephone"}
+{"pairID": "1247", "promptID": "416", "sentence1": "彼此阻拦", "sentence2": "是的，阻碍彼此。", "label": "entailment", "genre": "telephone"}
+{"pairID": "1248", "promptID": "416", "sentence1": "彼此阻拦", "sentence2": "是的，它可以被看作是彼此的障碍。", "label": "neutral", "genre": "telephone"}
+{"pairID": "1258", "promptID": "420", "sentence1": "你知道的可能大概是二十分我不知道可能是六点二十分什么的，令人惊奇的是你可以，你知道的，你可以在那里种多少植物", "sentence2": "它能够容纳比你想象中要多得多的飞机。", "label": "entailment", "genre": "telephone"}
+{"pairID": "1259", "promptID": "420", "sentence1": "你知道的可能大概是二十分我不知道可能是六点二十分什么的，令人惊奇的是你可以，你知道的，你可以在那里种多少植物", "sentence2": "很荒谬的是，你根本无法在那里匹配任何植物。", "label": "contradiction", "genre": "telephone"}
+{"pairID": "1260", "promptID": "420", "sentence1": "你知道的可能大概是二十分我不知道可能是六点二十分什么的，令人惊奇的是你可以，你知道的，你可以在那里种多少植物", "sentence2": "它可以容纳的植物数量取决于你放入的植物类型。", "label": "neutral", "genre": "telephone"}
+{"pairID": "1264", "promptID": "422", "sentence1": "但这是我们生活的一种地区，当然，生活费用并不是那么糟糕，这是它的不同之处", "sentence2": "在这里生活比任何其他国家都便宜得多。", "label": "neutral", "genre": "telephone"}
+{"pairID": "1265", "promptID": "422", "sentence1": "但这是我们生活的一种地区，当然，生活费用并不是那么糟糕，这是它的不同之处", "sentence2": "住在这里并不贵。", "label": "entailment", "genre": "telephone"}
+{"pairID": "1266", "promptID": "422", "sentence1": "但这是我们生活的一种地区，当然，生活费用并不是那么糟糕，这是它的不同之处", "sentence2": "这是你能居住的最贵的地方！", "label": "contradiction", "genre": "telephone"}
+{"pairID": "1279", "promptID": "427", "sentence1": "是的，你知道，我在东德克萨斯州有个农场，它在这个地方东部一百英里。", "sentence2": "10年前我在德克萨斯州买了一个农场。", "label": "neutral", "genre": "telephone"}
+{"pairID": "1280", "promptID": "427", "sentence1": "是的，你知道，我在东德克萨斯州有个农场，它在这个地方东部一百英里。", "sentence2": "我在德克萨斯这里有个农场。", "label": "entailment", "genre": "telephone"}
+{"pairID": "1281", "promptID": "427", "sentence1": "是的，你知道，我在东德克萨斯州有个农场，它在这个地方东部一百英里。", "sentence2": "我从未去过德克萨斯州", "label": "contradiction", "genre": "telephone"}
+{"pairID": "1282", "promptID": "428", "sentence1": "这是非常有趣的是，这真的很受欢迎，显然这是大约一周后，我认为", "sentence2": "我不想在晚上发布某些东西的时候去，而是等待一个星期才能看到它。", "label": "neutral", "genre": "telephone"}
+{"pairID": "1283", "promptID": "428", "sentence1": "这是非常有趣的是，这真的很受欢迎，显然这是大约一周后，我认为", "sentence2": "在开幕那晚我当然在那儿。", "label": "contradiction", "genre": "telephone"}
+{"pairID": "1284", "promptID": "428", "sentence1": "这是非常有趣的是，这真的很受欢迎，显然这是大约一周后，我认为", "sentence2": "这是一个好时机，特别是它发布一周后。", "label": "entailment", "genre": "telephone"}
+{"pairID": "1288", "promptID": "430", "sentence1": "如果你获取这样一个垫子根本没有问题，呃，你去店里，他们通常会有这些垫子，各种这些锻炼身体的东西", "sentence2": "有些商店携带运动器材。", "label": "entailment", "genre": "telephone"}
+{"pairID": "1289", "promptID": "430", "sentence1": "如果你获取这样一个垫子根本没有问题，呃，你去店里，他们通常会有这些垫子，各种这些锻炼身体的东西", "sentence2": "有些店有瑜伽垫和训练知指导。", "label": "neutral", "genre": "telephone"}
+{"pairID": "1290", "promptID": "430", "sentence1": "如果你获取这样一个垫子根本没有问题，呃，你去店里，他们通常会有这些垫子，各种这些锻炼身体的东西", "sentence2": "你必须订购锻炼的东西", "label": "contradiction", "genre": "telephone"}
+{"pairID": "1327", "promptID": "443", "sentence1": "哦，对，有些人认为他们可以预测他会大举复出", "sentence2": "每个人都觉得他做得很好。", "label": "contradiction", "genre": "telephone"}
+{"pairID": "1328", "promptID": "443", "sentence1": "哦，对，有些人认为他们可以预测他会大举复出", "sentence2": "有人认为他会再次成为明星。", "label": "entailment", "genre": "telephone"}
+{"pairID": "1329", "promptID": "443", "sentence1": "哦，对，有些人认为他们可以预测他会大举复出", "sentence2": "有些人认为他明年将会反弹, 并有一个美好的赛季。", "label": "neutral", "genre": "telephone"}
+{"pairID": "1396", "promptID": "466", "sentence1": "呵呵，呃呃不要到下坡处，我们有跨越其他国家的天空和", "sentence2": "我们不喜欢滑雪，因此我们只购买了保龄球材料。", "label": "contradiction", "genre": "telephone"}
+{"pairID": "1397", "promptID": "466", "sentence1": "呵呵，呃呃不要到下坡处，我们有跨越其他国家的天空和", "sentence2": "我们有五套越野滑雪板。", "label": "neutral", "genre": "telephone"}
+{"pairID": "1398", "promptID": "466", "sentence1": "呵呵，呃呃不要到下坡处，我们有跨越其他国家的天空和", "sentence2": "我们拥有横越全国的天空。", "label": "entailment", "genre": "telephone"}
+{"pairID": "1423", "promptID": "475", "sentence1": "是的，她的名字是Sam，因为它就像是Samantha的简称，每个人都称她为他", "sentence2": "她坚持每个人都使用她的全名。", "label": "contradiction", "genre": "telephone"}
+{"pairID": "1424", "promptID": "475", "sentence1": "是的，她的名字是Sam，因为它就像是Samantha的简称，每个人都称她为他", "sentence2": "她被命名为Sam，因为她是个假小子。", "label": "neutral", "genre": "telephone"}
+{"pairID": "1425", "promptID": "475", "sentence1": "是的，她的名字是Sam，因为它就像是Samantha的简称，每个人都称她为他", "sentence2": "她被取命名为山姆，尽管那是个男孩的名字。", "label": "entailment", "genre": "telephone"}
+{"pairID": "1459", "promptID": "487", "sentence1": "呃，你不觉得这是一个你喜欢的决定，因为", "sentence2": "什么能让你对这个决定感到更舒服？", "label": "neutral", "genre": "telephone"}
+{"pairID": "1460", "promptID": "487", "sentence1": "呃，你不觉得这是一个你喜欢的决定，因为", "sentence2": "你为什么不喜欢这个决定？", "label": "entailment", "genre": "telephone"}
+{"pairID": "1461", "promptID": "487", "sentence1": "呃，你不觉得这是一个你喜欢的决定，因为", "sentence2": "你对这个决定感到满意。", "label": "contradiction", "genre": "telephone"}
+{"pairID": "1507", "promptID": "503", "sentence1": "Daniel Yamins是一位出色的年轻数学家。", "sentence2": "Yamins先生擅长数学。", "label": "entailment", "genre": "oup"}
+{"pairID": "1508", "promptID": "503", "sentence1": "Daniel Yamins是一位出色的年轻数学家。", "sentence2": "Yamins先生的重点是代数几何。", "label": "neutral", "genre": "oup"}
+{"pairID": "1509", "promptID": "503", "sentence1": "Daniel Yamins是一位出色的年轻数学家。", "sentence2": "Yamins先生是一位伟大的艺术家，但却是一位糟糕的数学家。", "label": "contradiction", "genre": "oup"}
+{"pairID": "1516", "promptID": "506", "sentence1": "有了这个飞跃，普通的晶体就不能编码很多信息。", "sentence2": "普通水晶是强度非常高的信息存储介质。", "label": "contradiction", "genre": "oup"}
+{"pairID": "1517", "promptID": "506", "sentence1": "有了这个飞跃，普通的晶体就不能编码很多信息。", "sentence2": "规则晶体对于编码信息不是很有用。", "label": "entailment", "genre": "oup"}
+{"pairID": "1518", "promptID": "506", "sentence1": "有了这个飞跃，普通的晶体就不能编码很多信息。", "sentence2": "还有其他种类的晶体，对于使用激光束编码地理信息非常有用。", "label": "neutral", "genre": "oup"}
+{"pairID": "1528", "promptID": "510", "sentence1": "但我不相信任何这样的算法工具是完整的。", "sentence2": "没有人的判断，算法无法决定如何制作完美的三明治。", "label": "neutral", "genre": "oup"}
+{"pairID": "1529", "promptID": "510", "sentence1": "但我不相信任何这样的算法工具是完整的。", "sentence2": "没有任何工具可以完全解决这个问题。", "label": "entailment", "genre": "oup"}
+{"pairID": "1530", "promptID": "510", "sentence1": "但我不相信任何这样的算法工具是完整的。", "sentence2": "这些工具在任何条件下都可以完美工作。", "label": "contradiction", "genre": "oup"}
+{"pairID": "1552", "promptID": "518", "sentence1": "1787年的宪法规定，奴隶主有权收回逃到自由领土的努力。", "sentence2": "1787年通过了一项法律，阻止人们重新奴役任何逃离土地的奴隶。", "label": "contradiction", "genre": "oup"}
+{"pairID": "1553", "promptID": "518", "sentence1": "1787年的宪法规定，奴隶主有权收回逃到自由领土的努力。", "sentence2": "宪法的部分内容写于1787年。", "label": "entailment", "genre": "oup"}
+{"pairID": "1554", "promptID": "518", "sentence1": "1787年的宪法规定，奴隶主有权收回逃到自由领土的努力。", "sentence2": "从自由领土追回奴隶的权利并不是一项普遍的权利。", "label": "neutral", "genre": "oup"}
+{"pairID": "1558", "promptID": "520", "sentence1": "他于1875年3月19日在加利福尼亚州圣何塞被公开吊死。", "sentence2": "加利福尼亚州最迟在1875年执行公开处决。", "label": "entailment", "genre": "oup"}
+{"pairID": "1559", "promptID": "520", "sentence1": "他于1875年3月19日在加利福尼亚州圣何塞被公开吊死。", "sentence2": "他被无罪释放，并被送走。", "label": "contradiction", "genre": "oup"}
+{"pairID": "1560", "promptID": "520", "sentence1": "他于1875年3月19日在加利福尼亚州圣何塞被公开吊死。", "sentence2": "他因煽动叛乱和盗马而被绞死。", "label": "neutral", "genre": "oup"}
+{"pairID": "1561", "promptID": "521", "sentence1": "在混乱的政权中，闪烁的绿海渗透。", "sentence2": "大海像玻璃一样深蓝色和流畅。", "label": "contradiction", "genre": "oup"}
+{"pairID": "1562", "promptID": "521", "sentence1": "在混乱的政权中，闪烁的绿海渗透。", "sentence2": "海中充满了撞在船上的小鱼。", "label": "neutral", "genre": "oup"}
+{"pairID": "1563", "promptID": "521", "sentence1": "在混乱的政权中，闪烁的绿海渗透。", "sentence2": "大海是绿色的，冒着泡沫。", "label": "entailment", "genre": "oup"}
+{"pairID": "1570", "promptID": "524", "sentence1": "他指出，任何更高级的思维形式都首先出现在社会交往中，在儿童与他或她的文化的代表之间进行联合活动。", "sentence2": "儿童无法分享更高级的思维。", "label": "contradiction", "genre": "oup"}
+{"pairID": "1571", "promptID": "524", "sentence1": "他指出，任何更高级的思维形式都首先出现在社会交往中，在儿童与他或她的文化的代表之间进行联合活动。", "sentence2": "钓鱼是一种在许多不同文化中共享的流行活动。", "label": "neutral", "genre": "oup"}
+{"pairID": "1572", "promptID": "524", "sentence1": "他指出，任何更高级的思维形式都首先出现在社会交往中，在儿童与他或她的文化的代表之间进行联合活动。", "sentence2": "分享共同活动有时有助于分享更高级的思维方式。", "label": "entailment", "genre": "oup"}
+{"pairID": "1633", "promptID": "545", "sentence1": "当然，假定法律中存有量子不确定性是相当激进的想法，但这似乎不是不可能。", "sentence2": "不可能假设法律中存在量子不确定性。", "label": "contradiction", "genre": "oup"}
+{"pairID": "1634", "promptID": "545", "sentence1": "当然，假定法律中存有量子不确定性是相当激进的想法，但这似乎不是不可能。", "sentence2": "假设法律中存在量子不确定性并不是不可能的。", "label": "entailment", "genre": "oup"}
+{"pairID": "1635", "promptID": "545", "sentence1": "当然，假定法律中存有量子不确定性是相当激进的想法，但这似乎不是不可能。", "sentence2": "一些认为法律中存在量子不确定性的人可能是激进分子。", "label": "neutral", "genre": "oup"}
+{"pairID": "1672", "promptID": "558", "sentence1": "在一个真相的世界里，价值的地位何在？", "sentence2": "在这个世界上，我们跟事实打交道。", "label": "entailment", "genre": "oup"}
+{"pairID": "1673", "promptID": "558", "sentence1": "在一个真相的世界里，价值的地位何在？", "sentence2": "没有事实要应对。", "label": "contradiction", "genre": "oup"}
+{"pairID": "1674", "promptID": "558", "sentence1": "在一个真相的世界里，价值的地位何在？", "sentence2": "我们拒绝处理事实以外的任何事情。", "label": "neutral", "genre": "oup"}
+{"pairID": "1732", "promptID": "578", "sentence1": "随着沙的堆积，它最终达到了沙的其他角落，并且延伸到了桌子的边缘。", "sentence2": "沙子堆成堆。", "label": "entailment", "genre": "oup"}
+{"pairID": "1733", "promptID": "578", "sentence1": "随着沙的堆积，它最终达到了沙的其他角落，并且延伸到了桌子的边缘。", "sentence2": "沙子总是平坦而光滑。", "label": "contradiction", "genre": "oup"}
+{"pairID": "1734", "promptID": "578", "sentence1": "随着沙的堆积，它最终达到了沙的其他角落，并且延伸到了桌子的边缘。", "sentence2": "沙子被推土机铲起。", "label": "neutral", "genre": "oup"}
+{"pairID": "1810", "promptID": "604", "sentence1": "最后，她和她的儿子Juan Osito逃离熊，并与她的父亲一起住进宫殿。", "sentence2": "胡安·澳西托（Juan Osito）是她的儿子", "label": "entailment", "genre": "oup"}
+{"pairID": "1811", "promptID": "604", "sentence1": "最后，她和她的儿子Juan Osito逃离熊，并与她的父亲一起住进宫殿。", "sentence2": "他们拒绝和她父亲住在一起。", "label": "contradiction", "genre": "oup"}
+{"pairID": "1812", "promptID": "604", "sentence1": "最后，她和她的儿子Juan Osito逃离熊，并与她的父亲一起住进宫殿。", "sentence2": "他们差点被熊逮住了。", "label": "neutral", "genre": "oup"}
+{"pairID": "184", "promptID": "62", "sentence1": "嗯，我的祖父母总是非常非常的有爱心，而我的父母也是，我们在下边享受美好时光。", "sentence2": "开车去祖父母的房子花了很长时间。", "label": "neutral", "genre": "facetoface"}
+{"pairID": "185", "promptID": "62", "sentence1": "嗯，我的祖父母总是非常非常的有爱心，而我的父母也是，我们在下边享受美好时光。", "sentence2": "我的祖父母是一对非常恩爱的夫妻。", "label": "entailment", "genre": "facetoface"}
+{"pairID": "186", "promptID": "62", "sentence1": "嗯，我的祖父母总是非常非常的有爱心，而我的父母也是，我们在下边享受美好时光。", "sentence2": "我的祖父母脾气总是很不好，我们从来不喜欢去他们的家。", "label": "contradiction", "genre": "facetoface"}
+{"pairID": "1897", "promptID": "633", "sentence1": "这在廊柱中最为明显，文森特·史高丽曾把它比喻成在方阵中聚集的重装步兵。", "sentence2": "这在石柱廊中是最不明显的。", "label": "contradiction", "genre": "oup"}
+{"pairID": "1898", "promptID": "633", "sentence1": "这在廊柱中最为明显，文森特·史高丽曾把它比喻成在方阵中聚集的重装步兵。", "sentence2": "Vincent Scully是建筑领域专家。", "label": "neutral", "genre": "oup"}
+{"pairID": "1899", "promptID": "633", "sentence1": "这在廊柱中最为明显，文森特·史高丽曾把它比喻成在方阵中聚集的重装步兵。", "sentence2": "Vincent Scully谈到了柱廊。", "label": "entailment", "genre": "oup"}
+{"pairID": "1912", "promptID": "638", "sentence1": "在法律下生活的妥协和义务对单独的个人来说几乎没有意义，他们只关注自己的价值观和自己的需要。", "sentence2": "生活中有你必须要做的事情。", "label": "entailment", "genre": "oup"}
+{"pairID": "1913", "promptID": "638", "sentence1": "在法律下生活的妥协和义务对单独的个人来说几乎没有意义，他们只关注自己的价值观和自己的需要。", "sentence2": "生命真的没有义务。", "label": "contradiction", "genre": "oup"}
+{"pairID": "1914", "promptID": "638", "sentence1": "在法律下生活的妥协和义务对单独的个人来说几乎没有意义，他们只关注自己的价值观和自己的需要。", "sentence2": "人们必须做很辛苦的事情来让他们的人生值得。", "label": "neutral", "genre": "oup"}
+{"pairID": "1954", "promptID": "652", "sentence1": "依照神的形象他造了亚当。", "sentence2": "亚当被创造得像上帝。", "label": "entailment", "genre": "oup"}
+{"pairID": "1955", "promptID": "652", "sentence1": "依照神的形象他造了亚当。", "sentence2": "亚当很高兴他是以上帝的形象被创造出来的。", "label": "neutral", "genre": "oup"}
+{"pairID": "1956", "promptID": "652", "sentence1": "依照神的形象他造了亚当。", "sentence2": "夏娃令亚当用自己美丽的图画。", "label": "contradiction", "genre": "oup"}
+{"pairID": "196", "promptID": "66", "sentence1": "我没有时间参加任何活动。", "sentence2": "我本来可以以后再把它弄完的。", "label": "neutral", "genre": "facetoface"}
+{"pairID": "1963", "promptID": "655", "sentence1": "Lego World可以构建机器工具来构建其他对象，包括其他工具。", "sentence2": "乐高世界只能在纸上打印卡通人物。", "label": "contradiction", "genre": "oup"}
+{"pairID": "1964", "promptID": "655", "sentence1": "Lego World可以构建机器工具来构建其他对象，包括其他工具。", "sentence2": "乐高世界有制造机器工具的潜力。", "label": "entailment", "genre": "oup"}
+{"pairID": "1965", "promptID": "655", "sentence1": "Lego World可以构建机器工具来构建其他对象，包括其他工具。", "sentence2": "乐高世界每年获得数十亿美元的利润。", "label": "neutral", "genre": "oup"}
+{"pairID": "197", "promptID": "66", "sentence1": "我没有时间参加任何活动。", "sentence2": "我准时地输入了总数。", "label": "contradiction", "genre": "facetoface"}
+{"pairID": "198", "promptID": "66", "sentence1": "我没有时间参加任何活动。", "sentence2": "我全身心投入的时间不够了。", "label": "entailment", "genre": "facetoface"}
+{"pairID": "2011", "promptID": "671", "sentence1": "法国沙龙的造型和建筑装饰品的蔓藤花纹和花饰套用了装饰女士和男士衬衫褶边的反光丝带。", "sentence2": "女装有长长的丝带。", "label": "neutral", "genre": "oup"}
+{"pairID": "2012", "promptID": "671", "sentence1": "法国沙龙的造型和建筑装饰品的蔓藤花纹和花饰套用了装饰女士和男士衬衫褶边的反光丝带。", "sentence2": "女士的连衣裙有丝带。", "label": "entailment", "genre": "oup"}
+{"pairID": "2013", "promptID": "671", "sentence1": "法国沙龙的造型和建筑装饰品的蔓藤花纹和花饰套用了装饰女士和男士衬衫褶边的反光丝带。", "sentence2": "女性们的服装很朴素。", "label": "contradiction", "genre": "oup"}
+{"pairID": "2041", "promptID": "681", "sentence1": "经济增长是整个世界创造力的一部分。", "sentence2": "经济增长是一个它自己独有的怪物，一个独立于宇宙的实体。", "label": "contradiction", "genre": "oup"}
+{"pairID": "2042", "promptID": "681", "sentence1": "经济增长是整个世界创造力的一部分。", "sentence2": "经济增长模拟了宇宙中发现的许多自然系统。", "label": "neutral", "genre": "oup"}
+{"pairID": "2043", "promptID": "681", "sentence1": "经济增长是整个世界创造力的一部分。", "sentence2": "不能将经济发展与世界分离开来。", "label": "entailment", "genre": "oup"}
+{"pairID": "205", "promptID": "69", "sentence1": "我们在飞机上有像宇航员穿着的全套压力服，只是我们的完全是银色，银色哦，靴子和所有东西，当然是为了反射热量。", "sentence2": "我们的服装和宇航员的服装完全不同。", "label": "contradiction", "genre": "facetoface"}
+{"pairID": "206", "promptID": "69", "sentence1": "我们在飞机上有像宇航员穿着的全套压力服，只是我们的完全是银色，银色哦，靴子和所有东西，当然是为了反射热量。", "sentence2": "我们的套装和宇航员一样，除了反射热量，我们的套装都是银色的。", "label": "entailment", "genre": "facetoface"}
+{"pairID": "2062", "promptID": "688", "sentence1": "确实是，星系中的巨大冷分子云，温度大约是绝对温度，是分子种类的高度复杂混合物，很多含碳物质，也是恒星的诞生地。", "sentence2": "分子云很热。", "label": "neutral", "genre": "oup"}
+{"pairID": "2063", "promptID": "688", "sentence1": "确实是，星系中的巨大冷分子云，温度大约是绝对温度，是分子种类的高度复杂混合物，很多含碳物质，也是恒星的诞生地。", "sentence2": "分子云是恒星的诞生地。", "label": "entailment", "genre": "oup"}
+{"pairID": "2064", "promptID": "688", "sentence1": "确实是，星系中的巨大冷分子云，温度大约是绝对温度，是分子种类的高度复杂混合物，很多含碳物质，也是恒星的诞生地。", "sentence2": "分子云不会孕育恒星。", "label": "contradiction", "genre": "oup"}
+{"pairID": "207", "promptID": "69", "sentence1": "我们在飞机上有像宇航员穿着的全套压力服，只是我们的完全是银色，银色哦，靴子和所有东西，当然是为了反射热量。", "sentence2": "该西装有各种颜色供您选择。", "label": "neutral", "genre": "facetoface"}
+{"pairID": "208", "promptID": "70", "sentence1": "他是我的祖父，他不是一个好人。", "sentence2": "我爷爷是个混蛋。", "label": "entailment", "genre": "facetoface"}
+{"pairID": "209", "promptID": "70", "sentence1": "他是我的祖父，他不是一个好人。", "sentence2": "我爷爷真是种族主义和卑鄙的人。", "label": "neutral", "genre": "facetoface"}
+{"pairID": "210", "promptID": "70", "sentence1": "他是我的祖父，他不是一个好人。", "sentence2": "我爷爷是你见过的最好的家伙！", "label": "contradiction", "genre": "facetoface"}
+{"pairID": "211", "promptID": "71", "sentence1": "这是一架30或40 U2飞机，我们开始训练中国飞行员，英国飞行员，只是我们在世界各地的同盟。", "sentence2": "我们没有和任何人一起训练。", "label": "contradiction", "genre": "facetoface"}
+{"pairID": "212", "promptID": "71", "sentence1": "这是一架30或40 U2飞机，我们开始训练中国飞行员，英国飞行员，只是我们在世界各地的同盟。", "sentence2": "我们和英国人一起训练了5周。", "label": "neutral", "genre": "facetoface"}
+{"pairID": "213", "promptID": "71", "sentence1": "这是一架30或40 U2飞机，我们开始训练中国飞行员，英国飞行员，只是我们在世界各地的同盟。", "sentence2": "我们训练了许多其他士兵。", "label": "entailment", "genre": "facetoface"}
+{"pairID": "2179", "promptID": "727", "sentence1": "像我们的生物圈那样的特定云，可能会动态地陷入一组非常特殊的复杂分子物种中，这些物种正好随着云层的演变而形成。", "sentence2": "分子种类从来不是形成的，它们只是一直存在。", "label": "contradiction", "genre": "oup"}
+{"pairID": "2180", "promptID": "727", "sentence1": "像我们的生物圈那样的特定云，可能会动态地陷入一组非常特殊的复杂分子物种中，这些物种正好随着云层的演变而形成。", "sentence2": "一些分子在乌云中形成。", "label": "neutral", "genre": "oup"}
+{"pairID": "2181", "promptID": "727", "sentence1": "像我们的生物圈那样的特定云，可能会动态地陷入一组非常特殊的复杂分子物种中，这些物种正好随着云层的演变而形成。", "sentence2": "当云变化时，一些分子物种形成。", "label": "entailment", "genre": "oup"}
+{"pairID": "2230", "promptID": "744", "sentence1": "今天我们同样必须把人类平等视为社会和政治公道的基本理念。", "sentence2": "我们的国家建立在社会和政治正义的基础上。", "label": "neutral", "genre": "oup"}
+{"pairID": "2231", "promptID": "744", "sentence1": "今天我们同样必须把人类平等视为社会和政治公道的基本理念。", "sentence2": "社会和政治正义应该促进人类平等。", "label": "entailment", "genre": "oup"}
+{"pairID": "2232", "promptID": "744", "sentence1": "今天我们同样必须把人类平等视为社会和政治公道的基本理念。", "sentence2": "当我们考虑社会和政治正义时，永远不应该想到人类平等。", "label": "contradiction", "genre": "oup"}
+{"pairID": "2245", "promptID": "749", "sentence1": "父母如何辨别语言障碍和正常语言发展之间的区别?", "sentence2": "父母知道语言发展是否正常。", "label": "contradiction", "genre": "oup"}
+{"pairID": "2246", "promptID": "749", "sentence1": "父母如何辨别语言障碍和正常语言发展之间的区别?", "sentence2": "一位父母认为两岁还不会说话是不正常的。", "label": "neutral", "genre": "oup"}
+{"pairID": "2247", "promptID": "749", "sentence1": "父母如何辨别语言障碍和正常语言发展之间的区别?", "sentence2": "父母如何知道语言发展是否正常？", "label": "entailment", "genre": "oup"}
+{"pairID": "226", "promptID": "76", "sentence1": "所以，我，呃，不管怎样，呃，呃，这是那三个，呃，U2的飞行员，呃，肯尼迪总统在华盛顿会见梅将军的办公室。", "sentence2": "梅将军和飞行员参观办公室时度过了愉快的时光。", "label": "neutral", "genre": "facetoface"}
+{"pairID": "227", "promptID": "76", "sentence1": "所以，我，呃，不管怎样，呃，呃，这是那三个，呃，U2的飞行员，呃，肯尼迪总统在华盛顿会见梅将军的办公室。", "sentence2": "梅将军从来没去过肯尼迪总统的办公室。", "label": "contradiction", "genre": "facetoface"}
+{"pairID": "228", "promptID": "76", "sentence1": "所以，我，呃，不管怎样，呃，呃，这是那三个，呃，U2的飞行员，呃，肯尼迪总统在华盛顿会见梅将军的办公室。", "sentence2": "这是五月将军和三名U2飞行员在肯尼迪总统办公室。", "label": "entailment", "genre": "facetoface"}
+{"pairID": "2314", "promptID": "772", "sentence1": "通过她，我们陷入了这个陷阱，Ogle冲了进来。", "sentence2": "奥格尔承认他们因为她而能够从陷阱逃脱出来。", "label": "contradiction", "genre": "fiction"}
+{"pairID": "2315", "promptID": "772", "sentence1": "通过她，我们陷入了这个陷阱，Ogle冲了进来。", "sentence2": "奥格尔早就建议他们摆脱她。", "label": "neutral", "genre": "fiction"}
+{"pairID": "2316", "promptID": "772", "sentence1": "通过她，我们陷入了这个陷阱，Ogle冲了进来。", "sentence2": "奥格尔认为他们的病情是她的错。", "label": "entailment", "genre": "fiction"}
+{"pairID": "2386", "promptID": "796", "sentence1": "你立刻回到那里，带上你的船员，否则……但是Ogle，带着粗暴的神色和手势，打断了他。", "sentence2": "Ogle有一个船员。", "label": "entailment", "genre": "fiction"}
+{"pairID": "2387", "promptID": "796", "sentence1": "你立刻回到那里，带上你的船员，否则……但是Ogle，带着粗暴的神色和手势，打断了他。", "sentence2": "奥格尔让他继续说话。", "label": "contradiction", "genre": "fiction"}
+{"pairID": "2388", "promptID": "796", "sentence1": "你立刻回到那里，带上你的船员，否则……但是Ogle，带着粗暴的神色和手势，打断了他。", "sentence2": "奥格尔很生气。", "label": "neutral", "genre": "fiction"}
+{"pairID": "2392", "promptID": "798", "sentence1": "我怎么能诚恳地拘留他们？ 这是讨价还价。", "sentence2": "我忍不住要拘留他们。", "label": "entailment", "genre": "fiction"}
+{"pairID": "2393", "promptID": "798", "sentence1": "我怎么能诚恳地拘留他们？ 这是讨价还价。", "sentence2": "我一看到他们就拘留他们。", "label": "contradiction", "genre": "fiction"}
+{"pairID": "2394", "promptID": "798", "sentence1": "我怎么能诚恳地拘留他们？ 这是讨价还价。", "sentence2": "如果我居留了他们，我不会原谅自己。", "label": "neutral", "genre": "fiction"}
+{"pairID": "2395", "promptID": "799", "sentence1": "Bishop上校已经收到我的来信通知。 Calverley突然改变了Lord Julian提到他的名字的态度，结果显示通知已经收到，并且他知道了。", "sentence2": "毕晓普上校和卡尔弗利上校都接到通知说我来了。", "label": "entailment", "genre": "fiction"}
+{"pairID": "2396", "promptID": "799", "sentence1": "Bishop上校已经收到我的来信通知。 Calverley突然改变了Lord Julian提到他的名字的态度，结果显示通知已经收到，并且他知道了。", "sentence2": "当我的名字被提及时，Bishop上校和Calverly看起来很惊讶。", "label": "contradiction", "genre": "fiction"}
+{"pairID": "2397", "promptID": "799", "sentence1": "Bishop上校已经收到我的来信通知。 Calverley突然改变了Lord Julian提到他的名字的态度，结果显示通知已经收到，并且他知道了。", "sentence2": "我骑着马向主教和Calverly走去。", "label": "neutral", "genre": "fiction"}
+{"pairID": "2401", "promptID": "801", "sentence1": "在同伴的头上，奥格尔发现他的进度被对抗他的铁血阻挡了，他的脸色和他的每一行都突然变得很严厉。", "sentence2": "Blood因为没有吃东西而脾气暴躁。", "label": "neutral", "genre": "fiction"}
+{"pairID": "2402", "promptID": "801", "sentence1": "在同伴的头上，奥格尔发现他的进度被对抗他的铁血阻挡了，他的脸色和他的每一行都突然变得很严厉。", "sentence2": "Ogle在进行过程中没有遇到任何反对意见。", "label": "contradiction", "genre": "fiction"}
+{"pairID": "2403", "promptID": "801", "sentence1": "在同伴的头上，奥格尔发现他的进度被对抗他的铁血阻挡了，他的脸色和他的每一行都突然变得很严厉。", "sentence2": "奥格尔的进步遭到了血液的阻挡，当他以议论的目的与他见面时，他严厉地看着他。", "label": "entailment", "genre": "fiction"}
+{"pairID": "2404", "promptID": "802", "sentence1": "不要以为我乐意接受它。", "sentence2": "我乐意接受。", "label": "contradiction", "genre": "fiction"}
+{"pairID": "2405", "promptID": "802", "sentence1": "不要以为我乐意接受它。", "sentence2": "我不愿意接受它，但我可以被说服。", "label": "neutral", "genre": "fiction"}
+{"pairID": "2406", "promptID": "802", "sentence1": "不要以为我乐意接受它。", "sentence2": "我不愿意接受。", "label": "entailment", "genre": "fiction"}
+{"pairID": "2410", "promptID": "804", "sentence1": "今年我一直在追捕他。", "sentence2": "我跟他一年了，他自己不知道", "label": "neutral", "genre": "fiction"}
+{"pairID": "2411", "promptID": "804", "sentence1": "今年我一直在追捕他。", "sentence2": "我跟踪他只有近一周的时间。", "label": "contradiction", "genre": "fiction"}
+{"pairID": "2412", "promptID": "804", "sentence1": "今年我一直在追捕他。", "sentence2": "在过去的一年里，我一直在跟踪他。", "label": "entailment", "genre": "fiction"}
+{"pairID": "2452", "promptID": "818", "sentence1": "那时候你真是个倒霉的绅士", "sentence2": "那时候你真幸运。", "label": "contradiction", "genre": "fiction"}
+{"pairID": "2453", "promptID": "818", "sentence1": "那时候你真是个倒霉的绅士", "sentence2": "过去你是个不走运的绅士。", "label": "entailment", "genre": "fiction"}
+{"pairID": "2454", "promptID": "818", "sentence1": "那时候你真是个倒霉的绅士", "sentence2": "你曾经很不幸，但是现在你有更好的境遇。", "label": "neutral", "genre": "fiction"}
+{"pairID": "2521", "promptID": "841", "sentence1": "她因为对此的回忆而颤抖。", "sentence2": "她党想到它的时候高兴地大声说道！", "label": "contradiction", "genre": "fiction"}
+{"pairID": "2522", "promptID": "841", "sentence1": "她因为对此的回忆而颤抖。", "sentence2": "她试图不去想发生了的事情。", "label": "neutral", "genre": "fiction"}
+{"pairID": "2523", "promptID": "841", "sentence1": "她因为对此的回忆而颤抖。", "sentence2": "对这件事情的思考使他不寒而栗。", "label": "entailment", "genre": "fiction"}
+{"pairID": "2560", "promptID": "854", "sentence1": "如果你向下走，带上你的装备和你的女人，你现在就会被送上那支舰队的其中一艘船上。他指着船说道。", "sentence2": "该男子是其中一艘船的船长", "label": "neutral", "genre": "fiction"}
+{"pairID": "2561", "promptID": "854", "sentence1": "如果你向下走，带上你的装备和你的女人，你现在就会被送上那支舰队的其中一艘船上。他指着船说道。", "sentence2": "有一个船队。", "label": "entailment", "genre": "fiction"}
+{"pairID": "2562", "promptID": "854", "sentence1": "如果你向下走，带上你的装备和你的女人，你现在就会被送上那支舰队的其中一艘船上。他指着船说道。", "sentence2": "视野中没有船只。", "label": "contradiction", "genre": "fiction"}
+{"pairID": "2563", "promptID": "855", "sentence1": "我身上还有一两个刺。布拉德笑着回自己的小屋了。", "sentence2": "血已流入他的小木屋。", "label": "entailment", "genre": "fiction"}
+{"pairID": "2564", "promptID": "855", "sentence1": "我身上还有一两个刺。布拉德笑着回自己的小屋了。", "sentence2": "血因为快乐而笑了。", "label": "neutral", "genre": "fiction"}
+{"pairID": "2565", "promptID": "855", "sentence1": "我身上还有一两个刺。布拉德笑着回自己的小屋了。", "sentence2": "血令人很愁闷。", "label": "contradiction", "genre": "fiction"}
+{"pairID": "2608", "promptID": "870", "sentence1": "现在布拉德已经下定了决心。", "sentence2": "当他试图思考时，Blood仍然是优柔寡断。", "label": "contradiction", "genre": "fiction"}
+{"pairID": "2609", "promptID": "870", "sentence1": "现在布拉德已经下定了决心。", "sentence2": "血液已决定他早餐要吃蛋。", "label": "neutral", "genre": "fiction"}
+{"pairID": "2610", "promptID": "870", "sentence1": "现在布拉德已经下定了决心。", "sentence2": "血液使他的情况很快就得出结论。", "label": "entailment", "genre": "fiction"}
+{"pairID": "268", "promptID": "90", "sentence1": "所以我去了她家，然后我打电话给这个号码。当我到达那里的时候，我应该打电话。", "sentence2": "我借了她的电话打了电话。", "label": "neutral", "genre": "facetoface"}
+{"pairID": "2680", "promptID": "894", "sentence1": "虽然我们有一船毕晓普的侄女，但这并不能握住他的手。", "sentence2": "主教的侄女们一直强行拉着他的手。", "label": "contradiction", "genre": "fiction"}
+{"pairID": "2681", "promptID": "894", "sentence1": "虽然我们有一船毕晓普的侄女，但这并不能握住他的手。", "sentence2": "他的手并非并非被主教的侄女抓着", "label": "entailment", "genre": "fiction"}
+{"pairID": "2682", "promptID": "894", "sentence1": "虽然我们有一船毕晓普的侄女，但这并不能握住他的手。", "sentence2": "他们只会在他压力很大时拉他一把。", "label": "neutral", "genre": "fiction"}
+{"pairID": "269", "promptID": "90", "sentence1": "所以我去了她家，然后我打电话给这个号码。当我到达那里的时候，我应该打电话。", "sentence2": "我到她家的时候打了电话。", "label": "entailment", "genre": "facetoface"}
+{"pairID": "2695", "promptID": "899", "sentence1": "他被感动了，声音比平时倦怠的样子变高了。", "sentence2": "他压低他的声音低声说着。", "label": "contradiction", "genre": "fiction"}
+{"pairID": "2696", "promptID": "899", "sentence1": "他被感动了，声音比平时倦怠的样子变高了。", "sentence2": "他把他的声音抬得如此之高，以至于几英里之外都能听到。", "label": "neutral", "genre": "fiction"}
+{"pairID": "2697", "promptID": "899", "sentence1": "他被感动了，声音比平时倦怠的样子变高了。", "sentence2": "他提高了声音。", "label": "entailment", "genre": "fiction"}
+{"pairID": "270", "promptID": "90", "sentence1": "所以我去了她家，然后我打电话给这个号码。当我到达那里的时候，我应该打电话。", "sentence2": "我应该要打电话，但是我没有。", "label": "contradiction", "genre": "facetoface"}
+{"pairID": "2701", "promptID": "901", "sentence1": "我明白了先生，你还不太理解情况。", "sentence2": "他完全而清楚地了解情况。", "label": "contradiction", "genre": "fiction"}
+{"pairID": "2702", "promptID": "901", "sentence1": "我明白了先生，你还不太理解情况。", "sentence2": "他不了解情况，因为他不明真相。", "label": "neutral", "genre": "fiction"}
+{"pairID": "2703", "promptID": "901", "sentence1": "我明白了先生，你还不太理解情况。", "sentence2": "我不相信你了解整个情况。", "label": "entailment", "genre": "fiction"}
+{"pairID": "2719", "promptID": "907", "sentence1": "但重要的是老狼他想见你。", "sentence2": "他想就老熊的事见你，而不是老狼。", "label": "contradiction", "genre": "fiction"}
+{"pairID": "2720", "promptID": "907", "sentence1": "但重要的是老狼他想见你。", "sentence2": "他想和你谈谈那只老狼。", "label": "entailment", "genre": "fiction"}
+{"pairID": "2721", "promptID": "907", "sentence1": "但重要的是老狼他想见你。", "sentence2": "他今天想要见你聊聊关于老狼的事。", "label": "neutral", "genre": "fiction"}
+{"pairID": "2737", "promptID": "913", "sentence1": "他可能是对，也可能是错。", "sentence2": "他绝对是既不对也不错。", "label": "contradiction", "genre": "fiction"}
+{"pairID": "2738", "promptID": "913", "sentence1": "他可能是对，也可能是错。", "sentence2": "他既是对也是错。", "label": "neutral", "genre": "fiction"}
+{"pairID": "2739", "promptID": "913", "sentence1": "他可能是对，也可能是错。", "sentence2": "他可能是对的，也可能是错的。", "label": "entailment", "genre": "fiction"}
+{"pairID": "2770", "promptID": "924", "sentence1": "他转向朱利安勋爵。", "sentence2": "他与朱利安勋爵紧紧拥抱。", "label": "contradiction", "genre": "fiction"}
+{"pairID": "2771", "promptID": "924", "sentence1": "他转向朱利安勋爵。", "sentence2": "他把它扔向了朱利安勋爵。", "label": "neutral", "genre": "fiction"}
+{"pairID": "2772", "promptID": "924", "sentence1": "他转向朱利安勋爵。", "sentence2": "他转向朱利安勋爵。", "label": "entailment", "genre": "fiction"}
+{"pairID": "2794", "promptID": "932", "sentence1": "几英里之后，它们紧跟着它们，飞驰着三艘白色的巨轮。", "sentence2": "每艘船都有两百名乘客。", "label": "neutral", "genre": "fiction"}
+{"pairID": "2795", "promptID": "932", "sentence1": "几英里之后，它们紧跟着它们，飞驰着三艘白色的巨轮。", "sentence2": "哪里都看不见任何船只。", "label": "contradiction", "genre": "fiction"}
+{"pairID": "2796", "promptID": "932", "sentence1": "几英里之后，它们紧跟着它们，飞驰着三艘白色的巨轮。", "sentence2": "来了三艘白色的船。", "label": "entailment", "genre": "fiction"}
+{"pairID": "2809", "promptID": "937", "sentence1": "把她举起来，并示意他们送一艘小船来。船上一片惊愕的寂静 —— 是对这突如其来的屈服感到惊讶和猜疑。", "sentence2": "船上没有人感到震惊。", "label": "contradiction", "genre": "fiction"}
+{"pairID": "2810", "promptID": "937", "sentence1": "把她举起来，并示意他们送一艘小船来。船上一片惊愕的寂静 —— 是对这突如其来的屈服感到惊讶和猜疑。", "sentence2": "船员正在与他们所屈服的人开战。", "label": "neutral", "genre": "fiction"}
+{"pairID": "2811", "promptID": "937", "sentence1": "把她举起来，并示意他们送一艘小船来。船上一片惊愕的寂静 —— 是对这突如其来的屈服感到惊讶和猜疑。", "sentence2": "船上的全体船员对产量感到震惊。", "label": "entailment", "genre": "fiction"}
+{"pairID": "2812", "promptID": "938", "sentence1": "发生什么事情都会让他越来越兴奋。", "sentence2": "它减少了他的兴奋度。", "label": "contradiction", "genre": "fiction"}
+{"pairID": "2813", "promptID": "938", "sentence1": "发生什么事情都会让他越来越兴奋。", "sentence2": "它让他比以往更加兴奋。", "label": "neutral", "genre": "fiction"}
+{"pairID": "2814", "promptID": "938", "sentence1": "发生什么事情都会让他越来越兴奋。", "sentence2": "这让他更加兴奋。", "label": "entailment", "genre": "fiction"}
+{"pairID": "2824", "promptID": "942", "sentence1": "“我……我不明白你为什么要这样跟我说话，”她说，比她先前的保证还少。", "sentence2": "她不知道他为什么那样称呼她。", "label": "entailment", "genre": "fiction"}
+{"pairID": "2825", "promptID": "942", "sentence1": "“我……我不明白你为什么要这样跟我说话，”她说，比她先前的保证还少。", "sentence2": "她想知道他为什么没有对她说一个字。", "label": "contradiction", "genre": "fiction"}
+{"pairID": "2826", "promptID": "942", "sentence1": "“我……我不明白你为什么要这样跟我说话，”她说，比她先前的保证还少。", "sentence2": "她和他是好朋友，他像那样对她说话让她伤心。", "label": "neutral", "genre": "fiction"}
+{"pairID": "2842", "promptID": "948", "sentence1": "所以，你来了，副州长招呼他，嘴里含糊不清地咕哝着什么来回应问候，但很明显不是愉快的样子。", "sentence2": "我期待你的到来，副州长说。", "label": "contradiction", "genre": "fiction"}
+{"pairID": "2843", "promptID": "948", "sentence1": "所以，你来了，副州长招呼他，嘴里含糊不清地咕哝着什么来回应问候，但很明显不是愉快的样子。", "sentence2": "副总督并不一定期待他，尽管还是迎接他。", "label": "entailment", "genre": "fiction"}
+{"pairID": "2844", "promptID": "948", "sentence1": "所以，你来了，副州长招呼他，嘴里含糊不清地咕哝着什么来回应问候，但很明显不是愉快的样子。", "sentence2": "副总督挥手招呼时有些懊悔。", "label": "neutral", "genre": "fiction"}
+{"pairID": "2935", "promptID": "979", "sentence1": "Bishop小姐也在皇家玛丽号上，我解救了她，也一起解救了他的尊贵身份。", "sentence2": "我还拯救了另外15个人。", "label": "neutral", "genre": "fiction"}
+{"pairID": "2936", "promptID": "979", "sentence1": "Bishop小姐也在皇家玛丽号上，我解救了她，也一起解救了他的尊贵身份。", "sentence2": "我拯救了主教小姐和大人。", "label": "entailment", "genre": "fiction"}
+{"pairID": "2937", "promptID": "979", "sentence1": "Bishop小姐也在皇家玛丽号上，我解救了她，也一起解救了他的尊贵身份。", "sentence2": "Bishop 小姐救了我和他的主人。", "label": "contradiction", "genre": "fiction"}
+{"pairID": "2941", "promptID": "981", "sentence1": "我会在地狱里腐烂，或者我为国王服务，他非常愤怒地大叫。", "sentence2": "我可能会为国王服务，但我不会为此感到高兴。", "label": "neutral", "genre": "fiction"}
+{"pairID": "2942", "promptID": "981", "sentence1": "我会在地狱里腐烂，或者我为国王服务，他非常愤怒地大叫。", "sentence2": "我将很乐意为国王服务！", "label": "contradiction", "genre": "fiction"}
+{"pairID": "2943", "promptID": "981", "sentence1": "我会在地狱里腐烂，或者我为国王服务，他非常愤怒地大叫。", "sentence2": "我不会为国王服务！", "label": "entailment", "genre": "fiction"}
+{"pairID": "2953", "promptID": "985", "sentence1": "你不去？他说，在问题和主张之间。", "sentence2": "你不去吗？他问。", "label": "entailment", "genre": "fiction"}
+{"pairID": "2954", "promptID": "985", "sentence1": "你不去？他说，在问题和主张之间。", "sentence2": "请不要走！他乞求道。", "label": "contradiction", "genre": "fiction"}
+{"pairID": "2955", "promptID": "985", "sentence1": "你不去？他说，在问题和主张之间。", "sentence2": "你为什么不马上离开呢？他咕哝着。", "label": "neutral", "genre": "fiction"}
+{"pairID": "2986", "promptID": "996", "sentence1": "就在通往小屋的小巷门口，他撞上了毕晓普小姐。", "sentence2": "他遇到了Bishop小姐。", "label": "entailment", "genre": "fiction"}
+{"pairID": "2987", "promptID": "996", "sentence1": "就在通往小屋的小巷门口，他撞上了毕晓普小姐。", "sentence2": "他从未见过比绍小姐。", "label": "contradiction", "genre": "fiction"}
+{"pairID": "2988", "promptID": "996", "sentence1": "就在通往小屋的小巷门口，他撞上了毕晓普小姐。", "sentence2": "比绍小姐穿着红鞋。", "label": "neutral", "genre": "fiction"}
+{"pairID": "2992", "promptID": "998", "sentence1": "他看见铁血船长时停了下来，向他致敬，就像他的应有的样子一样，但化解军官僵硬胡子的笑容却特别的讽刺。", "sentence2": "Blood船长无迹可寻。", "label": "contradiction", "genre": "fiction"}
+{"pairID": "2993", "promptID": "998", "sentence1": "他看见铁血船长时停了下来，向他致敬，就像他的应有的样子一样，但化解军官僵硬胡子的笑容却特别的讽刺。", "sentence2": "他可以看到Blood队长", "label": "neutral", "genre": "fiction"}
+{"pairID": "2994", "promptID": "998", "sentence1": "他看见铁血船长时停了下来，向他致敬，就像他的应有的样子一样，但化解军官僵硬胡子的笑容却特别的讽刺。", "sentence2": "官员有着胡子。", "label": "entailment", "genre": "fiction"}
+{"pairID": "3025", "promptID": "1009", "sentence1": "在南美地区背后，您会找到香水工厂，在那里你可以创建属于自己的个人香水。", "sentence2": "香水工厂自1954年起生产。", "label": "neutral", "genre": "travel"}
+{"pairID": "3026", "promptID": "1009", "sentence1": "在南美地区背后，您会找到香水工厂，在那里你可以创建属于自己的个人香水。", "sentence2": "该香水工厂位于南非区域后面。", "label": "entailment", "genre": "travel"}
+{"pairID": "3027", "promptID": "1009", "sentence1": "在南美地区背后，您会找到香水工厂，在那里你可以创建属于自己的个人香水。", "sentence2": "香水工厂在南非区域的前面。", "label": "contradiction", "genre": "travel"}
+{"pairID": "3058", "promptID": "1020", "sentence1": "只有盎格鲁社区更容易同化的新教学校接受他们的孩子，东欧犹太人已经毕业于富有的Westmount或再次移民到多伦多。", "sentence2": "东欧的犹太人与每个人都很融洽。", "label": "contradiction", "genre": "travel"}
+{"pairID": "3059", "promptID": "1020", "sentence1": "只有盎格鲁社区更容易同化的新教学校接受他们的孩子，东欧犹太人已经毕业于富有的Westmount或再次移民到多伦多。", "sentence2": "社区其他人不想要犹太人。", "label": "neutral", "genre": "travel"}
+{"pairID": "3060", "promptID": "1020", "sentence1": "只有盎格鲁社区更容易同化的新教学校接受他们的孩子，东欧犹太人已经毕业于富有的Westmount或再次移民到多伦多。", "sentence2": "犹太人在英国人社区更容易接受同化", "label": "entailment", "genre": "travel"}
+{"pairID": "3100", "promptID": "1034", "sentence1": "一个全面的翻新计划将会在2011年晚期完成", "sentence2": "翻新计划将在2001年开始前结束。", "label": "contradiction", "genre": "travel"}
+{"pairID": "3101", "promptID": "1034", "sentence1": "一个全面的翻新计划将会在2011年晚期完成", "sentence2": "翻新计划在2000年年底之后才会完成。", "label": "entailment", "genre": "travel"}
+{"pairID": "3102", "promptID": "1034", "sentence1": "一个全面的翻新计划将会在2011年晚期完成", "sentence2": "翻新计划距离结束还有五年时间。", "label": "neutral", "genre": "travel"}
+{"pairID": "3103", "promptID": "1035", "sentence1": "海温在18e至24e C（64-75e F）间变化。", "sentence2": "海水温度总是在变化，但它们不会低于冰点温度。", "label": "entailment", "genre": "travel"}
+{"pairID": "3104", "promptID": "1035", "sentence1": "海温在18e至24e C（64-75e F）间变化。", "sentence2": "海水温度全年都处于一个固定点。", "label": "contradiction", "genre": "travel"}
+{"pairID": "3105", "promptID": "1035", "sentence1": "海温在18e至24e C（64-75e F）间变化。", "sentence2": "白天比较暖和时气温较高。", "label": "neutral", "genre": "travel"}
+{"pairID": "3133", "promptID": "1045", "sentence1": "除了照片和文物，你还能看到有关安妮故事，以及阿姆斯特丹被占领时期的影像资料。", "sentence2": "你将不看照片。", "label": "contradiction", "genre": "travel"}
+{"pairID": "3134", "promptID": "1045", "sentence1": "除了照片和文物，你还能看到有关安妮故事，以及阿姆斯特丹被占领时期的影像资料。", "sentence2": "你会看到这些照片。", "label": "entailment", "genre": "travel"}
+{"pairID": "3135", "promptID": "1045", "sentence1": "除了照片和文物，你还能看到有关安妮故事，以及阿姆斯特丹被占领时期的影像资料。", "sentence2": "你们会看到部分的首批照片。", "label": "neutral", "genre": "travel"}
+{"pairID": "3142", "promptID": "1048", "sentence1": "这次的欧洲和波多黎各人艺术展可能会成为加勒比海最棒的展览，在祖国或者在任何欧洲首都都会很出名。", "sentence2": "该系列中有少量欧洲和波多黎各艺术品。", "label": "neutral", "genre": "travel"}
+{"pairID": "3143", "promptID": "1048", "sentence1": "这次的欧洲和波多黎各人艺术展可能会成为加勒比海最棒的展览，在祖国或者在任何欧洲首都都会很出名。", "sentence2": "该系列没有欧洲和波多黎各的艺术。", "label": "contradiction", "genre": "travel"}
+{"pairID": "3144", "promptID": "1048", "sentence1": "这次的欧洲和波多黎各人艺术展可能会成为加勒比海最棒的展览，在祖国或者在任何欧洲首都都会很出名。", "sentence2": "欧洲和波多黎哥的艺术收藏品是加勒比地区最好的", "label": "entailment", "genre": "travel"}
+{"pairID": "3151", "promptID": "1051", "sentence1": "如果你感觉得到，沿着迷雾之路前进，穿过翡翠池，到内华达瀑布，你就会开始失去人群。", "sentence2": "内华达瀑布非常拥挤。", "label": "contradiction", "genre": "travel"}
+{"pairID": "3152", "promptID": "1051", "sentence1": "如果你感觉得到，沿着迷雾之路前进，穿过翡翠池，到内华达瀑布，你就会开始失去人群。", "sentence2": "内华达瀑布是避免人潮的好地方。", "label": "entailment", "genre": "travel"}
+{"pairID": "3153", "promptID": "1051", "sentence1": "如果你感觉得到，沿着迷雾之路前进，穿过翡翠池，到内华达瀑布，你就会开始失去人群。", "sentence2": "内华达瀑布是远足的好去处，很多人都去那。", "label": "neutral", "genre": "travel"}
+{"pairID": "3163", "promptID": "1055", "sentence1": "公寓、酒店和廉价地下室商店线摇摇欲坠，卡尔 - 马克思 - 艾利从亚历斯向东南方引领着。", "sentence2": "卡尔 - 马克思 - 艾利有过更好的日子。", "label": "neutral", "genre": "travel"}
+{"pairID": "3164", "promptID": "1055", "sentence1": "公寓、酒店和廉价地下室商店线摇摇欲坠，卡尔 - 马克思 - 艾利从亚历斯向东南方引领着。", "sentence2": "马克思大道正在分裂瓦解。", "label": "entailment", "genre": "travel"}
+{"pairID": "3165", "promptID": "1055", "sentence1": "公寓、酒店和廉价地下室商店线摇摇欲坠，卡尔 - 马克思 - 艾利从亚历斯向东南方引领着。", "sentence2": "马克思大道的造型很原始。", "label": "contradiction", "genre": "travel"}
+{"pairID": "3217", "promptID": "1073", "sentence1": "广场中心是 Joachim Schmettau的花岗岩 Weltkugelbrunnen (或世界喷泉), 当地人高兴地给它命名为水生饺子。", "sentence2": "Weltkugelbrunnen由铝制成。", "label": "contradiction", "genre": "travel"}
+{"pairID": "3218", "promptID": "1073", "sentence1": "广场中心是 Joachim Schmettau的花岗岩 Weltkugelbrunnen (或世界喷泉), 当地人高兴地给它命名为水生饺子。", "sentence2": "地球喷泉由黑色有光泽的花岗岩制成。", "label": "neutral", "genre": "travel"}
+{"pairID": "3219", "promptID": "1073", "sentence1": "广场中心是 Joachim Schmettau的花岗岩 Weltkugelbrunnen (或世界喷泉), 当地人高兴地给它命名为水生饺子。", "sentence2": "Weltkugelbrunnen由花岗岩制成。", "label": "entailment", "genre": "travel"}
+{"pairID": "3223", "promptID": "1075", "sentence1": "事实上，这是在20世纪70年代的公车争议期间抗议和骚乱的爆发点。", "sentence2": "全部抗议于 50 年代结束。", "label": "contradiction", "genre": "travel"}
+{"pairID": "3224", "promptID": "1075", "sentence1": "事实上，这是在20世纪70年代的公车争议期间抗议和骚乱的爆发点。", "sentence2": "70年代有抗议活动。", "label": "entailment", "genre": "travel"}
+{"pairID": "3225", "promptID": "1075", "sentence1": "事实上，这是在20世纪70年代的公车争议期间抗议和骚乱的爆发点。", "sentence2": "70年代有种族抗议活动。", "label": "neutral", "genre": "travel"}
+{"pairID": "3283", "promptID": "1095", "sentence1": "尽管如此，巴黎最近建造了横贯全城的自行车道让骑车更安全和流行", "sentence2": "与10年前相比，现在在巴黎骑车更安全。", "label": "neutral", "genre": "travel"}
+{"pairID": "3284", "promptID": "1095", "sentence1": "尽管如此，巴黎最近建造了横贯全城的自行车道让骑车更安全和流行", "sentence2": "在巴黎骑自行车更安全。", "label": "entailment", "genre": "travel"}
+{"pairID": "3285", "promptID": "1095", "sentence1": "尽管如此，巴黎最近建造了横贯全城的自行车道让骑车更安全和流行", "sentence2": "在巴黎骑自行车还是令人难以置信的危险。", "label": "contradiction", "genre": "travel"}
+{"pairID": "3337", "promptID": "1113", "sentence1": "淡水垂钓者必须要有许可证。可向就近的旅游局查询如何获得该许可证的信息。", "sentence2": "渔民有捕鱼许可。", "label": "entailment", "genre": "travel"}
+{"pairID": "3338", "promptID": "1113", "sentence1": "淡水垂钓者必须要有许可证。可向就近的旅游局查询如何获得该许可证的信息。", "sentence2": "你想要什么都可以，什么时候要都可以。", "label": "contradiction", "genre": "travel"}
+{"pairID": "3339", "promptID": "1113", "sentence1": "淡水垂钓者必须要有许可证。可向就近的旅游局查询如何获得该许可证的信息。", "sentence2": "你必须有许可证，才能钓长过6英寸的鱼。", "label": "neutral", "genre": "travel"}
+{"pairID": "3373", "promptID": "1125", "sentence1": "繁荣的道森市更具创新举动，且能为克仑代克节做生动背书，但在1951年，这个城市却败给了作为交通和通讯中心的白马市，后者成了当地首府。", "sentence2": "Whitehorse主要使用马车运输。", "label": "neutral", "genre": "travel"}
+{"pairID": "3374", "promptID": "1125", "sentence1": "繁荣的道森市更具创新举动，且能为克仑代克节做生动背书，但在1951年，这个城市却败给了作为交通和通讯中心的白马市，后者成了当地首府。", "sentence2": "怀特霍斯是地区首府。", "label": "entailment", "genre": "travel"}
+{"pairID": "3375", "promptID": "1125", "sentence1": "繁荣的道森市更具创新举动，且能为克仑代克节做生动背书，但在1951年，这个城市却败给了作为交通和通讯中心的白马市，后者成了当地首府。", "sentence2": "怀特霍斯是一种强效酒精饮料的名字。", "label": "contradiction", "genre": "travel"}
+{"pairID": "3376", "promptID": "1126", "sentence1": "这是Errol Flynn在1946年定居安东尼奥港时购买的岛屿", "sentence2": "Errol Flynn买了一个岛。", "label": "entailment", "genre": "travel"}
+{"pairID": "3377", "promptID": "1126", "sentence1": "这是Errol Flynn在1946年定居安东尼奥港时购买的岛屿", "sentence2": "埃罗尔·弗林没有买一个岛屿。", "label": "contradiction", "genre": "travel"}
+{"pairID": "3378", "promptID": "1126", "sentence1": "这是Errol Flynn在1946年定居安东尼奥港时购买的岛屿", "sentence2": "埃罗尔弗林很有钱。", "label": "neutral", "genre": "travel"}
+{"pairID": "3415", "promptID": "1139", "sentence1": "每天近10万人来到这里欣赏令人眩目的建筑和探索这个不断变化的城市的最新景点。", "sentence2": "每天有将近10万人来这个城市。", "label": "entailment", "genre": "travel"}
+{"pairID": "3416", "promptID": "1139", "sentence1": "每天近10万人来到这里欣赏令人眩目的建筑和探索这个不断变化的城市的最新景点。", "sentence2": "每天只有 5 万人来参观这个城市。", "label": "neutral", "genre": "travel"}
+{"pairID": "3417", "promptID": "1139", "sentence1": "每天近10万人来到这里欣赏令人眩目的建筑和探索这个不断变化的城市的最新景点。", "sentence2": "此城市无发达的旅游业。", "label": "contradiction", "genre": "travel"}
+{"pairID": "343", "promptID": "115", "sentence1": "不管怎样，我想我又和雷蒙娜说话了。", "sentence2": "我从来没有跟雷蒙娜说过话。", "label": "contradiction", "genre": "facetoface"}
+{"pairID": "344", "promptID": "115", "sentence1": "不管怎样，我想我又和雷蒙娜说话了。", "sentence2": "我再一次和雷蒙娜交谈。", "label": "entailment", "genre": "facetoface"}
+{"pairID": "3442", "promptID": "1148", "sentence1": "从此，民族团结一直是民族、宗教和最重要的经济区域利益的次要因素。", "sentence2": "国家统一根本无关紧要。", "label": "contradiction", "genre": "travel"}
+{"pairID": "3443", "promptID": "1148", "sentence1": "从此，民族团结一直是民族、宗教和最重要的经济区域利益的次要因素。", "sentence2": "民族团结比其他任何东西加起来都重要。", "label": "neutral", "genre": "travel"}
+{"pairID": "3444", "promptID": "1148", "sentence1": "从此，民族团结一直是民族、宗教和最重要的经济区域利益的次要因素。", "sentence2": "国家统一从不是第一要务。", "label": "entailment", "genre": "travel"}
+{"pairID": "345", "promptID": "115", "sentence1": "不管怎样，我想我又和雷蒙娜说话了。", "sentence2": "这是一次愉快的谈话。", "label": "neutral", "genre": "facetoface"}
+{"pairID": "3580", "promptID": "1194", "sentence1": "8号的角头间房子直到最近才成为总统府的官邸。", "sentence2": "数字8是一个小白宫。", "label": "neutral", "genre": "travel"}
+{"pairID": "3581", "promptID": "1194", "sentence1": "8号的角头间房子直到最近才成为总统府的官邸。", "sentence2": "8 号在街道中间。", "label": "contradiction", "genre": "travel"}
+{"pairID": "3582", "promptID": "1194", "sentence1": "8号的角头间房子直到最近才成为总统府的官邸。", "sentence2": "8号在角落。", "label": "entailment", "genre": "travel"}
+{"pairID": "3661", "promptID": "1221", "sentence1": "该大厦联结两座相同的教堂，分别是为移民Huguenots而建的北部的Franzoesischer Dom（或法国大教堂），和南部的Deutscher Dom（德国大教堂）。", "sentence2": "教堂都是各不相同的。", "label": "contradiction", "genre": "travel"}
+{"pairID": "3662", "promptID": "1221", "sentence1": "该大厦联结两座相同的教堂，分别是为移民Huguenots而建的北部的Franzoesischer Dom（或法国大教堂），和南部的Deutscher Dom（德国大教堂）。", "sentence2": "两座教堂都有高大的尖顶。", "label": "neutral", "genre": "travel"}
+{"pairID": "3663", "promptID": "1221", "sentence1": "该大厦联结两座相同的教堂，分别是为移民Huguenots而建的北部的Franzoesischer Dom（或法国大教堂），和南部的Deutscher Dom（德国大教堂）。", "sentence2": "两个教堂是一样的。", "label": "entailment", "genre": "travel"}
+{"pairID": "3691", "promptID": "1231", "sentence1": "注意椰子朗姆酒和其他水果朗姆酒的种类繁多。", "sentence2": "朗姆酒从未添加过水果口味。", "label": "contradiction", "genre": "travel"}
+{"pairID": "3692", "promptID": "1231", "sentence1": "注意椰子朗姆酒和其他水果朗姆酒的种类繁多。", "sentence2": "有水果朗姆酒。", "label": "entailment", "genre": "travel"}
+{"pairID": "3693", "promptID": "1231", "sentence1": "注意椰子朗姆酒和其他水果朗姆酒的种类繁多。", "sentence2": "有用热带水果酿的朗姆酒。", "label": "neutral", "genre": "travel"}
+{"pairID": "3700", "promptID": "1234", "sentence1": "在祭坛底下，有一个银盘围绕着一个被标记洞，传统上说，耶稣的十字架是在两边有两个贼的地方升起的。", "sentence2": "耶稣周围的人是坏人", "label": "neutral", "genre": "travel"}
+{"pairID": "3701", "promptID": "1234", "sentence1": "在祭坛底下，有一个银盘围绕着一个被标记洞，传统上说，耶稣的十字架是在两边有两个贼的地方升起的。", "sentence2": "耶稣旁边的人是无辜的。", "label": "contradiction", "genre": "travel"}
+{"pairID": "3702", "promptID": "1234", "sentence1": "在祭坛底下，有一个银盘围绕着一个被标记洞，传统上说，耶稣的十字架是在两边有两个贼的地方升起的。", "sentence2": "十字架上有三个人。", "label": "entailment", "genre": "travel"}
+{"pairID": "3733", "promptID": "1245", "sentence1": "后来他控制了法院，以传播正义。", "sentence2": "IT只是为了教堂。", "label": "contradiction", "genre": "travel"}
+{"pairID": "3734", "promptID": "1245", "sentence1": "后来他控制了法院，以传播正义。", "sentence2": "那里曾经有处理离婚和家庭纠纷的法庭。", "label": "neutral", "genre": "travel"}
+{"pairID": "3735", "promptID": "1245", "sentence1": "后来他控制了法院，以传播正义。", "sentence2": "那里开庭了。", "label": "entailment", "genre": "travel"}
+{"pairID": "3745", "promptID": "1249", "sentence1": "毫无疑问，这座城市最先吸引人的地方在于其众多的历史建筑。", "sentence2": "这城市也有一间有趣的大学和一个港口。", "label": "neutral", "genre": "travel"}
+{"pairID": "3746", "promptID": "1249", "sentence1": "毫无疑问，这座城市最先吸引人的地方在于其众多的历史建筑。", "sentence2": "这座城市几年前刚刚建成，并没有太多的历史。", "label": "contradiction", "genre": "travel"}
+{"pairID": "3747", "promptID": "1249", "sentence1": "毫无疑问，这座城市最先吸引人的地方在于其众多的历史建筑。", "sentence2": "有许多有趣的历史性建筑。", "label": "entailment", "genre": "travel"}
+{"pairID": "3838", "promptID": "1280", "sentence1": "然而，科咨委在最近的文献中支持这一问题（Rossi et al。", "sentence2": "科咨委完全忽视了这个话题。", "label": "contradiction", "genre": "government"}
+{"pairID": "3839", "promptID": "1280", "sentence1": "然而，科咨委在最近的文献中支持这一问题（Rossi et al。", "sentence2": "SAB谈论了对国家的重要性。", "label": "neutral", "genre": "government"}
+{"pairID": "3840", "promptID": "1280", "sentence1": "然而，科咨委在最近的文献中支持这一问题（Rossi et al。", "sentence2": "科咨委讨论了这个问题。", "label": "entailment", "genre": "government"}
+{"pairID": "3874", "promptID": "1292", "sentence1": "县工作人员也将随时帮助当事人进行研究。", "sentence2": "县员工可以帮助人们", "label": "entailment", "genre": "government"}
+{"pairID": "3875", "promptID": "1292", "sentence1": "县工作人员也将随时帮助当事人进行研究。", "sentence2": "一名县雇员将帮助进行族谱研究。", "label": "neutral", "genre": "government"}
+{"pairID": "3876", "promptID": "1292", "sentence1": "县工作人员也将随时帮助当事人进行研究。", "sentence2": "没有人会去帮助这项研究。", "label": "contradiction", "genre": "government"}
+{"pairID": "3907", "promptID": "1303", "sentence1": "29因此，21个月应该是需要改造单台电站锅炉总时间合理的，并且在某些情况下保守的估计。", "sentence2": "它不可能少于21个月。", "label": "neutral", "genre": "government"}
+{"pairID": "3908", "promptID": "1303", "sentence1": "29因此，21个月应该是需要改造单台电站锅炉总时间合理的，并且在某些情况下保守的估计。", "sentence2": "大约需要21个月的时间才能对一台电站锅炉进行改造。", "label": "entailment", "genre": "government"}
+{"pairID": "3909", "promptID": "1303", "sentence1": "29因此，21个月应该是需要改造单台电站锅炉总时间合理的，并且在某些情况下保守的估计。", "sentence2": "改装锅炉可以在几天内完成。", "label": "contradiction", "genre": "government"}
+{"pairID": "3922", "promptID": "1308", "sentence1": "包含所有必要的部分或元素。", "sentence2": "他们必须包含所有的部分。", "label": "entailment", "genre": "government"}
+{"pairID": "3923", "promptID": "1308", "sentence1": "包含所有必要的部分或元素。", "sentence2": "他们必须包括新火箭的零件。", "label": "neutral", "genre": "government"}
+{"pairID": "3924", "promptID": "1308", "sentence1": "包含所有必要的部分或元素。", "sentence2": "只需包含必要的部分。", "label": "contradiction", "genre": "government"}
+{"pairID": "4093", "promptID": "1365", "sentence1": "在简单干预材料和反馈机制方面，用新技术做定制化处理，能有助于填补风险患者和酗酒患者护理系统的差距。", "sentence2": "个性化的干预概述材料可能对患者有益。", "label": "entailment", "genre": "government"}
+{"pairID": "4094", "promptID": "1365", "sentence1": "在简单干预材料和反馈机制方面，用新技术做定制化处理，能有助于填补风险患者和酗酒患者护理系统的差距。", "sentence2": "生产这些内衣的电脑和印刷系统需要500美元。", "label": "neutral", "genre": "government"}
+{"pairID": "4095", "promptID": "1365", "sentence1": "在简单干预材料和反馈机制方面，用新技术做定制化处理，能有助于填补风险患者和酗酒患者护理系统的差距。", "sentence2": "对嗜酒的人没有治疗方法。", "label": "contradiction", "genre": "government"}
+{"pairID": "4099", "promptID": "1367", "sentence1": "Gentilello博士推荐建造一个ED酒精测试中心", "sentence2": "一些人推荐建立ED酒精研究中心。", "label": "entailment", "genre": "government"}
+{"pairID": "4100", "promptID": "1367", "sentence1": "Gentilello博士推荐建造一个ED酒精测试中心", "sentence2": "Gentilello博士认为，已经投入太多的钱到研究中。", "label": "contradiction", "genre": "government"}
+{"pairID": "4101", "promptID": "1367", "sentence1": "Gentilello博士推荐建造一个ED酒精测试中心", "sentence2": "这个研究中心将雇用多达十个人。", "label": "neutral", "genre": "government"}
+{"pairID": "4138", "promptID": "1380", "sentence1": "在受伤患者中使用酒精的问题不在创伤小组的范围之内", "sentence2": "创伤小组负责酒精滥用问题。", "label": "entailment", "genre": "government"}
+{"pairID": "4139", "promptID": "1380", "sentence1": "在受伤患者中使用酒精的问题不在创伤小组的范围之内", "sentence2": "创伤后遗症团队主要解决嗜酒问题。", "label": "contradiction", "genre": "government"}
+{"pairID": "4140", "promptID": "1380", "sentence1": "在受伤患者中使用酒精的问题不在创伤小组的范围之内", "sentence2": "有一个单独的咨询单位在患者离开精神伤害单位后会会见患者。", "label": "neutral", "genre": "government"}
+{"pairID": "415", "promptID": "139", "sentence1": "是一枚小螺钉设置的注射器，但是，对着飞行员的呼吸压力管和反压力。", "sentence2": "螺丝会影响压力。", "label": "entailment", "genre": "facetoface"}
+{"pairID": "416", "promptID": "139", "sentence1": "是一枚小螺钉设置的注射器，但是，对着飞行员的呼吸压力管和反压力。", "sentence2": "螺丝是小的银制的。", "label": "neutral", "genre": "facetoface"}
+{"pairID": "417", "promptID": "139", "sentence1": "是一枚小螺钉设置的注射器，但是，对着飞行员的呼吸压力管和反压力。", "sentence2": "没有螺丝，只有纽扣。", "label": "contradiction", "genre": "facetoface"}
+{"pairID": "4198", "promptID": "1400", "sentence1": "雇主和雇员的贡献经常被算在一起", "sentence2": "用同样的方法测量出了两周贡献", "label": "entailment", "genre": "government"}
+{"pairID": "4199", "promptID": "1400", "sentence1": "雇主和雇员的贡献经常被算在一起", "sentence2": "有两种不同的方法来计算雇主和雇员的贡献。", "label": "contradiction", "genre": "government"}
+{"pairID": "4200", "promptID": "1400", "sentence1": "雇主和雇员的贡献经常被算在一起", "sentence2": "通常雇主的贡献比员工的贡献大。", "label": "neutral", "genre": "government"}
+{"pairID": "4213", "promptID": "1405", "sentence1": "相比之下，美国的影响体量相较于法国的影响要大，因为美国的邮政密度较低，数量变化较大。", "sentence2": "法国的影响力大于美国。", "label": "contradiction", "genre": "government"}
+{"pairID": "4214", "promptID": "1405", "sentence1": "相比之下，美国的影响体量相较于法国的影响要大，因为美国的邮政密度较低，数量变化较大。", "sentence2": "法国的影响正在增加。", "label": "neutral", "genre": "government"}
+{"pairID": "4215", "promptID": "1405", "sentence1": "相比之下，美国的影响体量相较于法国的影响要大，因为美国的邮政密度较低，数量变化较大。", "sentence2": "在美国，成交量的影响要大得多。", "label": "entailment", "genre": "government"}
+{"pairID": "4234", "promptID": "1412", "sentence1": "增量采购可能会通过早期发现问题来限制风险，从而可以更轻松地进行更改或更正。", "sentence2": "增量采购可以立即投入使用。", "label": "neutral", "genre": "government"}
+{"pairID": "4235", "promptID": "1412", "sentence1": "增量采购可能会通过早期发现问题来限制风险，从而可以更轻松地进行更改或更正。", "sentence2": "增量采购会增加风险。", "label": "contradiction", "genre": "government"}
+{"pairID": "4236", "promptID": "1412", "sentence1": "增量采购可能会通过早期发现问题来限制风险，从而可以更轻松地进行更改或更正。", "sentence2": "增量采购可以将风险降至最低。", "label": "entailment", "genre": "government"}
+{"pairID": "4291", "promptID": "1431", "sentence1": "适合所有人的尺寸在短期干预中不起作用，就像它在一般临床实践中不起作用一样。", "sentence2": "每个案例都需要一个特定的人员来处理。", "label": "neutral", "genre": "government"}
+{"pairID": "4292", "promptID": "1431", "sentence1": "适合所有人的尺寸在短期干预中不起作用，就像它在一般临床实践中不起作用一样。", "sentence2": "“一刀切”在临床实践中不是一个好的政策。", "label": "entailment", "genre": "government"}
+{"pairID": "4293", "promptID": "1431", "sentence1": "适合所有人的尺寸在短期干预中不起作用，就像它在一般临床实践中不起作用一样。", "sentence2": "在涉及简短的干预时，所有人都适合。", "label": "contradiction", "genre": "government"}
+{"pairID": "430", "promptID": "144", "sentence1": "不，她出生于1900年，因为她当时16岁，所以它一定是1926年，19岁，你知道，在1930年之前。", "sentence2": "她出生于1900年1月1日。", "label": "neutral", "genre": "facetoface"}
+{"pairID": "431", "promptID": "144", "sentence1": "不，她出生于1900年，因为她当时16岁，所以它一定是1926年，19岁，你知道，在1930年之前。", "sentence2": "她出生于世纪之交。", "label": "entailment", "genre": "facetoface"}
+{"pairID": "4315", "promptID": "1439", "sentence1": "换句话说，当家庭的现有资产增值时，人们可以从目前的收入中减少储蓄，仍然能够实现他们的财富收入目标。", "sentence2": "一个家庭现有的资产与需要储蓄的收入没有关系。", "label": "contradiction", "genre": "government"}
+{"pairID": "4316", "promptID": "1439", "sentence1": "换句话说，当家庭的现有资产增值时，人们可以从目前的收入中减少储蓄，仍然能够实现他们的财富收入目标。", "sentence2": "已有资产已增加的价值可以降低所需的收入存款。", "label": "entailment", "genre": "government"}
+{"pairID": "4317", "promptID": "1439", "sentence1": "换句话说，当家庭的现有资产增值时，人们可以从目前的收入中减少储蓄，仍然能够实现他们的财富收入目标。", "sentence2": "继续保存与往常一样的数量是明智的。", "label": "neutral", "genre": "government"}
+{"pairID": "432", "promptID": "144", "sentence1": "不，她出生于1900年，因为她当时16岁，所以它一定是1926年，19岁，你知道，在1930年之前。", "sentence2": "她直到1943年才出生。", "label": "contradiction", "genre": "facetoface"}
+{"pairID": "4339", "promptID": "1447", "sentence1": "众所周知, 从目前的收入中进行储蓄是积累资产和偿还过去借款的方式, 从而增加净资产。", "sentence2": "事实证明，现在储蓄是积累资产的最佳方式。", "label": "entailment", "genre": "government"}
+{"pairID": "4340", "promptID": "1447", "sentence1": "众所周知, 从目前的收入中进行储蓄是积累资产和偿还过去借款的方式, 从而增加净资产。", "sentence2": "现在节省资金是积累资产及得以提前退休的一种方式。", "label": "neutral", "genre": "government"}
+{"pairID": "4341", "promptID": "1447", "sentence1": "众所周知, 从目前的收入中进行储蓄是积累资产和偿还过去借款的方式, 从而增加净资产。", "sentence2": "你应该永不存钱，这对你以后会不好。", "label": "contradiction", "genre": "government"}
+{"pairID": "4363", "promptID": "1455", "sentence1": "正确实施，这种方法提供了合理的保证，旅行发生了。", "sentence2": "此方法并未提及是否有错误发生。", "label": "contradiction", "genre": "government"}
+{"pairID": "4364", "promptID": "1455", "sentence1": "正确实施，这种方法提供了合理的保证，旅行发生了。", "sentence2": "该方法确保旅行报销是合规的。", "label": "neutral", "genre": "government"}
+{"pairID": "4365", "promptID": "1455", "sentence1": "正确实施，这种方法提供了合理的保证，旅行发生了。", "sentence2": "逐步靠近告诉你旅程已经开始。", "label": "entailment", "genre": "government"}
+{"pairID": "4390", "promptID": "1464", "sentence1": "即使初步工程和合同谈判长达六到八个月，完成两台900兆瓦机组的时间总共为大约17至19个月。", "sentence2": "任何超过八个月都是过分的。", "label": "neutral", "genre": "government"}
+{"pairID": "4391", "promptID": "1464", "sentence1": "即使初步工程和合同谈判长达六到八个月，完成两台900兆瓦机组的时间总共为大约17至19个月。", "sentence2": "前期工程和合同谈判可能需要长达6到8个月。", "label": "entailment", "genre": "government"}
+{"pairID": "4392", "promptID": "1464", "sentence1": "即使初步工程和合同谈判长达六到八个月，完成两台900兆瓦机组的时间总共为大约17至19个月。", "sentence2": "总时间少于6个月。", "label": "contradiction", "genre": "government"}
+{"pairID": "4411", "promptID": "1471", "sentence1": "前贝克萨尔团领袖Brendan Gill宣称他似乎已经看到了南德克萨斯运动爆发的暗潮涌动。", "sentence2": "Brendan Gill不喜欢兼并。", "label": "contradiction", "genre": "government"}
+{"pairID": "4412", "promptID": "1471", "sentence1": "前贝克萨尔团领袖Brendan Gill宣称他似乎已经看到了南德克萨斯运动爆发的暗潮涌动。", "sentence2": "布伦丹·吉尔喜欢合并。", "label": "entailment", "genre": "government"}
+{"pairID": "4413", "promptID": "1471", "sentence1": "前贝克萨尔团领袖Brendan Gill宣称他似乎已经看到了南德克萨斯运动爆发的暗潮涌动。", "sentence2": "布伦丹吉尔从并购中赚钱。", "label": "neutral", "genre": "government"}
+{"pairID": "4429", "promptID": "1477", "sentence1": "案例文件必须被复制并提供给客户端。", "sentence2": "将案件文件发送给客户是一个流程。", "label": "neutral", "genre": "government"}
+{"pairID": "4430", "promptID": "1477", "sentence1": "案例文件必须被复制并提供给客户端。", "sentence2": "客户将被留在黑暗中。", "label": "contradiction", "genre": "government"}
+{"pairID": "4431", "promptID": "1477", "sentence1": "案例文件必须被复制并提供给客户端。", "sentence2": "客户将获得案件档案。", "label": "entailment", "genre": "government"}
+{"pairID": "4435", "promptID": "1479", "sentence1": "如果家庭的现有资产失去价值，人们就必须存钱以实现他们的财富收入目标。", "sentence2": "由于市场原因，资产有时会失去价值。", "label": "neutral", "genre": "government"}
+{"pairID": "4436", "promptID": "1479", "sentence1": "如果家庭的现有资产失去价值，人们就必须存钱以实现他们的财富收入目标。", "sentence2": "如果家庭资产失去价值，人们将不得不节省开支。", "label": "contradiction", "genre": "government"}
+{"pairID": "4437", "promptID": "1479", "sentence1": "如果家庭的现有资产失去价值，人们就必须存钱以实现他们的财富收入目标。", "sentence2": "如果人们的资产贬值，他们最终不得不保留更多的资产。", "label": "entailment", "genre": "government"}
+{"pairID": "448", "promptID": "150", "sentence1": "我想他会进来的，你知道，跟我一起出去，你知道，告诉我，什么情况下我才不能这么做。", "sentence2": "我知道他根本不会来这里。", "label": "contradiction", "genre": "facetoface"}
+{"pairID": "449", "promptID": "150", "sentence1": "我想他会进来的，你知道，跟我一起出去，你知道，告诉我，什么情况下我才不能这么做。", "sentence2": "我以为他是来这里打架的。", "label": "entailment", "genre": "facetoface"}
+{"pairID": "450", "promptID": "150", "sentence1": "我想他会进来的，你知道，跟我一起出去，你知道，告诉我，什么情况下我才不能这么做。", "sentence2": "我以为他会抱怨我的语气。", "label": "neutral", "genre": "facetoface"}
+{"pairID": "4501", "promptID": "1501", "sentence1": "在测量效率方面，完美是不可企及的。", "sentence2": "如果你足够努力，你可以是完美的。", "label": "contradiction", "genre": "nineeleven"}
+{"pairID": "4502", "promptID": "1501", "sentence1": "在测量效率方面，完美是不可企及的。", "sentence2": "你永远不会完美。", "label": "entailment", "genre": "nineeleven"}
+{"pairID": "4503", "promptID": "1501", "sentence1": "在测量效率方面，完美是不可企及的。", "sentence2": "你不可能是完美无瑕的，因为我们全都是有巨大缺陷的人。", "label": "neutral", "genre": "nineeleven"}
+{"pairID": "451", "promptID": "151", "sentence1": "好吧，当然，无需多说，我们有一个，我们不能犯错。", "sentence2": "如果我们犯了一些错误也没关系。", "label": "contradiction", "genre": "facetoface"}
+{"pairID": "4513", "promptID": "1505", "sentence1": "简要求派到Mihdhar搜索的纽约特工签署一份FISA承认表格，表明代理人明白他如何对待FISA信息。", "sentence2": "简要求联邦法官签署一份FISA确认表。", "label": "neutral", "genre": "nineeleven"}
+{"pairID": "4514", "promptID": "1505", "sentence1": "简要求派到Mihdhar搜索的纽约特工签署一份FISA承认表格，表明代理人明白他如何对待FISA信息。", "sentence2": "Jane要求签署一份FISA确认表格。", "label": "entailment", "genre": "nineeleven"}
+{"pairID": "4515", "promptID": "1505", "sentence1": "简要求派到Mihdhar搜索的纽约特工签署一份FISA承认表格，表明代理人明白他如何对待FISA信息。", "sentence2": "简说不需要 FISA 承认。", "label": "contradiction", "genre": "nineeleven"}
+{"pairID": "452", "promptID": "151", "sentence1": "好吧，当然，无需多说，我们有一个，我们不能犯错。", "sentence2": "我们不可以犯错误。", "label": "entailment", "genre": "facetoface"}
+{"pairID": "453", "promptID": "151", "sentence1": "好吧，当然，无需多说，我们有一个，我们不能犯错。", "sentence2": "我们不允许拼写任何错误。", "label": "neutral", "genre": "facetoface"}
+{"pairID": "4531", "promptID": "1511", "sentence1": "在CIA跟FBI会谈两周后Mihdhar得到了新的美国签证", "sentence2": "米和达持有美国签证进入该国。", "label": "entailment", "genre": "nineeleven"}
+{"pairID": "4532", "promptID": "1511", "sentence1": "在CIA跟FBI会谈两周后Mihdhar得到了新的美国签证", "sentence2": "Mihdhar从未获得签证，所以他从来没有来过美国。", "label": "contradiction", "genre": "nineeleven"}
+{"pairID": "4533", "promptID": "1511", "sentence1": "在CIA跟FBI会谈两周后Mihdhar得到了新的美国签证", "sentence2": "Mihdhar获得了Visa卡，因为他不是威胁。", "label": "neutral", "genre": "nineeleven"}
+{"pairID": "463", "promptID": "155", "sentence1": "所以，他，我们住在这个地区。", "sentence2": "我们的家在这里。", "label": "entailment", "genre": "facetoface"}
+{"pairID": "464", "promptID": "155", "sentence1": "所以，他，我们住在这个地区。", "sentence2": "我们家离这里很远。", "label": "contradiction", "genre": "facetoface"}
+{"pairID": "465", "promptID": "155", "sentence1": "所以，他，我们住在这个地区。", "sentence2": "我们的家就在两个街区以外。", "label": "neutral", "genre": "facetoface"}
+{"pairID": "4663", "promptID": "1555", "sentence1": "Mzoudi声称他回摩洛哥结婚，但不能因为他在那里发生车祸而受伤。", "sentence2": "事故发生时他没有系安全带。", "label": "neutral", "genre": "nineeleven"}
+{"pairID": "4664", "promptID": "1555", "sentence1": "Mzoudi声称他回摩洛哥结婚，但不能因为他在那里发生车祸而受伤。", "sentence2": "Mzoudi声称他按计划完成了婚礼。", "label": "contradiction", "genre": "nineeleven"}
+{"pairID": "4665", "promptID": "1555", "sentence1": "Mzoudi声称他回摩洛哥结婚，但不能因为他在那里发生车祸而受伤。", "sentence2": "Mzoudi可能在摩洛哥卷入一场车祸。", "label": "entailment", "genre": "nineeleven"}
+{"pairID": "4717", "promptID": "1573", "sentence1": "如果可以的话，建议拜访位于世贸中心5号的港务局警察局的平民离开。", "sentence2": "港务局说人们应该尽可能地远离。", "label": "neutral", "genre": "nineeleven"}
+{"pairID": "4718", "promptID": "1573", "sentence1": "如果可以的话，建议拜访位于世贸中心5号的港务局警察局的平民离开。", "sentence2": "港务局告诉人们要离开5个WTC。", "label": "entailment", "genre": "nineeleven"}
+{"pairID": "4719", "promptID": "1573", "sentence1": "如果可以的话，建议拜访位于世贸中心5号的港务局警察局的平民离开。", "sentence2": "港务局告诉他们全部留下来。", "label": "contradiction", "genre": "nineeleven"}
+{"pairID": "4720", "promptID": "1574", "sentence1": "我们要求每个国家都加入我们。", "sentence2": "我们至少需要10个国家加入我们的行列", "label": "neutral", "genre": "nineeleven"}
+{"pairID": "4721", "promptID": "1574", "sentence1": "我们要求每个国家都加入我们。", "sentence2": "我们需要来自世界各地的帮助。", "label": "entailment", "genre": "nineeleven"}
+{"pairID": "4722", "promptID": "1574", "sentence1": "我们要求每个国家都加入我们。", "sentence2": "我们将独立做！", "label": "contradiction", "genre": "nineeleven"}
+{"pairID": "4750", "promptID": "1584", "sentence1": "在某些方面，共同创作的作品会变得更好，但可能会变得更糟。", "sentence2": "联合行动的经费增加了，但是行政费用也增加了。", "label": "neutral", "genre": "nineeleven"}
+{"pairID": "4751", "promptID": "1584", "sentence1": "在某些方面，共同创作的作品会变得更好，但可能会变得更糟。", "sentence2": "从那时起，联合工作在各方面都有所改善。", "label": "contradiction", "genre": "nineeleven"}
+{"pairID": "4752", "promptID": "1584", "sentence1": "在某些方面，共同创作的作品会变得更好，但可能会变得更糟。", "sentence2": "今天，联合工作与过去不同。", "label": "entailment", "genre": "nineeleven"}
+{"pairID": "4765", "promptID": "1589", "sentence1": "此声明是在金融市场重新开放后的第二天所发布。", "sentence2": "金融市场继续运行，从未关闭。", "label": "contradiction", "genre": "nineeleven"}
+{"pairID": "4766", "promptID": "1589", "sentence1": "此声明是在金融市场重新开放后的第二天所发布。", "sentence2": "金融市场至少关闭了一天。", "label": "entailment", "genre": "nineeleven"}
+{"pairID": "4767", "promptID": "1589", "sentence1": "此声明是在金融市场重新开放后的第二天所发布。", "sentence2": "由于对资产流动性的担忧的广泛传播，市场被关闭了。", "label": "neutral", "genre": "nineeleven"}
+{"pairID": "4804", "promptID": "1602", "sentence1": "许多军官作出回应，以帮助受伤的平民，并敦促那些可以步行的人立即撤离该地区。", "sentence2": "总共有二十七名官员回应了这一事件。", "label": "neutral", "genre": "nineeleven"}
+{"pairID": "4805", "promptID": "1602", "sentence1": "许多军官作出回应，以帮助受伤的平民，并敦促那些可以步行的人立即撤离该地区。", "sentence2": "警官封锁了该地区，并拒绝让任何人进出。", "label": "contradiction", "genre": "nineeleven"}
+{"pairID": "4806", "promptID": "1602", "sentence1": "许多军官作出回应，以帮助受伤的平民，并敦促那些可以步行的人立即撤离该地区。", "sentence2": "这些官员试图将尽可能多的人从该地区清理出去。", "label": "entailment", "genre": "nineeleven"}
+{"pairID": "4825", "promptID": "1609", "sentence1": "我们的边境检查系统应该有效地检查人员并欢迎朋友。", "sentence2": "在边界的筛选过程应该是好客的，同时也是富有成效的。", "label": "entailment", "genre": "nineeleven"}
+{"pairID": "4826", "promptID": "1609", "sentence1": "我们的边境检查系统应该有效地检查人员并欢迎朋友。", "sentence2": "在处理越境问题时，我们没有时间享受快乐。", "label": "contradiction", "genre": "nineeleven"}
+{"pairID": "4827", "promptID": "1609", "sentence1": "我们的边境检查系统应该有效地检查人员并欢迎朋友。", "sentence2": "我们必须平等地对每个人进行筛选，并以所应得的尊重对待所有人。", "label": "neutral", "genre": "nineeleven"}
+{"pairID": "4852", "promptID": "1618", "sentence1": "并没有证据说明Atta或Shehhi在6月收到额外的飞行训练", "sentence2": "阿塔和谢西在5月份获得了他们的飞行证书。", "label": "neutral", "genre": "nineeleven"}
+{"pairID": "4853", "promptID": "1618", "sentence1": "并没有证据说明Atta或Shehhi在6月收到额外的飞行训练", "sentence2": "有证据表明，Atta和Shehhi在六月努力工作以成为更好的飞行员。", "label": "contradiction", "genre": "nineeleven"}
+{"pairID": "4854", "promptID": "1618", "sentence1": "并没有证据说明Atta或Shehhi在6月收到额外的飞行训练", "sentence2": "我们不怀疑Atta和Shehhi在六月曾继续飞行训练。", "label": "entailment", "genre": "nineeleven"}
+{"pairID": "4855", "promptID": "1619", "sentence1": "几层火灾将超出我们手上的部队的灭火能力。", "sentence2": "整个建筑物可能已经燃烧起来，我们本来可以扑灭火灾。", "label": "contradiction", "genre": "nineeleven"}
+{"pairID": "4856", "promptID": "1619", "sentence1": "几层火灾将超出我们手上的部队的灭火能力。", "sentence2": "我们手头只有2个灭火器。", "label": "neutral", "genre": "nineeleven"}
+{"pairID": "4857", "promptID": "1619", "sentence1": "几层火灾将超出我们手上的部队的灭火能力。", "sentence2": "如果它们出现在多个楼层，我们就无法扑灭多处火灾。", "label": "entailment", "genre": "nineeleven"}
+{"pairID": "4861", "promptID": "1621", "sentence1": "8月4日，布什总统写信给穆沙拉夫总统要求他支持对付恐怖主义，并敦促巴基斯坦积极参与反抗阿凯达组织。", "sentence2": "布什总统与穆沙拉夫总统没有任何联系。", "label": "contradiction", "genre": "nineeleven"}
+{"pairID": "4862", "promptID": "1621", "sentence1": "8月4日，布什总统写信给穆沙拉夫总统要求他支持对付恐怖主义，并敦促巴基斯坦积极参与反抗阿凯达组织。", "sentence2": "布什总统8月份写信给穆沙拉夫总统。", "label": "entailment", "genre": "nineeleven"}
+{"pairID": "4863", "promptID": "1621", "sentence1": "8月4日，布什总统写信给穆沙拉夫总统要求他支持对付恐怖主义，并敦促巴基斯坦积极参与反抗阿凯达组织。", "sentence2": "穆沙拉夫总统马上回复布什总统。", "label": "neutral", "genre": "nineeleven"}
+{"pairID": "4882", "promptID": "1628", "sentence1": "布什白宫工作人员的主要人物将是国家安全顾问赖斯，她是乔治H.W.政府国家安全委员会工作人员的成员。", "sentence2": "康多莉扎赖斯是布什工作人员中相对不为人知的人物。", "label": "contradiction", "genre": "nineeleven"}
+{"pairID": "4883", "promptID": "1628", "sentence1": "布什白宫工作人员的主要人物将是国家安全顾问赖斯，她是乔治H.W.政府国家安全委员会工作人员的成员。", "sentence2": "康多莉扎·赖斯在担任国家安全顾问时表现出色。", "label": "neutral", "genre": "nineeleven"}
+{"pairID": "4884", "promptID": "1628", "sentence1": "布什白宫工作人员的主要人物将是国家安全顾问赖斯，她是乔治H.W.政府国家安全委员会工作人员的成员。", "sentence2": "康多莉扎赖斯是布什政府期间的国家安全顾问。", "label": "entailment", "genre": "nineeleven"}
+{"pairID": "490", "promptID": "164", "sentence1": "然后我抬起头，我看到雷蒙娜在那里，然后打电话给他。", "sentence2": "我打电话叫雷蒙娜到我家。", "label": "neutral", "genre": "facetoface"}
+{"pairID": "491", "promptID": "164", "sentence1": "然后我抬起头，我看到雷蒙娜在那里，然后打电话给他。", "sentence2": "我让Ramona来我这。", "label": "entailment", "genre": "facetoface"}
+{"pairID": "492", "promptID": "164", "sentence1": "然后我抬起头，我看到雷蒙娜在那里，然后打电话给他。", "sentence2": "我忽略了Ramona。", "label": "contradiction", "genre": "facetoface"}
+{"pairID": "4930", "promptID": "1644", "sentence1": "尽管一些在美国筹集的资金可能已经进入基地组织或其附属集团，但美国不是基地组织资金的主要来源。", "sentence2": "英国也给基地组织提供资金。", "label": "neutral", "genre": "nineeleven"}
+{"pairID": "4931", "promptID": "1644", "sentence1": "尽管一些在美国筹集的资金可能已经进入基地组织或其附属集团，但美国不是基地组织资金的主要来源。", "sentence2": "美国绝对没有给基地组织任何钱。", "label": "contradiction", "genre": "nineeleven"}
+{"pairID": "4932", "promptID": "1644", "sentence1": "尽管一些在美国筹集的资金可能已经进入基地组织或其附属集团，但美国不是基地组织资金的主要来源。", "sentence2": "美国可能已经向基地组织捐款。", "label": "entailment", "genre": "nineeleven"}
+{"pairID": "4942", "promptID": "1648", "sentence1": "飞行员的信念和直升机没有盘旋, 收看纽约警察局采访 12, 航空 (3月", "sentence2": "有一场NYPD采访12。", "label": "entailment", "genre": "nineeleven"}
+{"pairID": "4943", "promptID": "1648", "sentence1": "飞行员的信念和直升机没有盘旋, 收看纽约警察局采访 12, 航空 (3月", "sentence2": "纽约市警察局局长接受了采访。", "label": "neutral", "genre": "nineeleven"}
+{"pairID": "4944", "promptID": "1648", "sentence1": "飞行员的信念和直升机没有盘旋, 收看纽约警察局采访 12, 航空 (3月", "sentence2": "没有纽约警局的采访。", "label": "contradiction", "genre": "nineeleven"}
+{"pairID": "502", "promptID": "168", "sentence1": "但随着年龄的增长，呃，她从不承认自己错了，但她确实改变了自己的行为。", "sentence2": "她根本没有改变自己的行为。", "label": "contradiction", "genre": "facetoface"}
+{"pairID": "503", "promptID": "168", "sentence1": "但随着年龄的增长，呃，她从不承认自己错了，但她确实改变了自己的行为。", "sentence2": "她从不承认自己错了。", "label": "entailment", "genre": "facetoface"}
+{"pairID": "504", "promptID": "168", "sentence1": "但随着年龄的增长，呃，她从不承认自己错了，但她确实改变了自己的行为。", "sentence2": "她从没有说过在肉卷这事上她是对的。", "label": "neutral", "genre": "facetoface"}
+{"pairID": "5044", "promptID": "1682", "sentence1": "在他在美国的整个期间里，他与她的关系一直很密切。", "sentence2": "他和一个美国女人有关系。", "label": "neutral", "genre": "nineeleven"}
+{"pairID": "5045", "promptID": "1682", "sentence1": "在他在美国的整个期间里，他与她的关系一直很密切。", "sentence2": "他从未去过美国。", "label": "contradiction", "genre": "nineeleven"}
+{"pairID": "5046", "promptID": "1682", "sentence1": "在他在美国的整个期间里，他与她的关系一直很密切。", "sentence2": "他在美国度过了一段时间。", "label": "entailment", "genre": "nineeleven"}
+{"pairID": "5071", "promptID": "1691", "sentence1": "他们的要求在规模和复杂程度上要小得多。", "sentence2": "文书空白处少了。", "label": "neutral", "genre": "nineeleven"}
+{"pairID": "5072", "promptID": "1691", "sentence1": "他们的要求在规模和复杂程度上要小得多。", "sentence2": "他们的要求比替代方案要宽松。", "label": "entailment", "genre": "nineeleven"}
+{"pairID": "5073", "promptID": "1691", "sentence1": "他们的要求在规模和复杂程度上要小得多。", "sentence2": "他们的要求更加自由。", "label": "contradiction", "genre": "nineeleven"}
+{"pairID": "5095", "promptID": "1699", "sentence1": "其中一个障碍是各司法部门无法就所有提议的改革达成一致。", "sentence2": "确实，司法部的组成部分由于不同意所有潜在的改革而引发了一个问题", "label": "entailment", "genre": "nineeleven"}
+{"pairID": "5096", "promptID": "1699", "sentence1": "其中一个障碍是各司法部门无法就所有提议的改革达成一致。", "sentence2": "如果满足所有条件，就可能会克服司法部改革议案的障碍", "label": "neutral", "genre": "nineeleven"}
+{"pairID": "5097", "promptID": "1699", "sentence1": "其中一个障碍是各司法部门无法就所有提议的改革达成一致。", "sentence2": "所有组成部门提出的司法部改革所遭到的阻碍不会被克服。", "label": "contradiction", "genre": "nineeleven"}
+{"pairID": "5149", "promptID": "1717", "sentence1": "一架喷气式燃料火球在撞击时爆炸并击落至少一座电梯。", "sentence2": "火很热，足以融化该区域的一些玻璃窗。", "label": "neutral", "genre": "nineeleven"}
+{"pairID": "5150", "promptID": "1717", "sentence1": "一架喷气式燃料火球在撞击时爆炸并击落至少一座电梯。", "sentence2": "火球至少向一个电梯井下行。", "label": "entailment", "genre": "nineeleven"}
+{"pairID": "5151", "promptID": "1717", "sentence1": "一架喷气式燃料火球在撞击时爆炸并击落至少一座电梯。", "sentence2": "喷气燃料汇集在地面上, 但没有点燃。", "label": "contradiction", "genre": "nineeleven"}
+{"pairID": "5152", "promptID": "1718", "sentence1": "运营商没有得到有关无法进行屋顶救援的任何信息，因此不能建议来电者他们基本上已被排除。", "sentence2": "由于该地区发生火灾，直升机不能在屋顶附近飞行。", "label": "neutral", "genre": "nineeleven"}
+{"pairID": "5153", "promptID": "1718", "sentence1": "运营商没有得到有关无法进行屋顶救援的任何信息，因此不能建议来电者他们基本上已被排除。", "sentence2": "操作员不知道屋顶救援是不可能的。", "label": "entailment", "genre": "nineeleven"}
+{"pairID": "5154", "promptID": "1718", "sentence1": "运营商没有得到有关无法进行屋顶救援的任何信息，因此不能建议来电者他们基本上已被排除。", "sentence2": "操作员们事先知道，他们必须指示所有人撤离地面。", "label": "contradiction", "genre": "nineeleven"}
+{"pairID": "5155", "promptID": "1719", "sentence1": "在10:45，与会者被告知要在Defcon 3上暂停，但是一分钟后，订单又恢复了。", "sentence2": "最终决定应该订购 Defcon 3。", "label": "entailment", "genre": "nineeleven"}
+{"pairID": "5156", "promptID": "1719", "sentence1": "在10:45，与会者被告知要在Defcon 3上暂停，但是一分钟后，订单又恢复了。", "sentence2": "与会者从一开始就参加了 Defcon 3。", "label": "contradiction", "genre": "nineeleven"}
+{"pairID": "5157", "promptID": "1719", "sentence1": "在10:45，与会者被告知要在Defcon 3上暂停，但是一分钟后，订单又恢复了。", "sentence2": "当Defcon 3生效时，所有的军事假将被取消，直至另行通知。", "label": "neutral", "genre": "nineeleven"}
+{"pairID": "5176", "promptID": "1726", "sentence1": "就在同一天，主管提出了要监管控制一个情报机构，来解封一个情报案件。这个机构因此退于幕后，保护FBI的机密文件不被犯罪人员窃取。", "sentence2": "这条线索从未被转发，而只是被遗忘了。", "label": "contradiction", "genre": "nineeleven"}
+{"pairID": "5177", "promptID": "1726", "sentence1": "就在同一天，主管提出了要监管控制一个情报机构，来解封一个情报案件。这个机构因此退于幕后，保护FBI的机密文件不被犯罪人员窃取。", "sentence2": "主管将头领带到他的导师，因为他知道他们会知道该怎么做。", "label": "neutral", "genre": "nineeleven"}
+{"pairID": "5178", "promptID": "1726", "sentence1": "就在同一天，主管提出了要监管控制一个情报机构，来解封一个情报案件。这个机构因此退于幕后，保护FBI的机密文件不被犯罪人员窃取。", "sentence2": "总监将销售线索发给其他人了。", "label": "entailment", "genre": "nineeleven"}
+{"pairID": "5191", "promptID": "1731", "sentence1": "例如，市长和警察局长大约在9:20与纽约消防局部门的负责人进行协商。", "sentence2": "直到午后才能找到FDNY的负责人。", "label": "contradiction", "genre": "nineeleven"}
+{"pairID": "5192", "promptID": "1731", "sentence1": "例如，市长和警察局长大约在9:20与纽约消防局部门的负责人进行协商。", "sentence2": "市长和警察局长在如何继续进行上意见相左。", "label": "neutral", "genre": "nineeleven"}
+{"pairID": "5193", "promptID": "1731", "sentence1": "例如，市长和警察局长大约在9:20与纽约消防局部门的负责人进行协商。", "sentence2": "警察局长和市长参与了协商。", "label": "entailment", "genre": "nineeleven"}
+{"pairID": "52", "promptID": "18", "sentence1": "我的桌子上有一些现金流的推算，嗯，呃，是这个，这个Cutty，这是客户的名字。", "sentence2": "这个名叫卡蒂的客户每月能赚10000美元。", "label": "neutral", "genre": "facetoface"}
+{"pairID": "5236", "promptID": "1746", "sentence1": "国家反恐中心的负责人应该有国家情报副局长的职级，例如行政二级，但是会有不同的头衔。", "sentence2": "副国家情报总监的行政级别为二级。", "label": "entailment", "genre": "nineeleven"}
+{"pairID": "5237", "promptID": "1746", "sentence1": "国家反恐中心的负责人应该有国家情报副局长的职级，例如行政二级，但是会有不同的头衔。", "sentence2": "NCTC的负责人应该排在副国家情报总监之下。", "label": "contradiction", "genre": "nineeleven"}
+{"pairID": "5238", "promptID": "1746", "sentence1": "国家反恐中心的负责人应该有国家情报副局长的职级，例如行政二级，但是会有不同的头衔。", "sentence2": "二级行政人员的基本薪金为每年20多万美元。", "label": "neutral", "genre": "nineeleven"}
+{"pairID": "5251", "promptID": "1751", "sentence1": "印第安纳波利斯是真正让演员为群众工作的最佳场所之一", "sentence2": "演员喜欢印第安纳波利斯，因为那里有所有的角色机构。", "label": "neutral", "genre": "letters"}
+{"pairID": "5252", "promptID": "1751", "sentence1": "印第安纳波利斯是真正让演员为群众工作的最佳场所之一", "sentence2": "如果你是演员，你应该考虑搬到印第安纳波利斯。", "label": "entailment", "genre": "letters"}
+{"pairID": "5253", "promptID": "1751", "sentence1": "印第安纳波利斯是真正让演员为群众工作的最佳场所之一", "sentence2": "如果你在电影和戏剧行业工作，那么在印第安纳波利斯就很难找到工作，因为它主要是一个科技城。", "label": "contradiction", "genre": "letters"}
+{"pairID": "5293", "promptID": "1765", "sentence1": "作为一个五十年代成长的孩子，我最开心的回忆之一就是参加全民剧院的制作。", "sentence2": "我讨厌作为一个小孩去看剧院表演，这就是为什么我成为了一名科学家。", "label": "contradiction", "genre": "letters"}
+{"pairID": "5294", "promptID": "1765", "sentence1": "作为一个五十年代成长的孩子，我最开心的回忆之一就是参加全民剧院的制作。", "sentence2": "我在小时候喜欢去剧院。", "label": "entailment", "genre": "letters"}
+{"pairID": "5295", "promptID": "1765", "sentence1": "作为一个五十年代成长的孩子，我最开心的回忆之一就是参加全民剧院的制作。", "sentence2": "我最喜爱的Civic剧场制作是“美女与野兽”。", "label": "neutral", "genre": "letters"}
+{"pairID": "5299", "promptID": "1767", "sentence1": "在本季最后一次筹款活动中，您的回应非常重要。", "sentence2": "这是我们本季的最后一次捐款活动，所以我们需要您的帮忙！", "label": "entailment", "genre": "letters"}
+{"pairID": "53", "promptID": "18", "sentence1": "我的桌子上有一些现金流的推算，嗯，呃，是这个，这个Cutty，这是客户的名字。", "sentence2": "有个客户叫卡提。", "label": "entailment", "genre": "facetoface"}
+{"pairID": "5300", "promptID": "1767", "sentence1": "在本季最后一次筹款活动中，您的回应非常重要。", "sentence2": "我们今年还有两次筹款活动。", "label": "contradiction", "genre": "letters"}
+{"pairID": "5301", "promptID": "1767", "sentence1": "在本季最后一次筹款活动中，您的回应非常重要。", "sentence2": "我们需要另外的$100,000来制定本季度的筹款额度。", "label": "neutral", "genre": "letters"}
+{"pairID": "5332", "promptID": "1778", "sentence1": "我们邀请您通过赞助美国印第安孩子或加入会员圈来支持我们的社区教育项目，从而参与“孩子的未来”项目。", "sentence2": "如果你选择赞助一名美洲印第安孩子，那么你将不会被允许加入 Futures for Children 组织。", "label": "contradiction", "genre": "letters"}
+{"pairID": "5333", "promptID": "1778", "sentence1": "我们邀请您通过赞助美国印第安孩子或加入会员圈来支持我们的社区教育项目，从而参与“孩子的未来”项目。", "sentence2": "如果您赞助美国印第安小孩，您将参加未来儿童游戏。", "label": "entailment", "genre": "letters"}
+{"pairID": "5334", "promptID": "1778", "sentence1": "我们邀请您通过赞助美国印第安孩子或加入会员圈来支持我们的社区教育项目，从而参与“孩子的未来”项目。", "sentence2": "您可以选择赞助一名美国印第安孩子，并将他们送到学校，从而参与未来。", "label": "neutral", "genre": "letters"}
+{"pairID": "54", "promptID": "18", "sentence1": "我的桌子上有一些现金流的推算，嗯，呃，是这个，这个Cutty，这是客户的名字。", "sentence2": "我们没有叫 Cutty 的客户。", "label": "contradiction", "genre": "facetoface"}
+{"pairID": "5407", "promptID": "1803", "sentence1": "但是法学院之间抢夺聪明学生的竞争也很激烈", "sentence2": "法学院不管学生的素质，他们只想要钱。", "label": "contradiction", "genre": "letters"}
+{"pairID": "5408", "promptID": "1803", "sentence1": "但是法学院之间抢夺聪明学生的竞争也很激烈", "sentence2": "法学院要GPA超过3.9的学生。", "label": "neutral", "genre": "letters"}
+{"pairID": "5409", "promptID": "1803", "sentence1": "但是法学院之间抢夺聪明学生的竞争也很激烈", "sentence2": "法律学校想要最好的学生。", "label": "entailment", "genre": "letters"}
+{"pairID": "5428", "promptID": "1810", "sentence1": "感谢您为此次活动捐款包含或超过100美元，请您和嘉宾于2000年3月23日星期四下午5:30至8:00在Herron Hall参加特别招待会。", "sentence2": "前台将供应美食和香槟。", "label": "neutral", "genre": "letters"}
+{"pairID": "5429", "promptID": "1810", "sentence1": "感谢您为此次活动捐款包含或超过100美元，请您和嘉宾于2000年3月23日星期四下午5:30至8:00在Herron Hall参加特别招待会。", "sentence2": "如果您向该活动捐赠100美元或以上，您和一位客人将被邀请参加特别招待会。", "label": "entailment", "genre": "letters"}
+{"pairID": "5430", "promptID": "1810", "sentence1": "感谢您为此次活动捐款包含或超过100美元，请您和嘉宾于2000年3月23日星期四下午5:30至8:00在Herron Hall参加特别招待会。", "sentence2": "您必须捐赠至少$10,000才能被邀请参加招待会。", "label": "contradiction", "genre": "letters"}
+{"pairID": "5446", "promptID": "1816", "sentence1": "对于IUPUI大学图书馆来说，能够满足您期望的收藏、访问和服务，需要大学内部以及整个社区、州和国家的朋友和合作伙伴。", "sentence2": "IUPUI没有任何志愿者资助或帮助。", "label": "contradiction", "genre": "letters"}
+{"pairID": "5447", "promptID": "1816", "sentence1": "对于IUPUI大学图书馆来说，能够满足您期望的收藏、访问和服务，需要大学内部以及整个社区、州和国家的朋友和合作伙伴。", "sentence2": "印第安纳大学-普渡大学印第安纳波利斯分校图书馆需要帮助。", "label": "entailment", "genre": "letters"}
+{"pairID": "5448", "promptID": "1816", "sentence1": "对于IUPUI大学图书馆来说，能够满足您期望的收藏、访问和服务，需要大学内部以及整个社区、州和国家的朋友和合作伙伴。", "sentence2": "IUPUI需要20位个人捐赠者。", "label": "neutral", "genre": "letters"}
+{"pairID": "547", "promptID": "183", "sentence1": "我马上开始了，呃，从那个地方的另外两个家伙那里接受训练。", "sentence2": "我从来没有接受过训练，所以当我独自行走的时候我就明白了。", "label": "contradiction", "genre": "facetoface"}
+{"pairID": "548", "promptID": "183", "sentence1": "我马上开始了，呃，从那个地方的另外两个家伙那里接受训练。", "sentence2": "两个家伙训练我在那家商店工作。", "label": "neutral", "genre": "facetoface"}
+{"pairID": "549", "promptID": "183", "sentence1": "我马上开始了，呃，从那个地方的另外两个家伙那里接受训练。", "sentence2": "两个人训练我。", "label": "entailment", "genre": "facetoface"}
+{"pairID": "5515", "promptID": "1839", "sentence1": "桂冠象征着胜利，橄榄枝象征着和平，地毯的边缘用阿坎瑟斯叶装饰。", "sentence2": "除了金鱼和蛇之外再也没有别的东西在地毯的边缘上了。", "label": "contradiction", "genre": "letters"}
+{"pairID": "5516", "promptID": "1839", "sentence1": "桂冠象征着胜利，橄榄枝象征着和平，地毯的边缘用阿坎瑟斯叶装饰。", "sentence2": "月桂花环、橄榄枝和老鼠叶在地毯的边缘上。", "label": "entailment", "genre": "letters"}
+{"pairID": "5517", "promptID": "1839", "sentence1": "桂冠象征着胜利，橄榄枝象征着和平，地毯的边缘用阿坎瑟斯叶装饰。", "sentence2": "地毯是米色的。", "label": "neutral", "genre": "letters"}
+{"pairID": "5521", "promptID": "1841", "sentence1": "十一月，我们寄信给你分享了一个关于男孩和女孩的故事。女孩俱乐部，是一个为我们社区的儿童和青少年打造的美好的，积极的场所。", "sentence2": "去年我们没有发出任何信件。", "label": "contradiction", "genre": "letters"}
+{"pairID": "5522", "promptID": "1841", "sentence1": "十一月，我们寄信给你分享了一个关于男孩和女孩的故事。女孩俱乐部，是一个为我们社区的儿童和青少年打造的美好的，积极的场所。", "sentence2": "我们在十一月发出信件。", "label": "entailment", "genre": "letters"}
+{"pairID": "5523", "promptID": "1841", "sentence1": "十一月，我们寄信给你分享了一个关于男孩和女孩的故事。女孩俱乐部，是一个为我们社区的儿童和青少年打造的美好的，积极的场所。", "sentence2": "我们寄信以纪念感恩节。", "label": "neutral", "genre": "letters"}
+{"pairID": "5551", "promptID": "1851", "sentence1": "这组捐助者将直接帮助校长满足教师、学生以及工作人员的当前需求。", "sentence2": "校长会得到帮助来满足教师的需求。", "label": "entailment", "genre": "letters"}
+{"pairID": "5552", "promptID": "1851", "sentence1": "这组捐助者将直接帮助校长满足教师、学生以及工作人员的当前需求。", "sentence2": "捐助者小组将有一位代表，他将会见总理。", "label": "neutral", "genre": "letters"}
+{"pairID": "5553", "promptID": "1851", "sentence1": "这组捐助者将直接帮助校长满足教师、学生以及工作人员的当前需求。", "sentence2": "捐助团队将帮助总理为他的家人购买新的私人飞机。", "label": "contradiction", "genre": "letters"}
+{"pairID": "556", "promptID": "186", "sentence1": "如果就差了一点儿，你就得调整下适应校准器本身。", "sentence2": "这个调节器一文不值。", "label": "contradiction", "genre": "facetoface"}
+{"pairID": "5569", "promptID": "1857", "sentence1": "你已经理解讲故事，诗歌，歌曲和戏剧在培育同感，同情心和想象力方面的重要性。", "sentence2": "艺术对于促进共鸣、恻隐之心和利用自己的想象力非常重要。", "label": "neutral", "genre": "letters"}
+{"pairID": "557", "promptID": "186", "sentence1": "如果就差了一点儿，你就得调整下适应校准器本身。", "sentence2": "监管机构将改变你工作上所有的压力。", "label": "neutral", "genre": "facetoface"}
+{"pairID": "5570", "promptID": "1857", "sentence1": "你已经理解讲故事，诗歌，歌曲和戏剧在培育同感，同情心和想象力方面的重要性。", "sentence2": "讲故事、诗歌、歌曲和戏剧对于促进友善、同情和运用想象力都很重要。", "label": "entailment", "genre": "letters"}
+{"pairID": "5571", "promptID": "1857", "sentence1": "你已经理解讲故事，诗歌，歌曲和戏剧在培育同感，同情心和想象力方面的重要性。", "sentence2": "讲故事、诗歌、歌曲和戏剧都不重要，而且在促进同理心、慈爱和想象力方面绝对无用。", "label": "contradiction", "genre": "letters"}
+{"pairID": "558", "promptID": "186", "sentence1": "如果就差了一点儿，你就得调整下适应校准器本身。", "sentence2": "你必须修改调节器。", "label": "entailment", "genre": "facetoface"}
+{"pairID": "5584", "promptID": "1862", "sentence1": "我们也很希望你能享受和他们说话。但是，你可以把你的礼物放在今天的回信里，这样可以省下IR注册费。", "sentence2": "可以通过邮件发送你的礼物。", "label": "entailment", "genre": "letters"}
+{"pairID": "5585", "promptID": "1862", "sentence1": "我们也很希望你能享受和他们说话。但是，你可以把你的礼物放在今天的回信里，这样可以省下IR注册费。", "sentence2": "通过邮件发送您的礼物将节省IRT 500美元。", "label": "neutral", "genre": "letters"}
+{"pairID": "5586", "promptID": "1862", "sentence1": "我们也很希望你能享受和他们说话。但是，你可以把你的礼物放在今天的回信里，这样可以省下IR注册费。", "sentence2": "你只能通过电汇捐款。", "label": "contradiction", "genre": "letters"}
+{"pairID": "562", "promptID": "188", "sentence1": "她甚至忘了婚礼仪式，她甚至不知道她结婚了，真的——。", "sentence2": "她不明白，尽管他从来没见过这个家伙，却永远无法摆脱他了。", "label": "neutral", "genre": "facetoface"}
+{"pairID": "5626", "promptID": "1876", "sentence1": "我们教育美国人关于慈善事业的重要性，我们培养新一代知情和忠诚的领导者至关重要。", "sentence2": "慈善事业并不重要，不应该教任何人做慈善。", "label": "contradiction", "genre": "letters"}
+{"pairID": "5627", "promptID": "1876", "sentence1": "我们教育美国人关于慈善事业的重要性，我们培养新一代知情和忠诚的领导者至关重要。", "sentence2": "我们应该教导美国人来了解慈善事业的重要性。", "label": "entailment", "genre": "letters"}
+{"pairID": "5628", "promptID": "1876", "sentence1": "我们教育美国人关于慈善事业的重要性，我们培养新一代知情和忠诚的领导者至关重要。", "sentence2": "我们应该利用公立学校教导美国人慈善事业的重要性。", "label": "neutral", "genre": "letters"}
+{"pairID": "563", "promptID": "188", "sentence1": "她甚至忘了婚礼仪式，她甚至不知道她结婚了，真的——。", "sentence2": "她不明白发生了什么事情。", "label": "entailment", "genre": "facetoface"}
+{"pairID": "564", "promptID": "188", "sentence1": "她甚至忘了婚礼仪式，她甚至不知道她结婚了，真的——。", "sentence2": "她知道她在干什么。", "label": "contradiction", "genre": "facetoface"}
+{"pairID": "568", "promptID": "190", "sentence1": "并且好像她正在拒绝自己的身份，在某些方面，通过，你知道，她对待其他孙子的方式，你知道的。", "sentence2": "她对待每个人都一样。", "label": "contradiction", "genre": "facetoface"}
+{"pairID": "5680", "promptID": "1894", "sentence1": "不幸的是，我们对慈善事业重要性的看法并不是所有美国人都认同的。", "sentence2": "每个美国人都将20％的收入用于非营利组织。", "label": "contradiction", "genre": "letters"}
+{"pairID": "5681", "promptID": "1894", "sentence1": "不幸的是，我们对慈善事业重要性的看法并不是所有美国人都认同的。", "sentence2": "并不是所有的美国人都认为支持教会很重要。", "label": "neutral", "genre": "letters"}
+{"pairID": "5682", "promptID": "1894", "sentence1": "不幸的是，我们对慈善事业重要性的看法并不是所有美国人都认同的。", "sentence2": "并非所有的美国人都认为你应该捐钱。", "label": "entailment", "genre": "letters"}
+{"pairID": "5686", "promptID": "1896", "sentence1": "作为Nussbaum会员，您帮助我们拯救濒临灭绝的动物以及他们的家园。", "sentence2": "濒临灭绝的动物受到Nussbaum会员的帮助。", "label": "entailment", "genre": "letters"}
+{"pairID": "5687", "promptID": "1896", "sentence1": "作为Nussbaum会员，您帮助我们拯救濒临灭绝的动物以及他们的家园。", "sentence2": "Nussbaum成员对拯救濒危动物没有影响。", "label": "contradiction", "genre": "letters"}
+{"pairID": "5688", "promptID": "1896", "sentence1": "作为Nussbaum会员，您帮助我们拯救濒临灭绝的动物以及他们的家园。", "sentence2": "Nussbaum成员帮助的一些濒危动物包括了树蛙。", "label": "neutral", "genre": "letters"}
+{"pairID": "569", "promptID": "190", "sentence1": "并且好像她正在拒绝自己的身份，在某些方面，通过，你知道，她对待其他孙子的方式，你知道的。", "sentence2": "她以不同的方式对待其他孙子女。", "label": "entailment", "genre": "facetoface"}
+{"pairID": "570", "promptID": "190", "sentence1": "并且好像她正在拒绝自己的身份，在某些方面，通过，你知道，她对待其他孙子的方式，你知道的。", "sentence2": "她对待其他孙子的方式不同，因为他们是黑人。", "label": "neutral", "genre": "facetoface"}
+{"pairID": "5788", "promptID": "1930", "sentence1": "作为国家国际访问者理事会、南非实习计划和中国医疗实习机构的当地主办机构，该中心于1999年迎接了超过100位来自印第安纳州中部的客人。", "sentence2": "该中心表示没有人能够拜访。", "label": "contradiction", "genre": "letters"}
+{"pairID": "5789", "promptID": "1930", "sentence1": "作为国家国际访问者理事会、南非实习计划和中国医疗实习机构的当地主办机构，该中心于1999年迎接了超过100位来自印第安纳州中部的客人。", "sentence2": "该中心很高兴在七月迎接100名南非大学生。", "label": "neutral", "genre": "letters"}
+{"pairID": "5790", "promptID": "1930", "sentence1": "作为国家国际访问者理事会、南非实习计划和中国医疗实习机构的当地主办机构，该中心于1999年迎接了超过100位来自印第安纳州中部的客人。", "sentence2": "该中心很高兴有这么多客人来到印第安纳州。", "label": "entailment", "genre": "letters"}
+{"pairID": "5797", "promptID": "1933", "sentence1": "IMA的发展委员会将匹配1998年12月31日之前收到的所有认捐，一美元是一美元。", "sentence2": "你在1998年底之前进行的所有捐赠，IMA都将捐赠同等数量。", "label": "entailment", "genre": "letters"}
+{"pairID": "5798", "promptID": "1933", "sentence1": "IMA的发展委员会将匹配1998年12月31日之前收到的所有认捐，一美元是一美元。", "sentence2": "IMA将在1998年12月25日停止相应的承诺。", "label": "contradiction", "genre": "letters"}
+{"pairID": "5799", "promptID": "1933", "sentence1": "IMA的发展委员会将匹配1998年12月31日之前收到的所有认捐，一美元是一美元。", "sentence2": "到目前为止，国际管理会计师协会发展委员会已经配对10000美元的捐款", "label": "neutral", "genre": "letters"}
+{"pairID": "5863", "promptID": "1955", "sentence1": "今年的校友午餐会定于1991年10月23日在田纳西州纳什维尔AMRA年会期间举行。", "sentence2": "AMRA年会每年在纳什维尔召开。", "label": "neutral", "genre": "letters"}
+{"pairID": "5864", "promptID": "1955", "sentence1": "今年的校友午餐会定于1991年10月23日在田纳西州纳什维尔AMRA年会期间举行。", "sentence2": "AMRA年会于1991年在纳什维尔举行。", "label": "entailment", "genre": "letters"}
+{"pairID": "5865", "promptID": "1955", "sentence1": "今年的校友午餐会定于1991年10月23日在田纳西州纳什维尔AMRA年会期间举行。", "sentence2": "AMRA年会于1991年在德克萨斯州举行。", "label": "contradiction", "genre": "letters"}
+{"pairID": "5881", "promptID": "1961", "sentence1": "我们可能没有我们想要的所有东西，也可能没有看到别人拥有的东西，但她确保我们有必要的东西。", "sentence2": "我们拥有我们可以梦想的一切。", "label": "contradiction", "genre": "letters"}
+{"pairID": "5882", "promptID": "1961", "sentence1": "我们可能没有我们想要的所有东西，也可能没有看到别人拥有的东西，但她确保我们有必要的东西。", "sentence2": "我们拥有我们真正需要的一切。", "label": "entailment", "genre": "letters"}
+{"pairID": "5883", "promptID": "1961", "sentence1": "我们可能没有我们想要的所有东西，也可能没有看到别人拥有的东西，但她确保我们有必要的东西。", "sentence2": "我们有食物和住所，但没有别的，真的。", "label": "neutral", "genre": "letters"}
+{"pairID": "5947", "promptID": "1983", "sentence1": "缕缕白云散落在清澈湛蓝的天空中。", "sentence2": "天空清澈湛蓝，四处散落着云。", "label": "entailment", "genre": "letters"}
+{"pairID": "5948", "promptID": "1983", "sentence1": "缕缕白云散落在清澈湛蓝的天空中。", "sentence2": "天空清澈湛蓝，没有一丝云彩。", "label": "contradiction", "genre": "letters"}
+{"pairID": "5949", "promptID": "1983", "sentence1": "缕缕白云散落在清澈湛蓝的天空中。", "sentence2": "太阳藏在一个像兔子的云的后面", "label": "neutral", "genre": "letters"}
+{"pairID": "5977", "promptID": "1993", "sentence1": "印第安纳大学麦肯尼法学院的毕业生都具备扎实的律师技能，接受过良好的法律教育。", "sentence2": "IU法学院有一千个学生", "label": "neutral", "genre": "letters"}
+{"pairID": "5978", "promptID": "1993", "sentence1": "印第安纳大学麦肯尼法学院的毕业生都具备扎实的律师技能，接受过良好的法律教育。", "sentence2": "印第安纳大学法学院教授未来的律师。", "label": "entailment", "genre": "letters"}
+{"pairID": "5979", "promptID": "1993", "sentence1": "印第安纳大学麦肯尼法学院的毕业生都具备扎实的律师技能，接受过良好的法律教育。", "sentence2": "IU 法学院很早之前就关闭了。", "label": "contradiction", "genre": "letters"}
+{"pairID": "598", "promptID": "200", "sentence1": "我真的吃得很快，非常快，然后她进来帮我一起吃。", "sentence2": "我在不到两分钟的时间内吃了披萨。", "label": "neutral", "genre": "facetoface"}
+{"pairID": "5983", "promptID": "1995", "sentence1": "在本财年和下一个财年，法学院必须吸纳国家减少拨款和医疗费用增加共计超过40万美元。", "sentence2": "法学院必须处理预算削减问题。", "label": "entailment", "genre": "letters"}
+{"pairID": "5984", "promptID": "1995", "sentence1": "在本财年和下一个财年，法学院必须吸纳国家减少拨款和医疗费用增加共计超过40万美元。", "sentence2": "法学院会获得比平常多100万美元。", "label": "contradiction", "genre": "letters"}
+{"pairID": "5985", "promptID": "1995", "sentence1": "在本财年和下一个财年，法学院必须吸纳国家减少拨款和医疗费用增加共计超过40万美元。", "sentence2": "法学院是第一个面临预算削减的项目。", "label": "neutral", "genre": "letters"}
+{"pairID": "5989", "promptID": "1997", "sentence1": "但是仍有更多的人需要我们帮助。", "sentence2": "有 10,000 人仍需要我们的帮助。", "label": "neutral", "genre": "letters"}
+{"pairID": "599", "promptID": "200", "sentence1": "我真的吃得很快，非常快，然后她进来帮我一起吃。", "sentence2": "我吃得很慢，所以我不会生病。", "label": "contradiction", "genre": "facetoface"}
+{"pairID": "5990", "promptID": "1997", "sentence1": "但是仍有更多的人需要我们帮助。", "sentence2": "没有人需要我们的帮助。", "label": "contradiction", "genre": "letters"}
+{"pairID": "5991", "promptID": "1997", "sentence1": "但是仍有更多的人需要我们帮助。", "sentence2": "更多人需要我们的帮助。", "label": "entailment", "genre": "letters"}
+{"pairID": "600", "promptID": "200", "sentence1": "我真的吃得很快，非常快，然后她进来帮我一起吃。", "sentence2": "我吞下了食物。", "label": "entailment", "genre": "facetoface"}
+{"pairID": "6019", "promptID": "2007", "sentence1": "当复仇天使井田塔贝尔开始撕裂他在麦克卢尔的肉体时, 洛克菲勒陷入了这种痛苦的付出。", "sentence2": "洛克菲勒为癌症研究而捐款。", "label": "neutral", "genre": "slate"}
+{"pairID": "6020", "promptID": "2007", "sentence1": "当复仇天使井田塔贝尔开始撕裂他在麦克卢尔的肉体时, 洛克菲勒陷入了这种痛苦的付出。", "sentence2": "洛克菲勒捐款。", "label": "entailment", "genre": "slate"}
+{"pairID": "6021", "promptID": "2007", "sentence1": "当复仇天使井田塔贝尔开始撕裂他在麦克卢尔的肉体时, 洛克菲勒陷入了这种痛苦的付出。", "sentence2": "洛克菲勒很小气。", "label": "contradiction", "genre": "slate"}
+{"pairID": "6028", "promptID": "2010", "sentence1": "最近，在纽约的一宗贸易案件中，克雷曼发现自己处于种族偏见指控的另一端。", "sentence2": "克雷曼在加州提出了种族歧视的指控。", "label": "contradiction", "genre": "slate"}
+{"pairID": "6029", "promptID": "2010", "sentence1": "最近，在纽约的一宗贸易案件中，克雷曼发现自己处于种族偏见指控的另一端。", "sentence2": "Klayman没有料到会受到种族偏见的指控。", "label": "neutral", "genre": "slate"}
+{"pairID": "6030", "promptID": "2010", "sentence1": "最近，在纽约的一宗贸易案件中，克雷曼发现自己处于种族偏见指控的另一端。", "sentence2": "有关于Klayman的种族偏见的指控。", "label": "entailment", "genre": "slate"}
+{"pairID": "6088", "promptID": "2030", "sentence1": "投诉包括行李问题，恶劣的空乘人员，神秘地取消航班，账单暴行。", "sentence2": "有10人丢失了行李。", "label": "neutral", "genre": "slate"}
+{"pairID": "6089", "promptID": "2030", "sentence1": "投诉包括行李问题，恶劣的空乘人员，神秘地取消航班，账单暴行。", "sentence2": "人们抱怨行李。", "label": "entailment", "genre": "slate"}
+{"pairID": "6090", "promptID": "2030", "sentence1": "投诉包括行李问题，恶劣的空乘人员，神秘地取消航班，账单暴行。", "sentence2": "根本没有投诉。", "label": "contradiction", "genre": "slate"}
+{"pairID": "6118", "promptID": "2040", "sentence1": "由凯文·拉马克(Kevin Lamarque) /路透社(Reuters)拍摄的比尔·克林顿(Bill Clinton)在《石板》(Slate)上的照片。", "sentence2": "凯文·拉马克拍摄了许多比尔·克林顿的照片，其中包括一张在“石板目录”中的照片。", "label": "neutral", "genre": "slate"}
+{"pairID": "6119", "promptID": "2040", "sentence1": "由凯文·拉马克(Kevin Lamarque) /路透社(Reuters)拍摄的比尔·克林顿(Bill Clinton)在《石板》(Slate)上的照片。", "sentence2": "由Ralph Emerson/AP News提供的Bill Clinton在的名利场目录中的照片。", "label": "contradiction", "genre": "slate"}
+{"pairID": "6120", "promptID": "2040", "sentence1": "由凯文·拉马克(Kevin Lamarque) /路透社(Reuters)拍摄的比尔·克林顿(Bill Clinton)在《石板》(Slate)上的照片。", "sentence2": "石板上的目录包括克林顿总统的照片。", "label": "entailment", "genre": "slate"}
+{"pairID": "6130", "promptID": "2044", "sentence1": "自始至终，莫里斯坚持认为他所做的事非常高尚。", "sentence2": "莫里斯说他有不好的动机。", "label": "contradiction", "genre": "slate"}
+{"pairID": "6131", "promptID": "2044", "sentence1": "自始至终，莫里斯坚持认为他所做的事非常高尚。", "sentence2": "莫里斯说，他这样做是为了帮助经济。", "label": "neutral", "genre": "slate"}
+{"pairID": "6132", "promptID": "2044", "sentence1": "自始至终，莫里斯坚持认为他所做的事非常高尚。", "sentence2": "Morris说他做了好事。", "label": "entailment", "genre": "slate"}
+{"pairID": "6184", "promptID": "2062", "sentence1": "这里的一些概念说明了他们在实验和实际应用上的成功", "sentence2": "他们当中还没人取得成功。", "label": "contradiction", "genre": "slate"}
+{"pairID": "6185", "promptID": "2062", "sentence1": "这里的一些概念说明了他们在实验和实际应用上的成功", "sentence2": "其中一些在考试期间取得了成功。", "label": "neutral", "genre": "slate"}
+{"pairID": "6186", "promptID": "2062", "sentence1": "这里的一些概念说明了他们在实验和实际应用上的成功", "sentence2": "他们中的一些人已经成功了。", "label": "entailment", "genre": "slate"}
+{"pairID": "6232", "promptID": "2078", "sentence1": "Leisure  Modern  medicine and hygiene学说已经解决了过去占据我们免疫系统的大部分问题。", "sentence2": "人类是唯一没有免疫系统的生物。", "label": "contradiction", "genre": "slate"}
+{"pairID": "6233", "promptID": "2078", "sentence1": "Leisure  Modern  medicine and hygiene学说已经解决了过去占据我们免疫系统的大部分问题。", "sentence2": "由于卫生条件改善，近年来患病的人越来越少。", "label": "neutral", "genre": "slate"}
+{"pairID": "6234", "promptID": "2078", "sentence1": "Leisure  Modern  medicine and hygiene学说已经解决了过去占据我们免疫系统的大部分问题。", "sentence2": "以前我们的免疫系统一直很忙。", "label": "entailment", "genre": "slate"}
+{"pairID": "6274", "promptID": "2092", "sentence1": "为何达成一致的解决方案就是正确的解决方案？", "sentence2": "很明显，一贯的解决方案是错误的。", "label": "contradiction", "genre": "slate"}
+{"pairID": "6275", "promptID": "2092", "sentence1": "为何达成一致的解决方案就是正确的解决方案？", "sentence2": "在废物清除方面，为什么一致的做法才是对的？", "label": "neutral", "genre": "slate"}
+{"pairID": "6276", "promptID": "2092", "sentence1": "为何达成一致的解决方案就是正确的解决方案？", "sentence2": "为什么正确的解决方案恰好是最一致的？", "label": "entailment", "genre": "slate"}
+{"pairID": "6295", "promptID": "2099", "sentence1": "沙利文引用了平等对待的口号，好像它是终结争论的利器。", "sentence2": "沙利文对平等待遇一无所知。", "label": "contradiction", "genre": "slate"}
+{"pairID": "6296", "promptID": "2099", "sentence1": "沙利文引用了平等对待的口号，好像它是终结争论的利器。", "sentence2": "沙利文相信，平等待遇的口号将结束这一争论。", "label": "entailment", "genre": "slate"}
+{"pairID": "6297", "promptID": "2099", "sentence1": "沙利文引用了平等对待的口号，好像它是终结争论的利器。", "sentence2": "Sullivan在意识到自己失去了讨论的论点后，使用了平等待遇的口头禅。", "label": "neutral", "genre": "slate"}
+{"pairID": "6319", "promptID": "2107", "sentence1": "新闻周刊揭露了职业摔跤行业能让粉丝们对它的兴趣维持多久。", "sentence2": "《新闻周刊》揭露了职业摔跤让球迷们感兴趣的非法行为。", "label": "neutral", "genre": "slate"}
+{"pairID": "6320", "promptID": "2107", "sentence1": "新闻周刊揭露了职业摔跤行业能让粉丝们对它的兴趣维持多久。", "sentence2": "《新闻周刊》曝光了职业摔跤行业的粉丝承诺。", "label": "entailment", "genre": "slate"}
+{"pairID": "6321", "promptID": "2107", "sentence1": "新闻周刊揭露了职业摔跤行业能让粉丝们对它的兴趣维持多久。", "sentence2": "时代杂志曝光了职业摔跤幕后的暴力。", "label": "contradiction", "genre": "slate"}
+{"pairID": "6334", "promptID": "2112", "sentence1": "寻找艾米莉·狄金森后来的诗歌，有关这首诗我想了解的一切，都在微软上找到了。", "sentence2": "Dickenson是写小说的。", "label": "contradiction", "genre": "slate"}
+{"pairID": "6335", "promptID": "2112", "sentence1": "寻找艾米莉·狄金森后来的诗歌，有关这首诗我想了解的一切，都在微软上找到了。", "sentence2": "迪肯森写了关于爱情的诗。", "label": "neutral", "genre": "slate"}
+{"pairID": "6336", "promptID": "2112", "sentence1": "寻找艾米莉·狄金森后来的诗歌，有关这首诗我想了解的一切，都在微软上找到了。", "sentence2": "迪金森写过诗。", "label": "entailment", "genre": "slate"}
+{"pairID": "634", "promptID": "212", "sentence1": "而且，呃，如果它飞升而且不停飞升的话，就会“嗖”地飞过去，好像会把你的脑袋扯下来一样。", "sentence2": "如果电力激增, 周围的人都很危险。", "label": "neutral", "genre": "facetoface"}
+{"pairID": "6349", "promptID": "2117", "sentence1": "值得担忧的是健康维护组织很难在长时间内控制成本。", "sentence2": "每个人都感谢卫生维护组织将能够长期控制成本。", "label": "contradiction", "genre": "slate"}
+{"pairID": "635", "promptID": "212", "sentence1": "而且，呃，如果它飞升而且不停飞升的话，就会“嗖”地飞过去，好像会把你的脑袋扯下来一样。", "sentence2": "如果有浪涌，就会有伴随浪当月的噪音。", "label": "entailment", "genre": "facetoface"}
+{"pairID": "6350", "promptID": "2117", "sentence1": "值得担忧的是健康维护组织很难在长时间内控制成本。", "sentence2": "健康维护组织完全有能力在短期内控制成本。", "label": "neutral", "genre": "slate"}
+{"pairID": "6351", "promptID": "2117", "sentence1": "值得担忧的是健康维护组织很难在长时间内控制成本。", "sentence2": "长期而言，健康维护组织可能无法控制成本。", "label": "entailment", "genre": "slate"}
+{"pairID": "636", "promptID": "212", "sentence1": "而且，呃，如果它飞升而且不停飞升的话，就会“嗖”地飞过去，好像会把你的脑袋扯下来一样。", "sentence2": "它只会激增一次。", "label": "contradiction", "genre": "facetoface"}
+{"pairID": "637", "promptID": "213", "sentence1": "他是一个牧师的儿子，因而有很多的财产，他们有很好的社会关系，非常受尊重。", "sentence2": "他的父亲是一名路德教牧师。", "label": "neutral", "genre": "facetoface"}
+{"pairID": "638", "promptID": "213", "sentence1": "他是一个牧师的儿子，因而有很多的财产，他们有很好的社会关系，非常受尊重。", "sentence2": "他的父亲是一个从未去过教堂的囚犯。", "label": "contradiction", "genre": "facetoface"}
+{"pairID": "639", "promptID": "213", "sentence1": "他是一个牧师的儿子，因而有很多的财产，他们有很好的社会关系，非常受尊重。", "sentence2": "他的父亲是牧师。", "label": "entailment", "genre": "facetoface"}
+{"pairID": "64", "promptID": "22", "sentence1": "但他知道，在很多方面，就像种植园主的儿子一样，他的父亲有很多财产。", "sentence2": "他爸爸一生中从未拥有过任何东西。", "label": "contradiction", "genre": "facetoface"}
+{"pairID": "6436", "promptID": "2146", "sentence1": "直到前几天前，Bradley 一直反对乙醇补贴，这是不公平的。", "sentence2": "布拉德利喝了酒。", "label": "neutral", "genre": "slate"}
+{"pairID": "6437", "promptID": "2146", "sentence1": "直到前几天前，Bradley 一直反对乙醇补贴，这是不公平的。", "sentence2": "布莱德利反对补贴。", "label": "entailment", "genre": "slate"}
+{"pairID": "6438", "promptID": "2146", "sentence1": "直到前几天前，Bradley 一直反对乙醇补贴，这是不公平的。", "sentence2": "布拉德利支持补贴。", "label": "contradiction", "genre": "slate"}
+{"pairID": "6442", "promptID": "2148", "sentence1": "今天的问题让我想起了我唯一一次去广播城音乐厅的圣诞庆典, 其中, 他们有“活的诞生”的表演。", "sentence2": "我12岁时去看了《基督诞生》(Living Nativity)。", "label": "neutral", "genre": "slate"}
+{"pairID": "6443", "promptID": "2148", "sentence1": "今天的问题让我想起了我唯一一次去广播城音乐厅的圣诞庆典, 其中, 他们有“活的诞生”的表演。", "sentence2": "我参加圣诞盛会，看看耶稣诞生。", "label": "entailment", "genre": "slate"}
+{"pairID": "6444", "promptID": "2148", "sentence1": "今天的问题让我想起了我唯一一次去广播城音乐厅的圣诞庆典, 其中, 他们有“活的诞生”的表演。", "sentence2": "我从来没去过无线电城音乐厅。", "label": "contradiction", "genre": "slate"}
+{"pairID": "6466", "promptID": "2156", "sentence1": "别人是回答这个问题，但Keyes是塞满了这个问题。", "sentence2": "凯恩斯并没有回答这个问题", "label": "contradiction", "genre": "slate"}
+{"pairID": "6467", "promptID": "2156", "sentence1": "别人是回答这个问题，但Keyes是塞满了这个问题。", "sentence2": "凯斯比其他人提供了更多的信息。", "label": "neutral", "genre": "slate"}
+{"pairID": "6468", "promptID": "2156", "sentence1": "别人是回答这个问题，但Keyes是塞满了这个问题。", "sentence2": "Keyes装满了问题，虽然其他人已经回答了它。", "label": "entailment", "genre": "slate"}
+{"pairID": "65", "promptID": "22", "sentence1": "但他知道，在很多方面，就像种植园主的儿子一样，他的父亲有很多财产。", "sentence2": "他的父亲拥有2000英亩的农田。", "label": "neutral", "genre": "facetoface"}
+{"pairID": "6526", "promptID": "2176", "sentence1": "军队传统无情的寻找替罪羊的方法究竟怎么了?", "sentence2": "军事传统的变化是显而易见的，因为越来越少的人被拿来当作解决纪律和指挥问题的替罪羊。", "label": "neutral", "genre": "slate"}
+{"pairID": "6527", "promptID": "2176", "sentence1": "军队传统无情的寻找替罪羊的方法究竟怎么了?", "sentence2": "军队有着找替罪羊的历史。", "label": "entailment", "genre": "slate"}
+{"pairID": "6528", "promptID": "2176", "sentence1": "军队传统无情的寻找替罪羊的方法究竟怎么了?", "sentence2": "过去没有军方使用替罪羊的证据。", "label": "contradiction", "genre": "slate"}
+{"pairID": "6556", "promptID": "2186", "sentence1": "当球落下时，一个巨大的标志被照亮，并且在每张2000年发现卡上传播。", "sentence2": "这个标志在时代广场上亮起来。", "label": "neutral", "genre": "slate"}
+{"pairID": "6557", "promptID": "2186", "sentence1": "当球落下时，一个巨大的标志被照亮，并且在每张2000年发现卡上传播。", "sentence2": "告示灯亮了。", "label": "entailment", "genre": "slate"}
+{"pairID": "6558", "promptID": "2186", "sentence1": "当球落下时，一个巨大的标志被照亮，并且在每张2000年发现卡上传播。", "sentence2": "这个标志保持着黑色。", "label": "contradiction", "genre": "slate"}
+{"pairID": "6583", "promptID": "2195", "sentence1": "或者考虑向国会通报秘密行动的问题。", "sentence2": "国会可以制止秘密行动。", "label": "neutral", "genre": "slate"}
+{"pairID": "6584", "promptID": "2195", "sentence1": "或者考虑向国会通报秘密行动的问题。", "sentence2": "国会不能通知秘密行动。", "label": "contradiction", "genre": "slate"}
+{"pairID": "6585", "promptID": "2195", "sentence1": "或者考虑向国会通报秘密行动的问题。", "sentence2": "国会可能会被告知秘密行动。", "label": "entailment", "genre": "slate"}
+{"pairID": "66", "promptID": "22", "sentence1": "但他知道，在很多方面，就像种植园主的儿子一样，他的父亲有很多财产。", "sentence2": "他的父亲拥有很多财产。", "label": "entailment", "genre": "facetoface"}
+{"pairID": "6601", "promptID": "2201", "sentence1": "不要理会道琼斯平均工业指数是否是衡量工业表现的行为", "sentence2": "道琼斯指数上扬，有钱人就会购入更多。", "label": "neutral", "genre": "slate"}
+{"pairID": "6602", "promptID": "2201", "sentence1": "不要理会道琼斯平均工业指数是否是衡量工业表现的行为", "sentence2": "道琼斯与经济没有关系。", "label": "contradiction", "genre": "slate"}
+{"pairID": "6603", "promptID": "2201", "sentence1": "不要理会道琼斯平均工业指数是否是衡量工业表现的行为", "sentence2": "道琼斯指出经济正在发生什么。", "label": "entailment", "genre": "slate"}
+{"pairID": "664", "promptID": "222", "sentence1": "当DOT取走他的财产时，我们搬到了康科德的一个更小、面积更小的地方，因为它是划了区域的，你不能拥有动物，所以这就是动物故事的结尾。", "sentence2": "我们在Concord的房子不允许动物。", "label": "entailment", "genre": "facetoface"}
+{"pairID": "665", "promptID": "222", "sentence1": "当DOT取走他的财产时，我们搬到了康科德的一个更小、面积更小的地方，因为它是划了区域的，你不能拥有动物，所以这就是动物故事的结尾。", "sentence2": "我们在康科德的房子有 3000 英亩面积和很多动物。", "label": "contradiction", "genre": "facetoface"}
+{"pairID": "666", "promptID": "222", "sentence1": "当DOT取走他的财产时，我们搬到了康科德的一个更小、面积更小的地方，因为它是划了区域的，你不能拥有动物，所以这就是动物故事的结尾。", "sentence2": "当我们搬到康科德时，我们卖掉了所有的动物。", "label": "neutral", "genre": "facetoface"}
+{"pairID": "6664", "promptID": "2222", "sentence1": "有时候，在文化中发生的事情会加强这种个人成熟或者衰败的过程（随你挑）。", "sentence2": "许多人视这一映射在当今文化中的个人进展为衰变，而不是成熟。", "label": "neutral", "genre": "slate"}
+{"pairID": "6665", "promptID": "2222", "sentence1": "有时候，在文化中发生的事情会加强这种个人成熟或者衰败的过程（随你挑）。", "sentence2": "如今这个文化中发生的任何事都不支持这一个人的进展——无论你选择怎么称呼这一进程。", "label": "contradiction", "genre": "slate"}
+{"pairID": "6666", "promptID": "2222", "sentence1": "有时候，在文化中发生的事情会加强这种个人成熟或者衰败的过程（随你挑）。", "sentence2": "无论你选择把此过程看作是个人的成熟还是个人的衰败，文化中发生的事似乎都在强化它。", "label": "entailment", "genre": "slate"}
+{"pairID": "6691", "promptID": "2231", "sentence1": "由于我不是从美国写信给你的，那是我平常所在的地方，所以请给我签名......", "sentence2": "我今天在加拿大，但我通常在美国。", "label": "neutral", "genre": "slate"}
+{"pairID": "6692", "promptID": "2231", "sentence1": "由于我不是从美国写信给你的，那是我平常所在的地方，所以请给我签名......", "sentence2": "我在美国为期两周的假期中写信给你。", "label": "contradiction", "genre": "slate"}
+{"pairID": "6693", "promptID": "2231", "sentence1": "由于我不是从美国写信给你的，那是我平常所在的地方，所以请给我签名......", "sentence2": "我通常在美国，但我现在不在那里给你写信。", "label": "entailment", "genre": "slate"}
+{"pairID": "6697", "promptID": "2233", "sentence1": "科学研究也忽略了关于大脑化学的简单事实。", "sentence2": "研究中没有考虑到关于大脑化学的简单事实。", "label": "entailment", "genre": "slate"}
+{"pairID": "6698", "promptID": "2233", "sentence1": "科学研究也忽略了关于大脑化学的简单事实。", "sentence2": "该研究考虑了有关脑化学的事实。", "label": "contradiction", "genre": "slate"}
+{"pairID": "6699", "promptID": "2233", "sentence1": "科学研究也忽略了关于大脑化学的简单事实。", "sentence2": "头脑化学作用的真相是明显的。", "label": "neutral", "genre": "slate"}
+{"pairID": "6703", "promptID": "2235", "sentence1": "看起来平庸有两种进化的好处", "sentence2": "平平无奇有好处，因为人们不会关注你。", "label": "neutral", "genre": "slate"}
+{"pairID": "6704", "promptID": "2235", "sentence1": "看起来平庸有两种进化的好处", "sentence2": "最好看起来很花哨。", "label": "contradiction", "genre": "slate"}
+{"pairID": "6705", "promptID": "2235", "sentence1": "看起来平庸有两种进化的好处", "sentence2": "看起来中等就可以了。", "label": "entailment", "genre": "slate"}
+{"pairID": "673", "promptID": "225", "sentence1": "她已经走了，她告诉我不用担心。", "sentence2": "她说我应该假设学校会没事的。", "label": "neutral", "genre": "facetoface"}
+{"pairID": "674", "promptID": "225", "sentence1": "她已经走了，她告诉我不用担心。", "sentence2": "她说我不应该烦躁。", "label": "entailment", "genre": "facetoface"}
+{"pairID": "675", "promptID": "225", "sentence1": "她已经走了，她告诉我不用担心。", "sentence2": "她说现在是恐慌的时候了。", "label": "contradiction", "genre": "facetoface"}
+{"pairID": "6754", "promptID": "2252", "sentence1": "在回基地的时候，一个人把车停在拉汽车之家-还有哪里呢？", "sentence2": "当人们回到基地时，车子并没有随意停放。", "label": "entailment", "genre": "verbatim"}
+{"pairID": "6755", "promptID": "2252", "sentence1": "在回基地的时候，一个人把车停在拉汽车之家-还有哪里呢？", "sentence2": "房车保护汽车不受阳光和大雪的损害。", "label": "neutral", "genre": "verbatim"}
+{"pairID": "6756", "promptID": "2252", "sentence1": "在回基地的时候，一个人把车停在拉汽车之家-还有哪里呢？", "sentence2": "一旦离开基地，他们即被禁止返回基地。", "label": "contradiction", "genre": "verbatim"}
+{"pairID": "6784", "promptID": "2262", "sentence1": "此外，根据前言，它只包含了20世纪已知的术语，但省略了20世纪早期的军事俚语。", "sentence2": "根据序言，它包含了在20世纪产生的词汇，但漏掉了早期出现的俚语。", "label": "entailment", "genre": "verbatim"}
+{"pairID": "6785", "promptID": "2262", "sentence1": "此外，根据前言，它只包含了20世纪已知的术语，但省略了20世纪早期的军事俚语。", "sentence2": "它拥有所有从一开始就包含在内的俚语。", "label": "contradiction", "genre": "verbatim"}
+{"pairID": "6786", "promptID": "2262", "sentence1": "此外，根据前言，它只包含了20世纪已知的术语，但省略了20世纪早期的军事俚语。", "sentence2": "二十世纪以前有很多不同的俚语。", "label": "neutral", "genre": "verbatim"}
+{"pairID": "6820", "promptID": "2274", "sentence1": "最后，我们必须警惕会带来的明显不同的含义那种延长。", "sentence2": "编辑的工作一般来说就是发现这类错误。", "label": "neutral", "genre": "verbatim"}
+{"pairID": "6821", "promptID": "2274", "sentence1": "最后，我们必须警惕会带来的明显不同的含义那种延长。", "sentence2": "延长是确保陈述的意义得到澄清的好方法。", "label": "contradiction", "genre": "verbatim"}
+{"pairID": "6822", "promptID": "2274", "sentence1": "最后，我们必须警惕会带来的明显不同的含义那种延长。", "sentence2": "当试图将陈述加长时，那含义便可能会变得不一样。", "label": "entailment", "genre": "verbatim"}
+{"pairID": "6838", "promptID": "2280", "sentence1": "如果lite/light简单地描述了啤酒的特征（例如", "sentence2": "啤酒可以有标签lite或light。", "label": "entailment", "genre": "verbatim"}
+{"pairID": "6839", "promptID": "2280", "sentence1": "如果lite/light简单地描述了啤酒的特征（例如", "sentence2": "Lite和light仅用于描述葡萄酒和威士忌。", "label": "contradiction", "genre": "verbatim"}
+{"pairID": "6840", "promptID": "2280", "sentence1": "如果lite/light简单地描述了啤酒的特征（例如", "sentence2": "精简啤酒没有很高的酒精百分比。", "label": "neutral", "genre": "verbatim"}
+{"pairID": "6847", "promptID": "2283", "sentence1": "除此之外，我们还知道这样一个令人不快的事实，那就是有说服力的写作有时令人难以忘记，这进一步加剧了问题。", "sentence2": "人们更容易记住写得不好的东西。", "label": "contradiction", "genre": "verbatim"}
+{"pairID": "6848", "promptID": "2283", "sentence1": "除此之外，我们还知道这样一个令人不快的事实，那就是有说服力的写作有时令人难以忘记，这进一步加剧了问题。", "sentence2": "写得好的文章往往比写得不好的文章更容易被记住。", "label": "entailment", "genre": "verbatim"}
+{"pairID": "6849", "promptID": "2283", "sentence1": "除此之外，我们还知道这样一个令人不快的事实，那就是有说服力的写作有时令人难以忘记，这进一步加剧了问题。", "sentence2": "写得好的文本太昂贵，无法大量生产。", "label": "neutral", "genre": "verbatim"}
+{"pairID": "6850", "promptID": "2284", "sentence1": "一名骑士通过拉caballus`马与他的马匹绑在一起。", "sentence2": "骑士被称为步兵，用来保卫固定的阵地。", "label": "contradiction", "genre": "verbatim"}
+{"pairID": "6851", "promptID": "2284", "sentence1": "一名骑士通过拉caballus`马与他的马匹绑在一起。", "sentence2": "骑士的名字代表他与他的马的关系。", "label": "entailment", "genre": "verbatim"}
+{"pairID": "6852", "promptID": "2284", "sentence1": "一名骑士通过拉caballus`马与他的马匹绑在一起。", "sentence2": "骑士有三种不同种类的马。", "label": "neutral", "genre": "verbatim"}
+{"pairID": "6856", "promptID": "2286", "sentence1": "语言学家已经证明, 第一个通用法国 (被许多语言学家称为地中海通用语) 实际上是在公元1096开始第一次十字军运动之前讲的。", "sentence2": "根据Lingua，法国第一次被说起是十字军东征后发表了讲话。", "label": "entailment", "genre": "verbatim"}
+{"pairID": "6857", "promptID": "2286", "sentence1": "语言学家已经证明, 第一个通用法国 (被许多语言学家称为地中海通用语) 实际上是在公元1096开始第一次十字军运动之前讲的。", "sentence2": "第一个法语是在第一次十字军东征结束后在法国被使用的。", "label": "contradiction", "genre": "verbatim"}
+{"pairID": "6858", "promptID": "2286", "sentence1": "语言学家已经证明, 第一个通用法国 (被许多语言学家称为地中海通用语) 实际上是在公元1096开始第一次十字军运动之前讲的。", "sentence2": "法语最开始是在地中海地区使用的。", "label": "neutral", "genre": "verbatim"}
+{"pairID": "6904", "promptID": "2302", "sentence1": "一个对不欢迎的表达方式的替换是，为了不丢自己和对方脸去攻击第三方", "sentence2": "为了避免伤心。", "label": "neutral", "genre": "verbatim"}
+{"pairID": "6905", "promptID": "2302", "sentence1": "一个对不欢迎的表达方式的替换是，为了不丢自己和对方脸去攻击第三方", "sentence2": "为了避免损失。", "label": "entailment", "genre": "verbatim"}
+{"pairID": "6906", "promptID": "2302", "sentence1": "一个对不欢迎的表达方式的替换是，为了不丢自己和对方脸去攻击第三方", "sentence2": "为了寻求损失。", "label": "contradiction", "genre": "verbatim"}
+{"pairID": "6946", "promptID": "2316", "sentence1": "值得注意的是，没有出现在名单上的术语包括缓慢的学习者、神经障碍、脑损伤和教育障碍。", "sentence2": "该清单非常全面，包括所有已知的残疾。", "label": "contradiction", "genre": "verbatim"}
+{"pairID": "6947", "promptID": "2316", "sentence1": "值得注意的是，没有出现在名单上的术语包括缓慢的学习者、神经障碍、脑损伤和教育障碍。", "sentence2": "仅在美国，这些残疾问题就影响了数百万人。", "label": "neutral", "genre": "verbatim"}
+{"pairID": "6948", "promptID": "2316", "sentence1": "值得注意的是，没有出现在名单上的术语包括缓慢的学习者、神经障碍、脑损伤和教育障碍。", "sentence2": "由于不明原因，各种精神残疾被排除在名单之外。", "label": "entailment", "genre": "verbatim"}
+{"pairID": "6955", "promptID": "2319", "sentence1": "剑桥大学出版社已经见证了博斯韦尔的约翰逊生平200周年纪念，收集了十四篇关于传记作者和他的主题的散文。", "sentence2": "博斯韦尔在约翰逊公司工作了几年。", "label": "neutral", "genre": "verbatim"}
+{"pairID": "6956", "promptID": "2319", "sentence1": "剑桥大学出版社已经见证了博斯韦尔的约翰逊生平200周年纪念，收集了十四篇关于传记作者和他的主题的散文。", "sentence2": "Boswell在约200年前写下了约翰逊的生平。", "label": "entailment", "genre": "verbatim"}
+{"pairID": "6957", "promptID": "2319", "sentence1": "剑桥大学出版社已经见证了博斯韦尔的约翰逊生平200周年纪念，收集了十四篇关于传记作者和他的主题的散文。", "sentence2": "剑桥大学出版社将以8毫米电影纪念约翰逊生平200周年。", "label": "contradiction", "genre": "verbatim"}
+{"pairID": "6979", "promptID": "2327", "sentence1": "但是这种对书的理解并不能被解释为对手中读物的理解和坚持", "sentence2": "致辞是献辞。", "label": "contradiction", "genre": "verbatim"}
+{"pairID": "6980", "promptID": "2327", "sentence1": "但是这种对书的理解并不能被解释为对手中读物的理解和坚持", "sentence2": "承认不是奉献。", "label": "entailment", "genre": "verbatim"}
+{"pairID": "6981", "promptID": "2327", "sentence1": "但是这种对书的理解并不能被解释为对手中读物的理解和坚持", "sentence2": "确认没什么用处。", "label": "neutral", "genre": "verbatim"}
+{"pairID": "7006", "promptID": "2336", "sentence1": "让我的外套看起来新一点，亲爱的，处理它", "sentence2": "我需要你帮我缝大衣。", "label": "entailment", "genre": "verbatim"}
+{"pairID": "7007", "promptID": "2336", "sentence1": "让我的外套看起来新一点，亲爱的，处理它", "sentence2": "我的外套完好无损，我不需要你去碰它。", "label": "contradiction", "genre": "verbatim"}
+{"pairID": "7008", "promptID": "2336", "sentence1": "让我的外套看起来新一点，亲爱的，处理它", "sentence2": "我外套翻领上有几处宽松的缝线。", "label": "neutral", "genre": "verbatim"}
+{"pairID": "7066", "promptID": "2356", "sentence1": "还有一些人只是对语言的使用感到惊叹，并且对我们的分析方面的结束和我们情感方面的开始产生怀疑", "sentence2": "准确定位情绪感染的起源可能很难。", "label": "entailment", "genre": "verbatim"}
+{"pairID": "7067", "promptID": "2356", "sentence1": "还有一些人只是对语言的使用感到惊叹，并且对我们的分析方面的结束和我们情感方面的开始产生怀疑", "sentence2": "这个片段不过是一个干分析法的分析。", "label": "contradiction", "genre": "verbatim"}
+{"pairID": "7068", "promptID": "2356", "sentence1": "还有一些人只是对语言的使用感到惊叹，并且对我们的分析方面的结束和我们情感方面的开始产生怀疑", "sentence2": "这件作品多年来赢得了多个著名的写作奖项。", "label": "neutral", "genre": "verbatim"}
+{"pairID": "7117", "promptID": "2373", "sentence1": "在这个编程的数学导览有一个不明显但是却十分重要的数学遗漏", "sentence2": "缺少连字符可能会导致计算机指令出现问题。", "label": "entailment", "genre": "verbatim"}
+{"pairID": "7118", "promptID": "2373", "sentence1": "在这个编程的数学导览有一个不明显但是却十分重要的数学遗漏", "sentence2": "许多计算机问题是由缺少标点符号引起的。", "label": "neutral", "genre": "verbatim"}
+{"pairID": "7119", "promptID": "2373", "sentence1": "在这个编程的数学导览有一个不明显但是却十分重要的数学遗漏", "sentence2": "为计算机编写的数学指令从不包含错误。", "label": "contradiction", "genre": "verbatim"}
+{"pairID": "712", "promptID": "238", "sentence1": "不幸的是，我们又搬家了。", "sentence2": "我们又搬了一次。", "label": "entailment", "genre": "facetoface"}
+{"pairID": "713", "promptID": "238", "sentence1": "不幸的是，我们又搬家了。", "sentence2": "我们在1992年搬到了另一个州。", "label": "neutral", "genre": "facetoface"}
+{"pairID": "714", "promptID": "238", "sentence1": "不幸的是，我们又搬家了。", "sentence2": "此后我们从未移动。", "label": "contradiction", "genre": "facetoface"}
+{"pairID": "7147", "promptID": "2383", "sentence1": "当然，并不是所有的印刷错误都应该归因于排版员（或打字员）隐藏的无意识动机。", "sentence2": "排版错误不是排字员隐蔽的无意识动作的结果。", "label": "entailment", "genre": "verbatim"}
+{"pairID": "7148", "promptID": "2383", "sentence1": "当然，并不是所有的印刷错误都应该归因于排版员（或打字员）隐藏的无意识动机。", "sentence2": "排版人员和打字员从不会发生印刷错误。", "label": "contradiction", "genre": "verbatim"}
+{"pairID": "7149", "promptID": "2383", "sentence1": "当然，并不是所有的印刷错误都应该归因于排版员（或打字员）隐藏的无意识动机。", "sentence2": "在进一步检查印刷错误时，可能会发现排字工人无意识的动机。", "label": "neutral", "genre": "verbatim"}
+{"pairID": "7162", "promptID": "2388", "sentence1": "写书的语言学家似乎总是成为那些吹嘘他们自己观点的学者，至少可以说，其中有些是不礼貌的。", "sentence2": "著书几乎是学者们提高自己奖学金的方式。", "label": "entailment", "genre": "verbatim"}
+{"pairID": "7163", "promptID": "2388", "sentence1": "写书的语言学家似乎总是成为那些吹嘘他们自己观点的学者，至少可以说，其中有些是不礼貌的。", "sentence2": "语言学家著书赚取很多金钱。", "label": "neutral", "genre": "verbatim"}
+{"pairID": "7164", "promptID": "2388", "sentence1": "写书的语言学家似乎总是成为那些吹嘘他们自己观点的学者，至少可以说，其中有些是不礼貌的。", "sentence2": "大多数语言学家是为了传播别人的观点而写书。", "label": "contradiction", "genre": "verbatim"}
+{"pairID": "7165", "promptID": "2389", "sentence1": "音频-脉冲 不是一个专业术语。", "sentence2": "官方技术手册指出，在这种情况下，脉冲音是正确的术语。", "label": "contradiction", "genre": "verbatim"}
+{"pairID": "7166", "promptID": "2389", "sentence1": "音频-脉冲 不是一个专业术语。", "sentence2": "对于这个来说，专业的措辞并不是纯音", "label": "entailment", "genre": "verbatim"}
+{"pairID": "7167", "promptID": "2389", "sentence1": "音频-脉冲 不是一个专业术语。", "sentence2": "术语脉冲音的使用令人困惑，因为它在技术上是不正确的。", "label": "neutral", "genre": "verbatim"}
+{"pairID": "7171", "promptID": "2391", "sentence1": "军队的一个部分是营建筑, 快速地被缩短到 C.B。", "sentence2": "建设指挥部是与军队关联的，独立的组织。", "label": "contradiction", "genre": "verbatim"}
+{"pairID": "7172", "promptID": "2391", "sentence1": "军队的一个部分是营建筑, 快速地被缩短到 C.B。", "sentence2": "施工大队是军队最重要的部门之一。", "label": "neutral", "genre": "verbatim"}
+{"pairID": "7173", "promptID": "2391", "sentence1": "军队的一个部分是营建筑, 快速地被缩短到 C.B。", "sentence2": "武装部队的建筑大队的缩写是C.B.。", "label": "entailment", "genre": "verbatim"}
+{"pairID": "7174", "promptID": "2392", "sentence1": "Skeat 不会在这时候遗漏这个笔记然后重复如此的冒犯", "sentence2": "Skeat会注意到这张便条。", "label": "entailment", "genre": "verbatim"}
+{"pairID": "7175", "promptID": "2392", "sentence1": "Skeat 不会在这时候遗漏这个笔记然后重复如此的冒犯", "sentence2": "斯基特不会在意这张纸条的。", "label": "contradiction", "genre": "verbatim"}
+{"pairID": "7176", "promptID": "2392", "sentence1": "Skeat 不会在这时候遗漏这个笔记然后重复如此的冒犯", "sentence2": "Skeat将每天学习笔记。", "label": "neutral", "genre": "verbatim"}
+{"pairID": "7180", "promptID": "2394", "sentence1": "请记住，他们没有声明。", "sentence2": "他们的书面声明今天上午刊登在了报纸上。", "label": "contradiction", "genre": "verbatim"}
+{"pairID": "7181", "promptID": "2394", "sentence1": "请记住，他们没有声明。", "sentence2": "他们想发表意见，但目前被阻止发表任何声明。", "label": "neutral", "genre": "verbatim"}
+{"pairID": "7182", "promptID": "2394", "sentence1": "请记住，他们没有声明。", "sentence2": "我们应该牢记他们没有发表任何声明。", "label": "entailment", "genre": "verbatim"}
+{"pairID": "7210", "promptID": "2404", "sentence1": "不熟悉相关语言的人可能对这些修辞问题没有回答，但我确信他们宁愿放弃令人讨厌的真相。", "sentence2": "即使他们不会说这种语言，他们也应该能够回答这些问题。", "label": "contradiction", "genre": "verbatim"}
+{"pairID": "7211", "promptID": "2404", "sentence1": "不熟悉相关语言的人可能对这些修辞问题没有回答，但我确信他们宁愿放弃令人讨厌的真相。", "sentence2": "不会说这种语言的人会很难回答。", "label": "entailment", "genre": "verbatim"}
+{"pairID": "7212", "promptID": "2404", "sentence1": "不熟悉相关语言的人可能对这些修辞问题没有回答，但我确信他们宁愿放弃令人讨厌的真相。", "sentence2": "如果他们有人解释，他们会过得更好。", "label": "neutral", "genre": "verbatim"}
+{"pairID": "7234", "promptID": "2412", "sentence1": "一方面，陈词滥调可以被定义为一种通过重复而失去想象力的想象性表达。", "sentence2": "陈词滥调是一种特定的表达方式。", "label": "entailment", "genre": "verbatim"}
+{"pairID": "7235", "promptID": "2412", "sentence1": "一方面，陈词滥调可以被定义为一种通过重复而失去想象力的想象性表达。", "sentence2": "陈词滥调是美味的食物。", "label": "contradiction", "genre": "verbatim"}
+{"pairID": "7236", "promptID": "2412", "sentence1": "一方面，陈词滥调可以被定义为一种通过重复而失去想象力的想象性表达。", "sentence2": "陈词滥调只有老年人使用。", "label": "neutral", "genre": "verbatim"}
+{"pairID": "7237", "promptID": "2413", "sentence1": "因此我不能接受亨德里克的信息源，尽管他只是抄袭了其他地方的方法论，包括OED", "sentence2": "我完全同意亨德里克森的意见。", "label": "contradiction", "genre": "verbatim"}
+{"pairID": "7238", "promptID": "2413", "sentence1": "因此我不能接受亨德里克的信息源，尽管他只是抄袭了其他地方的方法论，包括OED", "sentence2": "我不同意亨德里克森所指关于無風帶的起源。", "label": "entailment", "genre": "verbatim"}
+{"pairID": "7239", "promptID": "2413", "sentence1": "因此我不能接受亨德里克的信息源，尽管他只是抄袭了其他地方的方法论，包括OED", "sentence2": "我很确定亨德里克森没有什么自己的想法。", "label": "neutral", "genre": "verbatim"}
+{"pairID": "7243", "promptID": "2415", "sentence1": "我觉得下面的没有什么有趣的，令人愉快的，或有用的，这些相当典型的", "sentence2": "我无聊。", "label": "neutral", "genre": "verbatim"}
+{"pairID": "7244", "promptID": "2415", "sentence1": "我觉得下面的没有什么有趣的，令人愉快的，或有用的，这些相当典型的", "sentence2": "我没找到值得消耗我时间的事情。", "label": "entailment", "genre": "verbatim"}
+{"pairID": "7245", "promptID": "2415", "sentence1": "我觉得下面的没有什么有趣的，令人愉快的，或有用的，这些相当典型的", "sentence2": "我发现一些值得花时间去做的事情。", "label": "contradiction", "genre": "verbatim"}
+{"pairID": "7276", "promptID": "2426", "sentence1": "金钱也源于事物或动物而得名。", "sentence2": "钱从动物中得到它的名字。", "label": "entailment", "genre": "verbatim"}
+{"pairID": "7277", "promptID": "2426", "sentence1": "金钱也源于事物或动物而得名。", "sentence2": "钱不是以动物命名的。", "label": "contradiction", "genre": "verbatim"}
+{"pairID": "7278", "promptID": "2426", "sentence1": "金钱也源于事物或动物而得名。", "sentence2": "一枚硬币是以一只狮子命名的。", "label": "neutral", "genre": "verbatim"}
+{"pairID": "7303", "promptID": "2435", "sentence1": "政府，法律的batta, begar, chaprasi, dakoit, dakoity, dhan, dharna, kotwal, kotwali, panchayat, pottah, sabha", "sentence2": "所有的单词都很容易理解。", "label": "contradiction", "genre": "verbatim"}
+{"pairID": "7304", "promptID": "2435", "sentence1": "政府，法律的batta, begar, chaprasi, dakoit, dakoity, dhan, dharna, kotwal, kotwali, panchayat, pottah, sabha", "sentence2": "有很多愚蠢的词可以用来描述政府。", "label": "entailment", "genre": "verbatim"}
+{"pairID": "7305", "promptID": "2435", "sentence1": "政府，法律的batta, begar, chaprasi, dakoit, dakoity, dhan, dharna, kotwal, kotwali, panchayat, pottah, sabha", "sentence2": "我们收到了一长串稀奇古怪的条款。", "label": "neutral", "genre": "verbatim"}
+{"pairID": "7330", "promptID": "2444", "sentence1": "如果世界语要成为一种真正的语言，那么它必须开始像一个语言一样，并且在不久之后，它将遭受与自然语言一样的弱点 - 多义性和pleurisemy。", "sentence2": "世界语是一种真正的语言，已经具有其他语言的所有弱点。", "label": "contradiction", "genre": "verbatim"}
+{"pairID": "7331", "promptID": "2444", "sentence1": "如果世界语要成为一种真正的语言，那么它必须开始像一个语言一样，并且在不久之后，它将遭受与自然语言一样的弱点 - 多义性和pleurisemy。", "sentence2": "世界语只被不到世界百分之一的人口使用。", "label": "neutral", "genre": "verbatim"}
+{"pairID": "7332", "promptID": "2444", "sentence1": "如果世界语要成为一种真正的语言，那么它必须开始像一个语言一样，并且在不久之后，它将遭受与自然语言一样的弱点 - 多义性和pleurisemy。", "sentence2": "多义性是自然语言所具有的一个问题。", "label": "entailment", "genre": "verbatim"}
+{"pairID": "739", "promptID": "247", "sentence1": "她喜欢，但你需要看看这里，看这里，然后她指了指三个电脑屏幕上的不同的地方。", "sentence2": "她不知道该往哪儿看。", "label": "contradiction", "genre": "facetoface"}
+{"pairID": "740", "promptID": "247", "sentence1": "她喜欢，但你需要看看这里，看这里，然后她指了指三个电脑屏幕上的不同的地方。", "sentence2": "她告诉我这些文件夹会放在桌上。", "label": "neutral", "genre": "facetoface"}
+{"pairID": "741", "promptID": "247", "sentence1": "她喜欢，但你需要看看这里，看这里，然后她指了指三个电脑屏幕上的不同的地方。", "sentence2": "她告诉我到哪去找。", "label": "entailment", "genre": "facetoface"}
+{"pairID": "742", "promptID": "248", "sentence1": "他老到可以做我的爸爸了。", "sentence2": "他比我大27岁。", "label": "neutral", "genre": "facetoface"}
+{"pairID": "7429", "promptID": "2477", "sentence1": "处女地森林是人类还未涉足的森林", "sentence2": "一个从未被人破坏过的森林被称为原始森林。", "label": "entailment", "genre": "verbatim"}
+{"pairID": "743", "promptID": "248", "sentence1": "他老到可以做我的爸爸了。", "sentence2": "他比我年轻多了。", "label": "contradiction", "genre": "facetoface"}
+{"pairID": "7430", "promptID": "2477", "sentence1": "处女地森林是人类还未涉足的森林", "sentence2": "由于我们的人口，美国还有很少的原始森林。", "label": "neutral", "genre": "verbatim"}
+{"pairID": "7431", "promptID": "2477", "sentence1": "处女地森林是人类还未涉足的森林", "sentence2": "森林中心最新的公寓大厦开发不会影响森林本来的状态。", "label": "contradiction", "genre": "verbatim"}
+{"pairID": "744", "promptID": "248", "sentence1": "他老到可以做我的爸爸了。", "sentence2": "他比我年长。", "label": "entailment", "genre": "facetoface"}
+{"pairID": "763", "promptID": "255", "sentence1": "听起来很有意思，他们允许做这么多的事情，真让我震惊。", "sentence2": "他们如此宽容，我一点也不惊讶。", "label": "contradiction", "genre": "telephone"}
+{"pairID": "764", "promptID": "255", "sentence1": "听起来很有意思，他们允许做这么多的事情，真让我震惊。", "sentence2": "我很惊讶他们让你在那里拿食物和饮料。", "label": "neutral", "genre": "telephone"}
+{"pairID": "765", "promptID": "255", "sentence1": "听起来很有意思，他们允许做这么多的事情，真让我震惊。", "sentence2": "我很惊讶他们可以逃脱。", "label": "entailment", "genre": "telephone"}
+{"pairID": "784", "promptID": "262", "sentence1": "是的，那些在任何时候都可以工作的人，如果他们必须做出决定，他们的决定可能是模糊的。", "sentence2": "是啊，那些可能无法做出最佳判断的人在叫别人。", "label": "entailment", "genre": "telephone"}
+{"pairID": "785", "promptID": "262", "sentence1": "是的，那些在任何时候都可以工作的人，如果他们必须做出决定，他们的决定可能是模糊的。", "sentence2": "是的，可能不饿的人。", "label": "neutral", "genre": "telephone"}
+{"pairID": "786", "promptID": "262", "sentence1": "是的，那些在任何时候都可以工作的人，如果他们必须做出决定，他们的决定可能是模糊的。", "sentence2": "是的，那些决策能力从未受损的人。", "label": "contradiction", "genre": "telephone"}
+{"pairID": "805", "promptID": "269", "sentence1": "这个会持续20年我觉得有点可笑", "sentence2": "我认为这样的诉讼可以持续这么多年，也真是太疯狂了。", "label": "neutral", "genre": "telephone"}
+{"pairID": "806", "promptID": "269", "sentence1": "这个会持续20年我觉得有点可笑", "sentence2": "我觉得这太疯狂了，它居然能持续这么久。", "label": "entailment", "genre": "telephone"}
+{"pairID": "807", "promptID": "269", "sentence1": "这个会持续20年我觉得有点可笑", "sentence2": "它仅持续了一周。", "label": "contradiction", "genre": "telephone"}
+{"pairID": "850", "promptID": "284", "sentence1": "嗯，你说你的孩子有多大", "sentence2": "你有几个孩子？", "label": "neutral", "genre": "telephone"}
+{"pairID": "851", "promptID": "284", "sentence1": "嗯，你说你的孩子有多大", "sentence2": "听说你不能孩子，我很难过。", "label": "contradiction", "genre": "telephone"}
+{"pairID": "852", "promptID": "284", "sentence1": "嗯，你说你的孩子有多大", "sentence2": "你说你有孩子，他们的年龄是多少？", "label": "entailment", "genre": "telephone"}
+{"pairID": "856", "promptID": "286", "sentence1": "有一次，我们确实做了那件事，我们参加完一个活动后回来，打开了营地周围的灯，发现右边有一只臭鼬。", "sentence2": "臭鼬在等着我们回到露营地。", "label": "neutral", "genre": "telephone"}
+{"pairID": "857", "promptID": "286", "sentence1": "有一次，我们确实做了那件事，我们参加完一个活动后回来，打开了营地周围的灯，发现右边有一只臭鼬。", "sentence2": "在熄灯后，我们在营地发现了一只山羊。", "label": "contradiction", "genre": "telephone"}
+{"pairID": "858", "promptID": "286", "sentence1": "有一次，我们确实做了那件事，我们参加完一个活动后回来，打开了营地周围的灯，发现右边有一只臭鼬。", "sentence2": "当我们一个活动回来时，我们发现了一个臭鼬。", "label": "entailment", "genre": "telephone"}
+{"pairID": "862", "promptID": "288", "sentence1": "并且它还会导致人们把垃圾压缩到更小，呃，限制容量可能比限制重量更接近真正的问题", "sentence2": "限制垃圾量的人比只限制垃圾实际重量的人更贴近解决问题。", "label": "entailment", "genre": "telephone"}
+{"pairID": "863", "promptID": "288", "sentence1": "并且它还会导致人们把垃圾压缩到更小，呃，限制容量可能比限制重量更接近真正的问题", "sentence2": "只要正确处理垃圾，人们不必担心垃圾的数量。", "label": "contradiction", "genre": "telephone"}
+{"pairID": "864", "promptID": "288", "sentence1": "并且它还会导致人们把垃圾压缩到更小，呃，限制容量可能比限制重量更接近真正的问题", "sentence2": "人们需要思考他们产生垃圾的重量和体积", "label": "neutral", "genre": "telephone"}
+{"pairID": "871", "promptID": "291", "sentence1": "你知道的，特别是做接缝之类的事情，你知道的，这需要专业的技能来完成", "sentence2": "接缝完成得非常熟练。", "label": "entailment", "genre": "telephone"}
+{"pairID": "872", "promptID": "291", "sentence1": "你知道的，特别是做接缝之类的事情，你知道的，这需要专业的技能来完成", "sentence2": "接缝处很草率，看起来很糟糕。", "label": "contradiction", "genre": "telephone"}
+{"pairID": "873", "promptID": "291", "sentence1": "你知道的，特别是做接缝之类的事情，你知道的，这需要专业的技能来完成", "sentence2": "他们花了很长时间才完成接缝。", "label": "neutral", "genre": "telephone"}
+{"pairID": "877", "promptID": "293", "sentence1": "嗯，这就是在这个国家生活的好处，你不用担心这些。", "sentence2": "在这个国家让你生活在不断的恐惧之中。", "label": "contradiction", "genre": "telephone"}
+{"pairID": "878", "promptID": "293", "sentence1": "嗯，这就是在这个国家生活的好处，你不用担心这些。", "sentence2": "在这个国家生活的好处在于，你不必为此烦恼。", "label": "entailment", "genre": "telephone"}
+{"pairID": "879", "promptID": "293", "sentence1": "嗯，这就是在这个国家生活的好处，你不用担心这些。", "sentence2": "真正膨胀的是，在这个国家，你不必担心会像在城市里那样担心。", "label": "neutral", "genre": "telephone"}
+{"pairID": "898", "promptID": "300", "sentence1": "是的，是的，你知道，如果他们有一个um公司提供资金，我不会如此介意。", "sentence2": "很容易找出公司是否有融资。", "label": "neutral", "genre": "telephone"}
+{"pairID": "899", "promptID": "300", "sentence1": "是的，是的，你知道，如果他们有一个um公司提供资金，我不会如此介意。", "sentence2": "这会让我很愤怒，发现他们已经为该公司融资。", "label": "contradiction", "genre": "telephone"}
+{"pairID": "900", "promptID": "300", "sentence1": "是的，是的，你知道，如果他们有一个um公司提供资金，我不会如此介意。", "sentence2": "如果公司得到融资，我就不会在乎了。", "label": "entailment", "genre": "telephone"}
+{"pairID": "901", "promptID": "301", "sentence1": "我们不是真正的自然主义者，但是呃", "sentence2": "事实上，我们并不认为自己是自然主义者。", "label": "entailment", "genre": "telephone"}
+{"pairID": "902", "promptID": "301", "sentence1": "我们不是真正的自然主义者，但是呃", "sentence2": "我们完全是真正的自然主义者，如果被认为是别的什么，我们会感到被侮辱！", "label": "contradiction", "genre": "telephone"}
+{"pairID": "903", "promptID": "301", "sentence1": "我们不是真正的自然主义者，但是呃", "sentence2": "我们希望有一天能够成为自然主义者，但现在我们不是。", "label": "neutral", "genre": "telephone"}
+{"pairID": "94", "promptID": "32", "sentence1": "他们已经穿上全压力服装进行训练，如果你穿全压力服，我会花上一段时间帮你。", "sentence2": "完成完全压力衣的使用培训最长要花三个月。", "label": "neutral", "genre": "facetoface"}
+{"pairID": "946", "promptID": "316", "sentence1": "而我们把罐子放在一个地方，把玻璃杯放在另一处，把纸放在另一处，满了要把它放到车里，拿起它是很痛苦的", "sentence2": "将纸张，玻璃和罐子分离到自己的容器中后，很难装入。", "label": "entailment", "genre": "telephone"}
+{"pairID": "947", "promptID": "316", "sentence1": "而我们把罐子放在一个地方，把玻璃杯放在另一处，把纸放在另一处，满了要把它放到车里，拿起它是很痛苦的", "sentence2": "纸是第一个满的，然后是罐头，然后是玻璃。", "label": "neutral", "genre": "telephone"}
+{"pairID": "948", "promptID": "316", "sentence1": "而我们把罐子放在一个地方，把玻璃杯放在另一处，把纸放在另一处，满了要把它放到车里，拿起它是很痛苦的", "sentence2": "我们没有分开任何东西，我们把它全扔进一个包里。", "label": "contradiction", "genre": "telephone"}
+{"pairID": "95", "promptID": "32", "sentence1": "他们已经穿上全压力服装进行训练，如果你穿全压力服，我会花上一段时间帮你。", "sentence2": "使用全压力服的训练耗费时间。", "label": "entailment", "genre": "facetoface"}
+{"pairID": "952", "promptID": "318", "sentence1": "我这里有个百慕大群岛草坪，它需要大量的水，如果你想让它看起来像高尔夫球场一样绿，你必须把它剪短。", "sentence2": "百慕大草坪工作太多。", "label": "neutral", "genre": "telephone"}
+{"pairID": "953", "promptID": "318", "sentence1": "我这里有个百慕大群岛草坪，它需要大量的水，如果你想让它看起来像高尔夫球场一样绿，你必须把它剪短。", "sentence2": "百慕大的草坪可以看起来像高尔夫球场的果岭。", "label": "entailment", "genre": "telephone"}
+{"pairID": "954", "promptID": "318", "sentence1": "我这里有个百慕大群岛草坪，它需要大量的水，如果你想让它看起来像高尔夫球场一样绿，你必须把它剪短。", "sentence2": "你仅仅是偶尔去浇灌百慕大草坪。", "label": "contradiction", "genre": "telephone"}
+{"pairID": "96", "promptID": "32", "sentence1": "他们已经穿上全压力服装进行训练，如果你穿全压力服，我会花上一段时间帮你。", "sentence2": "我们可以训练您在一天结束时使用全套高压服。", "label": "contradiction", "genre": "facetoface"}
+{"pairID": "973", "promptID": "325", "sentence1": "的确，在她告诉我她的公司之前，我感到很荣幸。", "sentence2": "我不喜欢和她工作的公司。", "label": "neutral", "genre": "telephone"}
+{"pairID": "974", "promptID": "325", "sentence1": "的确，在她告诉我她的公司之前，我感到很荣幸。", "sentence2": "她根本没有奉承我。", "label": "contradiction", "genre": "telephone"}
+{"pairID": "975", "promptID": "325", "sentence1": "的确，在她告诉我她的公司之前，我感到很荣幸。", "sentence2": "她让我感觉良好直到我发现她和谁在一起。", "label": "entailment", "genre": "telephone"}

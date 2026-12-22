@@ -1,0 +1,747 @@
+{"pairID": "1018", "promptID": "340", "sentence1": "음, 나는 한 명의 아이를 가지고 있어, 18개월 된 어린 소녀이지.", "sentence2": "난 아이가 많아.", "label": "contradiction", "genre": "telephone"}
+{"pairID": "1019", "promptID": "340", "sentence1": "음, 나는 한 명의 아이를 가지고 있어, 18개월 된 어린 소녀이지.", "sentence2": "나는 18개월 된 딸이 하나 있다.", "label": "entailment", "genre": "telephone"}
+{"pairID": "1020", "promptID": "340", "sentence1": "음, 나는 한 명의 아이를 가지고 있어, 18개월 된 어린 소녀이지.", "sentence2": "나는 더 많은 아이를 갖고 싶다.", "label": "neutral", "genre": "telephone"}
+{"pairID": "1048", "promptID": "350", "sentence1": "그렇지요, 음, 남편 분이 당신 티셔츠에 관해 어떻게 생각하시나요?", "sentence2": "남편께서 당신의 티셔츠를 좋아하시나요?", "label": "entailment", "genre": "telephone"}
+{"pairID": "1049", "promptID": "350", "sentence1": "그렇지요, 음, 남편 분이 당신 티셔츠에 관해 어떻게 생각하시나요?", "sentence2": "네 여동생은 네 드레스에 관해 어떻게 생각해?", "label": "contradiction", "genre": "telephone"}
+{"pairID": "1050", "promptID": "350", "sentence1": "그렇지요, 음, 남편 분이 당신 티셔츠에 관해 어떻게 생각하시나요?", "sentence2": "당신의 티셔츠가 정말 멋지네요.", "label": "neutral", "genre": "telephone"}
+{"pairID": "1120", "promptID": "374", "sentence1": "너 야생 캠프하니?", "sentence2": "황무지에 관한 캠프에 참석하셨나요?", "label": "entailment", "genre": "telephone"}
+{"pairID": "1121", "promptID": "374", "sentence1": "너 야생 캠프하니?", "sentence2": "실내 캠프에 갔었어?", "label": "contradiction", "genre": "telephone"}
+{"pairID": "1122", "promptID": "374", "sentence1": "너 야생 캠프하니?", "sentence2": "만 너가 캠프에 간 줄 알았는데.", "label": "neutral", "genre": "telephone"}
+{"pairID": "1126", "promptID": "376", "sentence1": "텍사스 주 플라노에 사시는 브라이언 씨, 오늘 어떻게 보내고 계세요?", "sentence2": "메리, 잘 지냈어?", "label": "contradiction", "genre": "telephone"}
+{"pairID": "1127", "promptID": "376", "sentence1": "텍사스 주 플라노에 사시는 브라이언 씨, 오늘 어떻게 보내고 계세요?", "sentence2": "오늘 하루는 어떻게 돼가?", "label": "entailment", "genre": "telephone"}
+{"pairID": "1128", "promptID": "376", "sentence1": "텍사스 주 플라노에 사시는 브라이언 씨, 오늘 어떻게 보내고 계세요?", "sentence2": "텍사스 주 플라노는 멋진 곳이야.", "label": "neutral", "genre": "telephone"}
+{"pairID": "1138", "promptID": "380", "sentence1": "그리고 오 이런, 계속 마음에 남네요, 그가 앵무새 한 마리에 1800달러에 샀는데 마음뿐이었어요.", "sentence2": "그가 앵무새를 훔쳤어요.", "label": "contradiction", "genre": "telephone"}
+{"pairID": "1139", "promptID": "380", "sentence1": "그리고 오 이런, 계속 마음에 남네요, 그가 앵무새 한 마리에 1800달러에 샀는데 마음뿐이었어요.", "sentence2": "나는 그가 앵무새 한 마리에 1,800달러를 지불했다는 것을 믿을 수 없었다.", "label": "entailment", "genre": "telephone"}
+{"pairID": "1140", "promptID": "380", "sentence1": "그리고 오 이런, 계속 마음에 남네요, 그가 앵무새 한 마리에 1800달러에 샀는데 마음뿐이었어요.", "sentence2": "앵무새는 여러 가지 색깔로 아름다웠다.", "label": "neutral", "genre": "telephone"}
+{"pairID": "1186", "promptID": "396", "sentence1": "유감스럽게도 그의 이름은 앤더슨이라는 신사분이었던 거 같아요, 레이건을 상대로 무소속 표를 가지고 선거운동을 한 사람이죠.", "sentence2": "앤더슨이 레이건을 이겼어요.", "label": "contradiction", "genre": "telephone"}
+{"pairID": "1187", "promptID": "396", "sentence1": "유감스럽게도 그의 이름은 앤더슨이라는 신사분이었던 거 같아요, 레이건을 상대로 무소속 표를 가지고 선거운동을 한 사람이죠.", "sentence2": "앤더슨은 레이건을 무소속으로 대적했다.", "label": "entailment", "genre": "telephone"}
+{"pairID": "1188", "promptID": "396", "sentence1": "유감스럽게도 그의 이름은 앤더슨이라는 신사분이었던 거 같아요, 레이건을 상대로 무소속 표를 가지고 선거운동을 한 사람이죠.", "sentence2": "다른 독립된 표도 달렸다.", "label": "neutral", "genre": "telephone"}
+{"pairID": "1189", "promptID": "397", "sentence1": "오, 알겠다. 아, 주에서는 그것을 잘 요구하지 않는다. 그것은 다소 특이한 것이다. 그렇지 않니?", "sentence2": "그것이 필요하지 않더라도 그것은 이루어져야 한다.", "label": "neutral", "genre": "telephone"}
+{"pairID": "1190", "promptID": "397", "sentence1": "오, 알겠다. 아, 주에서는 그것을 잘 요구하지 않는다. 그것은 다소 특이한 것이다. 그렇지 않니?", "sentence2": "주가 그것을 요구하지 않는다는 것은 이상하다.", "label": "entailment", "genre": "telephone"}
+{"pairID": "1191", "promptID": "397", "sentence1": "오, 알겠다. 아, 주에서는 그것을 잘 요구하지 않는다. 그것은 다소 특이한 것이다. 그렇지 않니?", "sentence2": "주가 그것을 필요로 한다는 것은 말이 된다.", "label": "contradiction", "genre": "telephone"}
+{"pairID": "1219", "promptID": "407", "sentence1": "이건 격발하는 플라스틱 자동 무기야", "sentence2": "그것은 플라스틱으로 만든 자동 무기야.", "label": "entailment", "genre": "telephone"}
+{"pairID": "1220", "promptID": "407", "sentence1": "이건 격발하는 플라스틱 자동 무기야", "sentence2": "그것은 금속 무기보다 더 내구성이 있어.", "label": "neutral", "genre": "telephone"}
+{"pairID": "1221", "promptID": "407", "sentence1": "이건 격발하는 플라스틱 자동 무기야", "sentence2": "그 무기는 판지로 만들어져 있다.", "label": "contradiction", "genre": "telephone"}
+{"pairID": "1246", "promptID": "416", "sentence1": "서로 방해가 되다", "sentence2": "물론, 서로의 길을 비켜주죠.", "label": "contradiction", "genre": "telephone"}
+{"pairID": "1247", "promptID": "416", "sentence1": "서로 방해가 되다", "sentence2": "그래, 서로 방해가 되는 거지.", "label": "entailment", "genre": "telephone"}
+{"pairID": "1248", "promptID": "416", "sentence1": "서로 방해가 되다", "sentence2": "그래, 그것은 서로에게 장벽으로 보일 수 있다.", "label": "neutral", "genre": "telephone"}
+{"pairID": "1258", "promptID": "420", "sentence1": "아마도 그건 20 다시, 음, 잘 모르겠어요, 20 다시 6인가 그랬어요, 그리고 여러분은 얼마나 많은 식물을 거기에 심을 수 있는지 놀랄 것입니다.", "sentence2": "당신이 생각한 것보다 훨씬 많은 식물을 보유하고 있습니다.", "label": "entailment", "genre": "telephone"}
+{"pairID": "1259", "promptID": "420", "sentence1": "아마도 그건 20 다시, 음, 잘 모르겠어요, 20 다시 6인가 그랬어요, 그리고 여러분은 얼마나 많은 식물을 거기에 심을 수 있는지 놀랄 것입니다.", "sentence2": "그 안에 식물을 전혀 넣지 못한다는 것은 터무니없는 일이다.", "label": "contradiction", "genre": "telephone"}
+{"pairID": "1260", "promptID": "420", "sentence1": "아마도 그건 20 다시, 음, 잘 모르겠어요, 20 다시 6인가 그랬어요, 그리고 여러분은 얼마나 많은 식물을 거기에 심을 수 있는지 놀랄 것입니다.", "sentence2": "보유할 수 있는 식물의 수는 투입하는 식물의 종류에 따라 달라진다.", "label": "neutral", "genre": "telephone"}
+{"pairID": "1264", "promptID": "422", "sentence1": "하지만 그것은 우리가 살고 있는 지역의 종류와 같습니다. 물론 생활비도 나쁘지 않습니다. 하지만 이것은 차이를 만듭니다", "sentence2": "다른 어떤 주보다도 여기 사는 것이 훨씬 싸다.", "label": "neutral", "genre": "telephone"}
+{"pairID": "1265", "promptID": "422", "sentence1": "하지만 그것은 우리가 살고 있는 지역의 종류와 같습니다. 물론 생활비도 나쁘지 않습니다. 하지만 이것은 차이를 만듭니다", "sentence2": "여기 사는 건 그렇게 비싸지 않아.", "label": "entailment", "genre": "telephone"}
+{"pairID": "1266", "promptID": "422", "sentence1": "하지만 그것은 우리가 살고 있는 지역의 종류와 같습니다. 물론 생활비도 나쁘지 않습니다. 하지만 이것은 차이를 만듭니다", "sentence2": "이곳은 당신이 살 수 있는 가장 비싼 곳입니다!", "label": "contradiction", "genre": "telephone"}
+{"pairID": "1279", "promptID": "427", "sentence1": "그래, 거기 있지 보통 거기 동부 텍사스에 동쪽으로 100마일 떨어진 곳에 농장이 있어", "sentence2": "10년 전에 텍사스에서 농장을 샀어요.", "label": "neutral", "genre": "telephone"}
+{"pairID": "1280", "promptID": "427", "sentence1": "그래, 거기 있지 보통 거기 동부 텍사스에 동쪽으로 100마일 떨어진 곳에 농장이 있어", "sentence2": "나는 텍사스에 농장이 있어요.", "label": "entailment", "genre": "telephone"}
+{"pairID": "1281", "promptID": "427", "sentence1": "그래, 거기 있지 보통 거기 동부 텍사스에 동쪽으로 100마일 떨어진 곳에 농장이 있어", "sentence2": "나는 텍사스에 가본 적이 없어요", "label": "contradiction", "genre": "telephone"}
+{"pairID": "1282", "promptID": "428", "sentence1": "정말 재미있었어요. 그래요. 정말 인기가 많았죠. 그게 나온 지 일주일쯤 지난 것 같아요", "sentence2": "나는 어떤 것이 밤에 개봉하면 가고 싶지 않지만 오히려 일주일을 기다려서 그것을 본다.", "label": "neutral", "genre": "telephone"}
+{"pairID": "1283", "promptID": "428", "sentence1": "정말 재미있었어요. 그래요. 정말 인기가 많았죠. 그게 나온 지 일주일쯤 지난 것 같아요", "sentence2": "물론 개막식(개봉하는 날) 밤에 거기 있었어!", "label": "contradiction", "genre": "telephone"}
+{"pairID": "1284", "promptID": "428", "sentence1": "정말 재미있었어요. 그래요. 정말 인기가 많았죠. 그게 나온 지 일주일쯤 지난 것 같아요", "sentence2": "특히 개봉한 지 일주일이 지난 후라서 좋은 시간이었다.", "label": "entailment", "genre": "telephone"}
+{"pairID": "1288", "promptID": "430", "sentence1": "문제없습니다. 그리고 여러분이 이 매트 중 하나를 가지게 된다면, 이러한 ABC 신체 운동을 가지고 있는 운동 물품들을 가진 가게로 가세요.", "sentence2": "일부 상점들은 운동 장비를 가지고 있다.", "label": "entailment", "genre": "telephone"}
+{"pairID": "1289", "promptID": "430", "sentence1": "문제없습니다. 그리고 여러분이 이 매트 중 하나를 가지게 된다면, 이러한 ABC 신체 운동을 가지고 있는 운동 물품들을 가진 가게로 가세요.", "sentence2": "일부 상점에는 요가 매트와 트레이닝 가이드가 있다.", "label": "neutral", "genre": "telephone"}
+{"pairID": "1290", "promptID": "430", "sentence1": "문제없습니다. 그리고 여러분이 이 매트 중 하나를 가지게 된다면, 이러한 ABC 신체 운동을 가지고 있는 운동 물품들을 가진 가게로 가세요.", "sentence2": "어떤 상점도 그것을 가지고 있지 않기 때문에 온라인으로 운동용품을 주문해야 한다.", "label": "contradiction", "genre": "telephone"}
+{"pairID": "1327", "promptID": "443", "sentence1": "오, 그래, 어떤 사람들은 그가 큰 컴백을 할 것이라고 예측하고 있다고 생각한다", "sentence2": "그는 영원히 끝났다는 것을 모두가 안다.", "label": "contradiction", "genre": "telephone"}
+{"pairID": "1328", "promptID": "443", "sentence1": "오, 그래, 어떤 사람들은 그가 큰 컴백을 할 것이라고 예측하고 있다고 생각한다", "sentence2": "어떤 사람들은 그가 다시 스타가 될 것이라고 생각한다.", "label": "entailment", "genre": "telephone"}
+{"pairID": "1329", "promptID": "443", "sentence1": "오, 그래, 어떤 사람들은 그가 큰 컴백을 할 것이라고 예측하고 있다고 생각한다", "sentence2": "어떤 사람들은 그가 내년에 반등하고 멋진 시즌을 보낼 것이라고 생각한다.", "label": "neutral", "genre": "telephone"}
+{"pairID": "1396", "promptID": "466", "sentence1": "어, 어, 내리막길이 아니라, 우리는 크로스컨트리 스키들을 가지고 있어.", "sentence2": "우리는 스키를 좋아하지 않으므로 볼링 도구만 산다.", "label": "contradiction", "genre": "telephone"}
+{"pairID": "1397", "promptID": "466", "sentence1": "어, 어, 내리막길이 아니라, 우리는 크로스컨트리 스키들을 가지고 있어.", "sentence2": "우리는 크로스 컨트리 스키 다섯 세트가 있습니다.", "label": "neutral", "genre": "telephone"}
+{"pairID": "1398", "promptID": "466", "sentence1": "어, 어, 내리막길이 아니라, 우리는 크로스컨트리 스키들을 가지고 있어.", "sentence2": "우리는 크로스 컨트리 스키를 소유하고 있다.", "label": "entailment", "genre": "telephone"}
+{"pairID": "1423", "promptID": "475", "sentence1": "그래, 그녀의 이름은 샘이야 사만다를 줄인 거지 그리고 모든 사람이 그녀를 그라고 불러", "sentence2": "그녀는 모든 사람이 성명을 사용해야 한다고 주장한다.", "label": "contradiction", "genre": "telephone"}
+{"pairID": "1424", "promptID": "475", "sentence1": "그래, 그녀의 이름은 샘이야 사만다를 줄인 거지 그리고 모든 사람이 그녀를 그라고 불러", "sentence2": "그녀는 톰보이이기 때문에 샘이라는 이름을 가지고 있다.", "label": "neutral", "genre": "telephone"}
+{"pairID": "1425", "promptID": "475", "sentence1": "그래, 그녀의 이름은 샘이야 사만다를 줄인 거지 그리고 모든 사람이 그녀를 그라고 불러", "sentence2": "그것은 소년 이름이긴 하지만 샘이라는 이름을 가지고 있다.", "label": "entailment", "genre": "telephone"}
+{"pairID": "1459", "promptID": "487", "sentence1": "어-허, 당신은 그것이 당신이 편안하게 느끼는 결정이라고 생각하지 않는다. 왜냐하면", "sentence2": "무엇이 그 결정에 더 편안함을 느끼게 해줄 수 있는가?", "label": "neutral", "genre": "telephone"}
+{"pairID": "1460", "promptID": "487", "sentence1": "어-허, 당신은 그것이 당신이 편안하게 느끼는 결정이라고 생각하지 않는다. 왜냐하면", "sentence2": "왜 그런 결정을 불편하게 생각하십니까?", "label": "entailment", "genre": "telephone"}
+{"pairID": "1461", "promptID": "487", "sentence1": "어-허, 당신은 그것이 당신이 편안하게 느끼는 결정이라고 생각하지 않는다. 왜냐하면", "sentence2": "당신은 그 결정이 편안하다.", "label": "contradiction", "genre": "telephone"}
+{"pairID": "1507", "promptID": "503", "sentence1": "다니엘 야민스는 뛰어난 젊은 수학자이다.", "sentence2": "야민스 씨는 수학을 잘한다.", "label": "entailment", "genre": "oup"}
+{"pairID": "1508", "promptID": "503", "sentence1": "다니엘 야민스는 뛰어난 젊은 수학자이다.", "sentence2": "야민스 씨의 초점은 대수 기하학이다.", "label": "neutral", "genre": "oup"}
+{"pairID": "1509", "promptID": "503", "sentence1": "다니엘 야민스는 뛰어난 젊은 수학자이다.", "sentence2": "야민스 씨는 훌륭한 예술가이지만, 끔찍한 수학자입니다.", "label": "contradiction", "genre": "oup"}
+{"pairID": "1516", "promptID": "506", "sentence1": "그 도약으로, 일반 크리스탈은 많은 정보를 인코딩할 수 없다.", "sentence2": "정규 결정은 매우 고밀도 정보 저장 매체이다.", "label": "contradiction", "genre": "oup"}
+{"pairID": "1517", "promptID": "506", "sentence1": "그 도약으로, 일반 크리스탈은 많은 정보를 인코딩할 수 없다.", "sentence2": "정규 결정은 정보를 인코딩하는 데 그다지 유용하지 않다.", "label": "entailment", "genre": "oup"}
+{"pairID": "1518", "promptID": "506", "sentence1": "그 도약으로, 일반 크리스탈은 많은 정보를 인코딩할 수 없다.", "sentence2": "레이저 빔을 사용하여 지리적 정보를 인코딩하는 데 매우 유용한 다른 종류의 크리스탈이 있습니다.", "label": "neutral", "genre": "oup"}
+{"pairID": "1528", "promptID": "510", "sentence1": "하지만 나는 그런 알고리즘 도구가 완성될 수 있다고 믿지 않는다.", "sentence2": "알고리즘은 인간의 판단 없이 완벽한 샌드위치를 만드는 방법을 결정할 수 없다.", "label": "neutral", "genre": "oup"}
+{"pairID": "1529", "promptID": "510", "sentence1": "하지만 나는 그런 알고리즘 도구가 완성될 수 있다고 믿지 않는다.", "sentence2": "이 문제를 스스로 완전히 해결할 수 있는 도구는 없다.", "label": "entailment", "genre": "oup"}
+{"pairID": "1530", "promptID": "510", "sentence1": "하지만 나는 그런 알고리즘 도구가 완성될 수 있다고 믿지 않는다.", "sentence2": "이 도구들은 어떤 상황에서도 완벽하게 작동한다.", "label": "contradiction", "genre": "oup"}
+{"pairID": "1552", "promptID": "518", "sentence1": "1787년의 헌법 본문은 자유 영토로 탈출한 노예를 되찾을 노예 소유주의 권리를 규정했다.", "sentence2": "1787년에 사람들이 자유 토지로 도착한 노예를 되찾는 것을 막는 법이 통과되었습니다.", "label": "contradiction", "genre": "oup"}
+{"pairID": "1553", "promptID": "518", "sentence1": "1787년의 헌법 본문은 자유 영토로 탈출한 노예를 되찾을 노예 소유주의 권리를 규정했다.", "sentence2": "헌법의 본문의 일부는 1787년에 쓰였다.", "label": "entailment", "genre": "oup"}
+{"pairID": "1554", "promptID": "518", "sentence1": "1787년의 헌법 본문은 자유 영토로 탈출한 노예를 되찾을 노예 소유주의 권리를 규정했다.", "sentence2": "자유 영토에서 노예를 되찾을 권리는 인기 있는 권리가 아니었다.", "label": "neutral", "genre": "oup"}
+{"pairID": "1558", "promptID": "520", "sentence1": "그는 1875년 3월 19일 캘리포니아 산호세에서 공개적으로 교수형을 당했다.", "sentence2": "캘리포니아는 1875년부터 공개 처형을 수행하고 있었다.", "label": "entailment", "genre": "oup"}
+{"pairID": "1559", "promptID": "520", "sentence1": "그는 1875년 3월 19일 캘리포니아 산호세에서 공개적으로 교수형을 당했다.", "sentence2": "그는 모든 잘못에 관해 무죄를 선고받고 풀려났다.", "label": "contradiction", "genre": "oup"}
+{"pairID": "1560", "promptID": "520", "sentence1": "그는 1875년 3월 19일 캘리포니아 산호세에서 공개적으로 교수형을 당했다.", "sentence2": "그는 선동과 말 도둑질로 교수형을 당했다.", "label": "neutral", "genre": "oup"}
+{"pairID": "1561", "promptID": "521", "sentence1": "혼란스러운 정권에서는 반짝이는 녹색 바다가 스며든다.", "sentence2": "바다는 깊고 푸른색이었고 유리처럼 매끄러웠다.", "label": "contradiction", "genre": "oup"}
+{"pairID": "1562", "promptID": "521", "sentence1": "혼란스러운 정권에서는 반짝이는 녹색 바다가 스며든다.", "sentence2": "바다는 배에 첨벙거리는 작은 물고기들로 가득 차 있었다.", "label": "neutral", "genre": "oup"}
+{"pairID": "1563", "promptID": "521", "sentence1": "혼란스러운 정권에서는 반짝이는 녹색 바다가 스며든다.", "sentence2": "바다는 초록색이었고 거품이 나는 것처럼 보였다.", "label": "entailment", "genre": "oup"}
+{"pairID": "1570", "promptID": "524", "sentence1": "그는 더 높은 형태의 사고는 공동 활동에 참여할 때 아동과 그나 그녀 문화의 대표자 사이의 사회적 소통에 나타난다고 지적했다.", "sentence2": "아이들은 더 높은 형태의 사고를 공유할 수 없다.", "label": "contradiction", "genre": "oup"}
+{"pairID": "1571", "promptID": "524", "sentence1": "그는 더 높은 형태의 사고는 공동 활동에 참여할 때 아동과 그나 그녀 문화의 대표자 사이의 사회적 소통에 나타난다고 지적했다.", "sentence2": "낚시는 많은 다른 문화들 사이에서 공유되는 인기 있는 활동 중 하나이다.", "label": "neutral", "genre": "oup"}
+{"pairID": "1572", "promptID": "524", "sentence1": "그는 더 높은 형태의 사고는 공동 활동에 참여할 때 아동과 그나 그녀 문화의 대표자 사이의 사회적 소통에 나타난다고 지적했다.", "sentence2": "공통적인 활동을 공유하는 것은 때로는 더 높은 형태의 사고를 공유하는 데 도움이 된다.", "label": "entailment", "genre": "oup"}
+{"pairID": "1633", "promptID": "545", "sentence1": "물론 법칙에 양자 불확실성이 있다고 가정하는 것은 다소 급진적이지만, 완전히 불가능한 것처럼 보이지는 않는다.", "sentence2": "법에 양자 불확실성이 있다고 가정하는 것은 불가능하다.", "label": "contradiction", "genre": "oup"}
+{"pairID": "1634", "promptID": "545", "sentence1": "물론 법칙에 양자 불확실성이 있다고 가정하는 것은 다소 급진적이지만, 완전히 불가능한 것처럼 보이지는 않는다.", "sentence2": "법에 양자 불확실성이 있다고 가정하는 것은 불가능하지 않다.", "label": "entailment", "genre": "oup"}
+{"pairID": "1635", "promptID": "545", "sentence1": "물론 법칙에 양자 불확실성이 있다고 가정하는 것은 다소 급진적이지만, 완전히 불가능한 것처럼 보이지는 않는다.", "sentence2": "법칙에 양자 불확실성이 있다고 제안하는 사람 중 일부는 급진주의자일 수가 있습니다.", "label": "neutral", "genre": "oup"}
+{"pairID": "1672", "promptID": "558", "sentence1": "사실 세계에서 가치의 장소는 어디인가?", "sentence2": "세상은 사실을 다룬다.", "label": "entailment", "genre": "oup"}
+{"pairID": "1673", "promptID": "558", "sentence1": "사실 세계에서 가치의 장소는 어디인가?", "sentence2": "다루고 있는 사실들은 없다.", "label": "contradiction", "genre": "oup"}
+{"pairID": "1674", "promptID": "558", "sentence1": "사실 세계에서 가치의 장소는 어디인가?", "sentence2": "우리는 사실 이외의 것은 다루기를 거부한다.", "label": "neutral", "genre": "oup"}
+{"pairID": "1732", "promptID": "578", "sentence1": "모래가 쌓이면서 결국 모래의 나머지 각도에 도달하고 테이블의 경계까지 확장됩니다.", "sentence2": "모래가 무더기로 쌓인다.", "label": "entailment", "genre": "oup"}
+{"pairID": "1733", "promptID": "578", "sentence1": "모래가 쌓이면서 결국 모래의 나머지 각도에 도달하고 테이블의 경계까지 확장됩니다.", "sentence2": "모래는 항상 평평하고 매끄러워요.", "label": "contradiction", "genre": "oup"}
+{"pairID": "1734", "promptID": "578", "sentence1": "모래가 쌓이면서 결국 모래의 나머지 각도에 도달하고 테이블의 경계까지 확장됩니다.", "sentence2": "모래는 불도저에 의해 퍼진다.", "label": "neutral", "genre": "oup"}
+{"pairID": "1810", "promptID": "604", "sentence1": "결국 그녀와 그녀의 아들 후안 오시토는 곰으로부터 도망쳐 아버지와 함께 궁전에 살 수 있습니다.", "sentence2": "후안 오시토는 그녀의 아들입니다.", "label": "entailment", "genre": "oup"}
+{"pairID": "1811", "promptID": "604", "sentence1": "결국 그녀와 그녀의 아들 후안 오시토는 곰으로부터 도망쳐 아버지와 함께 궁전에 살 수 있습니다.", "sentence2": "그들은 그녀의 아버지와 함께 사는 것을 거부한다.", "label": "contradiction", "genre": "oup"}
+{"pairID": "1812", "promptID": "604", "sentence1": "결국 그녀와 그녀의 아들 후안 오시토는 곰으로부터 도망쳐 아버지와 함께 궁전에 살 수 있습니다.", "sentence2": "그들은 곰에게 거의 붙잡힐 뻔했다.", "label": "neutral", "genre": "oup"}
+{"pairID": "184", "promptID": "62", "sentence1": "음, 제 조부모님은 항상 매우 사랑스러운 분들이셨고, 그리고 저의 부모님들의 일부도 그랬죠, 거기서 우리는 즐거운 시간을 보냈을 겁니다.", "sentence2": "나의 조부모님의 집에 가는 데 오랜 시간이 걸렸다.", "label": "neutral", "genre": "facetoface"}
+{"pairID": "185", "promptID": "62", "sentence1": "음, 제 조부모님은 항상 매우 사랑스러운 분들이셨고, 그리고 저의 부모님들의 일부도 그랬죠, 거기서 우리는 즐거운 시간을 보냈을 겁니다.", "sentence2": "우리 조부모님은 매우 사랑스러운 부부였다.", "label": "entailment", "genre": "facetoface"}
+{"pairID": "186", "promptID": "62", "sentence1": "음, 제 조부모님은 항상 매우 사랑스러운 분들이셨고, 그리고 저의 부모님들의 일부도 그랬죠, 거기서 우리는 즐거운 시간을 보냈을 겁니다.", "sentence2": "우리 조부모님은 항상 매우 까다로워서 우리는 그들의 집에 가는 것을 결코 좋아하지 않았다.", "label": "contradiction", "genre": "facetoface"}
+{"pairID": "1897", "promptID": "633", "sentence1": "이것은 빈센트 스컬리가 지골에 덩어리를 이루는 호플리테스에 비유한 콜로네이드에서 가장 분명합니다.", "sentence2": "이것은 식민지에서 가장 뚜렷하지 않다.", "label": "contradiction", "genre": "oup"}
+{"pairID": "1898", "promptID": "633", "sentence1": "이것은 빈센트 스컬리가 지골에 덩어리를 이루는 호플리테스에 비유한 콜로네이드에서 가장 분명합니다.", "sentence2": "빈센트 스컬리는 건축 전문가입니다.", "label": "neutral", "genre": "oup"}
+{"pairID": "1899", "promptID": "633", "sentence1": "이것은 빈센트 스컬리가 지골에 덩어리를 이루는 호플리테스에 비유한 콜로네이드에서 가장 분명합니다.", "sentence2": "빈센트 스컬리는 콜로네이드에 관해 이야기했다.", "label": "entailment", "genre": "oup"}
+{"pairID": "1912", "promptID": "638", "sentence1": "법에 따른 삶의 타협과 의무는 자신의 가치와 자신의 필요에 몰두 되어 있기 때문에 혼자 서 있는 개인에게 거의 의미가 없습니다.", "sentence2": "인생에는 해야 할 일이 있다.", "label": "entailment", "genre": "oup"}
+{"pairID": "1913", "promptID": "638", "sentence1": "법에 따른 삶의 타협과 의무는 자신의 가치와 자신의 필요에 몰두 되어 있기 때문에 혼자 서 있는 개인에게 거의 의미가 없습니다.", "sentence2": "인생에는 의무가 없다.", "label": "contradiction", "genre": "oup"}
+{"pairID": "1914", "promptID": "638", "sentence1": "법에 따른 삶의 타협과 의무는 자신의 가치와 자신의 필요에 몰두 되어 있기 때문에 혼자 서 있는 개인에게 거의 의미가 없습니다.", "sentence2": "사람들은 자신의 삶을 살 만한 가치가 있도록 하기 위해 정말 힘든 일을 해야 한다.", "label": "neutral", "genre": "oup"}
+{"pairID": "1954", "promptID": "652", "sentence1": "하나님의 모습으로 아담을 만들었기 때문이다.", "sentence2": "아담은 신처럼 보이도록 창조되었다.", "label": "entailment", "genre": "oup"}
+{"pairID": "1955", "promptID": "652", "sentence1": "하나님의 모습으로 아담을 만들었기 때문이다.", "sentence2": "아담은 자신이 하나님의 모습으로 만들어졌다는 사실에 기뻐했다.", "label": "neutral", "genre": "oup"}
+{"pairID": "1956", "promptID": "652", "sentence1": "하나님의 모습으로 아담을 만들었기 때문이다.", "sentence2": "이브는 자신의 아름다운 이미지를 사용해서 아담을 만들었다.", "label": "contradiction", "genre": "oup"}
+{"pairID": "196", "promptID": "66", "sentence1": "난 모든 종류의 무엇이든 일에 들어갈 시간이 없었어.", "sentence2": "나중에 입력하는 것을 마무리했을 수도 있었는데.", "label": "neutral", "genre": "facetoface"}
+{"pairID": "1963", "promptID": "655", "sentence1": "레고 월드는 다른 도구들을 포함한 다른 물체들을 만들기 위해 기계 도구들을 만들 수 있습니다.", "sentence2": "레고 월드는 만화 캐릭터만 종이에 인쇄할 수 있다.", "label": "contradiction", "genre": "oup"}
+{"pairID": "1964", "promptID": "655", "sentence1": "레고 월드는 다른 도구들을 포함한 다른 물체들을 만들기 위해 기계 도구들을 만들 수 있습니다.", "sentence2": "레고 월드는 공작기계를 만들 잠재력을 가지고 있다.", "label": "entailment", "genre": "oup"}
+{"pairID": "1965", "promptID": "655", "sentence1": "레고 월드는 다른 도구들을 포함한 다른 물체들을 만들기 위해 기계 도구들을 만들 수 있습니다.", "sentence2": "레고 월드는 연간 수십억 달러의 이익을 올린다.", "label": "neutral", "genre": "oup"}
+{"pairID": "197", "promptID": "66", "sentence1": "난 모든 종류의 무엇이든 일에 들어갈 시간이 없었어.", "sentence2": "나는 제때에 그것을 입력했다.", "label": "contradiction", "genre": "facetoface"}
+{"pairID": "198", "promptID": "66", "sentence1": "난 모든 종류의 무엇이든 일에 들어갈 시간이 없었어.", "sentence2": "나는 모든 것을 입력할 시간이 없었다.", "label": "entailment", "genre": "facetoface"}
+{"pairID": "2011", "promptID": "671", "sentence1": "프랑스 살롱에 있는 몰딩과 건축 장식품의 아라베스크와 컬리큐는 여성 드레스와 남성 셔츠의 프릴을 장식한 리본을 반영했다.", "sentence2": "여자 드레스는 커다란 긴 리본을 가지고 있었다.", "label": "neutral", "genre": "oup"}
+{"pairID": "2012", "promptID": "671", "sentence1": "프랑스 살롱에 있는 몰딩과 건축 장식품의 아라베스크와 컬리큐는 여성 드레스와 남성 셔츠의 프릴을 장식한 리본을 반영했다.", "sentence2": "여자 드레스는 리본이 달려 있었다.", "label": "entailment", "genre": "oup"}
+{"pairID": "2013", "promptID": "671", "sentence1": "프랑스 살롱에 있는 몰딩과 건축 장식품의 아라베스크와 컬리큐는 여성 드레스와 남성 셔츠의 프릴을 장식한 리본을 반영했다.", "sentence2": "여자 드레스는 아주 평범했다.", "label": "contradiction", "genre": "oup"}
+{"pairID": "2041", "promptID": "681", "sentence1": "경제 성장은 우주 전체로서의 창조성의 일부이자 소포다.", "sentence2": "경제 성장은 그 자체의 괴물이다. 우주와 독립적인 실체.", "label": "contradiction", "genre": "oup"}
+{"pairID": "2042", "promptID": "681", "sentence1": "경제 성장은 우주 전체로서의 창조성의 일부이자 소포다.", "sentence2": "경제 성장은 우주에서 발견되는 많은 자연계를 모델로 한다.", "label": "neutral", "genre": "oup"}
+{"pairID": "2043", "promptID": "681", "sentence1": "경제 성장은 우주 전체로서의 창조성의 일부이자 소포다.", "sentence2": "경제성장을 우주와 분리할 수는 없다.", "label": "entailment", "genre": "oup"}
+{"pairID": "205", "promptID": "69", "sentence1": "우리는 우주비행사들이 입었던 것처럼, 물론 열을 반사하기 위해 우리의 것은 완전히 은색, 은색, 부츠 등 모든 것이 은색인 것은 제외하고, 비행기 안에 완전한 압력복을 가지고 있었다.", "sentence2": "우리 우주복은 우주비행사들이 가진 것과 전혀 달랐다.", "label": "contradiction", "genre": "facetoface"}
+{"pairID": "206", "promptID": "69", "sentence1": "우리는 우주비행사들이 입었던 것처럼, 물론 열을 반사하기 위해 우리의 것은 완전히 은색, 은색, 부츠 등 모든 것이 은색인 것은 제외하고, 비행기 안에 완전한 압력복을 가지고 있었다.", "sentence2": "우리의 우주복은 열을 반사하기 위해 은색인 것을 제외하고는 우주 비행사와 같았다.", "label": "entailment", "genre": "facetoface"}
+{"pairID": "2062", "promptID": "688", "sentence1": "실제로, 온도가 절대적인 정도인 은하계의 거대한 차가운 분자 구름은 분자 종, 많은 탄소질, 그리고 별의 탄생지의 매우 복잡한 혼합물입니다.", "sentence2": "분자 구름은 뜨겁다.", "label": "neutral", "genre": "oup"}
+{"pairID": "2063", "promptID": "688", "sentence1": "실제로, 온도가 절대적인 정도인 은하계의 거대한 차가운 분자 구름은 분자 종, 많은 탄소질, 그리고 별의 탄생지의 매우 복잡한 혼합물입니다.", "sentence2": "분자 구름은 별의 탄생지이다.", "label": "entailment", "genre": "oup"}
+{"pairID": "2064", "promptID": "688", "sentence1": "실제로, 온도가 절대적인 정도인 은하계의 거대한 차가운 분자 구름은 분자 종, 많은 탄소질, 그리고 별의 탄생지의 매우 복잡한 혼합물입니다.", "sentence2": "분자 구름은 별을 탄생시키지 않는다.", "label": "contradiction", "genre": "oup"}
+{"pairID": "207", "promptID": "69", "sentence1": "우리는 우주비행사들이 입었던 것처럼, 물론 열을 반사하기 위해 우리의 것은 완전히 은색, 은색, 부츠 등 모든 것이 은색인 것은 제외하고, 비행기 안에 완전한 압력복을 가지고 있었다.", "sentence2": "당신이 원하는 어떤 색상으로든 정장을 입어도 됩니다.", "label": "neutral", "genre": "facetoface"}
+{"pairID": "208", "promptID": "70", "sentence1": "그리고 그는, 우리 할아버지는 좋은 사람이 아니었다.", "sentence2": "우리 할아버지는 얼간이였어.", "label": "entailment", "genre": "facetoface"}
+{"pairID": "209", "promptID": "70", "sentence1": "그리고 그는, 우리 할아버지는 좋은 사람이 아니었다.", "sentence2": "우리 할아버지는 정말 인종 차별적이고 비열하셨다.", "label": "neutral", "genre": "facetoface"}
+{"pairID": "210", "promptID": "70", "sentence1": "그리고 그는, 우리 할아버지는 좋은 사람이 아니었다.", "sentence2": "우리 할아버지는 네가 만날 수 있는 가장 좋은 남자였어!", "label": "contradiction", "genre": "facetoface"}
+{"pairID": "211", "promptID": "71", "sentence1": "30대에서 40대의 U2 항공기가 있고, 우리는 중국 조종사들, 영국 조종사들을 그 안에서 훈련시키기 시작했습니다. 우리가 동맹을 맺고 있던 전 세계에 걸쳐 말이죠.", "sentence2": "우리는 누구와도 훈련을 받지 않았다.", "label": "contradiction", "genre": "facetoface"}
+{"pairID": "212", "promptID": "71", "sentence1": "30대에서 40대의 U2 항공기가 있고, 우리는 중국 조종사들, 영국 조종사들을 그 안에서 훈련시키기 시작했습니다. 우리가 동맹을 맺고 있던 전 세계에 걸쳐 말이죠.", "sentence2": "우리는 영국인들과 5주 동안 훈련을 받았다.", "label": "neutral", "genre": "facetoface"}
+{"pairID": "213", "promptID": "71", "sentence1": "30대에서 40대의 U2 항공기가 있고, 우리는 중국 조종사들, 영국 조종사들을 그 안에서 훈련시키기 시작했습니다. 우리가 동맹을 맺고 있던 전 세계에 걸쳐 말이죠.", "sentence2": "우리는 다른 많은 군인과 함께 훈련을 받았다.", "label": "entailment", "genre": "facetoface"}
+{"pairID": "2179", "promptID": "727", "sentence1": "우리 생물권과 같은 특정 구름은 아마도 구름이 진화함에 따라 형성된 매우 특별히 복잡한 분자 종 집합에 운동학적으로 갇히게 될 것이다.", "sentence2": "분자종은 결코 형성되지 않으며 그들은 항상 존재해왔다.", "label": "contradiction", "genre": "oup"}
+{"pairID": "2180", "promptID": "727", "sentence1": "우리 생물권과 같은 특정 구름은 아마도 구름이 진화함에 따라 형성된 매우 특별히 복잡한 분자 종 집합에 운동학적으로 갇히게 될 것이다.", "sentence2": "일부 분자종은 검은 구름에서 형성된다.", "label": "neutral", "genre": "oup"}
+{"pairID": "2181", "promptID": "727", "sentence1": "우리 생물권과 같은 특정 구름은 아마도 구름이 진화함에 따라 형성된 매우 특별히 복잡한 분자 종 집합에 운동학적으로 갇히게 될 것이다.", "sentence2": "어떤 분자종은 구름이 진화할 때 형성된다.", "label": "entailment", "genre": "oup"}
+{"pairID": "2230", "promptID": "744", "sentence1": "그리고 오늘날 우리는 또한 인간의 평등을 사회적, 정치적 정의의 기본적 이상으로 진지하게 받아들일 수 있는 근거를 가져야 한다.", "sentence2": "우리나라는 사회적, 정치적 정의에 근거하여 세워졌다.", "label": "neutral", "genre": "oup"}
+{"pairID": "2231", "promptID": "744", "sentence1": "그리고 오늘날 우리는 또한 인간의 평등을 사회적, 정치적 정의의 기본적 이상으로 진지하게 받아들일 수 있는 근거를 가져야 한다.", "sentence2": "사회적, 정치적 정의는 인간의 평등을 증진시켜야 한다.", "label": "entailment", "genre": "oup"}
+{"pairID": "2232", "promptID": "744", "sentence1": "그리고 오늘날 우리는 또한 인간의 평등을 사회적, 정치적 정의의 기본적 이상으로 진지하게 받아들일 수 있는 근거를 가져야 한다.", "sentence2": "우리는 사회적, 정치적 정의를 고려할 때 결코 인간의 평등을 생각해서는 안 된다.", "label": "contradiction", "genre": "oup"}
+{"pairID": "2245", "promptID": "749", "sentence1": "부모는 언어장애와 정상언어발달의 차이를 어떻게 확인할 수 있는가?", "sentence2": "부모는 언어 발달이 정상인지를 안다.", "label": "contradiction", "genre": "oup"}
+{"pairID": "2246", "promptID": "749", "sentence1": "부모는 언어장애와 정상언어발달의 차이를 어떻게 확인할 수 있는가?", "sentence2": "부모는 2살까지 말을 할 수 없는 것이 비정상적이라고 생각한다.", "label": "neutral", "genre": "oup"}
+{"pairID": "2247", "promptID": "749", "sentence1": "부모는 언어장애와 정상언어발달의 차이를 어떻게 확인할 수 있는가?", "sentence2": "부모는 언어 발달이 정상인지 어떻게 알까?", "label": "entailment", "genre": "oup"}
+{"pairID": "226", "promptID": "76", "sentence1": "어쨌거나, 어, 어, 어, 여기는 U2 조종사 세 명인데, 어, 케네디 대통령이 메이 장군과 함께 워싱턴에 있는 사무실입니다.", "sentence2": "메이 장군과 조종사들은 사무실을 방문하는 데 아주 좋은 시간을 보냈다.", "label": "neutral", "genre": "facetoface"}
+{"pairID": "227", "promptID": "76", "sentence1": "어쨌거나, 어, 어, 어, 여기는 U2 조종사 세 명인데, 어, 케네디 대통령이 메이 장군과 함께 워싱턴에 있는 사무실입니다.", "sentence2": "메이 장군은 케네디 대통령 사무실에 간 적이 없어요.", "label": "contradiction", "genre": "facetoface"}
+{"pairID": "228", "promptID": "76", "sentence1": "어쨌거나, 어, 어, 어, 여기는 U2 조종사 세 명인데, 어, 케네디 대통령이 메이 장군과 함께 워싱턴에 있는 사무실입니다.", "sentence2": "이것은 메이 장군과 U2 조종사 3명이 케네디 대통령의 사무실에 있는 겁니다.", "label": "entailment", "genre": "facetoface"}
+{"pairID": "2314", "promptID": "772", "sentence1": "오글이 달려들었으니, 우리가 함정에 빠진 건 그녀를 통해서야.", "sentence2": "오글은 그녀 때문에 그들이 함정에서 탈출했다고 인정했다.", "label": "contradiction", "genre": "fiction"}
+{"pairID": "2315", "promptID": "772", "sentence1": "오글이 달려들었으니, 우리가 함정에 빠진 건 그녀를 통해서야.", "sentence2": "오글은 그들이 그녀를 더 일찍 없애버릴 것을 제안했다.", "label": "neutral", "genre": "fiction"}
+{"pairID": "2316", "promptID": "772", "sentence1": "오글이 달려들었으니, 우리가 함정에 빠진 건 그녀를 통해서야.", "sentence2": "오글은 그들의 병세가 그녀의 잘못이라고 생각했다.", "label": "entailment", "genre": "fiction"}
+{"pairID": "2386", "promptID": "796", "sentence1": "즉시 그 일에 복귀해서 승무원을 데려가거나 아니면...... 하지만 오글, 격한 표정과 몸짓이 그를 방해했다.", "sentence2": "오글은 승무원이 있었다.", "label": "entailment", "genre": "fiction"}
+{"pairID": "2387", "promptID": "796", "sentence1": "즉시 그 일에 복귀해서 승무원을 데려가거나 아니면...... 하지만 오글, 격한 표정과 몸짓이 그를 방해했다.", "sentence2": "오글은 그가 계속 말하도록 내버려 두었다.", "label": "contradiction", "genre": "fiction"}
+{"pairID": "2388", "promptID": "796", "sentence1": "즉시 그 일에 복귀해서 승무원을 데려가거나 아니면...... 하지만 오글, 격한 표정과 몸짓이 그를 방해했다.", "sentence2": "오글은 화가 났다.", "label": "neutral", "genre": "fiction"}
+{"pairID": "2392", "promptID": "798", "sentence1": "어떻게 내가 양심적으로 그들을 억류할 수 있었겠어? 그건 거래에 있었어.", "sentence2": "나는 그들을 억류할 수는 없었다.", "label": "entailment", "genre": "fiction"}
+{"pairID": "2393", "promptID": "798", "sentence1": "어떻게 내가 양심적으로 그들을 억류할 수 있었겠어? 그건 거래에 있었어.", "sentence2": "나는 그들을 보자마자 억류했어요.", "label": "contradiction", "genre": "fiction"}
+{"pairID": "2394", "promptID": "798", "sentence1": "어떻게 내가 양심적으로 그들을 억류할 수 있었겠어? 그건 거래에 있었어.", "sentence2": "만약 내가 그들을 억류했다면, 나는 나 자신을 용서하지 않았을 것이다.", "label": "neutral", "genre": "fiction"}
+{"pairID": "2395", "promptID": "799", "sentence1": "비숍 대령이 내가 온다는 소식을 들었다. 율리안 경이 소식이 전달됐고 그가 인지했다는 것에 관해 자신의 이름을 언급됨에 칼벌리의 태도는 갑작스럽게 변했다.", "sentence2": "비숍 대령과 칼벌리 대령 모두 내가 온다는 소식을 들었다.", "label": "entailment", "genre": "fiction"}
+{"pairID": "2396", "promptID": "799", "sentence1": "비숍 대령이 내가 온다는 소식을 들었다. 율리안 경이 소식이 전달됐고 그가 인지했다는 것에 관해 자신의 이름을 언급됨에 칼벌리의 태도는 갑작스럽게 변했다.", "sentence2": "비숍 대령과 칼벌리는 내 이름이 언급되자 놀란 표정을 지었다.", "label": "contradiction", "genre": "fiction"}
+{"pairID": "2397", "promptID": "799", "sentence1": "비숍 대령이 내가 온다는 소식을 들었다. 율리안 경이 소식이 전달됐고 그가 인지했다는 것에 관해 자신의 이름을 언급됨에 칼벌리의 태도는 갑작스럽게 변했다.", "sentence2": "나는 말을 타고 비숍과 칼벌리까지 갔다.", "label": "neutral", "genre": "fiction"}
+{"pairID": "2401", "promptID": "801", "sentence1": "동반자의 머리에서 오글은 자신을 반대한 블러드에 의해 그의 진전이 금지되어 있음을 발견했습니다. 그의 얼굴과 모든 면에서 갑자기 엄격했습니다.", "sentence2": "블러드는 아무것도 먹을 것이 없었기 때문에 심술궂었다.", "label": "neutral", "genre": "fiction"}
+{"pairID": "2402", "promptID": "801", "sentence1": "동반자의 머리에서 오글은 자신을 반대한 블러드에 의해 그의 진전이 금지되어 있음을 발견했습니다. 그의 얼굴과 모든 면에서 갑자기 엄격했습니다.", "sentence2": "오글은 진행 중일 때 어떤 반대도 만나지 않았다.", "label": "contradiction", "genre": "fiction"}
+{"pairID": "2403", "promptID": "801", "sentence1": "동반자의 머리에서 오글은 자신을 반대한 블러드에 의해 그의 진전이 금지되어 있음을 발견했습니다. 그의 얼굴과 모든 면에서 갑자기 엄격했습니다.", "sentence2": "오글의 발전은 그를 시비를 거는 의도로 만나는 동안 엄격하게 바라본 블러드에 의해 막혔다.", "label": "entailment", "genre": "fiction"}
+{"pairID": "2404", "promptID": "802", "sentence1": "내가 기꺼이 받아들일 거라고 생각하지 마.", "sentence2": "기꺼이 받아들이죠.", "label": "contradiction", "genre": "fiction"}
+{"pairID": "2405", "promptID": "802", "sentence1": "내가 기꺼이 받아들일 거라고 생각하지 마.", "sentence2": "나는 그것을 기꺼이 받아들이지 않지만, 확신할 수 있었다.", "label": "neutral", "genre": "fiction"}
+{"pairID": "2406", "promptID": "802", "sentence1": "내가 기꺼이 받아들일 거라고 생각하지 마.", "sentence2": "나는 그것을 기꺼이 받아들이지 않는다.", "label": "entailment", "genre": "fiction"}
+{"pairID": "2410", "promptID": "804", "sentence1": "나는 올해 내내 그를 사냥해 왔다.", "sentence2": "나는 그가 모르게 1년 동안 그를 밀접하게 따라다녔다.", "label": "neutral", "genre": "fiction"}
+{"pairID": "2411", "promptID": "804", "sentence1": "나는 올해 내내 그를 사냥해 왔다.", "sentence2": "나는 거의 일주일 동안 그를 따라다니기만 했다.", "label": "contradiction", "genre": "fiction"}
+{"pairID": "2412", "promptID": "804", "sentence1": "나는 올해 내내 그를 사냥해 왔다.", "sentence2": "지난 1년 동안 나는 그를 스토킹하고 있다.", "label": "entailment", "genre": "fiction"}
+{"pairID": "2452", "promptID": "818", "sentence1": "그때 당신은 그냥 불행한 신사였잖아요.", "sentence2": "그땐 너에게 큰 재산이 있었잖아.", "label": "contradiction", "genre": "fiction"}
+{"pairID": "2453", "promptID": "818", "sentence1": "그때 당신은 그냥 불행한 신사였잖아요.", "sentence2": "과거에 넌 불행한 신사였었지.", "label": "entailment", "genre": "fiction"}
+{"pairID": "2454", "promptID": "818", "sentence1": "그때 당신은 그냥 불행한 신사였잖아요.", "sentence2": "당신은 불행했지만, 지금은 더 나은 상황에 있죠.", "label": "neutral", "genre": "fiction"}
+{"pairID": "2521", "promptID": "841", "sentence1": "그리고 그 기억에 그녀는 몸을 떨었다.", "sentence2": "그녀는 단지 그것에 대한 생각으로 기뻐서 외쳤다!", "label": "contradiction", "genre": "fiction"}
+{"pairID": "2522", "promptID": "841", "sentence1": "그리고 그 기억에 그녀는 몸을 떨었다.", "sentence2": "그녀는 일어난 일을 생각하지 않으려고 애썼다.", "label": "neutral", "genre": "fiction"}
+{"pairID": "2523", "promptID": "841", "sentence1": "그리고 그 기억에 그녀는 몸을 떨었다.", "sentence2": "그 사건을 생각하니 몸이 떨렸다.", "label": "entailment", "genre": "fiction"}
+{"pairID": "2560", "promptID": "854", "sentence1": "만약 당신이 아래로 내려가서 장비와 여자를 구한다면, 곧 함대의 배 중 한 척에 탑승하게 될 것이다. 그는 말을 함과 동시에 배를 가리켰다.", "sentence2": "그 남자는 배 중 한 척의 선장이었다.", "label": "neutral", "genre": "fiction"}
+{"pairID": "2561", "promptID": "854", "sentence1": "만약 당신이 아래로 내려가서 장비와 여자를 구한다면, 곧 함대의 배 중 한 척에 탑승하게 될 것이다. 그는 말을 함과 동시에 배를 가리켰다.", "sentence2": "함대가 있었다.", "label": "entailment", "genre": "fiction"}
+{"pairID": "2562", "promptID": "854", "sentence1": "만약 당신이 아래로 내려가서 장비와 여자를 구한다면, 곧 함대의 배 중 한 척에 탑승하게 될 것이다. 그는 말을 함과 동시에 배를 가리켰다.", "sentence2": "시야에 보이는 배가 없었다.", "label": "contradiction", "genre": "fiction"}
+{"pairID": "2563", "promptID": "855", "sentence1": "가시 한두 개가 남았어. 그리고 웃으면서 블러드는 오두막으로 떠났다.", "sentence2": "블러드는 그의 오두막 안에 있었다.", "label": "entailment", "genre": "fiction"}
+{"pairID": "2564", "promptID": "855", "sentence1": "가시 한두 개가 남았어. 그리고 웃으면서 블러드는 오두막으로 떠났다.", "sentence2": "블러드는 그가 기뻤기 때문에 웃고 있었다.", "label": "neutral", "genre": "fiction"}
+{"pairID": "2565", "promptID": "855", "sentence1": "가시 한두 개가 남았어. 그리고 웃으면서 블러드는 오두막으로 떠났다.", "sentence2": "블러드가 찌푸리고 있었다.", "label": "contradiction", "genre": "fiction"}
+{"pairID": "2608", "promptID": "870", "sentence1": "하지만 블러드의 마음은 이제 정해졌다.", "sentence2": "그가 생각하려고 애썼을 때, 블러드는 계속 우유부단했다.", "label": "contradiction", "genre": "fiction"}
+{"pairID": "2609", "promptID": "870", "sentence1": "하지만 블러드의 마음은 이제 정해졌다.", "sentence2": "블러드는 아침으로 달걀을 먹고 싶다고 결정했다.", "label": "neutral", "genre": "fiction"}
+{"pairID": "2610", "promptID": "870", "sentence1": "하지만 블러드의 마음은 이제 정해졌다.", "sentence2": "블러드는 그의 상황에 대해 빠르게 결론을 내렸다.", "label": "entailment", "genre": "fiction"}
+{"pairID": "268", "promptID": "90", "sentence1": "그래서 그녀의 집에 가서 이 번호로 전화했어요, 거기에 도착했을 때 전화를 했어야 했거든요.", "sentence2": "나는 전화를 걸기 위해 그녀의 전화기를 빌렸다.", "label": "neutral", "genre": "facetoface"}
+{"pairID": "2680", "promptID": "894", "sentence1": "비숍 조카들의 화물을 가지고 있었더라도, 비숍이 손을 잡게 하지는 않았을 겁니다.", "sentence2": "그의 손은 항상 주교의 조카들에게 억지로 잡혔다.", "label": "contradiction", "genre": "fiction"}
+{"pairID": "2681", "promptID": "894", "sentence1": "비숍 조카들의 화물을 가지고 있었더라도, 비숍이 손을 잡게 하지는 않았을 겁니다.", "sentence2": "그의 손은 주교의 조카들에게 잡혀 있지 않았다.", "label": "entailment", "genre": "fiction"}
+{"pairID": "2682", "promptID": "894", "sentence1": "비숍 조카들의 화물을 가지고 있었더라도, 비숍이 손을 잡게 하지는 않았을 겁니다.", "sentence2": "그들은 엄청난 스트레스를 받을 때만 그의 손을 잡을 것이다.", "label": "neutral", "genre": "fiction"}
+{"pairID": "269", "promptID": "90", "sentence1": "그래서 그녀의 집에 가서 이 번호로 전화했어요, 거기에 도착했을 때 전화를 했어야 했거든요.", "sentence2": "나는 그녀의 집에 도착했을 때 그 번호에 전화를 걸었다.", "label": "entailment", "genre": "facetoface"}
+{"pairID": "2695", "promptID": "899", "sentence1": "그는 평소처럼 나른한 목소리보다 목소리를 높이려고 움직였다.", "sentence2": "그는 목소리를 낮추어 속삭였다.", "label": "contradiction", "genre": "fiction"}
+{"pairID": "2696", "promptID": "899", "sentence1": "그는 평소처럼 나른한 목소리보다 목소리를 높이려고 움직였다.", "sentence2": "그는 목소리를 너무 크게 높여서 수 마일 멀리까지 들릴 수 있을 정도였다.", "label": "neutral", "genre": "fiction"}
+{"pairID": "2697", "promptID": "899", "sentence1": "그는 평소처럼 나른한 목소리보다 목소리를 높이려고 움직였다.", "sentence2": "그는 목소리를 높였다.", "label": "entailment", "genre": "fiction"}
+{"pairID": "270", "promptID": "90", "sentence1": "그래서 그녀의 집에 가서 이 번호로 전화했어요, 거기에 도착했을 때 전화를 했어야 했거든요.", "sentence2": "전화해야 했는데 안 했어.", "label": "contradiction", "genre": "facetoface"}
+{"pairID": "2701", "promptID": "901", "sentence1": "알겠습니다, 선생님, 아직 상황을 파악하지 못하셨군요.", "sentence2": "그는 상황을 완전하고 아주 분명하게 이해했다.", "label": "contradiction", "genre": "fiction"}
+{"pairID": "2702", "promptID": "901", "sentence1": "알겠습니다, 선생님, 아직 상황을 파악하지 못하셨군요.", "sentence2": "그는 모든 사실을 모르기 때문에 상황을 이해하지 못했다.", "label": "neutral", "genre": "fiction"}
+{"pairID": "2703", "promptID": "901", "sentence1": "알겠습니다, 선생님, 아직 상황을 파악하지 못하셨군요.", "sentence2": "나는 당신이 그 상황의 전체를 이해한다고 믿지 않는다.", "label": "entailment", "genre": "fiction"}
+{"pairID": "2719", "promptID": "907", "sentence1": "하지만 널 보고 싶어하는 건 올드 울프에 관한 걸 거야.", "sentence2": "그는 올드 울프에 대해서가 아니라 올드 베어에 대해서 널 보고 싶어해.", "label": "contradiction", "genre": "fiction"}
+{"pairID": "2720", "promptID": "907", "sentence1": "하지만 널 보고 싶어하는 건 올드 울프에 관한 걸 거야.", "sentence2": "그는 올드 울프에 대해 널 보고 싶어해.", "label": "entailment", "genre": "fiction"}
+{"pairID": "2721", "promptID": "907", "sentence1": "하지만 널 보고 싶어하는 건 올드 울프에 관한 걸 거야.", "sentence2": "그는 오늘 올드 울프에 대해 너를 보고 싶어해.", "label": "neutral", "genre": "fiction"}
+{"pairID": "2737", "promptID": "913", "sentence1": "그가 옳을 수도 있고, 틀릴 수도 있다.", "sentence2": "그는 절대적으로 옳지도 틀리지도 않다.", "label": "contradiction", "genre": "fiction"}
+{"pairID": "2738", "promptID": "913", "sentence1": "그가 옳을 수도 있고, 틀릴 수도 있다.", "sentence2": "그는 옳고 그르다.", "label": "neutral", "genre": "fiction"}
+{"pairID": "2739", "promptID": "913", "sentence1": "그가 옳을 수도 있고, 틀릴 수도 있다.", "sentence2": "그가 옳을 수도 있고, 틀릴 수도 있다.", "label": "entailment", "genre": "fiction"}
+{"pairID": "2770", "promptID": "924", "sentence1": "그는 줄리안 경에게로 몸을 돌렸다.", "sentence2": "그는 줄리안 경을 크게 안아주었다.", "label": "contradiction", "genre": "fiction"}
+{"pairID": "2771", "promptID": "924", "sentence1": "그는 줄리안 경에게로 몸을 돌렸다.", "sentence2": "그는 그것을 줄리안 경에게 던졌다.", "label": "neutral", "genre": "fiction"}
+{"pairID": "2772", "promptID": "924", "sentence1": "그는 줄리안 경에게로 몸을 돌렸다.", "sentence2": "그는 줄리안 공 쪽으로 몸을 돌렸다.", "label": "entailment", "genre": "fiction"}
+{"pairID": "2794", "promptID": "932", "sentence1": "그리고 이쪽으로 몇 마일 떨어진 곳에서, 그들의 뒤를 따라가다가, 거대한 하얀 배 세 척을 과속해서 몰았다.", "sentence2": "각 배에는 200명의 승객이 있었다.", "label": "neutral", "genre": "fiction"}
+{"pairID": "2795", "promptID": "932", "sentence1": "그리고 이쪽으로 몇 마일 떨어진 곳에서, 그들의 뒤를 따라가다가, 거대한 하얀 배 세 척을 과속해서 몰았다.", "sentence2": "어디에도 배가 보이지 않았다.", "label": "contradiction", "genre": "fiction"}
+{"pairID": "2796", "promptID": "932", "sentence1": "그리고 이쪽으로 몇 마일 떨어진 곳에서, 그들의 뒤를 따라가다가, 거대한 하얀 배 세 척을 과속해서 몰았다.", "sentence2": "하얀 배 세 척이 왔다.", "label": "entailment", "genre": "fiction"}
+{"pairID": "2809", "promptID": "937", "sentence1": "그녀를 데리고 가서 그들에게 배를 보내라고 신호를 보내라. 놀라움의 침묵이 배 위에 감돌았다-- 갑작스러운 항복에 대한 놀라움과 의심이었다.", "sentence2": "배에 탄 사람 중 누구도 어떤 충격도 받지 않았다.", "label": "contradiction", "genre": "fiction"}
+{"pairID": "2810", "promptID": "937", "sentence1": "그녀를 데리고 가서 그들에게 배를 보내라고 신호를 보내라. 놀라움의 침묵이 배 위에 감돌았다-- 갑작스러운 항복에 대한 놀라움과 의심이었다.", "sentence2": "승무원들은 그들이 굴복하고 있는 사람들과 전쟁을 하고 있었다.", "label": "neutral", "genre": "fiction"}
+{"pairID": "2811", "promptID": "937", "sentence1": "그녀를 데리고 가서 그들에게 배를 보내라고 신호를 보내라. 놀라움의 침묵이 배 위에 감돌았다-- 갑작스러운 항복에 대한 놀라움과 의심이었다.", "sentence2": "배의 승무원들은 그 항복에 다소 충격을 받았다.", "label": "entailment", "genre": "fiction"}
+{"pairID": "2812", "promptID": "938", "sentence1": "만약 어떤 것이든 그의 흥분을 증가시켰다면.", "sentence2": "그것은 그의 흥분을 가라앉혔다.", "label": "contradiction", "genre": "fiction"}
+{"pairID": "2813", "promptID": "938", "sentence1": "만약 어떤 것이든 그의 흥분을 증가시켰다면.", "sentence2": "그것 때문에 그는 그 어느 때보다 더 흥분했다.", "label": "neutral", "genre": "fiction"}
+{"pairID": "2814", "promptID": "938", "sentence1": "만약 어떤 것이든 그의 흥분을 증가시켰다면.", "sentence2": "그것은 그를 더욱 흥분하게 했다.", "label": "entailment", "genre": "fiction"}
+{"pairID": "2824", "promptID": "942", "sentence1": "난......네가 왜 나한테 이런 식으로 말해야 하는지 생각을 못하겠어, 이전보다 적은 확신으로, 그녀가 말했다.", "sentence2": "그녀는 그가 왜 그런 식으로 그녀를 부르는지 알 수 없었다.", "label": "entailment", "genre": "fiction"}
+{"pairID": "2825", "promptID": "942", "sentence1": "난......네가 왜 나한테 이런 식으로 말해야 하는지 생각을 못하겠어, 이전보다 적은 확신으로, 그녀가 말했다.", "sentence2": "그녀는 왜 그가 그녀에게 한마디도 하지 않았는지 알고 싶었다.", "label": "contradiction", "genre": "fiction"}
+{"pairID": "2826", "promptID": "942", "sentence1": "난......네가 왜 나한테 이런 식으로 말해야 하는지 생각을 못하겠어, 이전보다 적은 확신으로, 그녀가 말했다.", "sentence2": "그녀는 그와 좋은 친구였기 때문에 그가 그녀에게 그렇게 말하는 것이 그녀에게 상처를 주었다.", "label": "neutral", "genre": "fiction"}
+{"pairID": "2842", "promptID": "948", "sentence1": "그래서 당신이 왔으니, 부총독이 그를 환영했고, 연이어 흐릿하지만, 분명히 불쾌한 수입품들이 투덜거리며 인사했다.", "sentence2": "나는 당신의 도착을 기대하고 있었다. 라고 부지사가 말했다.", "label": "contradiction", "genre": "fiction"}
+{"pairID": "2843", "promptID": "948", "sentence1": "그래서 당신이 왔으니, 부총독이 그를 환영했고, 연이어 흐릿하지만, 분명히 불쾌한 수입품들이 투덜거리며 인사했다.", "sentence2": "부지사는 그를 꼭 기대하지는 않았지만 어쨌든 그에게 인사를 했다.", "label": "entailment", "genre": "fiction"}
+{"pairID": "2844", "promptID": "948", "sentence1": "그래서 당신이 왔으니, 부총독이 그를 환영했고, 연이어 흐릿하지만, 분명히 불쾌한 수입품들이 투덜거리며 인사했다.", "sentence2": "부지사가 손을 흔들어 인사했을 때 약간의 후회가 있었다.", "label": "neutral", "genre": "fiction"}
+{"pairID": "2935", "promptID": "979", "sentence1": "비숍 양도 왕의 마리아에 타고 있었고, 나는 왕과 함께 그녀를 구출했다.", "sentence2": "나는 다른 15명도 구했어요.", "label": "neutral", "genre": "fiction"}
+{"pairID": "2936", "promptID": "979", "sentence1": "비숍 양도 왕의 마리아에 타고 있었고, 나는 왕과 함께 그녀를 구출했다.", "sentence2": "나는 비숍 양과 영주를 함께 구했습니다.", "label": "entailment", "genre": "fiction"}
+{"pairID": "2937", "promptID": "979", "sentence1": "비숍 양도 왕의 마리아에 타고 있었고, 나는 왕과 함께 그녀를 구출했다.", "sentence2": "비숍 양이 나와 영주를 구했다.", "label": "contradiction", "genre": "fiction"}
+{"pairID": "2941", "promptID": "981", "sentence1": "지옥에서 썩거나 왕을 평생 섬길 거야, 그는 큰 분노로 울부짖었다.", "sentence2": "나는 왕을 섬길 수도 있지만, 난 그것이 행복하지 않을 것이다.", "label": "neutral", "genre": "fiction"}
+{"pairID": "2942", "promptID": "981", "sentence1": "지옥에서 썩거나 왕을 평생 섬길 거야, 그는 큰 분노로 울부짖었다.", "sentence2": "나는 기꺼이 왕을 섬길 것이다!", "label": "contradiction", "genre": "fiction"}
+{"pairID": "2943", "promptID": "981", "sentence1": "지옥에서 썩거나 왕을 평생 섬길 거야, 그는 큰 분노로 울부짖었다.", "sentence2": "난 절대 왕을 섬기지 않을 거야!", "label": "entailment", "genre": "fiction"}
+{"pairID": "2953", "promptID": "985", "sentence1": "안 갈 거야? 라고 그는 질문과 주장 사이에서 말했다.", "sentence2": "안 가? 그가 물었다.", "label": "entailment", "genre": "fiction"}
+{"pairID": "2954", "promptID": "985", "sentence1": "안 갈 거야? 라고 그는 질문과 주장 사이에서 말했다.", "sentence2": "제발 가지 마세요! 그가 간청했다.", "label": "contradiction", "genre": "fiction"}
+{"pairID": "2955", "promptID": "985", "sentence1": "안 갈 거야? 라고 그는 질문과 주장 사이에서 말했다.", "sentence2": "왜 지금 당장 떠나지 않는 거야? 그가 툴툴거렸다.", "label": "neutral", "genre": "fiction"}
+{"pairID": "2986", "promptID": "996", "sentence1": "오두막으로 이어지는 골목 입구에서 비숍 양과 마주쳤다.", "sentence2": "그는 비숍 양과 마주쳤다.", "label": "entailment", "genre": "fiction"}
+{"pairID": "2987", "promptID": "996", "sentence1": "오두막으로 이어지는 골목 입구에서 비숍 양과 마주쳤다.", "sentence2": "그는 비숍 양과는 만난 적이 없다.", "label": "contradiction", "genre": "fiction"}
+{"pairID": "2988", "promptID": "996", "sentence1": "오두막으로 이어지는 골목 입구에서 비숍 양과 마주쳤다.", "sentence2": "비숍 양은 빨간 신발을 신고 있었다.", "label": "neutral", "genre": "fiction"}
+{"pairID": "2992", "promptID": "998", "sentence1": "그는 블러드 대위를 보고는 잠시 멈춰 서서 경례했지만, 장교의 뻣뻣한 모스타치오를 들어 올린 미소는 음울하게 냉소적이었다.", "sentence2": "블러드 대위는 어디에도 없었다.", "label": "contradiction", "genre": "fiction"}
+{"pairID": "2993", "promptID": "998", "sentence1": "그는 블러드 대위를 보고는 잠시 멈춰 서서 경례했지만, 장교의 뻣뻣한 모스타치오를 들어 올린 미소는 음울하게 냉소적이었다.", "sentence2": "그는 블러드 대위를 볼 수 있었다.", "label": "neutral", "genre": "fiction"}
+{"pairID": "2994", "promptID": "998", "sentence1": "그는 블러드 대위를 보고는 잠시 멈춰 서서 경례했지만, 장교의 뻣뻣한 모스타치오를 들어 올린 미소는 음울하게 냉소적이었다.", "sentence2": "경찰관은 콧수염을 가지고 있었다.", "label": "entailment", "genre": "fiction"}
+{"pairID": "3025", "promptID": "1009", "sentence1": "남미 지역 뒤에서 당신은 향수 공장을 찾을 수 있습니다. 향수 공장은 개인 향기를 만들어 낼 수 있습니다.", "sentence2": "향수 공장은 1954년부터 생산을 했다.", "label": "neutral", "genre": "travel"}
+{"pairID": "3026", "promptID": "1009", "sentence1": "남미 지역 뒤에서 당신은 향수 공장을 찾을 수 있습니다. 향수 공장은 개인 향기를 만들어 낼 수 있습니다.", "sentence2": "향수 공장은 남아프리카 지역 뒤에 있다.", "label": "entailment", "genre": "travel"}
+{"pairID": "3027", "promptID": "1009", "sentence1": "남미 지역 뒤에서 당신은 향수 공장을 찾을 수 있습니다. 향수 공장은 개인 향기를 만들어 낼 수 있습니다.", "sentence2": "향수 공장은 남아프리카 지역 앞에 있다.", "label": "contradiction", "genre": "travel"}
+{"pairID": "3058", "promptID": "1020", "sentence1": "앵글로 공동체와 더 쉽게 동화되는 개신교 학교만 그들의 아이들을 받아 줬고 동유럽 유대인들이 부유한 웨스트 마운트로 졸업하거나 토론토로 이주했습니다.", "sentence2": "동유럽 유대인들은 모든 사람과 잘 동화된다.", "label": "contradiction", "genre": "travel"}
+{"pairID": "3059", "promptID": "1020", "sentence1": "앵글로 공동체와 더 쉽게 동화되는 개신교 학교만 그들의 아이들을 받아 줬고 동유럽 유대인들이 부유한 웨스트 마운트로 졸업하거나 토론토로 이주했습니다.", "sentence2": "유대인들을 나머지 지역 사회가 원하지 않는다.", "label": "neutral", "genre": "travel"}
+{"pairID": "3060", "promptID": "1020", "sentence1": "앵글로 공동체와 더 쉽게 동화되는 개신교 학교만 그들의 아이들을 받아 줬고 동유럽 유대인들이 부유한 웨스트 마운트로 졸업하거나 토론토로 이주했습니다.", "sentence2": "유대인들은 앵글로 공동체와 더 쉽게 동화되었다.", "label": "entailment", "genre": "travel"}
+{"pairID": "3100", "promptID": "1034", "sentence1": "광범위한 보수 프로그램은 2001년 말까지 완료될 예정이다.", "sentence2": "이 보수 프로그램은 2001년이 시작되기 전에 완료될 것이다.", "label": "contradiction", "genre": "travel"}
+{"pairID": "3101", "promptID": "1034", "sentence1": "광범위한 보수 프로그램은 2001년 말까지 완료될 예정이다.", "sentence2": "2000년이 끝난 훨씬 후에도 보수 프로그램은 완료되지 않을 것이다.", "label": "entailment", "genre": "travel"}
+{"pairID": "3102", "promptID": "1034", "sentence1": "광범위한 보수 프로그램은 2001년 말까지 완료될 예정이다.", "sentence2": "보수 프로그램이 완료되면 5년 동안 지속할 것이다.", "label": "neutral", "genre": "travel"}
+{"pairID": "3103", "promptID": "1035", "sentence1": "해수 온도는 18e에서 24e C(64-75e F) 사이를 오간다.", "sentence2": "해수 온도는 항상 변하지만, 결빙 온도 밑으로 내려가지 않는다.", "label": "entailment", "genre": "travel"}
+{"pairID": "3104", "promptID": "1035", "sentence1": "해수 온도는 18e에서 24e C(64-75e F) 사이를 오간다.", "sentence2": "해수 온도는 일 년 내내 항상 하나의 고정된 지점에 있다.", "label": "contradiction", "genre": "travel"}
+{"pairID": "3105", "promptID": "1035", "sentence1": "해수 온도는 18e에서 24e C(64-75e F) 사이를 오간다.", "sentence2": "더 따뜻할 때 낮 기온이 더 높은 것을 보십시오.", "label": "neutral", "genre": "travel"}
+{"pairID": "3133", "promptID": "1045", "sentence1": "여러분은 당시의 사진과 유물과 함께 안느의 일기와 암스테르담의 점령기를 담은 비디오를 볼 수 있을 것이다.", "sentence2": "당신은 사진을 안 볼 것입니다.", "label": "contradiction", "genre": "travel"}
+{"pairID": "3134", "promptID": "1045", "sentence1": "여러분은 당시의 사진과 유물과 함께 안느의 일기와 암스테르담의 점령기를 담은 비디오를 볼 수 있을 것이다.", "sentence2": "당신은 사진을 볼 것입니다.", "label": "entailment", "genre": "travel"}
+{"pairID": "3135", "promptID": "1045", "sentence1": "여러분은 당시의 사진과 유물과 함께 안느의 일기와 암스테르담의 점령기를 담은 비디오를 볼 수 있을 것이다.", "sentence2": "당신은 첫 번째 사진 중 일부를 볼 것입니다.", "label": "neutral", "genre": "travel"}
+{"pairID": "3142", "promptID": "1048", "sentence1": "아마도 카리브해에서 가장 훌륭한 유럽과 푸에르토 리코 미술 컬렉션은 유럽의 어느 수도에서도 집에 많이 있을 것입니다.", "sentence2": "이 컬렉션에는 유럽과 푸에르토리코의 미술품 몇 점이 있다.", "label": "neutral", "genre": "travel"}
+{"pairID": "3143", "promptID": "1048", "sentence1": "아마도 카리브해에서 가장 훌륭한 유럽과 푸에르토 리코 미술 컬렉션은 유럽의 어느 수도에서도 집에 많이 있을 것입니다.", "sentence2": "이 컬렉션에는 유럽과 푸에르토리코 미술품이 없다.", "label": "contradiction", "genre": "travel"}
+{"pairID": "3144", "promptID": "1048", "sentence1": "아마도 카리브해에서 가장 훌륭한 유럽과 푸에르토 리코 미술 컬렉션은 유럽의 어느 수도에서도 집에 많이 있을 것입니다.", "sentence2": "유럽과 푸에르토리코 미술품 컬렉션은 카리브 해 지역에서 최고입니다.", "label": "entailment", "genre": "travel"}
+{"pairID": "3151", "promptID": "1051", "sentence1": "만약 여러분이 가능하다 생각하면, 에메랄드 풀을 지나 네바다 폭포까지 미스트 트레일을 따라 계속 나아가면, 여러분은 인파를 벗어나기 시작할 것입니다.", "sentence2": "네바다 폭포는 붐비는 지역이다.", "label": "contradiction", "genre": "travel"}
+{"pairID": "3152", "promptID": "1051", "sentence1": "만약 여러분이 가능하다 생각하면, 에메랄드 풀을 지나 네바다 폭포까지 미스트 트레일을 따라 계속 나아가면, 여러분은 인파를 벗어나기 시작할 것입니다.", "sentence2": "네바다 폭포는 군중을 피하기에 좋은 장소입니다.", "label": "entailment", "genre": "travel"}
+{"pairID": "3153", "promptID": "1051", "sentence1": "만약 여러분이 가능하다 생각하면, 에메랄드 풀을 지나 네바다 폭포까지 미스트 트레일을 따라 계속 나아가면, 여러분은 인파를 벗어나기 시작할 것입니다.", "sentence2": "네바다 폭포는 몇 명의 사람들만 있는 아주 좋은 하이킹이다.", "label": "neutral", "genre": "travel"}
+{"pairID": "3163", "promptID": "1055", "sentence1": "아파트, 호텔 및 흥정 지하 상점의 무너지는 페이드는 알렉스에서 남동쪽으로 이어지는 Karl-Marx-Allee를 연결합니다.", "sentence2": "칼-마르크스-알리는 좋았던 시절도 있었다.", "label": "neutral", "genre": "travel"}
+{"pairID": "3164", "promptID": "1055", "sentence1": "아파트, 호텔 및 흥정 지하 상점의 무너지는 페이드는 알렉스에서 남동쪽으로 이어지는 Karl-Marx-Allee를 연결합니다.", "sentence2": "칼-마르스-알리는 무너지고 있다.", "label": "entailment", "genre": "travel"}
+{"pairID": "3165", "promptID": "1055", "sentence1": "아파트, 호텔 및 흥정 지하 상점의 무너지는 페이드는 알렉스에서 남동쪽으로 이어지는 Karl-Marx-Allee를 연결합니다.", "sentence2": "칼-마르크스-알리는 예전 그대로의 몸매를 가지고 있다.", "label": "contradiction", "genre": "travel"}
+{"pairID": "3217", "promptID": "1073", "sentence1": "광장 중앙에는 요아힘 슈메타우의 화강암 웰트쿠겔브룬넨(또는 세계의 분수)이 있는데, 이곳은 지역 주민이 수생 만두를 즐겁게 담갔다.", "sentence2": "웰트쿠겔브루넨은 알루미늄으로 만들어졌다.", "label": "contradiction", "genre": "travel"}
+{"pairID": "3218", "promptID": "1073", "sentence1": "광장 중앙에는 요아힘 슈메타우의 화강암 웰트쿠겔브룬넨(또는 세계의 분수)이 있는데, 이곳은 지역 주민이 수생 만두를 즐겁게 담갔다.", "sentence2": "웰트쿠겔브루넨은 매우 까맣고 반짝이는 화강암으로 만들어져 있다.", "label": "neutral", "genre": "travel"}
+{"pairID": "3219", "promptID": "1073", "sentence1": "광장 중앙에는 요아힘 슈메타우의 화강암 웰트쿠겔브룬넨(또는 세계의 분수)이 있는데, 이곳은 지역 주민이 수생 만두를 즐겁게 담갔다.", "sentence2": "웰트쿠겔브루넨은 화강암으로 만들어졌다.", "label": "entailment", "genre": "travel"}
+{"pairID": "3223", "promptID": "1075", "sentence1": "사실, 그것은 1970년대의 버스 논쟁 동안 시위와 폭동의 시발점이었습니다.", "sentence2": "시위는 모두 50년대에 끝났다.", "label": "contradiction", "genre": "travel"}
+{"pairID": "3224", "promptID": "1075", "sentence1": "사실, 그것은 1970년대의 버스 논쟁 동안 시위와 폭동의 시발점이었습니다.", "sentence2": "70년대에 시위가 있었다.", "label": "entailment", "genre": "travel"}
+{"pairID": "3225", "promptID": "1075", "sentence1": "사실, 그것은 1970년대의 버스 논쟁 동안 시위와 폭동의 시발점이었습니다.", "sentence2": "70년대에 인종차별 시위가 있었다.", "label": "neutral", "genre": "travel"}
+{"pairID": "3283", "promptID": "1095", "sentence1": "그럼에도 불구하고, 파리는 최근 도시 전체를 가로지르는 수 마일의 자전거 차선을 만들어 자전거를 훨씬 더 안전하게 만들었다(그리고 더 인기가 있었다).", "sentence2": "10년 전과 비교해 보면 지금은 파리에서 자전거를 타는 것이 훨씬 안전합니다.", "label": "neutral", "genre": "travel"}
+{"pairID": "3284", "promptID": "1095", "sentence1": "그럼에도 불구하고, 파리는 최근 도시 전체를 가로지르는 수 마일의 자전거 차선을 만들어 자전거를 훨씬 더 안전하게 만들었다(그리고 더 인기가 있었다).", "sentence2": "파리에서 자전거 타는 것이 더 안전하다.", "label": "entailment", "genre": "travel"}
+{"pairID": "3285", "promptID": "1095", "sentence1": "그럼에도 불구하고, 파리는 최근 도시 전체를 가로지르는 수 마일의 자전거 차선을 만들어 자전거를 훨씬 더 안전하게 만들었다(그리고 더 인기가 있었다).", "sentence2": "파리에서 자전거 타는 것은 여전히 믿을 수 없을 정도로 위험하다.", "label": "contradiction", "genre": "travel"}
+{"pairID": "3337", "promptID": "1113", "sentence1": "민담수 낚시꾼은 허가를 받아야 하며, 가장 가까운 관광청에서 어떻게 그것을 얻을 수 있는지에 대한 정보를 물어봐야 합니다.", "sentence2": "어부들은 물고기를 잡을 수 있는 허가를 받았다.", "label": "entailment", "genre": "travel"}
+{"pairID": "3338", "promptID": "1113", "sentence1": "민담수 낚시꾼은 허가를 받아야 하며, 가장 가까운 관광청에서 어떻게 그것을 얻을 수 있는지에 대한 정보를 물어봐야 합니다.", "sentence2": "당신은 원하는 것을 원하는 때마다 잡을 수 있습니다.", "label": "contradiction", "genre": "travel"}
+{"pairID": "3339", "promptID": "1113", "sentence1": "민담수 낚시꾼은 허가를 받아야 하며, 가장 가까운 관광청에서 어떻게 그것을 얻을 수 있는지에 대한 정보를 물어봐야 합니다.", "sentence2": "6인치보다 큰 물고기를 잡으려면 당신은 허가가 있어야 합니다.", "label": "neutral", "genre": "travel"}
+{"pairID": "3373", "promptID": "1125", "sentence1": "원래 행동과 여전히 클론 다이크 시대에 가장 생생한 증언을 제공하는 도슨 시티의 신흥 도시는, 1951년 화이트 호스의 교통 및 통신 센터에 영토 수도로 양보했습니다.", "sentence2": "화이트호스는 주로 교통수단으로 마차를 사용했다.", "label": "neutral", "genre": "travel"}
+{"pairID": "3374", "promptID": "1125", "sentence1": "원래 행동과 여전히 클론 다이크 시대에 가장 생생한 증언을 제공하는 도슨 시티의 신흥 도시는, 1951년 화이트 호스의 교통 및 통신 센터에 영토 수도로 양보했습니다.", "sentence2": "화이트호스는 영토의 수도였다.", "label": "entailment", "genre": "travel"}
+{"pairID": "3375", "promptID": "1125", "sentence1": "원래 행동과 여전히 클론 다이크 시대에 가장 생생한 증언을 제공하는 도슨 시티의 신흥 도시는, 1951년 화이트 호스의 교통 및 통신 센터에 영토 수도로 양보했습니다.", "sentence2": "화이트호스는 강한 알코올음료의 이름이었다.", "label": "contradiction", "genre": "travel"}
+{"pairID": "3376", "promptID": "1126", "sentence1": "이 섬은 1946년 포트 안토니오에 정착했을 때 에롤 플린이 구입한 섬이었습니다.", "sentence2": "에롤 플린은 섬을 샀다.", "label": "entailment", "genre": "travel"}
+{"pairID": "3377", "promptID": "1126", "sentence1": "이 섬은 1946년 포트 안토니오에 정착했을 때 에롤 플린이 구입한 섬이었습니다.", "sentence2": "에롤 플린은 섬을 사지 않았다.", "label": "contradiction", "genre": "travel"}
+{"pairID": "3378", "promptID": "1126", "sentence1": "이 섬은 1946년 포트 안토니오에 정착했을 때 에롤 플린이 구입한 섬이었습니다.", "sentence2": "에롤 플린은 부자였다.", "label": "neutral", "genre": "travel"}
+{"pairID": "3415", "promptID": "1139", "sentence1": "하루에 거의 10만 명이 이곳에 와서 이 놀라운 건축물에 경탄하고 끊임없이 변화하는 이 도시의 최신 명소를 탐험하기 위해 옵니다.", "sentence2": "거의 10만 명의 사람들이 매일 그 도시를 보러 온다.", "label": "entailment", "genre": "travel"}
+{"pairID": "3416", "promptID": "1139", "sentence1": "하루에 거의 10만 명이 이곳에 와서 이 놀라운 건축물에 경탄하고 끊임없이 변화하는 이 도시의 최신 명소를 탐험하기 위해 옵니다.", "sentence2": "매일 하루에 5만 명만이 그 도시를 보러 온다.", "label": "neutral", "genre": "travel"}
+{"pairID": "3417", "promptID": "1139", "sentence1": "하루에 거의 10만 명이 이곳에 와서 이 놀라운 건축물에 경탄하고 끊임없이 변화하는 이 도시의 최신 명소를 탐험하기 위해 옵니다.", "sentence2": "그 도시는 훌륭한 관광 산업을 가지고 있지 않다.", "label": "contradiction", "genre": "travel"}
+{"pairID": "343", "promptID": "115", "sentence1": "어쨌든, 라모나와 다시 얘기를 나눈 것 같아요.", "sentence2": "저는 라모나와는 얘기한 적이 없어요.", "label": "contradiction", "genre": "facetoface"}
+{"pairID": "344", "promptID": "115", "sentence1": "어쨌든, 라모나와 다시 얘기를 나눈 것 같아요.", "sentence2": "나는 라모나와는 다음에 얘기했어.", "label": "entailment", "genre": "facetoface"}
+{"pairID": "3442", "promptID": "1148", "sentence1": "이후, 국가 단결은 항상 민족, 종교 및 무엇보다도 경제적 지역 이익에 두 번째 역할을 했습니다.", "sentence2": "국가 통합은 전혀 문제가 되지 않는다.", "label": "contradiction", "genre": "travel"}
+{"pairID": "3443", "promptID": "1148", "sentence1": "이후, 국가 단결은 항상 민족, 종교 및 무엇보다도 경제적 지역 이익에 두 번째 역할을 했습니다.", "sentence2": "국가 통합이 결합된 다른 모든 것보다 더 중요하다.", "label": "neutral", "genre": "travel"}
+{"pairID": "3444", "promptID": "1148", "sentence1": "이후, 국가 단결은 항상 민족, 종교 및 무엇보다도 경제적 지역 이익에 두 번째 역할을 했습니다.", "sentence2": "국가 통합은 결코 최우선 사항이 아니다.", "label": "entailment", "genre": "travel"}
+{"pairID": "345", "promptID": "115", "sentence1": "어쨌든, 라모나와 다시 얘기를 나눈 것 같아요.", "sentence2": "즐거운 대화였다.", "label": "neutral", "genre": "facetoface"}
+{"pairID": "3580", "promptID": "1194", "sentence1": "8번지의 모퉁이 집은 최근까지 제너럴리타트 대통령의 공식 거주지였다.", "sentence2": "8번은 작은 백악관이었다.", "label": "neutral", "genre": "travel"}
+{"pairID": "3581", "promptID": "1194", "sentence1": "8번지의 모퉁이 집은 최근까지 제너럴리타트 대통령의 공식 거주지였다.", "sentence2": "8번은 길 한가운데에 있었다.", "label": "contradiction", "genre": "travel"}
+{"pairID": "3582", "promptID": "1194", "sentence1": "8번지의 모퉁이 집은 최근까지 제너럴리타트 대통령의 공식 거주지였다.", "sentence2": "8번은 모퉁이에 있었다.", "label": "entailment", "genre": "travel"}
+{"pairID": "3661", "promptID": "1221", "sentence1": "이 건축물은 이민자 위그노츠를 위해 지어진 프란제시셔 돔(또는 프랑스 대성당)과 남쪽으로 도이처 돔(독일 대성당)이라는 두 개의 동일한 교회를 연결한다.", "sentence2": "교회들은 모두 매우 다르다.", "label": "contradiction", "genre": "travel"}
+{"pairID": "3662", "promptID": "1221", "sentence1": "이 건축물은 이민자 위그노츠를 위해 지어진 프란제시셔 돔(또는 프랑스 대성당)과 남쪽으로 도이처 돔(독일 대성당)이라는 두 개의 동일한 교회를 연결한다.", "sentence2": "두 교회 모두 키가 큰 첨탑을 가지고 있다.", "label": "neutral", "genre": "travel"}
+{"pairID": "3663", "promptID": "1221", "sentence1": "이 건축물은 이민자 위그노츠를 위해 지어진 프란제시셔 돔(또는 프랑스 대성당)과 남쪽으로 도이처 돔(독일 대성당)이라는 두 개의 동일한 교회를 연결한다.", "sentence2": "두 교회가 똑같아.", "label": "entailment", "genre": "travel"}
+{"pairID": "3691", "promptID": "1231", "sentence1": "코코넛 럼과 다른 과일 럼을 조심해라. 거기엔 엄청난 다양성이 있다.", "sentence2": "럼은 첨가된 과일 맛이 전혀 없다.", "label": "contradiction", "genre": "travel"}
+{"pairID": "3692", "promptID": "1231", "sentence1": "코코넛 럼과 다른 과일 럼을 조심해라. 거기엔 엄청난 다양성이 있다.", "sentence2": "과일 럼이 있다.", "label": "entailment", "genre": "travel"}
+{"pairID": "3693", "promptID": "1231", "sentence1": "코코넛 럼과 다른 과일 럼을 조심해라. 거기엔 엄청난 다양성이 있다.", "sentence2": "열대 과일로 만든 럼이 있다.", "label": "neutral", "genre": "travel"}
+{"pairID": "3700", "promptID": "1234", "sentence1": "제단 아래에, 은색 원반은, 전통에 따르면, 예수의 십자가가 양쪽에 있는 두 도둑의 십자가와 함께 세워진 곳을 표시하는 구멍을 둘러싸고 있습니다.", "sentence2": "예수 옆에 있던 사람들은 나쁜 사람들이었다.", "label": "neutral", "genre": "travel"}
+{"pairID": "3701", "promptID": "1234", "sentence1": "제단 아래에, 은색 원반은, 전통에 따르면, 예수의 십자가가 양쪽에 있는 두 도둑의 십자가와 함께 세워진 곳을 표시하는 구멍을 둘러싸고 있습니다.", "sentence2": "예수 옆에 있던 사람들은 결백했다.", "label": "contradiction", "genre": "travel"}
+{"pairID": "3702", "promptID": "1234", "sentence1": "제단 아래에, 은색 원반은, 전통에 따르면, 예수의 십자가가 양쪽에 있는 두 도둑의 십자가와 함께 세워진 곳을 표시하는 구멍을 둘러싸고 있습니다.", "sentence2": "십자가들에 세 사람이 있었다.", "label": "entailment", "genre": "travel"}
+{"pairID": "3733", "promptID": "1245", "sentence1": "나중에 그것은 법의 재판을 열었고, 정의는 여기서 분배되었다.", "sentence2": "그것은 단지 교회를 위한 것이었다.", "label": "contradiction", "genre": "travel"}
+{"pairID": "3734", "promptID": "1245", "sentence1": "나중에 그것은 법의 재판을 열었고, 정의는 여기서 분배되었다.", "sentence2": "이혼과 가족 문제를 위해 그곳에 재판이 열렸다.", "label": "neutral", "genre": "travel"}
+{"pairID": "3735", "promptID": "1245", "sentence1": "나중에 그것은 법의 재판을 열었고, 정의는 여기서 분배되었다.", "sentence2": "그곳에 재판이 열렸다.", "label": "entailment", "genre": "travel"}
+{"pairID": "3745", "promptID": "1249", "sentence1": "의심할 여지 없이, 그 도시의 초기 방문 매력 요소는 수많은 역사적인 건물들이다.", "sentence2": "그 도시에는 흥미로운 대학과 항구도 있다.", "label": "neutral", "genre": "travel"}
+{"pairID": "3746", "promptID": "1249", "sentence1": "의심할 여지 없이, 그 도시의 초기 방문 매력 요소는 수많은 역사적인 건물들이다.", "sentence2": "그 도시는 몇 년 전에 건설되었고 많은 역사가 있지 않다.", "label": "contradiction", "genre": "travel"}
+{"pairID": "3747", "promptID": "1249", "sentence1": "의심할 여지 없이, 그 도시의 초기 방문 매력 요소는 수많은 역사적인 건물들이다.", "sentence2": "흥미로운 역사적인 건물들이 많이 있습니다.", "label": "entailment", "genre": "travel"}
+{"pairID": "3838", "promptID": "1280", "sentence1": "그러나 이 문제를 다루는 최근 문헌에 의해 뒷받침된 SAB(Rossi et al.", "sentence2": "SAB는 그 주제를 완전히 무시했다.", "label": "contradiction", "genre": "government"}
+{"pairID": "3839", "promptID": "1280", "sentence1": "그러나 이 문제를 다루는 최근 문헌에 의해 뒷받침된 SAB(Rossi et al.", "sentence2": "SAB는 그것이 국가에 얼마나 중요한지에 대해 이야기했다.", "label": "neutral", "genre": "government"}
+{"pairID": "3840", "promptID": "1280", "sentence1": "그러나 이 문제를 다루는 최근 문헌에 의해 뒷받침된 SAB(Rossi et al.", "sentence2": "SAB가 그 얘기를 했어요.", "label": "entailment", "genre": "government"}
+{"pairID": "3874", "promptID": "1292", "sentence1": "카운티 직원이 소송 당사자들의 연구를 돕기 위해 손을 잡고 있을 것이다.", "sentence2": "자치주 직원은 사람들을 도울 수 있다.", "label": "entailment", "genre": "government"}
+{"pairID": "3875", "promptID": "1292", "sentence1": "카운티 직원이 소송 당사자들의 연구를 돕기 위해 손을 잡고 있을 것이다.", "sentence2": "자치주 직원이 계보 연구를 하는데 도움을 줄 것이다.", "label": "neutral", "genre": "government"}
+{"pairID": "3876", "promptID": "1292", "sentence1": "카운티 직원이 소송 당사자들의 연구를 돕기 위해 손을 잡고 있을 것이다.", "sentence2": "아무도 그 연구에 도움을 줄 수 없을 것이다.", "label": "contradiction", "genre": "government"}
+{"pairID": "3907", "promptID": "1303", "sentence1": "29 따라서 21개월은 합리적이어야 하며 경우에 따라 단일 유틸리티 보일러를 개조하는 데 필요한 총 시간을 보수적으로 추정합니다.", "sentence2": "최소 21개월보다 오래 걸릴 것이다.", "label": "neutral", "genre": "government"}
+{"pairID": "3908", "promptID": "1303", "sentence1": "29 따라서 21개월은 합리적이어야 하며 경우에 따라 단일 유틸리티 보일러를 개조하는 데 필요한 총 시간을 보수적으로 추정합니다.", "sentence2": "단일 유틸리티 보일러를 개조하는 데는 약 21개월이 걸릴 것이다.", "label": "entailment", "genre": "government"}
+{"pairID": "3909", "promptID": "1303", "sentence1": "29 따라서 21개월은 합리적이어야 하며 경우에 따라 단일 유틸리티 보일러를 개조하는 데 필요한 총 시간을 보수적으로 추정합니다.", "sentence2": "보일러를 개조하는 것은 며칠 안에 할 수 있다.", "label": "contradiction", "genre": "government"}
+{"pairID": "3922", "promptID": "1308", "sentence1": "필요한 모든 부품 또는 요소를 포함합니다.", "sentence2": "모든 부품을 포함해야 합니다.", "label": "entailment", "genre": "government"}
+{"pairID": "3923", "promptID": "1308", "sentence1": "필요한 모든 부품 또는 요소를 포함합니다.", "sentence2": "그들은 새로운 로켓의 부품을 포함해야 한다.", "label": "neutral", "genre": "government"}
+{"pairID": "3924", "promptID": "1308", "sentence1": "필요한 모든 부품 또는 요소를 포함합니다.", "sentence2": "그들은 단지 필수적인 부분만 포함하면 된다.", "label": "contradiction", "genre": "government"}
+{"pairID": "4093", "promptID": "1365", "sentence1": "간단한 개입 자료와 피드백을 개인화하기 위한 새로운 기술을 사용하면 위험에 처한 환자와 문제 음주 패턴을 가진 환자를 돌보는 시스템의 틈을 메우는 데 도움이 될 수 있습니다.", "sentence2": "개별적인 중재 브리핑 자료가 환자에게 유익할 수 있다.", "label": "entailment", "genre": "government"}
+{"pairID": "4094", "promptID": "1365", "sentence1": "간단한 개입 자료와 피드백을 개인화하기 위한 새로운 기술을 사용하면 위험에 처한 환자와 문제 음주 패턴을 가진 환자를 돌보는 시스템의 틈을 메우는 데 도움이 될 수 있습니다.", "sentence2": "이 지침서를 제작하는 데 필요한 컴퓨터와 인쇄 시스템은 500달러가 든다.", "label": "neutral", "genre": "government"}
+{"pairID": "4095", "promptID": "1365", "sentence1": "간단한 개입 자료와 피드백을 개인화하기 위한 새로운 기술을 사용하면 위험에 처한 환자와 문제 음주 패턴을 가진 환자를 돌보는 시스템의 틈을 메우는 데 도움이 될 수 있습니다.", "sentence2": "음주 문제가 있는 사람들을 위한 치료법은 없다.", "label": "contradiction", "genre": "government"}
+{"pairID": "4099", "promptID": "1367", "sentence1": "젠틸렐로 박사는 ED 알코올 연구 센터의 개발을 권고한다.", "sentence2": "일부 사람들은 ED 알코올 연구 센터를 추천한다.", "label": "entailment", "genre": "government"}
+{"pairID": "4100", "promptID": "1367", "sentence1": "젠틸렐로 박사는 ED 알코올 연구 센터의 개발을 권고한다.", "sentence2": "젠틸렐로 박사는 너무 많은 돈을 이미 연구에 쏟았다고 생각한다.", "label": "contradiction", "genre": "government"}
+{"pairID": "4101", "promptID": "1367", "sentence1": "젠틸렐로 박사는 ED 알코올 연구 센터의 개발을 권고한다.", "sentence2": "이 연구 센터는 최대 10명을 고용할 것이다.", "label": "neutral", "genre": "government"}
+{"pairID": "4138", "promptID": "1380", "sentence1": "부상당한 환자들 사이에서 알코올 사용의 문제는 외상팀의 권한에 있지 않다", "sentence2": "외상 팀은 음주행위 문제를 다루지 않습니다.", "label": "entailment", "genre": "government"}
+{"pairID": "4139", "promptID": "1380", "sentence1": "부상당한 환자들 사이에서 알코올 사용의 문제는 외상팀의 권한에 있지 않다", "sentence2": "외상 팀은 주로 알코올 문제를 다루고 있다.", "label": "contradiction", "genre": "government"}
+{"pairID": "4140", "promptID": "1380", "sentence1": "부상당한 환자들 사이에서 알코올 사용의 문제는 외상팀의 권한에 있지 않다", "sentence2": "외상 부서를 떠난 후 환자들과 만나는 별도의 상담 부서가 있습니다.", "label": "neutral", "genre": "government"}
+{"pairID": "415", "promptID": "139", "sentence1": "투입을 시키는 작은 나사인데 조종사와 역압력에는 호흡 압력 튜브입니다.", "sentence2": "나사가 압력에 영향을 미칩니다.", "label": "entailment", "genre": "facetoface"}
+{"pairID": "416", "promptID": "139", "sentence1": "투입을 시키는 작은 나사인데 조종사와 역압력에는 호흡 압력 튜브입니다.", "sentence2": "나사는 작고 은색이다.", "label": "neutral", "genre": "facetoface"}
+{"pairID": "417", "promptID": "139", "sentence1": "투입을 시키는 작은 나사인데 조종사와 역압력에는 호흡 압력 튜브입니다.", "sentence2": "나사는 없고, 단추만 있을 뿐이다.", "label": "contradiction", "genre": "facetoface"}
+{"pairID": "4198", "promptID": "1400", "sentence1": "고용주와 직원의 기여도는 일반적으로 같은 방식으로 계산된다.", "sentence2": "두 기여는 모두 같은 방법으로 파악된다.", "label": "entailment", "genre": "government"}
+{"pairID": "4199", "promptID": "1400", "sentence1": "고용주와 직원의 기여도는 일반적으로 같은 방식으로 계산된다.", "sentence2": "고용주와 직원 기여도를 계산하는 두 가지 방법이 있다.", "label": "contradiction", "genre": "government"}
+{"pairID": "4200", "promptID": "1400", "sentence1": "고용주와 직원의 기여도는 일반적으로 같은 방식으로 계산된다.", "sentence2": "보통 고용주의 기여도는 직원의 기여도보다 크다.", "label": "neutral", "genre": "government"}
+{"pairID": "4213", "promptID": "1405", "sentence1": "대조적으로, 미국이 우편 밀도가 낮고 부피가 더 많이 변하기 때문에 미국에서는 프랑스보다 부피의 영향이 더 큽니다.", "sentence2": "프랑스에서의 영향은 미국에서의 영향보다 크다.", "label": "contradiction", "genre": "government"}
+{"pairID": "4214", "promptID": "1405", "sentence1": "대조적으로, 미국이 우편 밀도가 낮고 부피가 더 많이 변하기 때문에 미국에서는 프랑스보다 부피의 영향이 더 큽니다.", "sentence2": "프랑스에서의 영향은 증가하고 있다.", "label": "neutral", "genre": "government"}
+{"pairID": "4215", "promptID": "1405", "sentence1": "대조적으로, 미국이 우편 밀도가 낮고 부피가 더 많이 변하기 때문에 미국에서는 프랑스보다 부피의 영향이 더 큽니다.", "sentence2": "미국에서는 훨씬 더 큰 부피의 영향이 있다.", "label": "entailment", "genre": "government"}
+{"pairID": "4234", "promptID": "1412", "sentence1": "점진적인 구매는 문제를 일찍 식별함으로써 위험을 제한할 수 있으므로 변경이나 수정이 더 쉽습니다.", "sentence2": "증분 구매는 즉시 실행될 수 있다.", "label": "neutral", "genre": "government"}
+{"pairID": "4235", "promptID": "1412", "sentence1": "점진적인 구매는 문제를 일찍 식별함으로써 위험을 제한할 수 있으므로 변경이나 수정이 더 쉽습니다.", "sentence2": "증분 구매는 위험을 증가시킬 것이다.", "label": "contradiction", "genre": "government"}
+{"pairID": "4236", "promptID": "1412", "sentence1": "점진적인 구매는 문제를 일찍 식별함으로써 위험을 제한할 수 있으므로 변경이나 수정이 더 쉽습니다.", "sentence2": "증분 구매로 위험을 최소화할 수 있다.", "label": "entailment", "genre": "government"}
+{"pairID": "4291", "promptID": "1431", "sentence1": "일반적인 임상 실습에서 작동하지 않는 것처럼 단순 개입에서는 한 사이즈가 모든 것에 맞는다는 것은 적용되지 않는다.", "sentence2": "모든 사건에는 그것을 담당하는 특정한 사람이 있어야 한다.", "label": "neutral", "genre": "government"}
+{"pairID": "4292", "promptID": "1431", "sentence1": "일반적인 임상 실습에서 작동하지 않는 것처럼 단순 개입에서는 한 사이즈가 모든 것에 맞는다는 것은 적용되지 않는다.", "sentence2": "두루 적용되는 것은 임상 실습에서 좋은 정책이 아니다.", "label": "entailment", "genre": "government"}
+{"pairID": "4293", "promptID": "1431", "sentence1": "일반적인 임상 실습에서 작동하지 않는 것처럼 단순 개입에서는 한 사이즈가 모든 것에 맞는다는 것은 적용되지 않는다.", "sentence2": "간단한 개입에 관해서는 두루 적용된다.", "label": "contradiction", "genre": "government"}
+{"pairID": "430", "promptID": "144", "sentence1": "아니, 그녀는 16살이기 때문에 1900년대에 태어났고, 그래서 아마 1926년에, 19살, 아시다시피 1930년 이전일 것입니다.", "sentence2": "그녀는 1900년 1월 1일에 태어났다.", "label": "neutral", "genre": "facetoface"}
+{"pairID": "431", "promptID": "144", "sentence1": "아니, 그녀는 16살이기 때문에 1900년대에 태어났고, 그래서 아마 1926년에, 19살, 아시다시피 1930년 이전일 것입니다.", "sentence2": "그녀는 세기의 전환기에 태어났다", "label": "entailment", "genre": "facetoface"}
+{"pairID": "4315", "promptID": "1439", "sentence1": "즉, 다른 말로는 기존 가계의 자산의 가치가 상승할 때 사람들은 현재의 소득에서 덜 저축하고도 여전히 부의 목표치를 달성할 수 있다.", "sentence2": "한 가구의 기존 자산은 저축해야 하는 소득에서 나오는 돈의 양과는 아무런 관련이 없다.", "label": "contradiction", "genre": "government"}
+{"pairID": "4316", "promptID": "1439", "sentence1": "즉, 다른 말로는 기존 가계의 자산의 가치가 상승할 때 사람들은 현재의 소득에서 덜 저축하고도 여전히 부의 목표치를 달성할 수 있다.", "sentence2": "기존 자산의 가치 상승은 요구되는 소득에서의 저축 금액을 낮출 수 있습니다.", "label": "entailment", "genre": "government"}
+{"pairID": "4317", "promptID": "1439", "sentence1": "즉, 다른 말로는 기존 가계의 자산의 가치가 상승할 때 사람들은 현재의 소득에서 덜 저축하고도 여전히 부의 목표치를 달성할 수 있다.", "sentence2": "항상 같은 금액을 계속 저축하는 것이 현명하다.", "label": "neutral", "genre": "government"}
+{"pairID": "432", "promptID": "144", "sentence1": "아니, 그녀는 16살이기 때문에 1900년대에 태어났고, 그래서 아마 1926년에, 19살, 아시다시피 1930년 이전일 것입니다.", "sentence2": "1943년이 되어서야 태어났어요.", "label": "contradiction", "genre": "facetoface"}
+{"pairID": "4339", "promptID": "1447", "sentence1": "현재 소득에서 저축하는 것이 자산을 축적하고 과거 차입금을 상환하여 순자산을 증가시키는 방법이라는 것은 널리 알려져 있습니다.", "sentence2": "지금 저축하는 것이 자산을 축적하는 가장 좋은 방법이라는 것이 입증되었다.", "label": "entailment", "genre": "government"}
+{"pairID": "4340", "promptID": "1447", "sentence1": "현재 소득에서 저축하는 것이 자산을 축적하고 과거 차입금을 상환하여 순자산을 증가시키는 방법이라는 것은 널리 알려져 있습니다.", "sentence2": "지금 저축하는 것은 자산을 축적하고 더 일찍 은퇴할 수 있는 방법이다.", "label": "neutral", "genre": "government"}
+{"pairID": "4341", "promptID": "1447", "sentence1": "현재 소득에서 저축하는 것이 자산을 축적하고 과거 차입금을 상환하여 순자산을 증가시키는 방법이라는 것은 널리 알려져 있습니다.", "sentence2": "이것이 당신에게 나중에 좋지 않을 것이기 때문에 돈을 저축해서는 안 된다.", "label": "contradiction", "genre": "government"}
+{"pairID": "4363", "promptID": "1455", "sentence1": "적절하게 구현된 이 접근법은 그 여행이 일어났다는 합리적인 확신을 제공한다.", "sentence2": "그 접근방식은 여행이 일어났는지에 대해 아무것도 알려주지 않는다.", "label": "contradiction", "genre": "government"}
+{"pairID": "4364", "promptID": "1455", "sentence1": "적절하게 구현된 이 접근법은 그 여행이 일어났다는 합리적인 확신을 제공한다.", "sentence2": "그 접근방식은 여행보상금이 합법적인지 확인시켜 준다.", "label": "neutral", "genre": "government"}
+{"pairID": "4365", "promptID": "1455", "sentence1": "적절하게 구현된 이 접근법은 그 여행이 일어났다는 합리적인 확신을 제공한다.", "sentence2": "그 접근방식은 여행이 일어났다는 것을 보여준다.", "label": "entailment", "genre": "government"}
+{"pairID": "4390", "promptID": "1464", "sentence1": "예비 엔지니어링 및 계약 협상이 6개월에서 8개월이 걸렸더라도 900MWe 2대를 완료하는 총 시간은 약 17개월에서 19개월이 될 것입니다.", "sentence2": "8개월 이상은 지나치다.", "label": "neutral", "genre": "government"}
+{"pairID": "4391", "promptID": "1464", "sentence1": "예비 엔지니어링 및 계약 협상이 6개월에서 8개월이 걸렸더라도 900MWe 2대를 완료하는 총 시간은 약 17개월에서 19개월이 될 것입니다.", "sentence2": "예비 엔지니어링 및 계약 협상은 6개월에서 8개월이 걸릴 수 있습니다", "label": "entailment", "genre": "government"}
+{"pairID": "4392", "promptID": "1464", "sentence1": "예비 엔지니어링 및 계약 협상이 6개월에서 8개월이 걸렸더라도 900MWe 2대를 완료하는 총 시간은 약 17개월에서 19개월이 될 것입니다.", "sentence2": "총 시간은 6개월 미만이다.", "label": "contradiction", "genre": "government"}
+{"pairID": "4411", "promptID": "1471", "sentence1": "브렌단 길 전 벡사 카운티 그룹 상무는 그 후 합병을 사우스 텍사스의 긍정적인 움직임으로 보고 있다고 말했다.", "sentence2": "브렌든 길은 합병을 싫어한다.", "label": "contradiction", "genre": "government"}
+{"pairID": "4412", "promptID": "1471", "sentence1": "브렌단 길 전 벡사 카운티 그룹 상무는 그 후 합병을 사우스 텍사스의 긍정적인 움직임으로 보고 있다고 말했다.", "sentence2": "브렌든 길은 합병을 좋아한다.", "label": "entailment", "genre": "government"}
+{"pairID": "4413", "promptID": "1471", "sentence1": "브렌단 길 전 벡사 카운티 그룹 상무는 그 후 합병을 사우스 텍사스의 긍정적인 움직임으로 보고 있다고 말했다.", "sentence2": "브렌든 길은 합병으로 돈을 벌었다.", "label": "neutral", "genre": "government"}
+{"pairID": "4429", "promptID": "1477", "sentence1": "케이스 파일은 복사되어 클라이언트에 제공되어야 할 겁니다.", "sentence2": "클라이언트에 사례 파일을 전송하는 절차입니다.", "label": "neutral", "genre": "government"}
+{"pairID": "4430", "promptID": "1477", "sentence1": "케이스 파일은 복사되어 클라이언트에 제공되어야 할 겁니다.", "sentence2": "클라이언트는 아무것도 모르게 될 것이다.", "label": "contradiction", "genre": "government"}
+{"pairID": "4431", "promptID": "1477", "sentence1": "케이스 파일은 복사되어 클라이언트에 제공되어야 할 겁니다.", "sentence2": "클라이언트에 사례 파일이 제공됩니다.", "label": "entailment", "genre": "government"}
+{"pairID": "4435", "promptID": "1479", "sentence1": "가정의 기존 자산이 가치를 잃으면 사람들은 부의 목표 달성을 위해 더 많은 돈을 저축해야 한다.", "sentence2": "자산은 때때로 시장 때문에 가치가 떨어질 것이다.", "label": "neutral", "genre": "government"}
+{"pairID": "4436", "promptID": "1479", "sentence1": "가정의 기존 자산이 가치를 잃으면 사람들은 부의 목표 달성을 위해 더 많은 돈을 저축해야 한다.", "sentence2": "가계 자산이 가치를 잃으면 사람들은 저축을 덜 해야 할 것이다.", "label": "contradiction", "genre": "government"}
+{"pairID": "4437", "promptID": "1479", "sentence1": "가정의 기존 자산이 가치를 잃으면 사람들은 부의 목표 달성을 위해 더 많은 돈을 저축해야 한다.", "sentence2": "사람들의 자산이 가치를 잃으면 결국 더 많은 돈을 저축해야 한다.", "label": "entailment", "genre": "government"}
+{"pairID": "448", "promptID": "150", "sentence1": "그리고 저는 그가 저기로 와서, 아시다시피, 저와 결판을 내서, 어떻게 내가 이것을 끝내지 않을 수 있는지 나에게 화를 낼 거라고 생각하고 있습니다.", "sentence2": "그가 전혀 여기 오지 않을 거라는 걸 알고 있었어.", "label": "contradiction", "genre": "facetoface"}
+{"pairID": "449", "promptID": "150", "sentence1": "그리고 저는 그가 저기로 와서, 아시다시피, 저와 결판을 내서, 어떻게 내가 이것을 끝내지 않을 수 있는지 나에게 화를 낼 거라고 생각하고 있습니다.", "sentence2": "나는 그가 여기 싸우러 온 줄 알았는데.", "label": "entailment", "genre": "facetoface"}
+{"pairID": "450", "promptID": "150", "sentence1": "그리고 저는 그가 저기로 와서, 아시다시피, 저와 결판을 내서, 어떻게 내가 이것을 끝내지 않을 수 있는지 나에게 화를 낼 거라고 생각하고 있습니다.", "sentence2": "나는 그가 내 말투에 불평할 줄 알았는데.", "label": "neutral", "genre": "facetoface"}
+{"pairID": "4501", "promptID": "1501", "sentence1": "효율성을 측정할 때 완벽함은 얻을 수 없다.", "sentence2": "충분히 노력하면 완벽해질 수 있다.", "label": "contradiction", "genre": "nineeleven"}
+{"pairID": "4502", "promptID": "1501", "sentence1": "효율성을 측정할 때 완벽함은 얻을 수 없다.", "sentence2": "넌 절대 완벽할 수 없다.", "label": "entailment", "genre": "nineeleven"}
+{"pairID": "4503", "promptID": "1501", "sentence1": "효율성을 측정할 때 완벽함은 얻을 수 없다.", "sentence2": "우리는 모두 깊은 결함이 있는 사람들이기 때문에 완벽할 수는 없다.", "label": "neutral", "genre": "nineeleven"}
+{"pairID": "451", "promptID": "151", "sentence1": "물론 말할 필요도 없이 우리는 실수를 할 수 없었다.", "sentence2": "우리가 몇 가지 실수를 했어도 괜찮아.", "label": "contradiction", "genre": "facetoface"}
+{"pairID": "4513", "promptID": "1505", "sentence1": "제인은 미하르 수색에 배정된 뉴욕 요원에게 FISA 승인서에 서명하도록 요청했는데, 이는 에이전트가 FISA 정보를 어떻게 다루어야 하는지를 이해했다는 것을 나타낸다.", "sentence2": "제인은 연방 판사가 서명할 FISA 승인서를 요청했다.", "label": "neutral", "genre": "nineeleven"}
+{"pairID": "4514", "promptID": "1505", "sentence1": "제인은 미하르 수색에 배정된 뉴욕 요원에게 FISA 승인서에 서명하도록 요청했는데, 이는 에이전트가 FISA 정보를 어떻게 다루어야 하는지를 이해했다는 것을 나타낸다.", "sentence2": "제인은 FISA 승인서에 서명을 요청했습니다.", "label": "entailment", "genre": "nineeleven"}
+{"pairID": "4515", "promptID": "1505", "sentence1": "제인은 미하르 수색에 배정된 뉴욕 요원에게 FISA 승인서에 서명하도록 요청했는데, 이는 에이전트가 FISA 정보를 어떻게 다루어야 하는지를 이해했다는 것을 나타낸다.", "sentence2": "제인은 FISA 승인은 필요하지 않다고 말했다.", "label": "contradiction", "genre": "nineeleven"}
+{"pairID": "452", "promptID": "151", "sentence1": "물론 말할 필요도 없이 우리는 실수를 할 수 없었다.", "sentence2": "우리는 실수를 할 수 없었다.", "label": "entailment", "genre": "facetoface"}
+{"pairID": "453", "promptID": "151", "sentence1": "물론 말할 필요도 없이 우리는 실수를 할 수 없었다.", "sentence2": "우리는 어떤 철자도 잘못 쓰는 것을 허용되지 않았다.", "label": "neutral", "genre": "facetoface"}
+{"pairID": "4531", "promptID": "1511", "sentence1": "미하르는 뉴욕에서 열린 CIA-FBI 회의 이틀 후 새로운 미국 비자를 받았다.", "sentence2": "미하르는 미국 비자를 가지고 입국했다.", "label": "entailment", "genre": "nineeleven"}
+{"pairID": "4532", "promptID": "1511", "sentence1": "미하르는 뉴욕에서 열린 CIA-FBI 회의 이틀 후 새로운 미국 비자를 받았다.", "sentence2": "미하르는 비자를 받지 못했기 때문에 미국에 한 번도 오지 않았다.", "label": "contradiction", "genre": "nineeleven"}
+{"pairID": "4533", "promptID": "1511", "sentence1": "미하르는 뉴욕에서 열린 CIA-FBI 회의 이틀 후 새로운 미국 비자를 받았다.", "sentence2": "미하르는 위협 인물이 아니었기 때문에 비자를 받았다.", "label": "neutral", "genre": "nineeleven"}
+{"pairID": "463", "promptID": "155", "sentence1": "그래서 그는, 우리는 이 지역에 살았어요.", "sentence2": "우리 집은 이 근처에 있었어.", "label": "entailment", "genre": "facetoface"}
+{"pairID": "464", "promptID": "155", "sentence1": "그래서 그는, 우리는 이 지역에 살았어요.", "sentence2": "우리 집은 이곳과는 거리가 멀었다.", "label": "contradiction", "genre": "facetoface"}
+{"pairID": "465", "promptID": "155", "sentence1": "그래서 그는, 우리는 이 지역에 살았어요.", "sentence2": "우리 집은 두 블록 떨어진 곳에 있었다.", "label": "neutral", "genre": "facetoface"}
+{"pairID": "4663", "promptID": "1555", "sentence1": "Mzoudi는 그가 결혼하기 위해 모로코로 돌아갔지만 차 사고로 부상당했기 때문에 그럴 수 없다고 주장합니다.", "sentence2": "사고 당시 그는 안전벨트를 매지 않고 있었다.", "label": "neutral", "genre": "nineeleven"}
+{"pairID": "4664", "promptID": "1555", "sentence1": "Mzoudi는 그가 결혼하기 위해 모로코로 돌아갔지만 차 사고로 부상당했기 때문에 그럴 수 없다고 주장합니다.", "sentence2": "므주디는 계획대로 결혼식을 치렀다고 주장했다.", "label": "contradiction", "genre": "nineeleven"}
+{"pairID": "4665", "promptID": "1555", "sentence1": "Mzoudi는 그가 결혼하기 위해 모로코로 돌아갔지만 차 사고로 부상당했기 때문에 그럴 수 없다고 주장합니다.", "sentence2": "므주디는 모로코에서 자동차 사고에 연루되었을지도 모른다.", "label": "entailment", "genre": "nineeleven"}
+{"pairID": "4717", "promptID": "1573", "sentence1": "WTC 5번지에 위치한 항만청 경찰청에 전화를 한 민간인들은 가능하다면 떠나라는 조언을 받았다.", "sentence2": "항만청은 사람들이 가능한 한 멀리 도망가야 한다고 말했다.", "label": "neutral", "genre": "nineeleven"}
+{"pairID": "4718", "promptID": "1573", "sentence1": "WTC 5번지에 위치한 항만청 경찰청에 전화를 한 민간인들은 가능하다면 떠나라는 조언을 받았다.", "sentence2": "항만청은 사람들에게 5 WTC를 떠나라고 말했다.", "label": "entailment", "genre": "nineeleven"}
+{"pairID": "4719", "promptID": "1573", "sentence1": "WTC 5번지에 위치한 항만청 경찰청에 전화를 한 민간인들은 가능하다면 떠나라는 조언을 받았다.", "sentence2": "항만청은 그들에게 모두 가만히 있으라고 말했다.", "label": "contradiction", "genre": "nineeleven"}
+{"pairID": "4720", "promptID": "1574", "sentence1": "우리는 모든 국가에 우리와 함께 하라고 요구한다.", "sentence2": "우리는 적어도 우리와 함께할 10개국이 필요하다.", "label": "neutral", "genre": "nineeleven"}
+{"pairID": "4721", "promptID": "1574", "sentence1": "우리는 모든 국가에 우리와 함께 하라고 요구한다.", "sentence2": "우리는 전 세계의 도움이 필요하다.", "label": "entailment", "genre": "nineeleven"}
+{"pairID": "4722", "promptID": "1574", "sentence1": "우리는 모든 국가에 우리와 함께 하라고 요구한다.", "sentence2": "우리 스스로 할 것이다.", "label": "contradiction", "genre": "nineeleven"}
+{"pairID": "4750", "promptID": "1584", "sentence1": "어떤 면에서는 공동작업이 더 좋아졌고 어떤 면에서는 더 나빠졌다.", "sentence2": "공동 운영을 위한 자금은 증가했지만, 행정 간접비도 증가했다.", "label": "neutral", "genre": "nineeleven"}
+{"pairID": "4751", "promptID": "1584", "sentence1": "어떤 면에서는 공동작업이 더 좋아졌고 어떤 면에서는 더 나빠졌다.", "sentence2": "그 이후로 모든 방면에서 공동작업이 개선되었다.", "label": "contradiction", "genre": "nineeleven"}
+{"pairID": "4752", "promptID": "1584", "sentence1": "어떤 면에서는 공동작업이 더 좋아졌고 어떤 면에서는 더 나빠졌다.", "sentence2": "오늘날 공동 작업은 예전과는 다르다.", "label": "entailment", "genre": "nineeleven"}
+{"pairID": "4765", "promptID": "1589", "sentence1": "이 성명은 금융시장이 재개된 다음날 발표되었다.", "sentence2": "금융시장은 지속적으로 운영되고 있으며 결코 폐쇄되지 않는다.", "label": "contradiction", "genre": "nineeleven"}
+{"pairID": "4766", "promptID": "1589", "sentence1": "이 성명은 금융시장이 재개된 다음날 발표되었다.", "sentence2": "금융시장은 적어도 하루 동안만 문을 닫았다.", "label": "entailment", "genre": "nineeleven"}
+{"pairID": "4767", "promptID": "1589", "sentence1": "이 성명은 금융시장이 재개된 다음날 발표되었다.", "sentence2": "유동성 문제가 널리 퍼져 시장이 폐쇄되었다.", "label": "neutral", "genre": "nineeleven"}
+{"pairID": "4804", "promptID": "1602", "sentence1": "부상당한 민간인을 돕고 걸을 수 있는 사람들에게 즉시 이 지역을 비울 수 있도록 촉구하기 위해 수많은 장교가 반응했습니다.", "sentence2": "총 27명의 장교들이 그 사건에 대응했다.", "label": "neutral", "genre": "nineeleven"}
+{"pairID": "4805", "promptID": "1602", "sentence1": "부상당한 민간인을 돕고 걸을 수 있는 사람들에게 즉시 이 지역을 비울 수 있도록 촉구하기 위해 수많은 장교가 반응했습니다.", "sentence2": "장교들은 그 지역을 봉쇄하고 아무도 들어오거나 나가지 못하게 했다.", "label": "contradiction", "genre": "nineeleven"}
+{"pairID": "4806", "promptID": "1602", "sentence1": "부상당한 민간인을 돕고 걸을 수 있는 사람들에게 즉시 이 지역을 비울 수 있도록 촉구하기 위해 수많은 장교가 반응했습니다.", "sentence2": "장교들은 가능한 한 많은 사람들을 그 지역에서 제거하려고 했다.", "label": "entailment", "genre": "nineeleven"}
+{"pairID": "4825", "promptID": "1609", "sentence1": "국경선 검열 시스템은 사람들을 효율적으로 점검하고 친구들을 환영해야 한다.", "sentence2": "국경에서의 심사 과정은 또한 생산적이면서도 환영받아야 한다.", "label": "entailment", "genre": "nineeleven"}
+{"pairID": "4826", "promptID": "1609", "sentence1": "국경선 검열 시스템은 사람들을 효율적으로 점검하고 친구들을 환영해야 한다.", "sentence2": "국경을 넘나드는 것에 대해 다루는 동안 우리는 즐거운 시간을 보낼 시간이 없다.", "label": "contradiction", "genre": "nineeleven"}
+{"pairID": "4827", "promptID": "1609", "sentence1": "국경선 검열 시스템은 사람들을 효율적으로 점검하고 친구들을 환영해야 한다.", "sentence2": "우리는 모든 사람을 똑같이 심사해야 하고 따라서 그들이 마땅히 받아야 할 존중으로 모든 사람을 대해야 한다.", "label": "neutral", "genre": "nineeleven"}
+{"pairID": "4852", "promptID": "1618", "sentence1": "Atta 또는 Shehhi가 6월에 추가 비행 훈련을 받았다는 징후는 없습니다.", "sentence2": "아타와 셰히는 5월에 비행 인증을 받았다.", "label": "neutral", "genre": "nineeleven"}
+{"pairID": "4853", "promptID": "1618", "sentence1": "Atta 또는 Shehhi가 6월에 추가 비행 훈련을 받았다는 징후는 없습니다.", "sentence2": "아타와 셰히가 6월에 더 나은 조종사가 되기 위해 열심히 노력했다는 증거가 있다.", "label": "contradiction", "genre": "nineeleven"}
+{"pairID": "4854", "promptID": "1618", "sentence1": "Atta 또는 Shehhi가 6월에 추가 비행 훈련을 받았다는 징후는 없습니다.", "sentence2": "우리는 아타와 셰히가 6월에 비행 훈련을 계속했다고 의심하지 않는다.", "label": "entailment", "genre": "nineeleven"}
+{"pairID": "4855", "promptID": "1619", "sentence1": "몇 층의 화재는 우리가 보유하고 있는 인원의 화재를 소화하는 능력을 넘어서 있었을 것이다.", "sentence2": "건물 전체가 불길에 휩싸일 수도 있었고, 우리는 화재를 진압할 수 있었을 것이다.", "label": "contradiction", "genre": "nineeleven"}
+{"pairID": "4856", "promptID": "1619", "sentence1": "몇 층의 화재는 우리가 보유하고 있는 인원의 화재를 소화하는 능력을 넘어서 있었을 것이다.", "sentence2": "소화기는 2대밖에 없었다.", "label": "neutral", "genre": "nineeleven"}
+{"pairID": "4857", "promptID": "1619", "sentence1": "몇 층의 화재는 우리가 보유하고 있는 인원의 화재를 소화하는 능력을 넘어서 있었을 것이다.", "sentence2": "여러 층에 화재가 발생했다면 여러 화재를 진압할 수 없었을 것이다.", "label": "entailment", "genre": "nineeleven"}
+{"pairID": "4861", "promptID": "1621", "sentence1": "부시 대통령은 8월 4일 무샤라프 대통령에게 테러에 대한 지지를 요청하고 파키스탄이 알 카에다에 적극적으로 참여할 것을 촉구했다.", "sentence2": "부시 대통령은 무샤라프 대통령과 아무런 접촉도 없었다.", "label": "contradiction", "genre": "nineeleven"}
+{"pairID": "4862", "promptID": "1621", "sentence1": "부시 대통령은 8월 4일 무샤라프 대통령에게 테러에 대한 지지를 요청하고 파키스탄이 알 카에다에 적극적으로 참여할 것을 촉구했다.", "sentence2": "부시 대통령은 8월에 무샤라프 대통령에게 편지를 썼다.", "label": "entailment", "genre": "nineeleven"}
+{"pairID": "4863", "promptID": "1621", "sentence1": "부시 대통령은 8월 4일 무샤라프 대통령에게 테러에 대한 지지를 요청하고 파키스탄이 알 카에다에 적극적으로 참여할 것을 촉구했다.", "sentence2": "무샤라프 대통령은 즉시 부시 대통령에게 대답했다.", "label": "neutral", "genre": "nineeleven"}
+{"pairID": "4882", "promptID": "1628", "sentence1": "부시 대통령의 백악관 참모진의 주요 인물은 조지 H.W. 행정부에서 NSC 직원의 일원이었던 콘돌리자 라이스 국가 안보보좌관이 될 것이다.", "sentence2": "콘돌리자 라이스는 부시의 참모진에 대해 비교적 잘 알려지지 않은 인물이었다.", "label": "contradiction", "genre": "nineeleven"}
+{"pairID": "4883", "promptID": "1628", "sentence1": "부시 대통령의 백악관 참모진의 주요 인물은 조지 H.W. 행정부에서 NSC 직원의 일원이었던 콘돌리자 라이스 국가 안보보좌관이 될 것이다.", "sentence2": "콘돌리자 라이스는 국가 안보보좌관 업무를 훌륭해 해냈다.", "label": "neutral", "genre": "nineeleven"}
+{"pairID": "4884", "promptID": "1628", "sentence1": "부시 대통령의 백악관 참모진의 주요 인물은 조지 H.W. 행정부에서 NSC 직원의 일원이었던 콘돌리자 라이스 국가 안보보좌관이 될 것이다.", "sentence2": "콘돌리자 라이스는 부시 행정부 시절 국가 안보보좌관이었다.", "label": "entailment", "genre": "nineeleven"}
+{"pairID": "490", "promptID": "164", "sentence1": "그래서 저는 고개를 들어 라모나가 어디 있는지 알아내서, 그곳에 있는 그녀에게 전화해요.", "sentence2": "나는 라모나를 우리 집으로 불렀어.", "label": "neutral", "genre": "facetoface"}
+{"pairID": "491", "promptID": "164", "sentence1": "그래서 저는 고개를 들어 라모나가 어디 있는지 알아내서, 그곳에 있는 그녀에게 전화해요.", "sentence2": "나는 내가 있는 곳으로 라모나에게 불렀다.", "label": "entailment", "genre": "facetoface"}
+{"pairID": "492", "promptID": "164", "sentence1": "그래서 저는 고개를 들어 라모나가 어디 있는지 알아내서, 그곳에 있는 그녀에게 전화해요.", "sentence2": "나는 라모나를 무시했다.", "label": "contradiction", "genre": "facetoface"}
+{"pairID": "4930", "promptID": "1644", "sentence1": "미국에서 모금된 일부 자금이 알카에다 또는 그 계열 조직으로 옮겨졌을지라도 미국은 알카에다 자금의 주요 원천이 아니었다.", "sentence2": "영국도 알카에다에 돈을 주었다.", "label": "neutral", "genre": "nineeleven"}
+{"pairID": "4931", "promptID": "1644", "sentence1": "미국에서 모금된 일부 자금이 알카에다 또는 그 계열 조직으로 옮겨졌을지라도 미국은 알카에다 자금의 주요 원천이 아니었다.", "sentence2": "미국은 확실히 알카에다에게 돈을 주지 않았다.", "label": "contradiction", "genre": "nineeleven"}
+{"pairID": "4932", "promptID": "1644", "sentence1": "미국에서 모금된 일부 자금이 알카에다 또는 그 계열 조직으로 옮겨졌을지라도 미국은 알카에다 자금의 주요 원천이 아니었다.", "sentence2": "미국은 알카에다에게 돈을 주었을지도 모른다.", "label": "entailment", "genre": "nineeleven"}
+{"pairID": "4942", "promptID": "1648", "sentence1": "조종사의 믿음과 헬리콥터가 맴돌지 않는 것은 NYPD 인터뷰 12, Aviation(Mar)을 참조하십시오.", "sentence2": "뉴욕 경찰과의 인터뷰가 12가 있었다.", "label": "entailment", "genre": "nineeleven"}
+{"pairID": "4943", "promptID": "1648", "sentence1": "조종사의 믿음과 헬리콥터가 맴돌지 않는 것은 NYPD 인터뷰 12, Aviation(Mar)을 참조하십시오.", "sentence2": "뉴욕 경찰국장과 인터뷰가 있었다.", "label": "neutral", "genre": "nineeleven"}
+{"pairID": "4944", "promptID": "1648", "sentence1": "조종사의 믿음과 헬리콥터가 맴돌지 않는 것은 NYPD 인터뷰 12, Aviation(Mar)을 참조하십시오.", "sentence2": "뉴욕 경찰과의 인터뷰는 없었다.", "label": "contradiction", "genre": "nineeleven"}
+{"pairID": "502", "promptID": "168", "sentence1": "하지만 그녀가 나이가 들어가면서, 음, 그녀는 자신이 틀렸다는 것을 인정하지 않았지만, 행동을 바꾸긴 했습니다.", "sentence2": "그녀는 전혀 그녀의 행동을 바꾸지 않았다.", "label": "contradiction", "genre": "facetoface"}
+{"pairID": "503", "promptID": "168", "sentence1": "하지만 그녀가 나이가 들어가면서, 음, 그녀는 자신이 틀렸다는 것을 인정하지 않았지만, 행동을 바꾸긴 했습니다.", "sentence2": "그녀는 자신이 틀렸다는 것을 인정하지 않았다.", "label": "entailment", "genre": "facetoface"}
+{"pairID": "504", "promptID": "168", "sentence1": "하지만 그녀가 나이가 들어가면서, 음, 그녀는 자신이 틀렸다는 것을 인정하지 않았지만, 행동을 바꾸긴 했습니다.", "sentence2": "그녀는 미트로프에 관해서 자기 말이 맞았다고 한 적이 없어요.", "label": "neutral", "genre": "facetoface"}
+{"pairID": "5044", "promptID": "1682", "sentence1": "그녀와의 관계는 미국에서 그의 시간 내내 가깝게 유지되었다.", "sentence2": "그는 미국 여성과 관계를 가지고 있었다.", "label": "neutral", "genre": "nineeleven"}
+{"pairID": "5045", "promptID": "1682", "sentence1": "그녀와의 관계는 미국에서 그의 시간 내내 가깝게 유지되었다.", "sentence2": "그는 미국에 가본 적이 없었다.", "label": "contradiction", "genre": "nineeleven"}
+{"pairID": "5046", "promptID": "1682", "sentence1": "그녀와의 관계는 미국에서 그의 시간 내내 가깝게 유지되었다.", "sentence2": "그는 미국에서 시간을 보냈다.", "label": "entailment", "genre": "nineeleven"}
+{"pairID": "5071", "promptID": "1691", "sentence1": "그들의 요구 사항은 크기와 복잡성에서 훨씬 더 적다.", "sentence2": "서류에는 빈칸이 적다.", "label": "neutral", "genre": "nineeleven"}
+{"pairID": "5072", "promptID": "1691", "sentence1": "그들의 요구 사항은 크기와 복잡성에서 훨씬 더 적다.", "sentence2": "그들의 요구는 대안보다 덜 자유롭다.", "label": "entailment", "genre": "nineeleven"}
+{"pairID": "5073", "promptID": "1691", "sentence1": "그들의 요구 사항은 크기와 복잡성에서 훨씬 더 적다.", "sentence2": "그들의 요구는 훨씬 더 자유롭다.", "label": "contradiction", "genre": "nineeleven"}
+{"pairID": "5095", "promptID": "1699", "sentence1": "한 가지 장애는 각각의 DOJ 구성 요소가 제안된 모든 개혁에 동의할 수 없다는 것입니다.", "sentence2": "DOJ 구성 요소가 모든 잠재적인 개혁에 동의하지 않아 문제를 일으킨 것은 사실이다.", "label": "entailment", "genre": "nineeleven"}
+{"pairID": "5096", "promptID": "1699", "sentence1": "한 가지 장애는 각각의 DOJ 구성 요소가 제안된 모든 개혁에 동의할 수 없다는 것입니다.", "sentence2": "모든 구성 요소가 충족되면 제안된 DOJ 개혁의 장애가 극복될 수 있다.", "label": "neutral", "genre": "nineeleven"}
+{"pairID": "5097", "promptID": "1699", "sentence1": "한 가지 장애는 각각의 DOJ 구성 요소가 제안된 모든 개혁에 동의할 수 없다는 것입니다.", "sentence2": "모든 구성 요소에 의해 제안된 DOJ 개혁의 장애는 결코 극복될 수 없다.", "label": "contradiction", "genre": "nineeleven"}
+{"pairID": "5149", "promptID": "1717", "sentence1": "충돌 시 제트 연료 불덩이가 분출하여 적어도 하나의 엘리베이터 뱅크를 격추 시켰습니다.", "sentence2": "불은 그 지역의 유리창 일부를 녹일 정도로 뜨거웠다.", "label": "neutral", "genre": "nineeleven"}
+{"pairID": "5150", "promptID": "1717", "sentence1": "충돌 시 제트 연료 불덩이가 분출하여 적어도 하나의 엘리베이터 뱅크를 격추 시켰습니다.", "sentence2": "불덩이는 적어도 하나의 엘리베이터 통로를 따라 내려갔다.", "label": "entailment", "genre": "nineeleven"}
+{"pairID": "5151", "promptID": "1717", "sentence1": "충돌 시 제트 연료 불덩이가 분출하여 적어도 하나의 엘리베이터 뱅크를 격추 시켰습니다.", "sentence2": "제트 연료는 지상에 고여 있었지만 점화되지 않았다.", "label": "contradiction", "genre": "nineeleven"}
+{"pairID": "5152", "promptID": "1718", "sentence1": "운영자는 옥상 구조 작업을 수행할 수 없다는 정보를 제공받지 못했기 때문에 발신자에게 본질적으로 배제되었다고 조언할 수는 없었습니다.", "sentence2": "헬리콥터는 그 지역의 화재로 인해 지붕 근처에서 비행할 수 없었다.", "label": "neutral", "genre": "nineeleven"}
+{"pairID": "5153", "promptID": "1718", "sentence1": "운영자는 옥상 구조 작업을 수행할 수 없다는 정보를 제공받지 못했기 때문에 발신자에게 본질적으로 배제되었다고 조언할 수는 없었습니다.", "sentence2": "작업자들은 옥상 구조가 불가능하다는 것을 몰랐다.", "label": "entailment", "genre": "nineeleven"}
+{"pairID": "5154", "promptID": "1718", "sentence1": "운영자는 옥상 구조 작업을 수행할 수 없다는 정보를 제공받지 못했기 때문에 발신자에게 본질적으로 배제되었다고 조언할 수는 없었습니다.", "sentence2": "작업자들은 모든 사람이 지상에서 대피하도록 지시해야 한다는 것을 미리 알고 있었습니다.", "label": "contradiction", "genre": "nineeleven"}
+{"pairID": "5155", "promptID": "1719", "sentence1": "10시 45분에 회의자들은 Defcon 3을 보류하라는 명령을 받았지만 1분 후에 명령이 복귀되었습니다.", "sentence2": "최종적으로 데프콘 3을 발령해야하는 것이 결정되었다.", "label": "entailment", "genre": "nineeleven"}
+{"pairID": "5156", "promptID": "1719", "sentence1": "10시 45분에 회의자들은 Defcon 3을 보류하라는 명령을 받았지만 1분 후에 명령이 복귀되었습니다.", "sentence2": "그 회의는 처음부터 데프콘 3에 있었다.", "label": "contradiction", "genre": "nineeleven"}
+{"pairID": "5157", "promptID": "1719", "sentence1": "10시 45분에 회의자들은 Defcon 3을 보류하라는 명령을 받았지만 1분 후에 명령이 복귀되었습니다.", "sentence2": "데프콘 3이 발령 중이면 모든 군사 휴가는 추가 통지가 있을 때까지 취소된다.", "label": "neutral", "genre": "nineeleven"}
+{"pairID": "5176", "promptID": "1726", "sentence1": "같은 날, 감독관은 정보 요원에게 단서를 전달하여 정보 요원이 정보 사건을 개설하도록 했다, FBI 첩보 정보가 형사 검사와 공유되지 않도록 벽 뒤에 있던 요원에게.", "sentence2": "그 리드는 결코 전달되지 않았고 잊혀졌다.", "label": "contradiction", "genre": "nineeleven"}
+{"pairID": "5177", "promptID": "1726", "sentence1": "같은 날, 감독관은 정보 요원에게 단서를 전달하여 정보 요원이 정보 사건을 개설하도록 했다, FBI 첩보 정보가 형사 검사와 공유되지 않도록 벽 뒤에 있던 요원에게.", "sentence2": "감독관은 그들이 무엇을 해야 할지 알고 있었기 때문에 그의 멘토에게 리드를 보냈다.", "label": "neutral", "genre": "nineeleven"}
+{"pairID": "5178", "promptID": "1726", "sentence1": "같은 날, 감독관은 정보 요원에게 단서를 전달하여 정보 요원이 정보 사건을 개설하도록 했다, FBI 첩보 정보가 형사 검사와 공유되지 않도록 벽 뒤에 있던 요원에게.", "sentence2": "감독관이 다른 사람에게 단서를 보냈다.", "label": "entailment", "genre": "nineeleven"}
+{"pairID": "5191", "promptID": "1731", "sentence1": "예를 들어, 시장 및 경찰 국장은 약 9시 20분에 FDNY 부서장과 상의했습니다.", "sentence2": "FDNY의 서장은 정오 전에 도착할 수 없었다.", "label": "contradiction", "genre": "nineeleven"}
+{"pairID": "5192", "promptID": "1731", "sentence1": "예를 들어, 시장 및 경찰 국장은 약 9시 20분에 FDNY 부서장과 상의했습니다.", "sentence2": "시장과 경찰청장은 어떻게 진행해야 하는지에 대해 동의하지 않았다.", "label": "neutral", "genre": "nineeleven"}
+{"pairID": "5193", "promptID": "1731", "sentence1": "예를 들어, 시장 및 경찰 국장은 약 9시 20분에 FDNY 부서장과 상의했습니다.", "sentence2": "경찰청장과 시장은 협의에 관여했다.", "label": "entailment", "genre": "nineeleven"}
+{"pairID": "52", "promptID": "18", "sentence1": "제 책상에 현금 흐름 예측이 좀 있는데, 음, 어, 무슨 무슨 커티를 위한 건데요, 그게 고객의 이름이죠.", "sentence2": "커티라는 이름의 고객은 한 달에 1만 달러를 번다.", "label": "neutral", "genre": "facetoface"}
+{"pairID": "5236", "promptID": "1746", "sentence1": "NCTC의 책임자는 부국장, 다른 직함을 가지고 있되, 예를 들어 집행 수준 II의 계급을 가져야 합니다.", "sentence2": "국가정보부 부국장은 2급 임원 직급을 가지고 있다.", "label": "entailment", "genre": "nineeleven"}
+{"pairID": "5237", "promptID": "1746", "sentence1": "NCTC의 책임자는 부국장, 다른 직함을 가지고 있되, 예를 들어 집행 수준 II의 계급을 가져야 합니다.", "sentence2": "NCTC의 수장은 국가정보부 부국장보다 낮은 순위 있어야 한다.", "label": "contradiction", "genre": "nineeleven"}
+{"pairID": "5238", "promptID": "1746", "sentence1": "NCTC의 책임자는 부국장, 다른 직함을 가지고 있되, 예를 들어 집행 수준 II의 계급을 가져야 합니다.", "sentence2": "2급 임원 직급은 연간 20만 달러 이상의 기본임금을 받는다.", "label": "neutral", "genre": "nineeleven"}
+{"pairID": "5251", "promptID": "1751", "sentence1": "인디애나폴리스는 배우들이 많은 사람을 위해 일하기에 가장 좋은 장소 중 하나입니다", "sentence2": "배우들은 모든 캐스팅 에이전시가 인디애나 폴리스에 있기 때문에 인디애나 폴리스를 좋아한다.", "label": "neutral", "genre": "letters"}
+{"pairID": "5252", "promptID": "1751", "sentence1": "인디애나폴리스는 배우들이 많은 사람을 위해 일하기에 가장 좋은 장소 중 하나입니다", "sentence2": "배우라면 인디애나폴리스로 이사 가는 걸 고려해야 한다.", "label": "entailment", "genre": "letters"}
+{"pairID": "5253", "promptID": "1751", "sentence1": "인디애나폴리스는 배우들이 많은 사람을 위해 일하기에 가장 좋은 장소 중 하나입니다", "sentence2": "인디애나폴리스는 거의 기술 도시이기 때문에 영화와 연극 사업에 종사하고 있다면 인디애나폴리스에서 일자리를 찾기가 어렵다.", "label": "contradiction", "genre": "letters"}
+{"pairID": "5293", "promptID": "1765", "sentence1": "5O에서 아이로서 자라면서, 가장 행복한 기억 중 하나는 시민 극장 제작에 참석하는 것이었습니다.", "sentence2": "어렸을 때 연극 공연에 가는 게 싫어해서 과학자가 되었다.", "label": "contradiction", "genre": "letters"}
+{"pairID": "5294", "promptID": "1765", "sentence1": "5O에서 아이로서 자라면서, 가장 행복한 기억 중 하나는 시민 극장 제작에 참석하는 것이었습니다.", "sentence2": "어렸을 때 극장에 가는 게 좋았었다.", "label": "entailment", "genre": "letters"}
+{"pairID": "5295", "promptID": "1765", "sentence1": "5O에서 아이로서 자라면서, 가장 행복한 기억 중 하나는 시민 극장 제작에 참석하는 것이었습니다.", "sentence2": "내가 가장 좋아하는 시빅 무대공연은 미녀와 야수였다.", "label": "neutral", "genre": "letters"}
+{"pairID": "5299", "promptID": "1767", "sentence1": "이번 시즌의 마지막 모금 행사 동안 여러분으로부터 소식을 듣는 것은 중요합니다.", "sentence2": "이번 시즌에 마지막으로 기부하는 행사기 때문에 도움이 필요하다.", "label": "entailment", "genre": "letters"}
+{"pairID": "53", "promptID": "18", "sentence1": "제 책상에 현금 흐름 예측이 좀 있는데, 음, 어, 무슨 무슨 커티를 위한 건데요, 그게 고객의 이름이죠.", "sentence2": "커티라는 이름의 고객이 있어요.", "label": "entailment", "genre": "facetoface"}
+{"pairID": "5300", "promptID": "1767", "sentence1": "이번 시즌의 마지막 모금 행사 동안 여러분으로부터 소식을 듣는 것은 중요합니다.", "sentence2": "올해는 모금 행사가 두 번 더 있다.", "label": "contradiction", "genre": "letters"}
+{"pairID": "5301", "promptID": "1767", "sentence1": "이번 시즌의 마지막 모금 행사 동안 여러분으로부터 소식을 듣는 것은 중요합니다.", "sentence2": "이번 시즌에 기금 모금 할당량을 채우기 위해서는 10만 달러가 더 필요하다.", "label": "neutral", "genre": "letters"}
+{"pairID": "5332", "promptID": "1778", "sentence1": "우리는 미국 인디언 아이를 후원하거나 지역사회 교육 프로젝트를 지원하기 위한 회원 단체에 가입함으로써 '아이들의 미래'에 참여하도록 당신을 초대한다.", "sentence2": "만약 당신이 아메리칸 인디언 아이를 후원하기로 선택한다면, 당신은 아이들을 위한 미래에 참여할 수 없다.", "label": "contradiction", "genre": "letters"}
+{"pairID": "5333", "promptID": "1778", "sentence1": "우리는 미국 인디언 아이를 후원하거나 지역사회 교육 프로젝트를 지원하기 위한 회원 단체에 가입함으로써 '아이들의 미래'에 참여하도록 당신을 초대한다.", "sentence2": "만약 당신이 아메리칸 인디언 아이를 후원한다면 당신은 아이들을 위한 미래에 참여할 것이다.", "label": "entailment", "genre": "letters"}
+{"pairID": "5334", "promptID": "1778", "sentence1": "우리는 미국 인디언 아이를 후원하거나 지역사회 교육 프로젝트를 지원하기 위한 회원 단체에 가입함으로써 '아이들의 미래'에 참여하도록 당신을 초대한다.", "sentence2": "아메리칸 인디언 아이를 후원하고 학교에 보내는 것을 선택함으로써 아이들을 위한 미래에 참여할 수 있다.", "label": "neutral", "genre": "letters"}
+{"pairID": "54", "promptID": "18", "sentence1": "제 책상에 현금 흐름 예측이 좀 있는데, 음, 어, 무슨 무슨 커티를 위한 건데요, 그게 고객의 이름이죠.", "sentence2": "우리는 커티라 불리는 고객은 없어요.", "label": "contradiction", "genre": "facetoface"}
+{"pairID": "5407", "promptID": "1803", "sentence1": "그러나 가장 훌륭하고 똑똑한 학생들을 끌어들이기 위해 로스쿨들 사이에는 치열한 경쟁이 있다.", "sentence2": "로스쿨은 학생들의 능력에는 신경 쓰지 않고, 그들은 단지 돈을 원한다.", "label": "contradiction", "genre": "letters"}
+{"pairID": "5408", "promptID": "1803", "sentence1": "그러나 가장 훌륭하고 똑똑한 학생들을 끌어들이기 위해 로스쿨들 사이에는 치열한 경쟁이 있다.", "sentence2": "로스쿨은 3.9 이상의 학점을 가진 학생들을 원한다.", "label": "neutral", "genre": "letters"}
+{"pairID": "5409", "promptID": "1803", "sentence1": "그러나 가장 훌륭하고 똑똑한 학생들을 끌어들이기 위해 로스쿨들 사이에는 치열한 경쟁이 있다.", "sentence2": "로스쿨은 최고의 학생들을 원한다.", "label": "entailment", "genre": "letters"}
+{"pairID": "5428", "promptID": "1810", "sentence1": "당신이 캠페인에 100 달러 혹은 이상을 기부한 것에 대한 감사의 표시로, 당신과 손님은 목요일, 3월 23일, 2000년 오후 5시 30분부터 8시 사이에 헤론 홀에서 특별 리셉션에 참석하도록 초대받습니다.", "sentence2": "음식과 샴페인은 리셉션에서 제공될 것이다.", "label": "neutral", "genre": "letters"}
+{"pairID": "5429", "promptID": "1810", "sentence1": "당신이 캠페인에 100 달러 혹은 이상을 기부한 것에 대한 감사의 표시로, 당신과 손님은 목요일, 3월 23일, 2000년 오후 5시 30분부터 8시 사이에 헤론 홀에서 특별 리셉션에 참석하도록 초대받습니다.", "sentence2": "캠페인에 100달러 이상을 기부하면 손님과 특별 리셉션에 참석하도록 초대될 것이다.", "label": "entailment", "genre": "letters"}
+{"pairID": "5430", "promptID": "1810", "sentence1": "당신이 캠페인에 100 달러 혹은 이상을 기부한 것에 대한 감사의 표시로, 당신과 손님은 목요일, 3월 23일, 2000년 오후 5시 30분부터 8시 사이에 헤론 홀에서 특별 리셉션에 참석하도록 초대받습니다.", "sentence2": "리셉션에 초대받기 위해 최소 1만 달러를 기부해야 한다.", "label": "contradiction", "genre": "letters"}
+{"pairID": "5446", "promptID": "1816", "sentence1": "IUPUI 대학 도서관이 기대에 부응하는 컬렉션, 액세스 및 서비스를 갖기 위해서는 대학 내부 및 지역 사회, 주 및 국가 전체에 걸쳐 친구와 파트너가 필요합니다.", "sentence2": "IUPUI는 자원봉사자 자금이나 도움이 없다.", "label": "contradiction", "genre": "letters"}
+{"pairID": "5447", "promptID": "1816", "sentence1": "IUPUI 대학 도서관이 기대에 부응하는 컬렉션, 액세스 및 서비스를 갖기 위해서는 대학 내부 및 지역 사회, 주 및 국가 전체에 걸쳐 친구와 파트너가 필요합니다.", "sentence2": "IUPUI 도서관은 도움이 필요하다.", "label": "entailment", "genre": "letters"}
+{"pairID": "5448", "promptID": "1816", "sentence1": "IUPUI 대학 도서관이 기대에 부응하는 컬렉션, 액세스 및 서비스를 갖기 위해서는 대학 내부 및 지역 사회, 주 및 국가 전체에 걸쳐 친구와 파트너가 필요합니다.", "sentence2": "IUPUI는 20개의 개별 기부가 필요하다.", "label": "neutral", "genre": "letters"}
+{"pairID": "547", "promptID": "183", "sentence1": "그 장소에 있던 다른 두 남자에게서 바로 그 훈련을 시작했어요.", "sentence2": "나는 훈련도 못 받았기 때문에 그냥 따라가면서 알게 된 거야.", "label": "contradiction", "genre": "facetoface"}
+{"pairID": "548", "promptID": "183", "sentence1": "그 장소에 있던 다른 두 남자에게서 바로 그 훈련을 시작했어요.", "sentence2": "두 남자가 그 가게에서 일하도록 나를 훈련시켰다.", "label": "neutral", "genre": "facetoface"}
+{"pairID": "549", "promptID": "183", "sentence1": "그 장소에 있던 다른 두 남자에게서 바로 그 훈련을 시작했어요.", "sentence2": "두 남자가 날 훈련시켰어.", "label": "entailment", "genre": "facetoface"}
+{"pairID": "5515", "promptID": "1839", "sentence1": "승리를 상징하는 로렐 화환과 평화를 상징하는 올리브 가지도 아칸토스 잎과 함께 양탄자의 국경을 장식합니다.", "sentence2": "금붕어, 뱀, 그리고 그 밖의 다른 것들은 양탄자의 경계에 없다.", "label": "contradiction", "genre": "letters"}
+{"pairID": "5516", "promptID": "1839", "sentence1": "승리를 상징하는 로렐 화환과 평화를 상징하는 올리브 가지도 아칸토스 잎과 함께 양탄자의 국경을 장식합니다.", "sentence2": "로렐 화환, 올리브 가지, 아칸투스 잎은 양탄자의 경계에 있다.", "label": "entailment", "genre": "letters"}
+{"pairID": "5517", "promptID": "1839", "sentence1": "승리를 상징하는 로렐 화환과 평화를 상징하는 올리브 가지도 아칸토스 잎과 함께 양탄자의 국경을 장식합니다.", "sentence2": "양탄자는 베이지색이다.", "label": "neutral", "genre": "letters"}
+{"pairID": "5521", "promptID": "1841", "sentence1": "11월에는 우리 공동체의 어린이들과 젊은이들에게 훌륭하고 긍정적인 장소인 소년 소녀 클럽에 관한 이야기를 여러분과 함께 나누는 편지를 보냈습니다.", "sentence2": "작년에는 편지 한 통도 보내지 않았어요.", "label": "contradiction", "genre": "letters"}
+{"pairID": "5522", "promptID": "1841", "sentence1": "11월에는 우리 공동체의 어린이들과 젊은이들에게 훌륭하고 긍정적인 장소인 소년 소녀 클럽에 관한 이야기를 여러분과 함께 나누는 편지를 보냈습니다.", "sentence2": "우리는 11월에 편지를 보낸다.", "label": "entailment", "genre": "letters"}
+{"pairID": "5523", "promptID": "1841", "sentence1": "11월에는 우리 공동체의 어린이들과 젊은이들에게 훌륭하고 긍정적인 장소인 소년 소녀 클럽에 관한 이야기를 여러분과 함께 나누는 편지를 보냈습니다.", "sentence2": "추수감사절을 기념하여 편지를 보낸다.", "label": "neutral", "genre": "letters"}
+{"pairID": "5551", "promptID": "1851", "sentence1": "이 기부자 그룹은 장관이 교수진, 학생 및 직원의 즉각적인 필요를 충족시키는 데 직접 도움이 됩니다.", "sentence2": "수상은 교수진의 요구를 충족시키는 데 도움을 받을 것이다.", "label": "entailment", "genre": "letters"}
+{"pairID": "5552", "promptID": "1851", "sentence1": "이 기부자 그룹은 장관이 교수진, 학생 및 직원의 즉각적인 필요를 충족시키는 데 직접 도움이 됩니다.", "sentence2": "기부자 집단은 수상을 만날 대표자를 갖게 될 것이다.", "label": "neutral", "genre": "letters"}
+{"pairID": "5553", "promptID": "1851", "sentence1": "이 기부자 그룹은 장관이 교수진, 학생 및 직원의 즉각적인 필요를 충족시키는 데 직접 도움이 됩니다.", "sentence2": "기부자 그룹은 수상이 그의 가족을 위해 새로운 개인 제트기를 사는 것을 도울 것이다.", "label": "contradiction", "genre": "letters"}
+{"pairID": "556", "promptID": "186", "sentence1": "만약 그것이 이오타 하나에서 벗어났다면, 당신은 조정기 자체에 약간의 조절을 해야 했다.", "sentence2": "조절기는 쓸모가 없었다.", "label": "contradiction", "genre": "facetoface"}
+{"pairID": "5569", "promptID": "1857", "sentence1": "공감, 연민, 상상력을 기르는 데 있어 스토리텔링, 시, 노래, 연극의 중요성을 당신은 이미 이해하고 있다.", "sentence2": "예술은 공감, 연민, 상상력을 조장하는 데 중요하다.", "label": "neutral", "genre": "letters"}
+{"pairID": "557", "promptID": "186", "sentence1": "만약 그것이 이오타 하나에서 벗어났다면, 당신은 조정기 자체에 약간의 조절을 해야 했다.", "sentence2": "조절기가 당신 슈트 안에 있는 모든 것의 압력을 바꿀 거예요.", "label": "neutral", "genre": "facetoface"}
+{"pairID": "5570", "promptID": "1857", "sentence1": "공감, 연민, 상상력을 기르는 데 있어 스토리텔링, 시, 노래, 연극의 중요성을 당신은 이미 이해하고 있다.", "sentence2": "스토리텔링, 시, 노래, 연극은 공감, 연민을 조장하고, 상상력을 사용하는 데 중요하다.", "label": "entailment", "genre": "letters"}
+{"pairID": "5571", "promptID": "1857", "sentence1": "공감, 연민, 상상력을 기르는 데 있어 스토리텔링, 시, 노래, 연극의 중요성을 당신은 이미 이해하고 있다.", "sentence2": "스토리텔링, 시, 노래, 연극은 중요하지 않으며 공감, 연민, 상상력을 조장하는 데 완전히 쓸모가 없다.", "label": "contradiction", "genre": "letters"}
+{"pairID": "558", "promptID": "186", "sentence1": "만약 그것이 이오타 하나에서 벗어났다면, 당신은 조정기 자체에 약간의 조절을 해야 했다.", "sentence2": "너는 조절기를 손질해야 할 거야.", "label": "entailment", "genre": "facetoface"}
+{"pairID": "5584", "promptID": "1862", "sentence1": "우리는 당신이 그들과 대화하는 것을 즐기기를 바라지만, 오늘 당신의 선물을 반송 봉투에 보내 IRT 행정비를 절약할 수 있다.", "sentence2": "우편으로 선물을 보낼 수도 있습니다.", "label": "entailment", "genre": "letters"}
+{"pairID": "5585", "promptID": "1862", "sentence1": "우리는 당신이 그들과 대화하는 것을 즐기기를 바라지만, 오늘 당신의 선물을 반송 봉투에 보내 IRT 행정비를 절약할 수 있다.", "sentence2": "우편으로 선물을 보내면 IRT $500이 절약됩니다.", "label": "neutral", "genre": "letters"}
+{"pairID": "5586", "promptID": "1862", "sentence1": "우리는 당신이 그들과 대화하는 것을 즐기기를 바라지만, 오늘 당신의 선물을 반송 봉투에 보내 IRT 행정비를 절약할 수 있다.", "sentence2": "전신 송금으로만 기부할 수 있습니다.", "label": "contradiction", "genre": "letters"}
+{"pairID": "562", "promptID": "188", "sentence1": "그녀는 결혼 예식을 이해하지도 못했고 그녀는 그녀가 결혼한 것도 몰랐어요", "sentence2": "그녀는 그를 만난 적이 없는데도 그 남자와 영원히 붙어 있었다는 것을 이해하지 못했다.", "label": "neutral", "genre": "facetoface"}
+{"pairID": "5626", "promptID": "1876", "sentence1": "우리가 새로운 세대의 정보화되고 헌신적인 리더를 개발한다는 것에 자선 사업의 중요성에 관해 미국인들에게 교육하는 것이 중요합니다.", "sentence2": "자선은 중요하지 않고, 아무도 그것에 대해 가르쳐서는 안 된다.", "label": "contradiction", "genre": "letters"}
+{"pairID": "5627", "promptID": "1876", "sentence1": "우리가 새로운 세대의 정보화되고 헌신적인 리더를 개발한다는 것에 자선 사업의 중요성에 관해 미국인들에게 교육하는 것이 중요합니다.", "sentence2": "우리는 미국인들에게 자선의 중요성에 대해 가르쳐야 한다.", "label": "entailment", "genre": "letters"}
+{"pairID": "5628", "promptID": "1876", "sentence1": "우리가 새로운 세대의 정보화되고 헌신적인 리더를 개발한다는 것에 자선 사업의 중요성에 관해 미국인들에게 교육하는 것이 중요합니다.", "sentence2": "우리는 공립학교를 이용해 미국인들에게 자선의 중요성에 대해 가르쳐야 한다.", "label": "neutral", "genre": "letters"}
+{"pairID": "563", "promptID": "188", "sentence1": "그녀는 결혼 예식을 이해하지도 못했고 그녀는 그녀가 결혼한 것도 몰랐어요", "sentence2": "그녀는 무슨 일이 일어났는지 이해하지 못했다.", "label": "entailment", "genre": "facetoface"}
+{"pairID": "564", "promptID": "188", "sentence1": "그녀는 결혼 예식을 이해하지도 못했고 그녀는 그녀가 결혼한 것도 몰랐어요", "sentence2": "그녀는 자신이 어떤 상황에 처하게 될지 알고 있었다.", "label": "contradiction", "genre": "facetoface"}
+{"pairID": "568", "promptID": "190", "sentence1": "그리고 어떤 면에서는, 아시다시피, 그녀가 다른 손주들을 대하는 방식에 의해서, 그녀가 마치 그녀가 누구인지를 거부하는 것 같았습니다.", "sentence2": "그녀는 모든 사람을 똑같이 대했다.", "label": "contradiction", "genre": "facetoface"}
+{"pairID": "5680", "promptID": "1894", "sentence1": "불행히도, 자선의 중요성에 대한 우리의 견해는 모든 미국인들에 의해 공유되지 않는다.", "sentence2": "모든 미국인은 소득의 20%를 비영리 단체에 기부한다.", "label": "contradiction", "genre": "letters"}
+{"pairID": "5681", "promptID": "1894", "sentence1": "불행히도, 자선의 중요성에 대한 우리의 견해는 모든 미국인들에 의해 공유되지 않는다.", "sentence2": "모든 미국인이 교회를 지원하는 것이 중요하다고 생각하는 것은 아니다.", "label": "neutral", "genre": "letters"}
+{"pairID": "5682", "promptID": "1894", "sentence1": "불행히도, 자선의 중요성에 대한 우리의 견해는 모든 미국인들에 의해 공유되지 않는다.", "sentence2": "모든 미국인이 당신이 돈을 기부해야 한다고 생각하는 것은 아니다.", "label": "entailment", "genre": "letters"}
+{"pairID": "5686", "promptID": "1896", "sentence1": "누스바움의 일원으로서 당신은 우리가 멸종 위기에 처한 동물들과 그들의 집을 구하는 것을 도왔다.", "sentence2": "멸종위기에 처한 동물들은 누스바움 회원들의 도움을 받는다.", "label": "entailment", "genre": "letters"}
+{"pairID": "5687", "promptID": "1896", "sentence1": "누스바움의 일원으로서 당신은 우리가 멸종 위기에 처한 동물들과 그들의 집을 구하는 것을 도왔다.", "sentence2": "누스바움의 회원들은 멸종 위기에 처한 동물들을 구하는 데 아무런 영향을 미치지 않는다.", "label": "contradiction", "genre": "letters"}
+{"pairID": "5688", "promptID": "1896", "sentence1": "누스바움의 일원으로서 당신은 우리가 멸종 위기에 처한 동물들과 그들의 집을 구하는 것을 도왔다.", "sentence2": "누스바움의 일원들이 돕는 멸종 위기에 처한 동물 중 일부는 청개구리들이다.", "label": "neutral", "genre": "letters"}
+{"pairID": "569", "promptID": "190", "sentence1": "그리고 어떤 면에서는, 아시다시피, 그녀가 다른 손주들을 대하는 방식에 의해서, 그녀가 마치 그녀가 누구인지를 거부하는 것 같았습니다.", "sentence2": "그녀는 다른 손주들을 다르게 대했다.", "label": "entailment", "genre": "facetoface"}
+{"pairID": "570", "promptID": "190", "sentence1": "그리고 어떤 면에서는, 아시다시피, 그녀가 다른 손주들을 대하는 방식에 의해서, 그녀가 마치 그녀가 누구인지를 거부하는 것 같았습니다.", "sentence2": "그녀는 다른 손주들을 흑인이라서 다르게 대했다.", "label": "neutral", "genre": "facetoface"}
+{"pairID": "5788", "promptID": "1930", "sentence1": "1999년 국제 방문자 협의회, 남아프리카 인턴십 프로그램 및 중국 의료 인턴십을 위한 지역 주최 단체로서 센터는 인디애나 주 중부에 100명이 넘는 손님을 환영했습니다.", "sentence2": "센터는 방문객들이 올 수 없다고 말했다.", "label": "contradiction", "genre": "letters"}
+{"pairID": "5789", "promptID": "1930", "sentence1": "1999년 국제 방문자 협의회, 남아프리카 인턴십 프로그램 및 중국 의료 인턴십을 위한 지역 주최 단체로서 센터는 인디애나 주 중부에 100명이 넘는 손님을 환영했습니다.", "sentence2": "이 센터는 7월에 남아프리카의 대학생 100명을 맞이하게 되어 기뻤다.", "label": "neutral", "genre": "letters"}
+{"pairID": "5790", "promptID": "1930", "sentence1": "1999년 국제 방문자 협의회, 남아프리카 인턴십 프로그램 및 중국 의료 인턴십을 위한 지역 주최 단체로서 센터는 인디애나 주 중부에 100명이 넘는 손님을 환영했습니다.", "sentence2": "센터는 많은 손님이 인디애나에 와서 행복했다.", "label": "entailment", "genre": "letters"}
+{"pairID": "5797", "promptID": "1933", "sentence1": "IMA의 개발 위원회는 1998년 12월 31일까지 받은 모든 약속과 일치할 것이다.", "sentence2": "1998년 말 이전에 기부한 모든 것은 IMA에 의해 연결될 것이다.", "label": "entailment", "genre": "letters"}
+{"pairID": "5798", "promptID": "1933", "sentence1": "IMA의 개발 위원회는 1998년 12월 31일까지 받은 모든 약속과 일치할 것이다.", "sentence2": "IMA는 1998년 12월 25일에 서약서를 연결하는 것을 중단할 것이다.", "label": "contradiction", "genre": "letters"}
+{"pairID": "5799", "promptID": "1933", "sentence1": "IMA의 개발 위원회는 1998년 12월 31일까지 받은 모든 약속과 일치할 것이다.", "sentence2": "IMA의 개발위원회는 지금까지 1만 달러의 기부금을 연결시켰다.", "label": "neutral", "genre": "letters"}
+{"pairID": "5863", "promptID": "1955", "sentence1": "올해 동창 오찬은 1991년 10월 23일 테네시 주 내슈빌에서 열린 AMRA 연례 회의 기간에 열릴 예정이다.", "sentence2": "AMRA 연례 회의는 매년 내슈빌에서 열린다.", "label": "neutral", "genre": "letters"}
+{"pairID": "5864", "promptID": "1955", "sentence1": "올해 동창 오찬은 1991년 10월 23일 테네시 주 내슈빌에서 열린 AMRA 연례 회의 기간에 열릴 예정이다.", "sentence2": "AMRA 연례 회의는 1991년에 내슈빌에서 열렸다.", "label": "entailment", "genre": "letters"}
+{"pairID": "5865", "promptID": "1955", "sentence1": "올해 동창 오찬은 1991년 10월 23일 테네시 주 내슈빌에서 열린 AMRA 연례 회의 기간에 열릴 예정이다.", "sentence2": "AMRA 연례 회의는 1991년에 텍사스에서 열렸다.", "label": "contradiction", "genre": "letters"}
+{"pairID": "5881", "promptID": "1961", "sentence1": "우리가 원하는 모든 것을 갖지 못했거나 다른 사람들이 가지고 있는 것을 보았을 수도 있지만, 그녀는 우리에게 필요한 것들을 우리가 가지고 있음을 확실히 했다.", "sentence2": "우리는 꿈도 꿀 수 있는 모든 것을 가지고 있었다.", "label": "contradiction", "genre": "letters"}
+{"pairID": "5882", "promptID": "1961", "sentence1": "우리가 원하는 모든 것을 갖지 못했거나 다른 사람들이 가지고 있는 것을 보았을 수도 있지만, 그녀는 우리에게 필요한 것들을 우리가 가지고 있음을 확실히 했다.", "sentence2": "우리에게 필요한 건 다 갖추고 있었다.", "label": "entailment", "genre": "letters"}
+{"pairID": "5883", "promptID": "1961", "sentence1": "우리가 원하는 모든 것을 갖지 못했거나 다른 사람들이 가지고 있는 것을 보았을 수도 있지만, 그녀는 우리에게 필요한 것들을 우리가 가지고 있음을 확실히 했다.", "sentence2": "음식과 쉼터가 있었지만, 사실 그 외 다른 것은 없었다.", "label": "neutral", "genre": "letters"}
+{"pairID": "5947", "promptID": "1983", "sentence1": "맑고 푸른 하늘에 하얀 구름이 흩어져 있었다.", "sentence2": "하늘은 맑고 파랗고, 여기저기 구름이 끼어 있다.", "label": "entailment", "genre": "letters"}
+{"pairID": "5948", "promptID": "1983", "sentence1": "맑고 푸른 하늘에 하얀 구름이 흩어져 있었다.", "sentence2": "하늘은 맑고 파랗고 구름 한 점 보이지 않는다.", "label": "contradiction", "genre": "letters"}
+{"pairID": "5949", "promptID": "1983", "sentence1": "맑고 푸른 하늘에 하얀 구름이 흩어져 있었다.", "sentence2": "태양은 토끼 모양인 솜털 구름 뒤에 있다.", "label": "neutral", "genre": "letters"}
+{"pairID": "5977", "promptID": "1993", "sentence1": "I. U. 인디애나 법학 대학 졸업생들은 기본적인 변호사 기술과 건전한 법률 교육을 가지고 떠난다.", "sentence2": "IU 법학대학원에는 1,000명의 학생이 있다.", "label": "neutral", "genre": "letters"}
+{"pairID": "5978", "promptID": "1993", "sentence1": "I. U. 인디애나 법학 대학 졸업생들은 기본적인 변호사 기술과 건전한 법률 교육을 가지고 떠난다.", "sentence2": "IU 법학대학원은 미래의 변호사들을 가르친다.", "label": "entailment", "genre": "letters"}
+{"pairID": "5979", "promptID": "1993", "sentence1": "I. U. 인디애나 법학 대학 졸업생들은 기본적인 변호사 기술과 건전한 법률 교육을 가지고 떠난다.", "sentence2": "IU 법학대학원은 오래전에 문을 닫았다.", "label": "contradiction", "genre": "letters"}
+{"pairID": "598", "promptID": "200", "sentence1": "나는 최대한 빨리 먹었다. 그리고 그녀는 그 안으로 들어갔고 그녀는 결국 나를 도와주게 되었다.", "sentence2": "나는 2분도 안 되어 피자를 먹었다.", "label": "neutral", "genre": "facetoface"}
+{"pairID": "5983", "promptID": "1995", "sentence1": "이번 회계 연도와 다음 회계 연도 동안 로스쿨은 주 예산의 감축과 총 40만 달러 이상의 건강 비용을 흡수해야 합니다.", "sentence2": "로스쿨은 예산 삭감을 처리해야 한다.", "label": "entailment", "genre": "letters"}
+{"pairID": "5984", "promptID": "1995", "sentence1": "이번 회계 연도와 다음 회계 연도 동안 로스쿨은 주 예산의 감축과 총 40만 달러 이상의 건강 비용을 흡수해야 합니다.", "sentence2": "로스쿨은 보통 때보다 백만 달러를 더 받고 있다.", "label": "contradiction", "genre": "letters"}
+{"pairID": "5985", "promptID": "1995", "sentence1": "이번 회계 연도와 다음 회계 연도 동안 로스쿨은 주 예산의 감축과 총 40만 달러 이상의 건강 비용을 흡수해야 합니다.", "sentence2": "로스쿨은 예산 삭감에 직면한 최초의 프로그램이었다.", "label": "neutral", "genre": "letters"}
+{"pairID": "5989", "promptID": "1997", "sentence1": "하지만 아직도 우리의 도움이 필요한 사람들이 더 많다.", "sentence2": "만 명의 사람들은 여전히 우리의 도움이 필요하다.", "label": "neutral", "genre": "letters"}
+{"pairID": "599", "promptID": "200", "sentence1": "나는 최대한 빨리 먹었다. 그리고 그녀는 그 안으로 들어갔고 그녀는 결국 나를 도와주게 되었다.", "sentence2": "나는 아프지 않도록 아주 천천히 먹었다.", "label": "contradiction", "genre": "facetoface"}
+{"pairID": "5990", "promptID": "1997", "sentence1": "하지만 아직도 우리의 도움이 필요한 사람들이 더 많다.", "sentence2": "아무도 우리 도움이 필요 없다.", "label": "contradiction", "genre": "letters"}
+{"pairID": "5991", "promptID": "1997", "sentence1": "하지만 아직도 우리의 도움이 필요한 사람들이 더 많다.", "sentence2": "우리의 도움은 더 많은 사람이 필요로 한다.", "label": "entailment", "genre": "letters"}
+{"pairID": "600", "promptID": "200", "sentence1": "나는 최대한 빨리 먹었다. 그리고 그녀는 그 안으로 들어갔고 그녀는 결국 나를 도와주게 되었다.", "sentence2": "나는 음식을 스카프로 쌌다.", "label": "entailment", "genre": "facetoface"}
+{"pairID": "6019", "promptID": "2007", "sentence1": "록펠러는 복수하는 천사 타벨이 맥클루어에서 그의 살을 갉아 먹기 시작했을 때 이 고뇌에 사로잡혔다.", "sentence2": "록펠러는 암 연구에 참여했다.", "label": "neutral", "genre": "slate"}
+{"pairID": "6020", "promptID": "2007", "sentence1": "록펠러는 복수하는 천사 타벨이 맥클루어에서 그의 살을 갉아 먹기 시작했을 때 이 고뇌에 사로잡혔다.", "sentence2": "록펠러가 주었다.", "label": "entailment", "genre": "slate"}
+{"pairID": "6021", "promptID": "2007", "sentence1": "록펠러는 복수하는 천사 타벨이 맥클루어에서 그의 살을 갉아 먹기 시작했을 때 이 고뇌에 사로잡혔다.", "sentence2": "록펠러는 인색했다.", "label": "contradiction", "genre": "slate"}
+{"pairID": "6028", "promptID": "2010", "sentence1": "더 최근에는, 뉴욕의 무역 사건에서 클레이먼은 인종 편견 혐의의 다른 쪽 끝에 서 있는 자신을 발견했다.", "sentence2": "클레이먼은 캘리포니아에서 인종 편견 혐의로 제기했다.", "label": "contradiction", "genre": "slate"}
+{"pairID": "6029", "promptID": "2010", "sentence1": "더 최근에는, 뉴욕의 무역 사건에서 클레이먼은 인종 편견 혐의의 다른 쪽 끝에 서 있는 자신을 발견했다.", "sentence2": "클레이먼은 인종적 편견으로 기소될 것을 예상하지 않았다.", "label": "neutral", "genre": "slate"}
+{"pairID": "6030", "promptID": "2010", "sentence1": "더 최근에는, 뉴욕의 무역 사건에서 클레이먼은 인종 편견 혐의의 다른 쪽 끝에 서 있는 자신을 발견했다.", "sentence2": "클레이먼에 대한 인종적 편견에 관한 주장이 있었다.", "label": "entailment", "genre": "slate"}
+{"pairID": "6088", "promptID": "2030", "sentence1": "불만 사항은 수하물 문제, 경솔한 승무원, 수상하게 취소된 비행, 잔학 행위를 다루었습니다.", "sentence2": "10명의 사람이 짐을 잃어버렸다.", "label": "neutral", "genre": "slate"}
+{"pairID": "6089", "promptID": "2030", "sentence1": "불만 사항은 수하물 문제, 경솔한 승무원, 수상하게 취소된 비행, 잔학 행위를 다루었습니다.", "sentence2": "사람들은 수하물에 대해 불만을 제기했다.", "label": "entailment", "genre": "slate"}
+{"pairID": "6090", "promptID": "2030", "sentence1": "불만 사항은 수하물 문제, 경솔한 승무원, 수상하게 취소된 비행, 잔학 행위를 다루었습니다.", "sentence2": "불만은 전혀 없었다.", "label": "contradiction", "genre": "slate"}
+{"pairID": "6118", "promptID": "2040", "sentence1": "케빈 라마르크/로이터의 《내용의 슬레이트 테이블》에 실린 빌 클린턴의 사진.", "sentence2": "케빈 라마르크는 빌 클린턴의 많은 사진을 찍었는데, 여기에는 슬레이트 목차에 있는 내용을 포함한다.", "label": "neutral", "genre": "slate"}
+{"pairID": "6119", "promptID": "2040", "sentence1": "케빈 라마르크/로이터의 《내용의 슬레이트 테이블》에 실린 빌 클린턴의 사진.", "sentence2": "랄프 에머슨/AP 뉴스의 배니티 페어 목차에 있는 빌 클린턴의 사진.", "label": "contradiction", "genre": "slate"}
+{"pairID": "6120", "promptID": "2040", "sentence1": "케빈 라마르크/로이터의 《내용의 슬레이트 테이블》에 실린 빌 클린턴의 사진.", "sentence2": "내용의 판에는 클린턴 대통령의 사진이 포함되어 있다.", "label": "entailment", "genre": "slate"}
+{"pairID": "6130", "promptID": "2044", "sentence1": "모리스는 이 모든 것을 통해 자신이 하고 있던 일이 정말로 고상했다고 주장한다.", "sentence2": "모리스는 나쁜 동기가 있다고 말했다.", "label": "contradiction", "genre": "slate"}
+{"pairID": "6131", "promptID": "2044", "sentence1": "모리스는 이 모든 것을 통해 자신이 하고 있던 일이 정말로 고상했다고 주장한다.", "sentence2": "모리스는 경제를 돕기 위해 그렇게 했다고 말했다.", "label": "neutral", "genre": "slate"}
+{"pairID": "6132", "promptID": "2044", "sentence1": "모리스는 이 모든 것을 통해 자신이 하고 있던 일이 정말로 고상했다고 주장한다.", "sentence2": "모리스가 뭔가 좋은 일을 하고 있었다고 말했다.", "label": "entailment", "genre": "slate"}
+{"pairID": "6184", "promptID": "2062", "sentence1": "이러한 개념 중 일부는 실험 수준에서 성공을 입증했으며 확장을 위해 성숙합니다.", "sentence2": "그들 중 누구도 성공하지 못했다.", "label": "contradiction", "genre": "slate"}
+{"pairID": "6185", "promptID": "2062", "sentence1": "이러한 개념 중 일부는 실험 수준에서 성공을 입증했으며 확장을 위해 성숙합니다.", "sentence2": "그들 중 일부는 시험 중에 성공했다.", "label": "neutral", "genre": "slate"}
+{"pairID": "6186", "promptID": "2062", "sentence1": "이러한 개념 중 일부는 실험 수준에서 성공을 입증했으며 확장을 위해 성숙합니다.", "sentence2": "그들 중 몇몇은 성공적이었다.", "label": "entailment", "genre": "slate"}
+{"pairID": "6232", "promptID": "2078", "sentence1": "레저 현대 의학과 위생 이론은 우리의 면역 체계를 선점하는 데 사용된 대부분의 주요 문제를 훑어 왔습니다.", "sentence2": "인간은 면역체계를 가지고 있지 않은 유일한 생물이다.", "label": "contradiction", "genre": "slate"}
+{"pairID": "6233", "promptID": "2078", "sentence1": "레저 현대 의학과 위생 이론은 우리의 면역 체계를 선점하는 데 사용된 대부분의 주요 문제를 훑어 왔습니다.", "sentence2": "요즘 위생 개선으로 병이 덜 나고 있다.", "label": "neutral", "genre": "slate"}
+{"pairID": "6234", "promptID": "2078", "sentence1": "레저 현대 의학과 위생 이론은 우리의 면역 체계를 선점하는 데 사용된 대부분의 주요 문제를 훑어 왔습니다.", "sentence2": "우리의 면역체계는 과거에도 계속 바빴다.", "label": "entailment", "genre": "slate"}
+{"pairID": "6274", "promptID": "2092", "sentence1": "왜 일관된 해결책이 올바른 해결책인가?", "sentence2": "일관된 해결책은 항상 틀린 것이 분명하다.", "label": "contradiction", "genre": "slate"}
+{"pairID": "6275", "promptID": "2092", "sentence1": "왜 일관된 해결책이 올바른 해결책인가?", "sentence2": "폐기물 제거에 관한 한, 왜 일관된 해결책이 정확할까?", "label": "neutral", "genre": "slate"}
+{"pairID": "6276", "promptID": "2092", "sentence1": "왜 일관된 해결책이 올바른 해결책인가?", "sentence2": "왜 올바른 해결책이 가장 일관된 것일까?", "label": "entailment", "genre": "slate"}
+{"pairID": "6295", "promptID": "2099", "sentence1": "설리번은 마치 논쟁 종결자라도 되는 것처럼 동등한 대우의 주문을 외친다.", "sentence2": "설리반은 평등한 대우에 대해 아무것도 모른다.", "label": "contradiction", "genre": "slate"}
+{"pairID": "6296", "promptID": "2099", "sentence1": "설리번은 마치 논쟁 종결자라도 되는 것처럼 동등한 대우의 주문을 외친다.", "sentence2": "설리반은 평등한 대우의 만트라가 논쟁을 끝낼 것이라고 확신한다.", "label": "entailment", "genre": "slate"}
+{"pairID": "6297", "promptID": "2099", "sentence1": "설리번은 마치 논쟁 종결자라도 되는 것처럼 동등한 대우의 주문을 외친다.", "sentence2": "설리반은 그가 논쟁을 잃고 있다는 것을 깨닫고 동등한 대우의 만트라를 사용한다.", "label": "neutral", "genre": "slate"}
+{"pairID": "6319", "promptID": "2107", "sentence1": "뉴스위크는 프로레슬링 산업이 팬들의 관심을 계속 끌기 위해 얼마나 멀리 갈 것인지를 폭로한다.", "sentence2": "뉴스위크는 프로 레슬링이 팬들의 관심을 유지하기 위해 취하는 불법적인 행동을 폭로한다.", "label": "neutral", "genre": "slate"}
+{"pairID": "6320", "promptID": "2107", "sentence1": "뉴스위크는 프로레슬링 산업이 팬들의 관심을 계속 끌기 위해 얼마나 멀리 갈 것인지를 폭로한다.", "sentence2": "프로 레슬링 산업은 그들의 팬 약속과 관련하여 뉴스위크에 의해 폭로되었다.", "label": "entailment", "genre": "slate"}
+{"pairID": "6321", "promptID": "2107", "sentence1": "뉴스위크는 프로레슬링 산업이 팬들의 관심을 계속 끌기 위해 얼마나 멀리 갈 것인지를 폭로한다.", "sentence2": "타임지는 프로 레슬링의 폭력적인 이면을 폭로했다.", "label": "contradiction", "genre": "slate"}
+{"pairID": "6334", "promptID": "2112", "sentence1": "에밀리 디킨슨의 다가오는 시를 찾아라, 내가 시에서 정말 알아야 할 것은 마이크로소프트에서 배웠다.", "sentence2": "디킨슨은 소설을 썼다.", "label": "contradiction", "genre": "slate"}
+{"pairID": "6335", "promptID": "2112", "sentence1": "에밀리 디킨슨의 다가오는 시를 찾아라, 내가 시에서 정말 알아야 할 것은 마이크로소프트에서 배웠다.", "sentence2": "디킨슨은 사랑에 관한 시를 썼다.", "label": "neutral", "genre": "slate"}
+{"pairID": "6336", "promptID": "2112", "sentence1": "에밀리 디킨슨의 다가오는 시를 찾아라, 내가 시에서 정말 알아야 할 것은 마이크로소프트에서 배웠다.", "sentence2": "디킨슨은 시를 썼다.", "label": "entailment", "genre": "slate"}
+{"pairID": "634", "promptID": "212", "sentence1": "그리고, 만약 그것이 급증하고 계속 급증한다면, 그것은 당신의 머리를 뽑아낼 것처럼 그것은 '휘시'(소리) 할 것이다.", "sentence2": "만약 전기가 급증한다면, 그것은 그것 주변 사람들에게 매우 위험하다.", "label": "neutral", "genre": "facetoface"}
+{"pairID": "6349", "promptID": "2117", "sentence1": "우려의 진짜 원인은 HMO가 장기적으로 비용을 통제하지 못할 수도 있다는 것이다.", "sentence2": "모든 사람은 HMO가 장기적으로 비용을 통제할 수 있으리라는 것을 인정한다.", "label": "contradiction", "genre": "slate"}
+{"pairID": "635", "promptID": "212", "sentence1": "그리고, 만약 그것이 급증하고 계속 급증한다면, 그것은 당신의 머리를 뽑아낼 것처럼 그것은 '휘시'(소리) 할 것이다.", "sentence2": "만약 급증이 있다면, 그것에 수반되는 소음이 있다.", "label": "entailment", "genre": "facetoface"}
+{"pairID": "6350", "promptID": "2117", "sentence1": "우려의 진짜 원인은 HMO가 장기적으로 비용을 통제하지 못할 수도 있다는 것이다.", "sentence2": "HMO는 단기적으로 비용을 완전히 조절할 수 있다.", "label": "neutral", "genre": "slate"}
+{"pairID": "6351", "promptID": "2117", "sentence1": "우려의 진짜 원인은 HMO가 장기적으로 비용을 통제하지 못할 수도 있다는 것이다.", "sentence2": "HMO가 장기적으로 비용을 통제할 수 없을 가능성이 있다.", "label": "entailment", "genre": "slate"}
+{"pairID": "636", "promptID": "212", "sentence1": "그리고, 만약 그것이 급증하고 계속 급증한다면, 그것은 당신의 머리를 뽑아낼 것처럼 그것은 '휘시'(소리) 할 것이다.", "sentence2": "한 번만 솟구칠 거야.", "label": "contradiction", "genre": "facetoface"}
+{"pairID": "637", "promptID": "213", "sentence1": "그가 있었던 곳에서, 그는 목사의 아들이었고, 그래서 그는, 그들은 재산과 물건들을 가지고 있었고, 그들은 지역 사회에서 매우 잘 연결되어 있었고 매우 존경받았다.", "sentence2": "그의 아버지는 루터교 목사였다.", "label": "neutral", "genre": "facetoface"}
+{"pairID": "638", "promptID": "213", "sentence1": "그가 있었던 곳에서, 그는 목사의 아들이었고, 그래서 그는, 그들은 재산과 물건들을 가지고 있었고, 그들은 지역 사회에서 매우 잘 연결되어 있었고 매우 존경받았다.", "sentence2": "그의 아버지는 교회에 한 번도 가지 않은 죄수였다.", "label": "contradiction", "genre": "facetoface"}
+{"pairID": "639", "promptID": "213", "sentence1": "그가 있었던 곳에서, 그는 목사의 아들이었고, 그래서 그는, 그들은 재산과 물건들을 가지고 있었고, 그들은 지역 사회에서 매우 잘 연결되어 있었고 매우 존경받았다.", "sentence2": "그의 아버지는 목사였다.", "label": "entailment", "genre": "facetoface"}
+{"pairID": "64", "promptID": "22", "sentence1": "하지만 그는, 너도 알다시피, 여러모로, 농장주 아들과 같이, 그는 많은 재산을 소유한 이 남자의 아들이었기 때문에.", "sentence2": "그의 아버지는 평생 어떤 것도 소유한 적이 없었다.", "label": "contradiction", "genre": "facetoface"}
+{"pairID": "6436", "promptID": "2146", "sentence1": "브래들리가 요전날까지 에탄올 보조금에 반대한 것만 때문은 아니다.", "sentence2": "브래들리는 술을 마셨다.", "label": "neutral", "genre": "slate"}
+{"pairID": "6437", "promptID": "2146", "sentence1": "브래들리가 요전날까지 에탄올 보조금에 반대한 것만 때문은 아니다.", "sentence2": "브래들리는 보조금에 반대했다.", "label": "entailment", "genre": "slate"}
+{"pairID": "6438", "promptID": "2146", "sentence1": "브래들리가 요전날까지 에탄올 보조금에 반대한 것만 때문은 아니다.", "sentence2": "브래들리는 보조금을 지원했다.", "label": "contradiction", "genre": "slate"}
+{"pairID": "6442", "promptID": "2148", "sentence1": "오늘의 질문은 내가 라디오 시티 뮤직 홀 크리스마스 대회에 갔던 유일한 시간을 상기시켜줍니다. 그 중에서도 그들은 Living Nativity라는 것을 제공합니다.", "sentence2": "진짜 성탄도를 보러 갔을 때 나는 12살이었다.", "label": "neutral", "genre": "slate"}
+{"pairID": "6443", "promptID": "2148", "sentence1": "오늘의 질문은 내가 라디오 시티 뮤직 홀 크리스마스 대회에 갔던 유일한 시간을 상기시켜줍니다. 그 중에서도 그들은 Living Nativity라는 것을 제공합니다.", "sentence2": "나는 진짜 성탄도을 보기 위해 크리스마스 페이지에 갔다.", "label": "entailment", "genre": "slate"}
+{"pairID": "6444", "promptID": "2148", "sentence1": "오늘의 질문은 내가 라디오 시티 뮤직 홀 크리스마스 대회에 갔던 유일한 시간을 상기시켜줍니다. 그 중에서도 그들은 Living Nativity라는 것을 제공합니다.", "sentence2": "라디오 시티 뮤직홀에 가본 적이 없다.", "label": "contradiction", "genre": "slate"}
+{"pairID": "6466", "promptID": "2156", "sentence1": "다른 사람들이 그 질문에 대답했지만 키이스는 그것을 무시했다.", "sentence2": "키이스는 그 질문에 대답하지 않았다.", "label": "contradiction", "genre": "slate"}
+{"pairID": "6467", "promptID": "2156", "sentence1": "다른 사람들이 그 질문에 대답했지만 키이스는 그것을 무시했다.", "sentence2": "키이스는 다른 사람들보다 더 많은 정보를 주었다.", "label": "neutral", "genre": "slate"}
+{"pairID": "6468", "promptID": "2156", "sentence1": "다른 사람들이 그 질문에 대답했지만 키이스는 그것을 무시했다.", "sentence2": "키이스는 다른 사람들이 대답했지만 그 질문에 답했다.", "label": "entailment", "genre": "slate"}
+{"pairID": "65", "promptID": "22", "sentence1": "하지만 그는, 너도 알다시피, 여러모로, 농장주 아들과 같이, 그는 많은 재산을 소유한 이 남자의 아들이었기 때문에.", "sentence2": "그의 아버지는 2,000에이커의 농지를 소유하고 있었다.", "label": "neutral", "genre": "facetoface"}
+{"pairID": "6526", "promptID": "2176", "sentence1": "희생양을 찾는 군의 전통적인 무정한 접근 방식은 어떻게 되었는가?", "sentence2": "군 전통의 변화는 징계와 명령의 문제를 설명하는 데 희생양이 적기 때문에 분명합니다.", "label": "neutral", "genre": "slate"}
+{"pairID": "6527", "promptID": "2176", "sentence1": "희생양을 찾는 군의 전통적인 무정한 접근 방식은 어떻게 되었는가?", "sentence2": "군은 희생양을 사용한 역사가 있다.", "label": "entailment", "genre": "slate"}
+{"pairID": "6528", "promptID": "2176", "sentence1": "희생양을 찾는 군의 전통적인 무정한 접근 방식은 어떻게 되었는가?", "sentence2": "과거에는 희생양을 사용한 군의 증거가 없다.", "label": "contradiction", "genre": "slate"}
+{"pairID": "6556", "promptID": "2186", "sentence1": "공이 떨어지면 2000년 디스커버 카드마다 거대한 표지판이 비추어 전송되었습니다.", "sentence2": "타임스퀘어에 간판이 켜졌다.", "label": "neutral", "genre": "slate"}
+{"pairID": "6557", "promptID": "2186", "sentence1": "공이 떨어지면 2000년 디스커버 카드마다 거대한 표지판이 비추어 전송되었습니다.", "sentence2": "간판이 켜졌다.", "label": "entailment", "genre": "slate"}
+{"pairID": "6558", "promptID": "2186", "sentence1": "공이 떨어지면 2000년 디스커버 카드마다 거대한 표지판이 비추어 전송되었습니다.", "sentence2": "표지판은 검게 변했다.", "label": "contradiction", "genre": "slate"}
+{"pairID": "6583", "promptID": "2195", "sentence1": "아니면 의회에 비밀 활동에 관해 알리는 문제를 고려해보자.", "sentence2": "의회는 은밀한 행동을 멈출 수 있다.", "label": "neutral", "genre": "slate"}
+{"pairID": "6584", "promptID": "2195", "sentence1": "아니면 의회에 비밀 활동에 관해 알리는 문제를 고려해보자.", "sentence2": "의회는 은밀한 행동에 대해 알릴 수 없다.", "label": "contradiction", "genre": "slate"}
+{"pairID": "6585", "promptID": "2195", "sentence1": "아니면 의회에 비밀 활동에 관해 알리는 문제를 고려해보자.", "sentence2": "의회는 비밀리에 행동할 수 있다.", "label": "entailment", "genre": "slate"}
+{"pairID": "66", "promptID": "22", "sentence1": "하지만 그는, 너도 알다시피, 여러모로, 농장주 아들과 같이, 그는 많은 재산을 소유한 이 남자의 아들이었기 때문에.", "sentence2": "그의 아버지는 많은 재산을 가지고 있었다.", "label": "entailment", "genre": "facetoface"}
+{"pairID": "6601", "promptID": "2201", "sentence1": "다우존스 산업 평균이 부자들이 얼마나 잘하고 있는지에 대한 적절한 척도인지에 대한 질문은 신경 쓰지 마라.", "sentence2": "다우존스는 상승하고 부자들은 더 많이 산다.", "label": "neutral", "genre": "slate"}
+{"pairID": "6602", "promptID": "2201", "sentence1": "다우존스 산업 평균이 부자들이 얼마나 잘하고 있는지에 대한 적절한 척도인지에 대한 질문은 신경 쓰지 마라.", "sentence2": "다우존스는 경제와 관련이 없다.", "label": "contradiction", "genre": "slate"}
+{"pairID": "6603", "promptID": "2201", "sentence1": "다우존스 산업 평균이 부자들이 얼마나 잘하고 있는지에 대한 적절한 척도인지에 대한 질문은 신경 쓰지 마라.", "sentence2": "다우존스는 경제에서 무슨 일이 일어나고 있는지 보여준다.", "label": "entailment", "genre": "slate"}
+{"pairID": "664", "promptID": "222", "sentence1": "DOT가 그의 재산을 가져갔을 때, 우리는 콩코드의 작고 작은 지역으로 이사했는데, 콩코드는 구역이 지정되어 있기 때문에 동물을 가질 수 없었고 그것이 동물 이야기의 끝입니다.", "sentence2": "콩코드에 있는 우리 집은 동물들을 허용하지 않았다.", "label": "entailment", "genre": "facetoface"}
+{"pairID": "665", "promptID": "222", "sentence1": "DOT가 그의 재산을 가져갔을 때, 우리는 콩코드의 작고 작은 지역으로 이사했는데, 콩코드는 구역이 지정되어 있기 때문에 동물을 가질 수 없었고 그것이 동물 이야기의 끝입니다.", "sentence2": "콩코드에 있는 우리 집은 3만 에이커에 동물들이 많이 있었다.", "label": "contradiction", "genre": "facetoface"}
+{"pairID": "666", "promptID": "222", "sentence1": "DOT가 그의 재산을 가져갔을 때, 우리는 콩코드의 작고 작은 지역으로 이사했는데, 콩코드는 구역이 지정되어 있기 때문에 동물을 가질 수 없었고 그것이 동물 이야기의 끝입니다.", "sentence2": "우리는 콩코드로 이사할 때 우리의 모든 동물을 팔았다.", "label": "neutral", "genre": "facetoface"}
+{"pairID": "6664", "promptID": "2222", "sentence1": "때로는 이러한 성숙이나 부패의 개인적인 과정(선택을 받아들여라)은 문화에서 일어나는 일에 의해 강화된다.", "sentence2": "대부분의 사람들은 오늘날의 문화에서 반영된 이러한 개인적인 과정을 성숙보다는 부패로 본다.", "label": "neutral", "genre": "slate"}
+{"pairID": "6665", "promptID": "2222", "sentence1": "때로는 이러한 성숙이나 부패의 개인적인 과정(선택을 받아들여라)은 문화에서 일어나는 일에 의해 강화된다.", "sentence2": "오늘날 문화에서 일어나는 어떤 것도 당신이 그것을 뭐라고 부르든 간에 이 개인적인 과정을 지지하지 않는다.", "label": "contradiction", "genre": "slate"}
+{"pairID": "6666", "promptID": "2222", "sentence1": "때로는 이러한 성숙이나 부패의 개인적인 과정(선택을 받아들여라)은 문화에서 일어나는 일에 의해 강화된다.", "sentence2": "이 과정을 개인적인 성숙이나 개인적 부패로 보기로 선택하든, 문화에서 일어나는 일은 그것을 강화하는 것 같다.", "label": "entailment", "genre": "slate"}
+{"pairID": "6691", "promptID": "2231", "sentence1": "미국으로부터 편지를 보내는 것은 아니지만, 내가 보통 있는 곳이야, 그러니 서명해.", "sentence2": "나는 오늘 캐나다에 있지만, 보통 미국에 있다.", "label": "neutral", "genre": "slate"}
+{"pairID": "6692", "promptID": "2231", "sentence1": "미국으로부터 편지를 보내는 것은 아니지만, 내가 보통 있는 곳이야, 그러니 서명해.", "sentence2": "미국에서 2주간의 휴가를 보내는 동안 당신에게 편지를 쓰고 있다.", "label": "contradiction", "genre": "slate"}
+{"pairID": "6693", "promptID": "2231", "sentence1": "미국으로부터 편지를 보내는 것은 아니지만, 내가 보통 있는 곳이야, 그러니 서명해.", "sentence2": "보통 미국에 있지만, 지금 당장은 편지를 쓰지 않을 거예요.", "label": "entailment", "genre": "slate"}
+{"pairID": "6697", "promptID": "2233", "sentence1": "과학 연구는 또한 뇌 화학에 대한 단순한 진실을 무시한다.", "sentence2": "뇌 화학에 대한 간단한 사실들은 연구에서 고려되지 않는다.", "label": "entailment", "genre": "slate"}
+{"pairID": "6698", "promptID": "2233", "sentence1": "과학 연구는 또한 뇌 화학에 대한 단순한 진실을 무시한다.", "sentence2": "이 연구는 뇌 화학에 대한 사실을 고려한다.", "label": "contradiction", "genre": "slate"}
+{"pairID": "6699", "promptID": "2233", "sentence1": "과학 연구는 또한 뇌 화학에 대한 단순한 진실을 무시한다.", "sentence2": "뇌 화학에 관한 진실은 명백하다.", "label": "neutral", "genre": "slate"}
+{"pairID": "6703", "promptID": "2235", "sentence1": "평균적으로 보이는 것에는 두 가지 진화적 이점이 있다.", "sentence2": "사람들이 당신을 혼자 내버려두기 때문에 평범해 보이는 것이 유익하다.", "label": "neutral", "genre": "slate"}
+{"pairID": "6704", "promptID": "2235", "sentence1": "평균적으로 보이는 것에는 두 가지 진화적 이점이 있다.", "sentence2": "아주 멋지게 보이는 것이 최선이다.", "label": "contradiction", "genre": "slate"}
+{"pairID": "6705", "promptID": "2235", "sentence1": "평균적으로 보이는 것에는 두 가지 진화적 이점이 있다.", "sentence2": "평범해 보여도 괜찮다.", "label": "entailment", "genre": "slate"}
+{"pairID": "673", "promptID": "225", "sentence1": "그녀는 이미 떠났고 그녀는 나에게 그것에 관해 걱정하지 말라고 말했다.", "sentence2": "그녀는 내가 학교가 괜찮을 거라고 가정해야 한다고 말했다.", "label": "neutral", "genre": "facetoface"}
+{"pairID": "674", "promptID": "225", "sentence1": "그녀는 이미 떠났고 그녀는 나에게 그것에 관해 걱정하지 말라고 말했다.", "sentence2": "그녀는 내가 조바심을 내면 안 된다고 말했다.", "label": "entailment", "genre": "facetoface"}
+{"pairID": "675", "promptID": "225", "sentence1": "그녀는 이미 떠났고 그녀는 나에게 그것에 관해 걱정하지 말라고 말했다.", "sentence2": "그녀는 당황할 때라고 말했다.", "label": "contradiction", "genre": "facetoface"}
+{"pairID": "6754", "promptID": "2252", "sentence1": ") 기지로 돌아오는 길에 모터 홈에 자동차를 주차한다. 다른 곳은?", "sentence2": "사람들이 기지로 돌아올 때, 자동차는 단지 무작위 장소에 남겨지는 것이 아니다.", "label": "entailment", "genre": "verbatim"}
+{"pairID": "6755", "promptID": "2252", "sentence1": ") 기지로 돌아오는 길에 모터 홈에 자동차를 주차한다. 다른 곳은?", "sentence2": "자동차 주택은 태양과 눈으로부터 자동차를 보호한다.", "label": "neutral", "genre": "verbatim"}
+{"pairID": "6756", "promptID": "2252", "sentence1": ") 기지로 돌아오는 길에 모터 홈에 자동차를 주차한다. 다른 곳은?", "sentence2": "일단 베이스를 떠나면, 그들은 다시는 돌아오지 못하게 된다.", "label": "contradiction", "genre": "verbatim"}
+{"pairID": "6784", "promptID": "2262", "sentence1": "또한 20세기에 발생한 것으로 알려진 용어만 포함되어 있지만 서문에 따르면 20세기 초의 군사 속어는 생략합니다.", "sentence2": "서문에 따르면, 그것은 20세기에 생겨났지만 일찍이 생겨난 속어를 배제하는 용어를 포함하고 있다.", "label": "entailment", "genre": "verbatim"}
+{"pairID": "6785", "promptID": "2262", "sentence1": "또한 20세기에 발생한 것으로 알려진 용어만 포함되어 있지만 서문에 따르면 20세기 초의 군사 속어는 생략합니다.", "sentence2": "그것은 처음부터 모든 속어를 포함하고 있다.", "label": "contradiction", "genre": "verbatim"}
+{"pairID": "6786", "promptID": "2262", "sentence1": "또한 20세기에 발생한 것으로 알려진 용어만 포함되어 있지만 서문에 따르면 20세기 초의 군사 속어는 생략합니다.", "sentence2": "20세기 이전과는 다른 속어가 많이 있다.", "label": "neutral", "genre": "verbatim"}
+{"pairID": "6820", "promptID": "2274", "sentence1": "마지막으로, 분명히 다른 의미를 지닌 장음화를 경계해야 합니다.", "sentence2": "편집자는 일반적으로 이러한 종류의 오류를 잡기 위해 사용된다.", "label": "neutral", "genre": "verbatim"}
+{"pairID": "6821", "promptID": "2274", "sentence1": "마지막으로, 분명히 다른 의미를 지닌 장음화를 경계해야 합니다.", "sentence2": "연장은 진술의 의미를 분명히 하는 훌륭한 방법이다.", "label": "contradiction", "genre": "verbatim"}
+{"pairID": "6822", "promptID": "2274", "sentence1": "마지막으로, 분명히 다른 의미를 지닌 장음화를 경계해야 합니다.", "sentence2": "진술을 더 길게 하려고 할 때 그 의미는 바뀔 수 있다.", "label": "entailment", "genre": "verbatim"}
+{"pairID": "6838", "promptID": "2280", "sentence1": "만약 리트/라이트가 단순히 맥주의 특성을 묘사한다면(예:).", "sentence2": "맥주는 저칼로리나 가벼운이라는 태그를 가질 수 있다.", "label": "entailment", "genre": "verbatim"}
+{"pairID": "6839", "promptID": "2280", "sentence1": "만약 리트/라이트가 단순히 맥주의 특성을 묘사한다면(예:).", "sentence2": "라이트와 라이트는 와인과 위스키를 묘사하는 데만 사용된다.", "label": "contradiction", "genre": "verbatim"}
+{"pairID": "6840", "promptID": "2280", "sentence1": "만약 리트/라이트가 단순히 맥주의 특성을 묘사한다면(예:).", "sentence2": "라이트 맥주는 알코올의 비율이 높지 않다.", "label": "neutral", "genre": "verbatim"}
+{"pairID": "6847", "promptID": "2283", "sentence1": "게다가 우리는 웅변적인 글쓰기가 때로는 기억에 남을 때가 있다는 불행한 사실을 가지고 있어 문제를 복잡하게 만든다.", "sentence2": "사람들은 가난한 글을 기억할 가능성이 훨씬 더 높다.", "label": "contradiction", "genre": "verbatim"}
+{"pairID": "6848", "promptID": "2283", "sentence1": "게다가 우리는 웅변적인 글쓰기가 때로는 기억에 남을 때가 있다는 불행한 사실을 가지고 있어 문제를 복잡하게 만든다.", "sentence2": "잘 쓰여진 텍스트는 종종 형편없는 텍스트보다 기억하기가 훨씬 쉽다.", "label": "entailment", "genre": "verbatim"}
+{"pairID": "6849", "promptID": "2283", "sentence1": "게다가 우리는 웅변적인 글쓰기가 때로는 기억에 남을 때가 있다는 불행한 사실을 가지고 있어 문제를 복잡하게 만든다.", "sentence2": "잘 쓰여진 텍스트는 대량으로 생산하기에는 너무 비싸다.", "label": "neutral", "genre": "verbatim"}
+{"pairID": "6850", "promptID": "2284", "sentence1": "캐벌리어는 라틴 카발루스 '말'을 통해 그의 말에 묶여 있다.", "sentence2": "기병대는 고정 위치를 방어하는 데 사용되는 보병으로 알려져 있다.", "label": "contradiction", "genre": "verbatim"}
+{"pairID": "6851", "promptID": "2284", "sentence1": "캐벌리어는 라틴 카발루스 '말'을 통해 그의 말에 묶여 있다.", "sentence2": "무도회장의 이름 자체가 그의 말과의 연관성을 나타낸다.", "label": "entailment", "genre": "verbatim"}
+{"pairID": "6852", "promptID": "2284", "sentence1": "캐벌리어는 라틴 카발루스 '말'을 통해 그의 말에 묶여 있다.", "sentence2": "카발리에들 사이에서 인기 있는 세 가지 종류의 말이 있다.", "label": "neutral", "genre": "verbatim"}
+{"pairID": "6856", "promptID": "2286", "sentence1": "언어학자들은 첫 번째 언어 프랑스(많은 언어학자들에 의해 지중해 링구아 프랑카라고 불림)가 실제로 기원후 1096년에 첫 번째 십자군이 시작되기 전에 사용되었다는 것을 증명했다.", "sentence2": "링구아에 따르면 프랑스는 제1차 십자군원정 이후 사용되었다.", "label": "entailment", "genre": "verbatim"}
+{"pairID": "6857", "promptID": "2286", "sentence1": "언어학자들은 첫 번째 언어 프랑스(많은 언어학자들에 의해 지중해 링구아 프랑카라고 불림)가 실제로 기원후 1096년에 첫 번째 십자군이 시작되기 전에 사용되었다는 것을 증명했다.", "sentence2": "최초의 Lingua France는 첫 번째 십자군 운동이 끝난 후 프랑스에서 사용되었다.", "label": "contradiction", "genre": "verbatim"}
+{"pairID": "6858", "promptID": "2286", "sentence1": "언어학자들은 첫 번째 언어 프랑스(많은 언어학자들에 의해 지중해 링구아 프랑카라고 불림)가 실제로 기원후 1096년에 첫 번째 십자군이 시작되기 전에 사용되었다는 것을 증명했다.", "sentence2": "최초의 Lingua France는 지중해에서 사용되었다.", "label": "neutral", "genre": "verbatim"}
+{"pairID": "6904", "promptID": "2302", "sentence1": "선호되지 않는 표현에 대한 대안으로는, 누군가 자신의 면을 상하거나 청중 혹은 제3자에게 모욕을 주는 것을 피하기 위해.", "sentence2": "비통함을 피하기 위해서.", "label": "neutral", "genre": "verbatim"}
+{"pairID": "6905", "promptID": "2302", "sentence1": "선호되지 않는 표현에 대한 대안으로는, 누군가 자신의 면을 상하거나 청중 혹은 제3자에게 모욕을 주는 것을 피하기 위해.", "sentence2": "손실을 피하기 위해서.", "label": "entailment", "genre": "verbatim"}
+{"pairID": "6906", "promptID": "2302", "sentence1": "선호되지 않는 표현에 대한 대안으로는, 누군가 자신의 면을 상하거나 청중 혹은 제3자에게 모욕을 주는 것을 피하기 위해.", "sentence2": "손해를 보기 위해서.", "label": "contradiction", "genre": "verbatim"}
+{"pairID": "6946", "promptID": "2316", "sentence1": "목록에 나타나지 않는 용어에는 느린 학습자, 신경 장애, 뇌 손상 및 교육 장애가 포함되어 있다는 점이 흥미롭습니다.", "sentence2": "그 목록에는 상당히 포괄적이고 알려진 모든 장애가 포함되어 있었다.", "label": "contradiction", "genre": "verbatim"}
+{"pairID": "6947", "promptID": "2316", "sentence1": "목록에 나타나지 않는 용어에는 느린 학습자, 신경 장애, 뇌 손상 및 교육 장애가 포함되어 있다는 점이 흥미롭습니다.", "sentence2": "이러한 장애는 미국에서만 수백만 명의 사람들에게 영향을 미친다.", "label": "neutral", "genre": "verbatim"}
+{"pairID": "6948", "promptID": "2316", "sentence1": "목록에 나타나지 않는 용어에는 느린 학습자, 신경 장애, 뇌 손상 및 교육 장애가 포함되어 있다는 점이 흥미롭습니다.", "sentence2": "여러 가지 정신장애가 알려지지 않은 이유로 명단에서 제외되었다.", "label": "entailment", "genre": "verbatim"}
+{"pairID": "6955", "promptID": "2319", "sentence1": "케임브리지 대학 출판부는 보즈웰의 존슨 생애 200주년을 기념하기 위해 전기 작가와 그의 주제에 관한 14개의 에세이 모음집을 소장하고 있다.", "sentence2": "Boswell은 Johnson과 함께 몇 년을 보냈다.", "label": "neutral", "genre": "verbatim"}
+{"pairID": "6956", "promptID": "2319", "sentence1": "케임브리지 대학 출판부는 보즈웰의 존슨 생애 200주년을 기념하기 위해 전기 작가와 그의 주제에 관한 14개의 에세이 모음집을 소장하고 있다.", "sentence2": "Boswell은 약 200년 전에 Johnson의 삶을 썼다.", "label": "entailment", "genre": "verbatim"}
+{"pairID": "6957", "promptID": "2319", "sentence1": "케임브리지 대학 출판부는 보즈웰의 존슨 생애 200주년을 기념하기 위해 전기 작가와 그의 주제에 관한 14개의 에세이 모음집을 소장하고 있다.", "sentence2": "케임브리지 대학 출판부는 8mm 영화로 Johnson의 생애 200주년을 기념할 것이다.", "label": "contradiction", "genre": "verbatim"}
+{"pairID": "6979", "promptID": "2327", "sentence1": "그러나 그러한 인정은 일반적으로 이해되고 특히 손에 있는 책에서 헌신적인 것으로 자격이 없다.", "sentence2": "인정은 헌신이다.", "label": "contradiction", "genre": "verbatim"}
+{"pairID": "6980", "promptID": "2327", "sentence1": "그러나 그러한 인정은 일반적으로 이해되고 특히 손에 있는 책에서 헌신적인 것으로 자격이 없다.", "sentence2": "인정은 헌신이 아니다.", "label": "entailment", "genre": "verbatim"}
+{"pairID": "6981", "promptID": "2327", "sentence1": "그러나 그러한 인정은 일반적으로 이해되고 특히 손에 있는 책에서 헌신적인 것으로 자격이 없다.", "sentence2": "인정은 유용하지 않다.", "label": "neutral", "genre": "verbatim"}
+{"pairID": "7006", "promptID": "2336", "sentence1": "내 코트를 새것처럼 보이게 해, 얘야, 꿰매!", "sentence2": "내 코트를 바느질해서 고쳐줬으면 한다.", "label": "entailment", "genre": "verbatim"}
+{"pairID": "7007", "promptID": "2336", "sentence1": "내 코트를 새것처럼 보이게 해, 얘야, 꿰매!", "sentence2": "내 코트는 완벽한 상태라 만지지도 않아도 된다.", "label": "contradiction", "genre": "verbatim"}
+{"pairID": "7008", "promptID": "2336", "sentence1": "내 코트를 새것처럼 보이게 해, 얘야, 꿰매!", "sentence2": "코트 옷깃에 느슨하게 꿰맨 자국이 몇 개 있다.", "label": "neutral", "genre": "verbatim"}
+{"pairID": "7066", "promptID": "2356", "sentence1": "여전히 다른 사람들은 단순히 언어의 사용에 놀랄 것이고, 어디서 분석적인 측면이 끝나고 감정적인 측면이 시작되는 곳에 관해 궁금해할 것입니다.", "sentence2": "감정적 호소가 어디서 시작되는지 정확히 결정하는 것은 어려울 수 있다.", "label": "entailment", "genre": "verbatim"}
+{"pairID": "7067", "promptID": "2356", "sentence1": "여전히 다른 사람들은 단순히 언어의 사용에 놀랄 것이고, 어디서 분석적인 측면이 끝나고 감정적인 측면이 시작되는 곳에 관해 궁금해할 것입니다.", "sentence2": "이 작품은 건성한 분석에 불과하다.", "label": "contradiction", "genre": "verbatim"}
+{"pairID": "7068", "promptID": "2356", "sentence1": "여전히 다른 사람들은 단순히 언어의 사용에 놀랄 것이고, 어디서 분석적인 측면이 끝나고 감정적인 측면이 시작되는 곳에 관해 궁금해할 것입니다.", "sentence2": "이 작품은 수년에 걸쳐 몇 개의 권위 있는 작문상을 받았다.", "label": "neutral", "genre": "verbatim"}
+{"pairID": "7117", "promptID": "2373", "sentence1": "컴퓨터의 대량 코딩 된 수학적 상승 안내 지침에서 하이픈을 실수로 누락한 것입니다.", "sentence2": "하이픈이 없어지면 컴퓨터 명령에 문제가 발생할 수 있습니다.", "label": "entailment", "genre": "verbatim"}
+{"pairID": "7118", "promptID": "2373", "sentence1": "컴퓨터의 대량 코딩 된 수학적 상승 안내 지침에서 하이픈을 실수로 누락한 것입니다.", "sentence2": "많은 컴퓨터 문제들은 구두점을 놓치는 것으로 인해 발생한다.", "label": "neutral", "genre": "verbatim"}
+{"pairID": "7119", "promptID": "2373", "sentence1": "컴퓨터의 대량 코딩 된 수학적 상승 안내 지침에서 하이픈을 실수로 누락한 것입니다.", "sentence2": "컴퓨터용으로 작성된 수학적 지침에는 오류가 포함되지 않습니다.", "label": "contradiction", "genre": "verbatim"}
+{"pairID": "712", "promptID": "238", "sentence1": "그리고 불행히도 우리는 다시 이사를 했다.", "sentence2": "우리는 다른 시간으로 옮겼다.", "label": "entailment", "genre": "facetoface"}
+{"pairID": "713", "promptID": "238", "sentence1": "그리고 불행히도 우리는 다시 이사를 했다.", "sentence2": "우리는 1992년에 또 다른 주로 이사했다.", "label": "neutral", "genre": "facetoface"}
+{"pairID": "714", "promptID": "238", "sentence1": "그리고 불행히도 우리는 다시 이사를 했다.", "sentence2": "우리는 그 뒤로는 이사 안 갔어요.", "label": "contradiction", "genre": "facetoface"}
+{"pairID": "7147", "promptID": "2383", "sentence1": "물론 모든 인쇄상의 오류가 식자공(또는 타이피스트)의 부분에 숨겨진 무의식적 동기에 기인한 것은 아니다.", "sentence2": "일부 활자 오류는 유형 지정 자에의 한 숨겨진 무의식적 동기의 결과가 아닙니다.", "label": "entailment", "genre": "verbatim"}
+{"pairID": "7148", "promptID": "2383", "sentence1": "물론 모든 인쇄상의 오류가 식자공(또는 타이피스트)의 부분에 숨겨진 무의식적 동기에 기인한 것은 아니다.", "sentence2": "조판사과 타이피스트는 결코 활자 오류를 범하지 않는다.", "label": "contradiction", "genre": "verbatim"}
+{"pairID": "7149", "promptID": "2383", "sentence1": "물론 모든 인쇄상의 오류가 식자공(또는 타이피스트)의 부분에 숨겨진 무의식적 동기에 기인한 것은 아니다.", "sentence2": "활자 오류에 대한 추가 조사에서 조판사의 무의식적 동기가 밝혀질 수 있다.", "label": "neutral", "genre": "verbatim"}
+{"pairID": "7162", "promptID": "2388", "sentence1": "책을 쓰는 언어학자들은 변함없이 자신의 관점을 선전하는 학자로 보이며, 그중 일부는 적어도 잘 알려지지 않은 것입니다.", "sentence2": "서면 언어학은 학자들이 그들 자신의 장학금을 홍보하는 거의 방법이다.", "label": "entailment", "genre": "verbatim"}
+{"pairID": "7163", "promptID": "2388", "sentence1": "책을 쓰는 언어학자들은 변함없이 자신의 관점을 선전하는 학자로 보이며, 그중 일부는 적어도 잘 알려지지 않은 것입니다.", "sentence2": "언어학자들은 책을 쓰면서 많은 돈을 번다.", "label": "neutral", "genre": "verbatim"}
+{"pairID": "7164", "promptID": "2388", "sentence1": "책을 쓰는 언어학자들은 변함없이 자신의 관점을 선전하는 학자로 보이며, 그중 일부는 적어도 잘 알려지지 않은 것입니다.", "sentence2": "대부분의 언어학자들은 다른 사람들의 의견을 복음화하기 위해 책을 쓴다.", "label": "contradiction", "genre": "verbatim"}
+{"pairID": "7165", "promptID": "2389", "sentence1": "맥박음은 기술적인 용어가 아니다.", "sentence2": "공식 기술 매뉴얼은 이 경우 펄스톤이 올바른 용어라고 명시하고 있다.", "label": "contradiction", "genre": "verbatim"}
+{"pairID": "7166", "promptID": "2389", "sentence1": "맥박음은 기술적인 용어가 아니다.", "sentence2": "이것에 대한 기술적 표현은 펄스톤이 아니다.", "label": "entailment", "genre": "verbatim"}
+{"pairID": "7167", "promptID": "2389", "sentence1": "맥박음은 기술적인 용어가 아니다.", "sentence2": "펄스톤이라는 용어의 사용은 기술적으로 부정확하기 때문에 혼란스럽다.", "label": "neutral", "genre": "verbatim"}
+{"pairID": "7171", "promptID": "2391", "sentence1": "군대의 한 부분은 C.B.로 빠르게 축약된 건설 대대이다.", "sentence2": "건설 바탈리온은 군대와 관련이 없는 독립 조직이다.", "label": "contradiction", "genre": "verbatim"}
+{"pairID": "7172", "promptID": "2391", "sentence1": "군대의 한 부분은 C.B.로 빠르게 축약된 건설 대대이다.", "sentence2": "건설 바탈리온은 군대의 가장 중요한 조직 중 하나이다.", "label": "neutral", "genre": "verbatim"}
+{"pairID": "7173", "promptID": "2391", "sentence1": "군대의 한 부분은 C.B.로 빠르게 축약된 건설 대대이다.", "sentence2": "군대의 건설 바탈리온의 약어는 C.B.이다.", "label": "entailment", "genre": "verbatim"}
+{"pairID": "7174", "promptID": "2392", "sentence1": "이 경우 Skeat는 이 메모를 무시하고 향후 언젠가 범죄를 반복하지 않을 것입니다.", "sentence2": "Skeat는 그 쪽지에 주의를 기울일 것이다.", "label": "entailment", "genre": "verbatim"}
+{"pairID": "7175", "promptID": "2392", "sentence1": "이 경우 Skeat는 이 메모를 무시하고 향후 언젠가 범죄를 반복하지 않을 것입니다.", "sentence2": "Skeat는 그 쪽지에 전혀 관심을 기울이지 않을 것이다.", "label": "contradiction", "genre": "verbatim"}
+{"pairID": "7176", "promptID": "2392", "sentence1": "이 경우 Skeat는 이 메모를 무시하고 향후 언젠가 범죄를 반복하지 않을 것입니다.", "sentence2": "Skeat는 매일 그 노트를 공부할 것이다.", "label": "neutral", "genre": "verbatim"}
+{"pairID": "7180", "promptID": "2394", "sentence1": "그들이 선언하지 않았다는 것을 기억하게 하라.", "sentence2": "그들의 서면 선언문은 오늘 아침 신문에 실렸다.", "label": "contradiction", "genre": "verbatim"}
+{"pairID": "7181", "promptID": "2394", "sentence1": "그들이 선언하지 않았다는 것을 기억하게 하라.", "sentence2": "그들은 의견을 표명하고 싶지만, 현재로서는 어떤 선언도 하지 못하게 된다.", "label": "neutral", "genre": "verbatim"}
+{"pairID": "7182", "promptID": "2394", "sentence1": "그들이 선언하지 않았다는 것을 기억하게 하라.", "sentence2": "우리는 그들이 어떠한 진술도 하지 않았다는 것을 명심해야 한다.", "label": "entailment", "genre": "verbatim"}
+{"pairID": "7210", "promptID": "2404", "sentence1": "관련 언어에 관해 익숙하지 않은 사람들은 아마도 이러한 수사적 질문에 대한 해답을 얻지 못할 것이다. 그러나 나는 그들이 불쾌한 진실을 면하는 것을 선호할 것이라고 생각한다.", "sentence2": "그들이 언어를 말할 수 없더라도, 그들은 질문에 대답할 수 있어야 한다.", "label": "contradiction", "genre": "verbatim"}
+{"pairID": "7211", "promptID": "2404", "sentence1": "관련 언어에 관해 익숙하지 않은 사람들은 아마도 이러한 수사적 질문에 대한 해답을 얻지 못할 것이다. 그러나 나는 그들이 불쾌한 진실을 면하는 것을 선호할 것이라고 생각한다.", "sentence2": "언어를 말할 수 없는 사람들은 대답하기가 어려울 것이다.", "label": "entailment", "genre": "verbatim"}
+{"pairID": "7212", "promptID": "2404", "sentence1": "관련 언어에 관해 익숙하지 않은 사람들은 아마도 이러한 수사적 질문에 대한 해답을 얻지 못할 것이다. 그러나 나는 그들이 불쾌한 진실을 면하는 것을 선호할 것이라고 생각한다.", "sentence2": "해석할 사람이 있다면 더 나을 것이다.", "label": "neutral", "genre": "verbatim"}
+{"pairID": "7234", "promptID": "2412", "sentence1": "한 가지로, 상투적인 표현은 반복을 통해 상상력을 상실한 상상력이 풍부한 표현으로 정의될 수 있습니다.", "sentence2": "클리셰는 특정한 표현의 한 종류이다.", "label": "entailment", "genre": "verbatim"}
+{"pairID": "7235", "promptID": "2412", "sentence1": "한 가지로, 상투적인 표현은 반복을 통해 상상력을 상실한 상상력이 풍부한 표현으로 정의될 수 있습니다.", "sentence2": "클리셰는 맛있는 음식이다.", "label": "contradiction", "genre": "verbatim"}
+{"pairID": "7236", "promptID": "2412", "sentence1": "한 가지로, 상투적인 표현은 반복을 통해 상상력을 상실한 상상력이 풍부한 표현으로 정의될 수 있습니다.", "sentence2": "클리셰는 노인들만 사용한다.", "label": "neutral", "genre": "verbatim"}
+{"pairID": "7237", "promptID": "2413", "sentence1": "따라서 나는 Hendrickson의 무풍대의 기원을 받아들일 수 없지만, 그에게 의무를 주기 위해 그는 OED가 포함된 다른 출처에서 어원을 복사했을 뿐이다.", "sentence2": "Hendrickson과 전적으로 동의합니다.", "label": "contradiction", "genre": "verbatim"}
+{"pairID": "7238", "promptID": "2413", "sentence1": "따라서 나는 Hendrickson의 무풍대의 기원을 받아들일 수 없지만, 그에게 의무를 주기 위해 그는 OED가 포함된 다른 출처에서 어원을 복사했을 뿐이다.", "sentence2": "나는 말 위도의 기원에 대해 Hendrickson과 동의하지 않는다.", "label": "entailment", "genre": "verbatim"}
+{"pairID": "7239", "promptID": "2413", "sentence1": "따라서 나는 Hendrickson의 무풍대의 기원을 받아들일 수 없지만, 그에게 의무를 주기 위해 그는 OED가 포함된 다른 출처에서 어원을 복사했을 뿐이다.", "sentence2": "Hendrickson이 자신의 생각을 토대로 할 만한 것이 별로 없었다는 것은 꽤 확신한다.", "label": "neutral", "genre": "verbatim"}
+{"pairID": "7243", "promptID": "2415", "sentence1": "다음 중 어느 것에도 흥미롭거나 재미가 없거나 유용한 것은 없습니다. 이는 상당히 전형적인 것입니다.", "sentence2": "지루해.", "label": "neutral", "genre": "verbatim"}
+{"pairID": "7244", "promptID": "2415", "sentence1": "다음 중 어느 것에도 흥미롭거나 재미가 없거나 유용한 것은 없습니다. 이는 상당히 전형적인 것입니다.", "sentence2": "나는 내 시간을 쓸 만한 가치가 없다.", "label": "entailment", "genre": "verbatim"}
+{"pairID": "7245", "promptID": "2415", "sentence1": "다음 중 어느 것에도 흥미롭거나 재미가 없거나 유용한 것은 없습니다. 이는 상당히 전형적인 것입니다.", "sentence2": "나는 내 시간을 보낼 만한 것들을 몇 가지 발견한다.", "label": "contradiction", "genre": "verbatim"}
+{"pairID": "7276", "promptID": "2426", "sentence1": "돈 또한 사물이나 동물로부터 그 이름을 유래했다.", "sentence2": "돈은 동물에게서 이름을 얻었다.", "label": "entailment", "genre": "verbatim"}
+{"pairID": "7277", "promptID": "2426", "sentence1": "돈 또한 사물이나 동물로부터 그 이름을 유래했다.", "sentence2": "돈은 동물의 이름을 따서 명명되지 않았다.", "label": "contradiction", "genre": "verbatim"}
+{"pairID": "7278", "promptID": "2426", "sentence1": "돈 또한 사물이나 동물로부터 그 이름을 유래했다.", "sentence2": "동전 한 개는 사자의 이름을 따서 지어졌다.", "label": "neutral", "genre": "verbatim"}
+{"pairID": "7303", "promptID": "2435", "sentence1": "정부/법률 바타, 베가, 차프라시, 다코트, 다코티, 단, 다나, 코트왈, 코트왈리, 판차야트, 포타, 사바", "sentence2": "그 단어들 중 알은 이해하기 쉽다.", "label": "contradiction", "genre": "verbatim"}
+{"pairID": "7304", "promptID": "2435", "sentence1": "정부/법률 바타, 베가, 차프라시, 다코트, 다코티, 단, 다나, 코트왈, 코트왈리, 판차야트, 포타, 사바", "sentence2": "정부를 비난하는 바보 같은 말이 많다.", "label": "entailment", "genre": "verbatim"}
+{"pairID": "7305", "promptID": "2435", "sentence1": "정부/법률 바타, 베가, 차프라시, 다코트, 다코티, 단, 다나, 코트왈, 코트왈리, 판차야트, 포타, 사바", "sentence2": "우리는 기묘한 용어들의 긴 목록을 받았다.", "label": "neutral", "genre": "verbatim"}
+{"pairID": "7330", "promptID": "2444", "sentence1": "에스페란토가 진짜 언어가 되고자 한다면, 그것은 그런 것처럼 행동하기 시작해야 하고, 머지않아 자연 언어가 겪는 것과 같은 약점, 즉 다의성과 플리리세미를 겪기 시작할 것이다.", "sentence2": "에스페란토는 이미 다른 언어의 모든 약점을 가지고 있는 실제 언어입니다.", "label": "contradiction", "genre": "verbatim"}
+{"pairID": "7331", "promptID": "2444", "sentence1": "에스페란토가 진짜 언어가 되고자 한다면, 그것은 그런 것처럼 행동하기 시작해야 하고, 머지않아 자연 언어가 겪는 것과 같은 약점, 즉 다의성과 플리리세미를 겪기 시작할 것이다.", "sentence2": "에스페란토는 세계 인구의 1퍼센트도 안 되는 사람들이 사용하고 있습니다.", "label": "neutral", "genre": "verbatim"}
+{"pairID": "7332", "promptID": "2444", "sentence1": "에스페란토가 진짜 언어가 되고자 한다면, 그것은 그런 것처럼 행동하기 시작해야 하고, 머지않아 자연 언어가 겪는 것과 같은 약점, 즉 다의성과 플리리세미를 겪기 시작할 것이다.", "sentence2": "다의어는 자연 언어가 가지고 있는 한 가지 문제이다.", "label": "entailment", "genre": "verbatim"}
+{"pairID": "739", "promptID": "247", "sentence1": "그녀는 \"하지만 여기를 보셔야 합니다. 여기를 보세요.\" 하면서 그녀는 컴퓨터에서 볼 수 있는 세 개의 다른 장소를 보라고 말합니다.", "sentence2": "그녀는 어디를 봐야 할지 알 수 없었다.", "label": "contradiction", "genre": "facetoface"}
+{"pairID": "740", "promptID": "247", "sentence1": "그녀는 \"하지만 여기를 보셔야 합니다. 여기를 보세요.\" 하면서 그녀는 컴퓨터에서 볼 수 있는 세 개의 다른 장소를 보라고 말합니다.", "sentence2": "그녀는 내게 그 폴더들이 데스크톱에 있을 것이라고 말했다.", "label": "neutral", "genre": "facetoface"}
+{"pairID": "741", "promptID": "247", "sentence1": "그녀는 \"하지만 여기를 보셔야 합니다. 여기를 보세요.\" 하면서 그녀는 컴퓨터에서 볼 수 있는 세 개의 다른 장소를 보라고 말합니다.", "sentence2": "그녀는 저에게 어디를 수색해야 할지 말해줬어요.", "label": "entailment", "genre": "facetoface"}
+{"pairID": "742", "promptID": "248", "sentence1": "그는 내 아빠가 될 만큼 나이가 많다.", "sentence2": "그는 나보다 27살이 많다.", "label": "neutral", "genre": "facetoface"}
+{"pairID": "7429", "promptID": "2477", "sentence1": "처녀림은 인간의 손이 결코 발을 들여놓지 않은 숲입니다.", "sentence2": "인간의 존재에 의해 손상된 적이 없는 숲을 처녀림이라고 한다.", "label": "entailment", "genre": "verbatim"}
+{"pairID": "743", "promptID": "248", "sentence1": "그는 내 아빠가 될 만큼 나이가 많다.", "sentence2": "그는 나보다 훨씬 어리다.", "label": "contradiction", "genre": "facetoface"}
+{"pairID": "7430", "promptID": "2477", "sentence1": "처녀림은 인간의 손이 결코 발을 들여놓지 않은 숲입니다.", "sentence2": "우리 인구 때문에, 미국에는 아직 처녀림이 거의 남아 있지 않다.", "label": "neutral", "genre": "verbatim"}
+{"pairID": "7431", "promptID": "2477", "sentence1": "처녀림은 인간의 손이 결코 발을 들여놓지 않은 숲입니다.", "sentence2": "숲의 중심에 있는 가장 최신 콘도 개발은 처녀림 지위에 영향을 미치지 않는다.", "label": "contradiction", "genre": "verbatim"}
+{"pairID": "744", "promptID": "248", "sentence1": "그는 내 아빠가 될 만큼 나이가 많다.", "sentence2": "그는 나보다 나이가 많아.", "label": "entailment", "genre": "facetoface"}
+{"pairID": "763", "promptID": "255", "sentence1": "정말 재미있을 것 같아. 그래, 얼마나 많은 것을 허락할지 정말 놀랍다", "sentence2": "나는 그들이 관대했다는 것에 전혀 놀라지 않는다.", "label": "contradiction", "genre": "telephone"}
+{"pairID": "764", "promptID": "255", "sentence1": "정말 재미있을 것 같아. 그래, 얼마나 많은 것을 허락할지 정말 놀랍다", "sentence2": "나는 그들이 네가 거기서 음식과 음료를 마시게 해 준 게 놀랍군.", "label": "neutral", "genre": "telephone"}
+{"pairID": "765", "promptID": "255", "sentence1": "정말 재미있을 것 같아. 그래, 얼마나 많은 것을 허락할지 정말 놀랍다", "sentence2": "나는 그들이 뭘 가지고 도망칠 수 있는지 놀랍다.", "label": "entailment", "genre": "telephone"}
+{"pairID": "784", "promptID": "262", "sentence1": "예, 언제든지 직장에 있을 수 있거나 결정을 내려야 한다면 결정을 흐리게 할 수 있는 사람들.", "sentence2": "맞아요, 최고의 판단력을 발휘하지 못할 수도 있는 사람들이죠.", "label": "entailment", "genre": "telephone"}
+{"pairID": "785", "promptID": "262", "sentence1": "예, 언제든지 직장에 있을 수 있거나 결정을 내려야 한다면 결정을 흐리게 할 수 있는 사람들.", "sentence2": "맞아요, 배고프지 않을 수도 있는 사람들.", "label": "neutral", "genre": "telephone"}
+{"pairID": "786", "promptID": "262", "sentence1": "예, 언제든지 직장에 있을 수 있거나 결정을 내려야 한다면 결정을 흐리게 할 수 있는 사람들.", "sentence2": "네, 결정 능력이 전혀 손상되지 않는 사람들요.", "label": "contradiction", "genre": "telephone"}
+{"pairID": "805", "promptID": "269", "sentence1": "그리고 이건 10년 20년 동안 계속될 수 있어. 내 생각에 이건 좀 말이 안 되는 거 같아.", "sentence2": "나는 한 건의 소송이 그렇게 오랫동안 계속될 수 있다는 것이 미친 짓이라고 생각한다.", "label": "neutral", "genre": "telephone"}
+{"pairID": "806", "promptID": "269", "sentence1": "그리고 이건 10년 20년 동안 계속될 수 있어. 내 생각에 이건 좀 말이 안 되는 거 같아.", "sentence2": "나는 그것이 그렇게 오래 지속될 수 있다는 것이 미친 짓이라고 생각한다.", "label": "entailment", "genre": "telephone"}
+{"pairID": "807", "promptID": "269", "sentence1": "그리고 이건 10년 20년 동안 계속될 수 있어. 내 생각에 이건 좀 말이 안 되는 거 같아.", "sentence2": "그건 일주일밖에 안 가.", "label": "contradiction", "genre": "telephone"}
+{"pairID": "850", "promptID": "284", "sentence1": "음 아이가 있다고 하셨죠, 몇 살인가요", "sentence2": "아이가 몇 명이나 되세요?", "label": "neutral", "genre": "telephone"}
+{"pairID": "851", "promptID": "284", "sentence1": "음 아이가 있다고 하셨죠, 몇 살인가요", "sentence2": "당신이 아이를 가질 수 없었다는 말을 들으니 유감입니다.", "label": "contradiction", "genre": "telephone"}
+{"pairID": "852", "promptID": "284", "sentence1": "음 아이가 있다고 하셨죠, 몇 살인가요", "sentence2": "당신은 자녀가 있다고 진술하셨죠, 나이는 몇 살이죠?", "label": "entailment", "genre": "telephone"}
+{"pairID": "856", "promptID": "286", "sentence1": "한 번은 우리가 그 일을 하러 갔을 때, 어, 우리는 행사에서 돌아와 캠프장 주변에 불을 켰고, 스컹크가 있었어 맞지", "sentence2": "스컹크는 우리가 캠프장으로 돌아가기를 기다리고 있었다.", "label": "neutral", "genre": "telephone"}
+{"pairID": "857", "promptID": "286", "sentence1": "한 번은 우리가 그 일을 하러 갔을 때, 어, 우리는 행사에서 돌아와 캠프장 주변에 불을 켰고, 스컹크가 있었어 맞지", "sentence2": "우리는 이미 불을 끄고 나서 캠프장에서 염소를 발견했다.", "label": "contradiction", "genre": "telephone"}
+{"pairID": "858", "promptID": "286", "sentence1": "한 번은 우리가 그 일을 하러 갔을 때, 어, 우리는 행사에서 돌아와 캠프장 주변에 불을 켰고, 스컹크가 있었어 맞지", "sentence2": "우리가 행사에서 돌아왔을 때 스컹크를 발견했다.", "label": "entailment", "genre": "telephone"}
+{"pairID": "862", "promptID": "288", "sentence1": "그리고 그것은 또한 사람들이 쓰레기를 더 압축하게 만들 것이고 음, 그리고 부피를 제한하는 것이 아마도 무게를 제한하는 것보다 실제 문제에 약간 더 가깝습니다", "sentence2": "쓰레기의 양을 제한하는 사람들은 실제 쓰레기의 무게의 문제보다 더 가깝게 생각합니다.", "label": "entailment", "genre": "telephone"}
+{"pairID": "863", "promptID": "288", "sentence1": "그리고 그것은 또한 사람들이 쓰레기를 더 압축하게 만들 것이고 음, 그리고 부피를 제한하는 것이 아마도 무게를 제한하는 것보다 실제 문제에 약간 더 가깝습니다", "sentence2": "사람들은 쓰레기를 제대로 처분하는 한 쓰레기의 양에 관해 걱정할 필요가 없다.", "label": "contradiction", "genre": "telephone"}
+{"pairID": "864", "promptID": "288", "sentence1": "그리고 그것은 또한 사람들이 쓰레기를 더 압축하게 만들 것이고 음, 그리고 부피를 제한하는 것이 아마도 무게를 제한하는 것보다 실제 문제에 약간 더 가깝습니다", "sentence2": "사람들은 그들이 생산하는 쓰레기의 부피와 무게를 모두 고려해야 한다.", "label": "neutral", "genre": "telephone"}
+{"pairID": "871", "promptID": "291", "sentence1": "특히 솔기 같은 것을 만드는 것은, 그리고 그런 것 같은 것들을 만드는 것은, 너무나 그것들에 전문적인 마무리가 이루어진 거 알잖아.", "sentence2": "이음매는 매우 능숙하게 이루어진다.", "label": "entailment", "genre": "telephone"}
+{"pairID": "872", "promptID": "291", "sentence1": "특히 솔기 같은 것을 만드는 것은, 그리고 그런 것 같은 것들을 만드는 것은, 너무나 그것들에 전문적인 마무리가 이루어진 거 알잖아.", "sentence2": "이음매는 급하게 끝났고 매우 허술해 보였다.", "label": "contradiction", "genre": "telephone"}
+{"pairID": "873", "promptID": "291", "sentence1": "특히 솔기 같은 것을 만드는 것은, 그리고 그런 것 같은 것들을 만드는 것은, 너무나 그것들에 전문적인 마무리가 이루어진 거 알잖아.", "sentence2": "그들은 이음매를 끝내는 데 오랜 시간이 걸렸다.", "label": "neutral", "genre": "telephone"}
+{"pairID": "877", "promptID": "293", "sentence1": "어, 그게 시골에서 더 많이 사는 것에 대한 좋은 점이야. 그것 중 어느 것도 걱정할 필요가 없어", "sentence2": "시골에 있는 것은 그런 것들에 대한 끊임없는 두려움 속에서 살게 만든다.", "label": "contradiction", "genre": "telephone"}
+{"pairID": "878", "promptID": "293", "sentence1": "어, 그게 시골에서 더 많이 사는 것에 대한 좋은 점이야. 그것 중 어느 것도 걱정할 필요가 없어", "sentence2": "시골에 있는 것이 좋은 것은 그런 일에 관해 초조해할 필요가 없다는 것이다.", "label": "entailment", "genre": "telephone"}
+{"pairID": "879", "promptID": "293", "sentence1": "어, 그게 시골에서 더 많이 사는 것에 대한 좋은 점이야. 그것 중 어느 것도 걱정할 필요가 없어", "sentence2": "시골의 정말 정말 좋은 점은 도시에서처럼 걱정할 필요가 없다는 것이다.", "label": "neutral", "genre": "telephone"}
+{"pairID": "898", "promptID": "300", "sentence1": "그래, 그래, 너는 알잖아, 나는 그들이 자금이 조달된 회사가 있다면 나는 별로 신경도 쓰지 않을 거야", "sentence2": "그 회사가 자금 지원을 받았는지 알아내는 것은 쉬울 것이다.", "label": "neutral", "genre": "telephone"}
+{"pairID": "899", "promptID": "300", "sentence1": "그래, 그래, 너는 알잖아, 나는 그들이 자금이 조달된 회사가 있다면 나는 별로 신경도 쓰지 않을 거야", "sentence2": "그들이 그 회사에 자금을 지원했다는 사실을 알게 되면 화가 날 것이다.", "label": "contradiction", "genre": "telephone"}
+{"pairID": "900", "promptID": "300", "sentence1": "그래, 그래, 너는 알잖아, 나는 그들이 자금이 조달된 회사가 있다면 나는 별로 신경도 쓰지 않을 거야", "sentence2": "그 회사가 자금을 조달받았다 해도 나는 신경 쓰지 않을 것이다.", "label": "entailment", "genre": "telephone"}
+{"pairID": "901", "promptID": "301", "sentence1": "우린 진짜 자연주의자나 그런 게 아니지만, 음", "sentence2": "사실 우리는 스스로를 자연주의자로 생각하지 않는다.", "label": "entailment", "genre": "telephone"}
+{"pairID": "902", "promptID": "301", "sentence1": "우린 진짜 자연주의자나 그런 게 아니지만, 음", "sentence2": "우리는 완전히 진정한 자연주의자들이며 그렇지 않다고 생각되는 것에 모욕을 당한다!", "label": "contradiction", "genre": "telephone"}
+{"pairID": "903", "promptID": "301", "sentence1": "우린 진짜 자연주의자나 그런 게 아니지만, 음", "sentence2": "우리는 언젠가 자연주의자가 되기 위해 노력하고 싶지만 지금은 그렇지 않다.", "label": "neutral", "genre": "telephone"}
+{"pairID": "94", "promptID": "32", "sentence1": "그들은 이미 완전 압력복을 입고 훈련을 받았고, 당신이 완전 압력복을 입는다면 나한테는 입는 데 시간이 좀 걸렸다.", "sentence2": "완전 압력복 사용에 대한 훈련을 완료하는 데 최대 3개월이 걸립니다.", "label": "neutral", "genre": "facetoface"}
+{"pairID": "946", "promptID": "316", "sentence1": "그리고 우리는 캔들을 한 가지에 넣고 다른 것에 유리를 넣고 다른 것에 종이를 넣습니다. 그것이 가득 차게 되면 차 안에 싣고 옮기는 것은 고통스럽습니다", "sentence2": "종이, 유리, 그리고 캔들을 그들 자신의 용기로 분리한 후에는 적재하기가 어렵다.", "label": "entailment", "genre": "telephone"}
+{"pairID": "947", "promptID": "316", "sentence1": "그리고 우리는 캔들을 한 가지에 넣고 다른 것에 유리를 넣고 다른 것에 종이를 넣습니다. 그것이 가득 차게 되면 차 안에 싣고 옮기는 것은 고통스럽습니다", "sentence2": "종이는 가장 먼저 가득 찬 다음 캔, 그리고 유리이다.", "label": "neutral", "genre": "telephone"}
+{"pairID": "948", "promptID": "316", "sentence1": "그리고 우리는 캔들을 한 가지에 넣고 다른 것에 유리를 넣고 다른 것에 종이를 넣습니다. 그것이 가득 차게 되면 차 안에 싣고 옮기는 것은 고통스럽습니다", "sentence2": "WSe는 아무것도 분리하지 않고, 우리는 그것을 한 봉지에 모두 던진다.", "label": "contradiction", "genre": "telephone"}
+{"pairID": "95", "promptID": "32", "sentence1": "그들은 이미 완전 압력복을 입고 훈련을 받았고, 당신이 완전 압력복을 입는다면 나한테는 입는 데 시간이 좀 걸렸다.", "sentence2": "완전 압력복을 사용하는 훈련을 하는 데는 시간이 걸린다.", "label": "entailment", "genre": "facetoface"}
+{"pairID": "952", "promptID": "318", "sentence1": "내가 여기 티프 버뮤다 잔디밭이 있는데, 물을 많이 필요로 하고 골프장 그린처럼 보이려면 아주 짧게 잘라야 해", "sentence2": "버뮤다 잔디밭은 너무 많은 작업이다.", "label": "neutral", "genre": "telephone"}
+{"pairID": "953", "promptID": "318", "sentence1": "내가 여기 티프 버뮤다 잔디밭이 있는데, 물을 많이 필요로 하고 골프장 그린처럼 보이려면 아주 짧게 잘라야 해", "sentence2": "버뮤다 잔디는 골프장 그린처럼 보이게 만들 수 있다.", "label": "entailment", "genre": "telephone"}
+{"pairID": "954", "promptID": "318", "sentence1": "내가 여기 티프 버뮤다 잔디밭이 있는데, 물을 많이 필요로 하고 골프장 그린처럼 보이려면 아주 짧게 잘라야 해", "sentence2": "당신은 가끔 물만 버뮤다 잔디밭에 줍니다.", "label": "contradiction", "genre": "telephone"}
+{"pairID": "96", "promptID": "32", "sentence1": "그들은 이미 완전 압력복을 입고 훈련을 받았고, 당신이 완전 압력복을 입는다면 나한테는 입는 데 시간이 좀 걸렸다.", "sentence2": "오늘이 끝날 때까지 완전 압력복을 입도록 훈련해 드릴 수도 있습니다.", "label": "contradiction", "genre": "facetoface"}
+{"pairID": "973", "promptID": "325", "sentence1": "정확히요, 그리고 저는 그녀가, 그녀가 함께 있는 회사를 알려주기 전까지는 기분이 좋았어요.", "sentence2": "나는 그녀가 함께 있는 회사가 마음에 들지 않는다.", "label": "neutral", "genre": "telephone"}
+{"pairID": "974", "promptID": "325", "sentence1": "정확히요, 그리고 저는 그녀가, 그녀가 함께 있는 회사를 알려주기 전까지는 기분이 좋았어요.", "sentence2": "그녀는 전혀 나를 칭찬하지 않았다.", "label": "contradiction", "genre": "telephone"}
+{"pairID": "975", "promptID": "325", "sentence1": "정확히요, 그리고 저는 그녀가, 그녀가 함께 있는 회사를 알려주기 전까지는 기분이 좋았어요.", "sentence2": "누구랑 같이 있는지 알아내기 전까지 그녀는 내 기분을 좋게 해줬죠.", "label": "entailment", "genre": "telephone"}

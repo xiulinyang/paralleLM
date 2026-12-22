@@ -1,0 +1,2414 @@
+# newdoc id = n01113
+# sent_id = n01113021
+# parallel_id = pud/n01113021
+# text = Лишь после операции, проведенной хирургом от бога, и очень трудной реабилитации мне удалось полностью восстановиться.
+# english_text = After some genius surgery and a lot of very tough rehab, I have made a full recovery.
+1	Лишь	лишь	PART	UH	_	3	advmod	_	_
+2	после	после	ADP	IN	_	3	case	_	_
+3	операции	операция	NOUN	NN	Animacy=Inan|Case=Gen|Gender=Fem|Number=Sing	15	obl	_	SpaceAfter=No
+4	,	,	PUNCT	,	_	5	punct	_	_
+5	проведенной	провести	VERB	VBNL	Aspect=Perf|Case=Gen|Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part|Voice=Pass	3	acl	_	_
+6	хирургом	хирург	NOUN	NN	Animacy=Anim|Case=Ins|Gender=Masc|Number=Sing	5	iobj	_	_
+7	от	от	ADP	IN	_	8	case	_	_
+8	бога	бог	NOUN	NN	Animacy=Anim|Case=Gen|Gender=Masc|Number=Sing	6	nmod	_	SpaceAfter=No
+9	,	,	PUNCT	,	_	13	punct	_	_
+10	и	и	CCONJ	CC	_	13	cc	_	_
+11	очень	очень	ADV	RB	Degree=Pos	12	advmod	_	_
+12	трудной	трудный	ADJ	JJ	Case=Gen|Degree=Pos|Gender=Fem|Number=Sing	13	amod	_	_
+13	реабилитации	реабилитация	NOUN	NN	Animacy=Inan|Case=Gen|Gender=Fem|Number=Sing	3	conj	_	_
+14	мне	я	PRON	PRP	Case=Dat|Number=Sing|Person=1	15	iobj	_	_
+15	удалось	удаться	VERB	VBC	Aspect=Perf|Gender=Neut|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Mid	0	root	_	_
+16	полностью	полностью	ADV	RB	Degree=Pos	17	advmod	_	_
+17	восстановиться	восстановиться	VERB	VB	Aspect=Perf|VerbForm=Inf|Voice=Mid	15	csubj	_	SpaceAfter=No
+18	.	.	PUNCT	.	_	15	punct	_	_
+
+# newdoc id = w01039
+# sent_id = w01039032
+# parallel_id = pud/w01039032
+# text = Именно здесь они украли маленькую лодку, оставленную австралийскими аборигенами региона.
+# english_text = It was here they stole a small canoe left by the Australian Aborigines of the region.
+1	Именно	именно	PART	UH	_	2	advmod	_	_
+2	здесь	здесь	ADV	RB	Degree=Pos	4	advmod	_	_
+3	они	они	PRON	PRP	Case=Nom|Number=Plur|Person=3	4	nsubj	_	_
+4	украли	украсть	VERB	VBC	Aspect=Perf|Mood=Ind|Number=Plur|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	_
+5	маленькую	маленький	ADJ	JJ	Case=Acc|Degree=Pos|Gender=Fem|Number=Sing	6	amod	_	_
+6	лодку	лодка	NOUN	NN	Animacy=Inan|Case=Acc|Gender=Fem|Number=Sing	4	obj	_	SpaceAfter=No
+7	,	,	PUNCT	,	_	8	punct	_	_
+8	оставленную	оставить	VERB	VBNL	Aspect=Perf|Case=Acc|Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part|Voice=Pass	6	acl	_	_
+9	австралийскими	австралийский	ADJ	JJ	Case=Ins|Degree=Pos|Number=Plur	10	amod	_	_
+10	аборигенами	абориген	NOUN	NN	Animacy=Anim|Case=Ins|Gender=Masc|Number=Plur	8	iobj	_	_
+11	региона	регион	NOUN	NN	Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing	10	nmod	_	SpaceAfter=No
+12	.	.	PUNCT	.	_	4	punct	_	_
+
+# sent_id = n01016032
+# parallel_id = pud/n01016032
+# text = В телефонах типа Мате 9 не хватает интерфейса искусственного интеллекта, как Google Assistant или Siri от компании Apple.
+# english_text = The Mate 9 phones lack an artificial intelligence interface, like the Google Assistant or Apple's Siri.
+1	В	в	ADP	IN	_	2	case	_	_
+2	телефонах	телефон	NOUN	NN	Animacy=Inan|Case=Loc|Gender=Masc|Number=Plur	7	obl	_	_
+3	типа	тип	NOUN	NN	Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing	2	nmod	_	_
+4	Мате	Мате	PROPN	NNP	Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing	3	nmod	_	_
+5	9	9	NUM	CD	_	4	nummod	_	_
+6	не	не	PART	NEG	Polarity=Neg	7	advmod	_	_
+7	хватает	хватать	VERB	VBC	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+8	интерфейса	интерфейс	NOUN	NN	Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing	7	nsubj	_	_
+9	искусственного	искусственный	ADJ	JJ	Case=Gen|Degree=Pos|Gender=Masc|Number=Sing	10	amod	_	_
+10	интеллекта	интеллект	NOUN	NN	Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing	8	nmod	_	SpaceAfter=No
+11	,	,	PUNCT	,	_	13	punct	_	_
+12	как	как	SCONJ	IN	_	13	case	_	_
+13	Google	Google	PROPN	NNP	Foreign=Yes	8	nmod	_	_
+14	Assistant	Assistant	PROPN	NNP	Foreign=Yes	13	flat:foreign	_	_
+15	или	или	CCONJ	CC	_	16	cc	_	_
+16	Siri	Siri	PROPN	NNP	Foreign=Yes	13	conj	_	_
+17	от	от	ADP	IN	_	18	case	_	_
+18	компании	компания	NOUN	NN	Animacy=Inan|Case=Gen|Gender=Fem|Number=Sing	16	nmod	_	_
+19	Apple	Apple	PROPN	NNP	Animacy=Inan|Case=Nom|Gender=Fem|Number=Sing	18	flat:foreign	_	SpaceAfter=No
+20	.	.	PUNCT	.	_	7	punct	_	_
+
+# sent_id = n01070020
+# parallel_id = pud/n01070020
+# text = Там гибнут люди.
+# english_text = People got killed there.
+1	Там	там	ADV	RB	Degree=Pos	2	advmod	_	_
+2	гибнут	гибнуть	VERB	VBC	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+3	люди	человек	NOUN	NN	Animacy=Anim|Case=Nom|Gender=Masc|Number=Plur	2	nsubj	_	SpaceAfter=No
+4	.	.	PUNCT	.	_	2	punct	_	_
+
+# sent_id = w01009027
+# parallel_id = pud/w01009027
+# text = Муссон — сезонное преобладание ветра, который длится несколько месяцев и после которого последует дождливый сезон региона.
+# english_text = A monsoon is a seasonal prevailing wind which lasts for several months, ushering in a region's rainy season.
+1	Муссон	муссон	NOUN	NN	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	4	nsubj	_	_
+2	—	—	PUNCT	-	_	1	punct	_	_
+3	сезонное	сезонный	ADJ	JJ	Case=Nom|Degree=Pos|Gender=Neut|Number=Sing	4	amod	_	_
+4	преобладание	преобладание	NOUN	NN	Animacy=Inan|Case=Nom|Gender=Neut|Number=Sing	0	root	_	_
+5	ветра	ветер	NOUN	NN	Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing	4	nmod	_	SpaceAfter=No
+6	,	,	PUNCT	,	_	8	punct	_	_
+7	который	который	PRON	WDT	Case=Nom|Number=Sing	8	nsubj	_	_
+8	длится	длиться	VERB	VBC	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Mid	5	acl:relcl	_	_
+9	несколько	несколько	NUM	RB	Animacy=Inan|Case=Acc	10	nummod:gov	_	_
+10	месяцев	месяц	NOUN	NN	Animacy=Inan|Case=Gen|Gender=Masc|Number=Plur	8	obl	_	_
+11	и	и	CCONJ	CC	_	14	cc	_	_
+12	после	после	ADP	IN	_	13	case	_	_
+13	которого	который	PRON	WDT	Case=Gen|Gender=Masc|Number=Sing	14	obl	_	_
+14	последует	последовать	VERB	VBC	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	8	conj	_	_
+15	дождливый	дождливый	ADJ	JJ	Case=Nom|Degree=Pos|Gender=Masc|Number=Sing	16	amod	_	_
+16	сезон	сезон	NOUN	NN	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	14	nsubj	_	_
+17	региона	регион	NOUN	NN	Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing	16	nmod	_	SpaceAfter=No
+18	.	.	PUNCT	.	_	4	punct	_	_
+
+# sent_id = w01079057
+# parallel_id = pud/w01079057
+# text = Принудительное крещение противоречило законам католической церкви, и каждый, кто был крещен принудительно, мог легально вернуться к иудаизму.
+# english_text = Forced baptism was contrary to the law of the Catholic Church, and theoretically anybody who had been forcibly baptized could legally return to Judaism.
+1	Принудительное	принудительный	ADJ	JJ	Case=Nom|Degree=Pos|Gender=Neut|Number=Sing	2	amod	_	_
+2	крещение	крещение	NOUN	NN	Animacy=Inan|Case=Nom|Gender=Neut|Number=Sing	3	nsubj	_	_
+3	противоречило	противоречить	VERB	VBC	Aspect=Perf|Gender=Neut|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	_
+4	законам	закон	NOUN	NN	Animacy=Inan|Case=Dat|Gender=Masc|Number=Plur	3	iobj	_	_
+5	католической	католический	ADJ	JJ	Case=Gen|Degree=Pos|Gender=Fem|Number=Sing	6	amod	_	_
+6	церкви	церковь	NOUN	NN	Animacy=Inan|Case=Gen|Gender=Fem|Number=Sing	4	nmod	_	SpaceAfter=No
+7	,	,	PUNCT	,	_	16	punct	_	_
+8	и	и	CCONJ	CC	_	16	cc	_	_
+9	каждый	каждый	DET	DT	Case=Nom|Gender=Masc|Number=Sing	16	nsubj	_	SpaceAfter=No
+10	,	,	PUNCT	,	_	13	punct	_	_
+11	кто	кто	PRON	WP	Case=Nom	13	nsubj:pass	_	_
+12	был	быть	AUX	VBC	Aspect=Imp|Gender=Masc|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	13	aux:pass	_	_
+13	крещен	крестить	VERB	VBNH	Aspect=Perf|Gender=Masc|Number=Sing|Tense=Past|Variant=Short|VerbForm=Part|Voice=Pass	9	acl:relcl	_	_
+14	принудительно	принудительно	ADV	RB	Degree=Pos	13	advmod	_	SpaceAfter=No
+15	,	,	PUNCT	,	_	13	punct	_	_
+16	мог	мочь	VERB	VBC	Aspect=Imp|Gender=Masc|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	3	conj	_	_
+17	легально	легально	ADV	RB	Degree=Pos	18	advmod	_	_
+18	вернуться	вернуться	VERB	VB	Aspect=Perf|VerbForm=Inf|Voice=Mid	16	xcomp	_	_
+19	к	к	ADP	IN	_	20	case	_	_
+20	иудаизму	иудаизм	NOUN	NN	Animacy=Inan|Case=Dat|Gender=Masc|Number=Sing	18	obl	_	SpaceAfter=No
+21	.	.	PUNCT	.	_	3	punct	_	_
+
+# newdoc id = n01125
+# sent_id = n01125009
+# parallel_id = pud/n01125009
+# text = Больше никаких пережитков семидесятых, флокирование снова в тренде.
+# english_text = No longer a throwback to the Seventies, flock – or coating a surface is material – is flying again.
+1	Больше	больше	ADV	RBR	Degree=Cmp	2	advmod	_	_
+2	никаких	никакой	DET	DT	Case=Gen|Number=Plur	3	det	_	_
+3	пережитков	пережиток	NOUN	NN	Animacy=Inan|Case=Gen|Gender=Masc|Number=Plur	0	root	_	_
+4	семидесятых	семидесятый	ADJ	JJ	Case=Gen|Degree=Pos|Number=Plur	3	nmod	_	SpaceAfter=No
+5	,	,	PUNCT	,	_	6	punct	_	_
+6	флокирование	флокирование	NOUN	NN	Animacy=Inan|Case=Nom|Gender=Neut|Number=Sing	9	nsubj	_	_
+7	снова	снова	ADV	RB	Degree=Pos	9	advmod	_	_
+8	в	в	ADP	IN	_	9	case	_	_
+9	тренде	тренд	NOUN	NN	Animacy=Inan|Case=Loc|Gender=Masc|Number=Sing	3	conj	_	SpaceAfter=No
+10	.	.	PUNCT	.	_	3	punct	_	_
+
+# newdoc id = w02002
+# sent_id = w02002032
+# parallel_id = pud/w02002032
+# text = В 1882 году была введена в эксплуатацию система телеграфной связи с 34 пожарными сигналами.
+# english_text = In 1882, a telegraphic system equipped with 34 fire alarm signals was put in operation.
+1	В	в	ADP	IN	_	3	case	_	_
+2	1882	1882	ADJ	ORD	_	3	amod	_	_
+3	году	год	NOUN	NN	Animacy=Inan|Case=Loc|Gender=Masc|Number=Sing	5	obl	_	_
+4	была	быть	AUX	VBC	Aspect=Imp|Gender=Fem|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	5	aux:pass	_	_
+5	введена	ввести	VERB	VBNH	Aspect=Perf|Gender=Fem|Number=Sing|Tense=Past|Variant=Short|VerbForm=Part|Voice=Pass	0	root	_	_
+6	в	в	ADP	IN	_	7	case	_	_
+7	эксплуатацию	эксплуатация	NOUN	NN	Animacy=Inan|Case=Acc|Gender=Fem|Number=Sing	5	obl	_	_
+8	система	система	NOUN	NN	Animacy=Inan|Case=Nom|Gender=Fem|Number=Sing	5	nsubj:pass	_	_
+9	телеграфной	телеграфный	ADJ	JJ	Case=Gen|Degree=Pos|Gender=Fem|Number=Sing	10	amod	_	_
+10	связи	связь	NOUN	NN	Animacy=Inan|Case=Gen|Gender=Fem|Number=Sing	8	nmod	_	_
+11	с	с	ADP	IN	_	14	case	_	_
+12	34	34	NUM	CD	_	14	nummod	_	_
+13	пожарными	пожарный	ADJ	JJ	Case=Ins|Degree=Pos|Number=Plur	14	amod	_	_
+14	сигналами	сигнал	NOUN	NN	Animacy=Inan|Case=Ins|Gender=Masc|Number=Plur	8	nmod	_	SpaceAfter=No
+15	.	.	PUNCT	.	_	5	punct	_	_
+
+# newdoc id = n01130
+# sent_id = n01130003
+# parallel_id = pud/n01130003
+# text = Штат Северная Каролина является отправной точкой этих выборов.
+# english_text = North Carolina is ground zero in this election.
+1	Штат	штат	NOUN	NN	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	4	nsubj	_	_
+2	Северная	северный	ADJ	JJ	Case=Nom|Degree=Pos|Gender=Fem|Number=Sing	3	amod	_	Proper=True
+3	Каролина	Каролина	PROPN	NNP	Animacy=Inan|Case=Nom|Gender=Fem|Number=Sing	1	nmod	_	_
+4	является	являться	VERB	VBC	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Mid	0	root	_	_
+5	отправной	отправной	ADJ	JJ	Case=Ins|Degree=Pos|Gender=Fem|Number=Sing	6	amod	_	_
+6	точкой	точка	NOUN	NN	Animacy=Inan|Case=Ins|Gender=Fem|Number=Sing	4	xcomp	_	_
+7	этих	этот	DET	DT	Case=Gen|Number=Plur	8	det	_	_
+8	выборов	выбор	NOUN	NN	Animacy=Inan|Case=Gen|Gender=Masc|Number=Plur	6	nmod	_	SpaceAfter=No
+9	.	.	PUNCT	.	_	4	punct	_	_
+
+# sent_id = n01125030
+# parallel_id = pud/n01125030
+# text = Конечно, тактильная тенденция тесно связана с нашей растущей одержимостью что-то изготавливать.
+# english_text = Of course, the tactile trend is closely linked to our growing obsession with making things.
+1	Конечно	конечно	ADV	PARENTH	Degree=Pos	6	parataxis	_	SpaceAfter=No
+2	,	,	PUNCT	,	_	1	punct	_	_
+3	тактильная	тактильный	ADJ	JJ	Case=Nom|Degree=Pos|Gender=Fem|Number=Sing	4	amod	_	_
+4	тенденция	тенденция	NOUN	NN	Animacy=Inan|Case=Nom|Gender=Fem|Number=Sing	6	nsubj:pass	_	_
+5	тесно	тесно	ADV	RB	Degree=Pos	6	advmod	_	_
+6	связана	связать	VERB	VBNH	Aspect=Perf|Gender=Fem|Number=Sing|Tense=Past|Variant=Short|VerbForm=Part|Voice=Pass	0	root	_	_
+7	с	с	ADP	IN	_	10	case	_	_
+8	нашей	наш	DET	PRP$	Case=Ins|Gender=Fem|Number=Sing	10	det	_	_
+9	растущей	расти	VERB	VBNL	Aspect=Imp|Case=Ins|Gender=Fem|Number=Sing|Tense=Pres|VerbForm=Part|Voice=Act	10	acl	_	_
+10	одержимостью	одержимость	NOUN	NN	Animacy=Inan|Case=Ins|Gender=Fem|Number=Sing	6	obl	_	_
+11	что-то	что-то	PRON	WP	Case=Acc	12	obj	_	_
+12	изготавливать	изготовлять	VERB	VB	Aspect=Imp|VerbForm=Inf|Voice=Act	10	acl	_	SpaceAfter=No
+13	.	.	PUNCT	.	_	6	punct	_	_
+
+# newdoc id = n01049
+# sent_id = n01049022
+# parallel_id = pud/n01049022
+# text = «Марихуана помогает при боли в спине, марихуана помогает при тошноте, этот продукт заставляет вас спать по ночам», — говорит Дитрих из штаб-квартиры компании в Денвере, штат Колорадо, где марихуана продается на законных основаниях.
+# english_text = "This strain helps with back pain, this strain helps with nausea, this product makes you sleep at night," says Dietrich from the company's headquarters in Denver, Colorado, where pot is sold legally.
+1	«	«	PUNCT	``	_	3	punct	_	SpaceAfter=No
+2	Марихуана	марихуана	NOUN	NN	Animacy=Inan|Case=Nom|Gender=Fem|Number=Sing	3	nsubj	_	_
+3	помогает	помогать	VERB	VBC	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+4	при	при	ADP	IN	_	5	case	_	_
+5	боли	боль	NOUN	NN	Animacy=Inan|Case=Loc|Gender=Fem|Number=Sing	3	obl	_	_
+6	в	в	ADP	IN	_	7	case	_	_
+7	спине	спина	NOUN	NN	Animacy=Inan|Case=Loc|Gender=Fem|Number=Sing	5	nmod	_	SpaceAfter=No
+8	,	,	PUNCT	,	_	10	punct	_	_
+9	марихуана	марихуана	NOUN	NN	Animacy=Inan|Case=Nom|Gender=Fem|Number=Sing	10	nsubj	_	_
+10	помогает	помогать	VERB	VBC	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	conj	_	_
+11	при	при	ADP	IN	_	12	case	_	_
+12	тошноте	тошнота	NOUN	NN	Animacy=Inan|Case=Loc|Gender=Fem|Number=Sing	10	obl	_	SpaceAfter=No
+13	,	,	PUNCT	,	_	16	punct	_	_
+14	этот	этот	DET	DT	Case=Nom|Gender=Masc|Number=Sing	15	det	_	_
+15	продукт	продукт	NOUN	NN	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	16	nsubj	_	_
+16	заставляет	заставлять	VERB	VBC	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	conj	_	_
+17	вас	вы	PRON	PRP	Case=Acc|Number=Plur|Person=2	16	obj	_	_
+18	спать	спать	VERB	VB	Aspect=Imp|VerbForm=Inf|Voice=Act	16	xcomp	_	_
+19	по	по	ADP	IN	_	20	case	_	_
+20	ночам	ночь	NOUN	NN	Animacy=Inan|Case=Dat|Gender=Fem|Number=Plur	18	obl	_	SpaceAfter=No
+21	»	»	PUNCT	'	_	3	punct	_	SpaceAfter=No
+22	,	,	PUNCT	,	_	24	punct	_	_
+23	—	—	PUNCT	-	_	24	punct	_	_
+24	говорит	говорить	VERB	VBC	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	parataxis	_	_
+25	Дитрих	Дитрих	PROPN	NNP	Animacy=Anim|Case=Nom|Gender=Masc|Number=Sing	24	nsubj	_	_
+26	из	из	ADP	IN	_	27	case	_	_
+27	штаб-квартиры	штаб-квартира	NOUN	NN	Animacy=Inan|Case=Gen|Gender=Fem|Number=Sing	25	nmod	_	_
+28	компании	компания	NOUN	NN	Animacy=Inan|Case=Gen|Gender=Fem|Number=Sing	27	nmod	_	_
+29	в	в	ADP	IN	_	30	case	_	_
+30	Денвере	Денвер	PROPN	NNP	Animacy=Inan|Case=Loc|Gender=Masc|Number=Sing	27	nmod	_	SpaceAfter=No
+31	,	,	PUNCT	,	_	32	punct	_	_
+32	штат	штат	NOUN	NN	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	30	appos	_	_
+33	Колорадо	Колорадо	PROPN	NNP	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	32	nmod	_	SpaceAfter=No
+34	,	,	PUNCT	,	_	37	punct	_	_
+35	где	где	ADV	WRB	Degree=Pos	37	advmod	_	_
+36	марихуана	марихуана	NOUN	NN	Animacy=Inan|Case=Nom|Gender=Fem|Number=Sing	37	nsubj	_	_
+37	продается	продаваться	VERB	VBC	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Mid	32	advcl	_	_
+38	на	на	ADP	IN	_	40	case	_	_
+39	законных	законный	ADJ	JJ	Case=Loc|Degree=Pos|Number=Plur	40	amod	_	_
+40	основаниях	основание	NOUN	NN	Animacy=Inan|Case=Loc|Gender=Neut|Number=Plur	37	obl	_	SpaceAfter=No
+41	.	.	PUNCT	.	_	3	punct	_	_
+
+# sent_id = w01100048
+# parallel_id = pud/w01100048
+# text = Остров Гонконг отошел к Британии, и некоторые порты, такие как Шанхай и Гуаньчжоу, были открыты для торговли с Британией и проживания англичан.
+# english_text = Hong Kong Island was ceded to Britain, and certain ports, including Shanghai and Guangzhou, were opened to British trade and residence.
+1	Остров	остров	NOUN	NN	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	3	nsubj	_	_
+2	Гонконг	Гонконг	PROPN	NNP	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	1	nmod	_	_
+3	отошел	отойти	VERB	VBC	Aspect=Perf|Gender=Masc|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	_
+4	к	к	ADP	IN	_	5	case	_	_
+5	Британии	Британия	PROPN	NNP	Animacy=Inan|Case=Dat|Gender=Fem|Number=Sing	3	obl	_	SpaceAfter=No
+6	,	,	PUNCT	,	_	18	punct	_	_
+7	и	и	CCONJ	CC	_	18	cc	_	_
+8	некоторые	некоторый	DET	DT	Case=Nom|Number=Plur	9	det	_	_
+9	порты	порт	NOUN	NN	Animacy=Inan|Case=Nom|Gender=Masc|Number=Plur	18	nsubj:pass	_	SpaceAfter=No
+10	,	,	PUNCT	,	_	13	punct	_	_
+11	такие	такой	DET	DT	Case=Nom|ExtPos=ADP|Number=Plur	13	case	_	_
+12	как	как	SCONJ	IN	_	11	fixed	_	_
+13	Шанхай	Шанхай	PROPN	NNP	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	9	nmod	_	_
+14	и	и	CCONJ	CC	_	15	cc	_	_
+15	Гуаньчжоу	Гуаньчжоу	PROPN	NNP	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	13	conj	_	SpaceAfter=No
+16	,	,	PUNCT	,	_	13	punct	_	_
+17	были	быть	AUX	VBC	Aspect=Imp|Mood=Ind|Number=Plur|Tense=Past|VerbForm=Fin|Voice=Act	18	aux:pass	_	_
+18	открыты	открывать	VERB	VBNH	Aspect=Perf|Number=Plur|Tense=Past|Variant=Short|VerbForm=Part|Voice=Pass	3	conj	_	_
+19	для	для	ADP	IN	_	20	case	_	_
+20	торговли	торговля	NOUN	NN	Animacy=Inan|Case=Gen|Gender=Fem|Number=Sing	18	obl	_	_
+21	с	с	ADP	IN	_	22	case	_	_
+22	Британией	Британия	PROPN	NNP	Animacy=Inan|Case=Ins|Gender=Fem|Number=Sing	20	nmod	_	_
+23	и	и	CCONJ	CC	_	24	cc	_	_
+24	проживания	проживание	NOUN	NN	Animacy=Inan|Case=Gen|Gender=Neut|Number=Sing	20	conj	_	_
+25	англичан	англичанин	NOUN	NN	Animacy=Anim|Case=Gen|Gender=Masc|Number=Plur	24	nmod	_	SpaceAfter=No
+26	.	.	PUNCT	.	_	3	punct	_	_
+
+# newdoc id = n01072
+# sent_id = n01072010
+# parallel_id = pud/n01072010
+# text = Затем он провел четыре года на радио BBC World Service в Bush House.
+# english_text = He then spent four years with BBC World Service radio at Bush House.
+1	Затем	затем	ADV	RB	Degree=Pos	3	advmod	_	_
+2	он	он	PRON	PRP	Case=Nom|Gender=Masc|Number=Sing|Person=3	3	nsubj	_	_
+3	провел	провести	VERB	VBC	Aspect=Perf|Gender=Masc|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	_
+4	четыре	четыре	NUM	CD	Animacy=Inan|Case=Acc	5	nummod	_	_
+5	года	год	NOUN	NN	Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing	3	obl	_	_
+6	на	на	ADP	IN	_	7	case	_	_
+7	радио	радио	NOUN	NN	Animacy=Inan|Case=Acc|Gender=Neut|Number=Sing	3	obl	_	_
+8	BBC	BBC	PROPN	NNP	Abbr=Yes|Foreign=Yes	7	flat	_	_
+9	World	World	PROPN	NNP	Foreign=Yes	8	flat:foreign	_	_
+10	Service	Service	PROPN	NNP	Foreign=Yes	8	flat:foreign	_	_
+11	в	в	ADP	IN	_	12	case	_	_
+12	Bush	Bush	PROPN	NNP	Foreign=Yes	7	nmod	_	_
+13	House	House	PROPN	NNP	Foreign=Yes	12	flat:foreign	_	SpaceAfter=No
+14	.	.	PUNCT	.	_	3	punct	_	_
+
+# sent_id = w01043065
+# parallel_id = pud/w01043065
+# text = В то же время дополнительный контроль бассейна Нила способствовал развитию острова Гезира и побережья города.
+# english_text = Meanwhile, additional controls of the Nile fostered development within Gezira Island and along the city's waterfront.
+1	В	в	ADP	IN	_	4	case	_	_
+2	то	тот	DET	DT	Case=Acc|Gender=Neut|Number=Sing	4	det	_	_
+3	же	же	PART	UH	_	2	advmod	_	_
+4	время	время	NOUN	NN	Animacy=Inan|Case=Acc|Gender=Neut|Number=Sing	9	obl	_	_
+5	дополнительный	дополнительный	ADJ	JJ	Case=Nom|Degree=Pos|Gender=Masc|Number=Sing	6	amod	_	_
+6	контроль	контроль	NOUN	NN	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	9	nsubj	_	_
+7	бассейна	бассейн	NOUN	NN	Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing	6	nmod	_	_
+8	Нила	Нил	PROPN	NNP	Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing	7	nmod	_	_
+9	способствовал	способствовать	VERB	VBC	Aspect=Imp|Gender=Masc|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	_
+10	развитию	развитие	NOUN	NN	Animacy=Inan|Case=Dat|Gender=Neut|Number=Sing	9	iobj	_	_
+11	острова	остров	NOUN	NN	Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing	10	nmod	_	_
+12	Гезира	Гезир	PROPN	NNP	Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing	11	nmod	_	_
+13	и	и	CCONJ	CC	_	14	cc	_	_
+14	побережья	побережье	NOUN	NN	Animacy=Inan|Case=Gen|Gender=Neut|Number=Sing	11	conj	_	_
+15	города	город	NOUN	NN	Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing	14	nmod	_	SpaceAfter=No
+16	.	.	PUNCT	.	_	9	punct	_	_
+
+# newdoc id = n01099
+# sent_id = n01099035
+# parallel_id = pud/n01099035
+# text = После этого я гуляю по утреннему рынку (открытому с 06:30 до 10:00): здесь есть и рисовые леденцы, и осиные коконы (куколки считаются деликатесом), и легкие буйволов, листья и кора бетелевой пальмы, живые жабы и сомы.
+# english_text = Afterwards, browse at the morning market (6.30-10am): rice lollipops, wasp cocoons (the pupae are considered a delicacy), buffalo lung, betel-nut bark and leaves, live toads and catfish.
+1	После	после	ADP	IN	_	2	case	_	_
+2	этого	это	PRON	DT	Case=Gen|Gender=Neut|Number=Sing	4	obl	_	_
+3	я	я	PRON	PRP	Case=Nom|Number=Sing|Person=1	4	nsubj	_	_
+4	гуляю	гулять	VERB	VBC	Aspect=Imp|Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+5	по	по	ADP	IN	_	7	case	_	_
+6	утреннему	утренний	ADJ	JJ	Case=Dat|Degree=Pos|Gender=Masc|Number=Sing	7	amod	_	_
+7	рынку	рынок	NOUN	NN	Animacy=Inan|Case=Dat|Gender=Masc|Number=Sing	4	obl	_	_
+8	(	(	PUNCT	(	_	9	punct	_	SpaceAfter=No
+9	открытому	открыть	VERB	VBNL	Aspect=Perf|Case=Dat|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Pass	7	parataxis	_	_
+10	с	с	ADP	IN	_	11	case	_	_
+11	06:30	06:30	NUM	CD	_	9	obl	_	_
+12	до	до	ADP	IN	_	13	case	_	_
+13	10:00	10:00	NUM	CD	_	9	obl	_	SpaceAfter=No
+14	)	)	PUNCT	)	_	9	punct	_	SpaceAfter=No
+15	:	:	PUNCT	:	_	4	punct	_	_
+16	здесь	здесь	ADV	RB	Degree=Pos	17	advmod	_	_
+17	есть	быть	AUX	VBC	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	parataxis	_	_
+18	и	и	CCONJ	CC	_	20	cc	_	_
+19	рисовые	рисовый	ADJ	JJ	Case=Nom|Degree=Pos|Number=Plur	20	amod	_	_
+20	леденцы	леденец	NOUN	NN	Animacy=Inan|Case=Nom|Gender=Masc|Number=Plur	17	nsubj	_	SpaceAfter=No
+21	,	,	PUNCT	,	_	24	punct	_	_
+22	и	и	CCONJ	CC	_	24	cc	_	_
+23	осиные	осиный	ADJ	JJ	Case=Nom|Degree=Pos|Number=Plur	24	amod	_	_
+24	коконы	кокон	NOUN	NN	Animacy=Inan|Case=Nom|Gender=Masc|Number=Plur	20	conj	_	_
+25	(	(	PUNCT	(	_	27	punct	_	SpaceAfter=No
+26	куколки	куколка	NOUN	NN	Animacy=Inan|Case=Nom|Gender=Fem|Number=Plur	27	nsubj:pass	_	_
+27	считаются	считаться	VERB	VBC	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Pass	24	parataxis	_	_
+28	деликатесом	деликатес	NOUN	NN	Animacy=Inan|Case=Ins|Gender=Masc|Number=Sing	27	xcomp	_	SpaceAfter=No
+29	)	)	PUNCT	)	_	27	punct	_	SpaceAfter=No
+30	,	,	PUNCT	,	_	32	punct	_	_
+31	и	и	CCONJ	CC	_	32	cc	_	_
+32	легкие	легкое	NOUN	NN	Animacy=Inan|Case=Nom|Gender=Neut|Number=Plur	20	conj	_	_
+33	буйволов	буйвол	NOUN	NN	Animacy=Anim|Case=Gen|Gender=Masc|Number=Plur	32	nmod	_	SpaceAfter=No
+34	,	,	PUNCT	,	_	35	punct	_	_
+35	листья	лист	NOUN	NN	Animacy=Inan|Case=Nom|Gender=Masc|Number=Plur	20	conj	_	_
+36	и	и	CCONJ	CC	_	37	cc	_	_
+37	кора	кора	NOUN	NN	Animacy=Inan|Case=Nom|Gender=Fem|Number=Sing	35	conj	_	_
+38	бетелевой	бетелевый	ADJ	JJ	Case=Gen|Degree=Pos|Gender=Fem|Number=Sing	39	amod	_	_
+39	пальмы	пальма	NOUN	NN	Animacy=Inan|Case=Gen|Gender=Fem|Number=Sing	35	nmod	_	SpaceAfter=No
+40	,	,	PUNCT	,	_	42	punct	_	_
+41	живые	живой	ADJ	JJ	Case=Nom|Degree=Pos|Number=Plur	42	amod	_	_
+42	жабы	жаба	NOUN	NN	Animacy=Anim|Case=Nom|Gender=Fem|Number=Plur	20	conj	_	_
+43	и	и	CCONJ	CC	_	44	cc	_	_
+44	сомы	сом	NOUN	NN	Animacy=Anim|Case=Nom|Gender=Masc|Number=Plur	42	conj	_	SpaceAfter=No
+45	.	.	PUNCT	.	_	4	punct	_	_
+
+# newdoc id = n01090
+# sent_id = n01090004
+# parallel_id = pud/n01090004
+# text = Я смотрела на фотографии мотокросса, и чем больше я смотрела, тем чаще я встречала лицо этой женщины, а сами фото выглядели словно из 1970-х.
+# english_text = I looked at motocross and the more I looked, this one woman’s face kept coming up, in photographs that looked as if they were from the 1970s.
+1	Я	я	PRON	PRP	Case=Nom|Number=Sing|Person=1	2	nsubj	_	_
+2	смотрела	смотреть	VERB	VBC	Aspect=Imp|Gender=Fem|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	_
+3	на	на	ADP	IN	_	4	case	_	_
+4	фотографии	фотография	NOUN	NN	Animacy=Inan|Case=Acc|Gender=Fem|Number=Plur	2	obl	_	_
+5	мотокросса	мотокросс	NOUN	NN	Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing	4	nmod	_	SpaceAfter=No
+6	,	,	PUNCT	,	_	11	punct	_	_
+7	и	и	CCONJ	CC	_	11	cc	_	_
+8	чем	чем	SCONJ	IN	_	11	mark	_	_
+9	больше	больше	ADV	RBR	Degree=Cmp	11	advmod	_	_
+10	я	я	PRON	PRP	Case=Nom|Number=Sing|Person=1	11	nsubj	_	_
+11	смотрела	смотреть	VERB	VBC	Aspect=Imp|Gender=Fem|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	2	conj	_	SpaceAfter=No
+12	,	,	PUNCT	,	_	16	punct	_	_
+13	тем	тем	SCONJ	IN	_	16	mark	_	_
+14	чаще	часто	ADV	RBR	Degree=Cmp	16	advmod	_	_
+15	я	я	PRON	PRP	Case=Nom|Number=Sing|Person=1	16	nsubj	_	_
+16	встречала	встречать	VERB	VBC	Aspect=Imp|Gender=Fem|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	11	advcl	_	_
+17	лицо	лицо	NOUN	NN	Animacy=Inan|Case=Acc|Gender=Neut|Number=Sing	16	obj	_	_
+18	этой	этот	DET	DT	Case=Gen|Gender=Fem|Number=Sing	19	det	_	_
+19	женщины	женщина	NOUN	NN	Animacy=Anim|Case=Gen|Gender=Fem|Number=Sing	17	nmod	_	SpaceAfter=No
+20	,	,	PUNCT	,	_	24	punct	_	_
+21	а	а	CCONJ	CC	_	24	cc	_	_
+22	сами	сам	ADJ	JJ	Case=Nom|Degree=Pos|Number=Plur	23	amod	_	_
+23	фото	фото	NOUN	NN	Animacy=Inan|Case=Nom|Gender=Neut|Number=Plur	24	nsubj	_	_
+24	выглядели	выглядеть	VERB	VBC	Aspect=Imp|Mood=Ind|Number=Plur|Tense=Past|VerbForm=Fin|Voice=Act	2	conj	_	_
+25	словно	словно	SCONJ	IN	_	27	case	_	_
+26	из	из	ADP	IN	_	27	case	_	_
+27	1970-х	1970-й	ADJ	ORD	Case=Gen|Degree=Pos|Number=Plur	24	obl	_	SpaceAfter=No
+28	.	.	PUNCT	.	_	2	punct	_	_
+
+# sent_id = n01128025
+# parallel_id = pud/n01128025
+# text = Во-первых, мы должны обучить людей, как лучше защитить себя в интернете.
+# english_text = First, we must educate people on how to protect themselves better online.
+1	Во-первых	во-первых	ADV	PARENTH	Degree=Pos	4	parataxis	_	SpaceAfter=No
+2	,	,	PUNCT	,	_	1	punct	_	_
+3	мы	мы	PRON	PRP	Case=Nom|Number=Plur|Person=1	4	nsubj	_	_
+4	должны	должен	ADJ	JJH	Degree=Pos|Number=Plur|Variant=Short	0	root	_	_
+5	обучить	обучить	VERB	VB	Aspect=Perf|VerbForm=Inf|Voice=Act	4	xcomp	_	_
+6	людей	человек	NOUN	NN	Animacy=Anim|Case=Acc|Gender=Masc|Number=Plur	5	obj	_	SpaceAfter=No
+7	,	,	PUNCT	,	_	10	punct	_	_
+8	как	как	ADV	WRB	Degree=Pos	10	advmod	_	_
+9	лучше	хорошо	ADV	RBR	Degree=Cmp	10	advmod	_	_
+10	защитить	защитить	VERB	VB	Aspect=Perf|VerbForm=Inf|Voice=Act	5	xcomp	_	_
+11	себя	себя	PRON	PRP	Case=Acc	10	obj	_	_
+12	в	в	ADP	IN	_	13	case	_	_
+13	интернете	интернет	NOUN	NN	Animacy=Inan|Case=Loc|Gender=Masc|Number=Sing	10	obl	_	SpaceAfter=No
+14	.	.	PUNCT	.	_	4	punct	_	_
+
+# sent_id = w01050070
+# parallel_id = pud/w01050070
+# text = Богдо-гэгэн сказал, что и Монголия, и Китай находились под управлением маньчжуров во время правления династии Цин, и после ее падения в 1911 году договор о подчинении Монголии маньчжурам стал недействительным.
+# english_text = Bogd Khaan said that both Mongolia and China had been administered by the Manchu during the Qing, and after the fall of the Qing dynasty in 1911, the contract of Mongolian submission to the Manchu had become invalid.
+1	Богдо-гэгэн	Богдо-гэгэн	PROPN	NNP	Animacy=Anim|Case=Nom|Gender=Masc|Number=Sing	2	nsubj	_	_
+2	сказал	сказать	VERB	VBC	Aspect=Perf|Gender=Masc|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	SpaceAfter=No
+3	,	,	PUNCT	,	_	10	punct	_	_
+4	что	что	SCONJ	IN	_	10	mark	_	_
+5	и	и	PART	UH	_	6	cc	_	_
+6	Монголия	Монголия	PROPN	NNP	Animacy=Inan|Case=Nom|Gender=Fem|Number=Sing	10	nsubj	_	SpaceAfter=No
+7	,	,	PUNCT	,	_	9	punct	_	_
+8	и	и	CCONJ	CC	_	9	cc	_	_
+9	Китай	Китай	PROPN	NNP	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	6	conj	_	_
+10	находились	находиться	VERB	VBC	Aspect=Imp|Mood=Ind|Number=Plur|Tense=Past|VerbForm=Fin|Voice=Mid	2	ccomp	_	_
+11	под	под	ADP	IN	_	12	case	_	_
+12	управлением	управление	NOUN	NN	Animacy=Inan|Case=Ins|Gender=Neut|Number=Sing	10	obl	_	_
+13	маньчжуров	маньчжур	NOUN	NN	Animacy=Anim|Case=Gen|Gender=Masc|Number=Plur	12	nmod	_	_
+14	во	во	ADP	IN	_	16	case	_	_
+15	время	время	NOUN	NN	Animacy=Inan|Case=Acc|Gender=Neut|Number=Sing	14	fixed	_	_
+16	правления	правление	NOUN	NN	Animacy=Inan|Case=Gen|Gender=Neut|Number=Sing	10	obl	_	_
+17	династии	династия	NOUN	NN	Animacy=Inan|Case=Gen|Gender=Fem|Number=Sing	16	nmod	_	_
+18	Цин	Цин	PROPN	NNP	Animacy=Inan|Case=Nom|Gender=Fem|Number=Sing	17	nmod	_	SpaceAfter=No
+19	,	,	PUNCT	,	_	32	punct	_	_
+20	и	и	CCONJ	CC	_	32	cc	_	_
+21	после	после	ADP	IN	_	23	case	_	_
+22	ее	ее	DET	PRP$	_	23	det	_	_
+23	падения	падение	NOUN	NN	Animacy=Inan|Case=Gen|Gender=Neut|Number=Sing	32	obl	_	_
+24	в	в	ADP	IN	_	26	case	_	_
+25	1911	1911	ADJ	ORD	_	26	amod	_	_
+26	году	год	NOUN	NN	Animacy=Inan|Case=Loc|Gender=Masc|Number=Sing	23	nmod	_	_
+27	договор	договор	NOUN	NN	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	32	nsubj	_	_
+28	о	о	ADP	IN	_	29	case	_	_
+29	подчинении	подчинение	NOUN	NN	Animacy=Inan|Case=Loc|Gender=Neut|Number=Sing	27	nmod	_	_
+30	Монголии	Монголия	PROPN	NNP	Animacy=Inan|Case=Gen|Gender=Fem|Number=Sing	29	nmod	_	_
+31	маньчжурам	маньчжур	NOUN	NN	Animacy=Anim|Case=Dat|Gender=Masc|Number=Plur	29	nmod	_	_
+32	стал	стать	VERB	VBC	Aspect=Perf|Gender=Masc|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Mid	10	conj	_	_
+33	недействительным	недействительный	ADJ	JJ	Case=Ins|Degree=Pos|Gender=Masc|Number=Sing	32	xcomp	_	SpaceAfter=No
+34	.	.	PUNCT	.	_	2	punct	_	_
+
+# sent_id = n01086031
+# parallel_id = pud/n01086031
+# text = Это действительно ужасно.
+# english_text = That’s just legitimately horrendous.
+1	Это	это	PRON	DT	Case=Nom|Gender=Neut|Number=Sing	3	nsubj	_	_
+2	действительно	действительно	ADV	RB	Degree=Pos	3	advmod	_	_
+3	ужасно	ужасный	ADJ	JJH	Degree=Pos|Gender=Neut|Number=Sing|Variant=Short	0	root	_	SpaceAfter=No
+4	.	.	PUNCT	.	_	3	punct	_	_
+
+# newdoc id = n01016
+# sent_id = n01016014
+# parallel_id = pud/n01016014
+# text = Южнокорейская компания первоначально думала, что причиной проблемы стала неисправность батареи, и поменяла свой компонент на элемент питания, производимый другим производителем.
+# english_text = The South Korean company initially thought a battery fault was to blame, and switched its own component for a third-party power cell.
+1	Южнокорейская	южнокорейский	ADJ	JJ	Case=Nom|Degree=Pos|Gender=Fem|Number=Sing	2	amod	_	_
+2	компания	компания	NOUN	NN	Animacy=Inan|Case=Nom|Gender=Fem|Number=Sing	4	nsubj	_	_
+3	первоначально	первоначально	ADV	RB	Degree=Pos	4	advmod	_	_
+4	думала	думать	VERB	VBC	Aspect=Imp|Gender=Fem|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	SpaceAfter=No
+5	,	,	PUNCT	,	_	9	punct	_	_
+6	что	что	SCONJ	IN	_	9	mark	_	_
+7	причиной	причина	NOUN	NN	Animacy=Inan|Case=Ins|Gender=Fem|Number=Sing	9	obl	_	_
+8	проблемы	проблема	NOUN	NN	Animacy=Inan|Case=Gen|Gender=Fem|Number=Sing	7	nmod	_	_
+9	стала	стать	VERB	VBC	Aspect=Perf|Gender=Fem|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Mid	4	ccomp	_	_
+10	неисправность	неисправность	NOUN	NN	Animacy=Inan|Case=Nom|Gender=Fem|Number=Sing	9	nsubj	_	_
+11	батареи	батарея	NOUN	NN	Animacy=Inan|Case=Gen|Gender=Fem|Number=Sing	10	nmod	_	SpaceAfter=No
+12	,	,	PUNCT	,	_	9	punct	_	_
+13	и	и	CCONJ	CC	_	14	cc	_	_
+14	поменяла	поменять	VERB	VBC	Aspect=Perf|Gender=Fem|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	4	conj	_	_
+15	свой	свой	DET	PRP$	Animacy=Inan|Case=Acc|Gender=Masc|Number=Sing	16	det	_	_
+16	компонент	компонент	NOUN	NN	Animacy=Inan|Case=Acc|Gender=Masc|Number=Sing	14	obj	_	_
+17	на	на	ADP	IN	_	18	case	_	_
+18	элемент	элемент	NOUN	NN	Animacy=Inan|Case=Acc|Gender=Masc|Number=Sing	14	obl	_	_
+19	питания	питание	NOUN	NN	Animacy=Inan|Case=Gen|Gender=Neut|Number=Sing	18	nmod	_	SpaceAfter=No
+20	,	,	PUNCT	,	_	21	punct	_	_
+21	производимый	производить	VERB	VBNL	Animacy=Inan|Aspect=Imp|Case=Acc|Gender=Masc|Number=Sing|Tense=Pres|VerbForm=Part|Voice=Pass	18	acl	_	_
+22	другим	другой	ADJ	JJ	Case=Ins|Degree=Pos|Gender=Masc|Number=Sing	23	amod	_	_
+23	производителем	производитель	NOUN	NN	Animacy=Anim|Case=Ins|Gender=Masc|Number=Sing	21	obl	_	SpaceAfter=No
+24	.	.	PUNCT	.	_	4	punct	_	_
+
+# newdoc id = n01035
+# sent_id = n01035004
+# parallel_id = pud/n01035004
+# text = Несмотря на обнародование фотографии сегодняшним утром, полиция в Британской Колумбии говорит, что они имеют больше вопросов, чем ответов о мужчине, который, по-видимому, не имеет определенного места жительства и обвиняется в нанесении смертельного ножевого ранения девочке-ученице в средней школе города Эбботсфорд.
+# english_text = Despite the release of a photo this morning, police in B.C. say they have more questions than answers about an apparently homeless man charged in the fatal stabbing of a teen girl at her Abbotsford high school.
+1	Несмотря	несмотря	ADV	RB	Degree=Pos	3	case	_	_
+2	на	на	ADP	IN	_	1	fixed	_	_
+3	обнародование	обнародование	NOUN	NN	Animacy=Inan|Case=Acc|Gender=Neut|Number=Sing	12	obl	_	_
+4	фотографии	фотография	NOUN	NN	Animacy=Inan|Case=Gen|Gender=Fem|Number=Sing	3	nmod	_	_
+5	сегодняшним	сегодняшний	ADJ	JJ	Case=Ins|Degree=Pos|Gender=Neut|Number=Sing	6	amod	_	_
+6	утром	утро	NOUN	NN	Animacy=Inan|Case=Ins|Gender=Neut|Number=Sing	3	obl	_	SpaceAfter=No
+7	,	,	PUNCT	,	_	3	punct	_	_
+8	полиция	полиция	NOUN	NN	Animacy=Inan|Case=Nom|Gender=Fem|Number=Sing	12	nsubj	_	_
+9	в	в	ADP	IN	_	11	case	_	_
+10	Британской	британский	ADJ	JJ	Case=Loc|Degree=Pos|Gender=Fem|Number=Sing	11	amod	_	Proper=True
+11	Колумбии	Колумбия	PROPN	NNP	Animacy=Inan|Case=Loc|Gender=Fem|Number=Sing	8	nmod	_	_
+12	говорит	говорить	VERB	VBC	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	SpaceAfter=No
+13	,	,	PUNCT	,	_	16	punct	_	_
+14	что	что	SCONJ	IN	_	16	mark	_	_
+15	они	они	PRON	PRP	Case=Nom|Number=Plur|Person=3	16	nsubj	_	_
+16	имеют	иметь	VERB	VBC	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	12	ccomp	_	_
+17	больше	много	NUM	RBR	_	18	nummod	_	_
+18	вопросов	вопрос	NOUN	NN	Animacy=Inan|Case=Gen|Gender=Masc|Number=Plur	16	obj	_	SpaceAfter=No
+19	,	,	PUNCT	,	_	21	punct	_	_
+20	чем	чем	SCONJ	IN	_	21	case	_	_
+21	ответов	ответ	NOUN	NN	Animacy=Inan|Case=Gen|Gender=Masc|Number=Plur	18	nmod	_	_
+22	о	о	ADP	IN	_	23	case	_	_
+23	мужчине	мужчина	NOUN	NN	Animacy=Anim|Case=Loc|Gender=Masc|Number=Sing	21	nmod	_	SpaceAfter=No
+24	,	,	PUNCT	,	_	30	punct	_	_
+25	который	который	PRON	WDT	Case=Nom|Number=Sing	30	nsubj	_	SpaceAfter=No
+26	,	,	PUNCT	,	_	27	punct	_	_
+27	по-видимому	по-видимому	ADV	RB	Degree=Pos	30	parataxis	_	SpaceAfter=No
+28	,	,	PUNCT	,	_	27	punct	_	_
+29	не	не	PART	NEG	Polarity=Neg	30	advmod	_	_
+30	имеет	иметь	VERB	VBC	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	23	acl:relcl	_	_
+31	определенного	определенный	ADJ	JJ	Case=Gen|Degree=Pos|Gender=Neut|Number=Sing	32	amod	_	_
+32	места	место	NOUN	NN	Animacy=Inan|Case=Gen|Gender=Neut|Number=Sing	30	obj	_	_
+33	жительства	жительство	NOUN	NN	Animacy=Inan|Case=Gen|Gender=Neut|Number=Sing	32	nmod	_	_
+34	и	и	CCONJ	CC	_	35	cc	_	_
+35	обвиняется	обвиняться	VERB	VBC	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Pass	30	conj	_	_
+36	в	в	ADP	IN	_	37	case	_	_
+37	нанесении	нанесение	NOUN	NN	Animacy=Inan|Case=Loc|Gender=Neut|Number=Sing	35	obl	_	_
+38	смертельного	смертельный	ADJ	JJ	Case=Gen|Degree=Pos|Gender=Neut|Number=Sing	40	amod	_	_
+39	ножевого	ножевой	ADJ	JJ	Case=Gen|Degree=Pos|Gender=Neut|Number=Sing	40	amod	_	_
+40	ранения	ранение	NOUN	NN	Animacy=Inan|Case=Gen|Gender=Neut|Number=Sing	37	nmod	_	_
+41	девочке	девочка	NOUN	NN	Animacy=Anim|Case=Dat|Gender=Fem|Number=Sing	37	iobj	_	SpaceAfter=No
+42	-	-	PUNCT	-	_	43	punct	_	SpaceAfter=No
+43	ученице	ученица	NOUN	NN	Animacy=Anim|Case=Dat|Gender=Fem|Number=Sing	41	appos	_	_
+44	в	в	ADP	IN	_	46	case	_	_
+45	средней	средний	ADJ	JJ	Case=Loc|Degree=Pos|Gender=Fem|Number=Sing	46	amod	_	_
+46	школе	школа	NOUN	NN	Animacy=Inan|Case=Loc|Gender=Fem|Number=Sing	43	nmod	_	_
+47	города	город	NOUN	NN	Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing	46	nmod	_	_
+48	Эбботсфорд	Эбботсфорд	PROPN	NNP	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	47	nmod	_	SpaceAfter=No
+49	.	.	PUNCT	.	_	12	punct	_	_
+
+# sent_id = w01062063
+# parallel_id = pud/w01062063
+# text = Он, кажется, желал, чтобы Сенат и государство просто действовали без него, и его прямые указания были весьма неясными, вызывая дебаты больше о том, что он на самом деле имел в виду, чем о принятии его законодательства.
+# english_text = He seems to have wished for the Senate and the state to simply act without him and his direct orders were rather vague, inspiring debate more on what he actually meant than on passing his legislation.
+1	Он	он	PRON	PRP	Case=Nom|Gender=Masc|Number=Sing|Person=3	5	nsubj	_	SpaceAfter=No
+2	,	,	PUNCT	,	_	3	punct	_	_
+3	кажется	кажется	VERB	VBC	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Mid	5	parataxis	_	SpaceAfter=No
+4	,	,	PUNCT	,	_	3	punct	_	_
+5	желал	желать	VERB	VBC	Aspect=Imp|Gender=Masc|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	SpaceAfter=No
+6	,	,	PUNCT	,	_	12	punct	_	_
+7	чтобы	чтобы	SCONJ	IN	_	12	mark	_	_
+8	Сенат	Сенат	NOUN	NN	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	12	nsubj	_	_
+9	и	и	CCONJ	CC	_	10	cc	_	_
+10	государство	государство	NOUN	NN	Animacy=Inan|Case=Nom|Gender=Neut|Number=Sing	8	conj	_	_
+11	просто	просто	PART	UH	_	12	advmod	_	_
+12	действовали	действовать	VERB	VBC	Aspect=Imp|Mood=Ind|Number=Plur|Tense=Past|VerbForm=Fin|Voice=Act	5	ccomp	_	_
+13	без	без	ADP	IN	_	14	case	_	_
+14	него	он	PRON	PRP	Case=Gen|Gender=Masc|Number=Sing|Person=3	12	obl	_	SpaceAfter=No
+15	,	,	PUNCT	,	_	22	punct	_	_
+16	и	и	CCONJ	CC	_	22	cc	_	_
+17	его	его	DET	PRP$	_	19	det	_	_
+18	прямые	прямой	ADJ	JJ	Case=Nom|Degree=Pos|Number=Plur	19	amod	_	_
+19	указания	указание	NOUN	NN	Animacy=Inan|Case=Nom|Gender=Neut|Number=Plur	22	nsubj	_	_
+20	были	быть	AUX	VBC	Aspect=Imp|Mood=Ind|Number=Plur|Tense=Past|VerbForm=Fin|Voice=Act	22	cop	_	_
+21	весьма	весьма	ADV	RB	Degree=Pos	22	advmod	_	_
+22	неясными	неясный	ADJ	JJ	Case=Ins|Degree=Pos|Number=Plur	5	conj	_	SpaceAfter=No
+23	,	,	PUNCT	,	_	24	punct	_	_
+24	вызывая	вызывать	VERB	VBG	Aspect=Imp|Tense=Pres|VerbForm=Conv|Voice=Act	22	advcl	_	_
+25	дебаты	дебаты	NOUN	NN	Animacy=Inan|Case=Acc|Gender=Masc|Number=Plur	24	obj	_	_
+26	больше	больше	ADV	RBR	Degree=Cmp	28	advmod	_	_
+27	о	о	ADP	IN	_	28	case	_	_
+28	том	то	PRON	DT	Case=Loc|Gender=Neut|Number=Sing	24	obl	_	SpaceAfter=No
+29	,	,	PUNCT	,	_	35	punct	_	_
+30	что	что	PRON	WP	Case=Acc	35	obj	_	_
+31	он	он	PRON	PRP	Case=Nom|Gender=Masc|Number=Sing|Person=3	35	nsubj	_	_
+32	на	на	ADP	IN	_	34	case	_	_
+33	самом	самый	ADJ	JJ	Case=Loc|Degree=Pos|Gender=Neut|Number=Sing	34	amod	_	_
+34	деле	дело	NOUN	NN	Animacy=Inan|Case=Loc|Gender=Neut|Number=Sing	35	obl	_	_
+35	имел	иметь	VERB	VBC	Aspect=Imp|Gender=Masc|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	28	acl	_	_
+36	в	в	ADP	IN	_	35	obl	_	_
+37	виду	вид	NOUN	NN	Animacy=Inan|Case=Loc|Gender=Masc|Number=Sing	36	fixed	_	SpaceAfter=No
+38	,	,	PUNCT	,	_	41	punct	_	_
+39	чем	чем	SCONJ	IN	_	41	mark	_	_
+40	о	о	ADP	IN	_	41	case	_	_
+41	принятии	принятие	NOUN	NN	Animacy=Inan|Case=Loc|Gender=Neut|Number=Sing	28	conj	_	_
+42	его	его	DET	PRP$	_	43	det	_	_
+43	законодательства	законодательство	NOUN	NN	Animacy=Inan|Case=Gen|Gender=Neut|Number=Sing	41	nmod	_	SpaceAfter=No
+44	.	.	PUNCT	.	_	5	punct	_	_
+
+# sent_id = w05010024
+# parallel_id = pud/w05010024
+# text = Лично Цезарю о действиях Помпея доложил Курио, у которого в это время закончился срок полномочий.
+# english_text = César was personally informed of Pompey's actions by Curio, who at that time had finished his term in office.
+1	Лично	лично	ADV	RB	Degree=Pos	2	advmod	_	_
+2	Цезарю	Цезарь	PROPN	NNP	Animacy=Anim|Case=Dat|Gender=Masc|Number=Sing	6	iobj	_	_
+3	о	о	ADP	IN	_	4	case	_	_
+4	действиях	действие	NOUN	NN	Animacy=Inan|Case=Loc|Gender=Neut|Number=Plur	6	obl	_	_
+5	Помпея	Помпей	PROPN	NNP	Animacy=Anim|Case=Gen|Gender=Masc|Number=Sing	4	nmod	_	_
+6	доложил	доложить	VERB	VBC	Aspect=Perf|Gender=Masc|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	_
+7	Курио	Курио	PROPN	NNP	Animacy=Anim|Case=Nom|Gender=Masc|Number=Sing	6	nsubj	_	SpaceAfter=No
+8	,	,	PUNCT	,	_	14	punct	_	_
+9	у	у	ADP	IN	_	10	case	_	_
+10	которого	который	PRON	WDT	Case=Gen|Gender=Masc|Number=Sing	14	obl	_	_
+11	в	в	ADP	IN	_	13	case	_	_
+12	это	этот	DET	DT	Case=Acc|Gender=Neut|Number=Sing	13	det	_	_
+13	время	время	NOUN	NN	Animacy=Inan|Case=Acc|Gender=Neut|Number=Sing	14	obl	_	_
+14	закончился	закончиться	VERB	VBC	Aspect=Perf|Gender=Masc|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Mid	7	acl:relcl	_	_
+15	срок	срок	NOUN	NN	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	14	nsubj	_	_
+16	полномочий	полномочие	NOUN	NN	Animacy=Inan|Case=Gen|Gender=Neut|Number=Plur	15	nmod	_	SpaceAfter=No
+17	.	.	PUNCT	.	_	6	punct	_	_
+
+# sent_id = w04003054
+# parallel_id = pud/w04003054
+# text = Чеканка монет в основном имеет нумизматическое значение и ведется главным образом в целях продажи коллекционерам.
+# english_text = The issuing of coinage is predominantly numismatic in nature, with the intention of being sold mainly to collectors.
+1	Чеканка	чеканка	NOUN	NN	Animacy=Inan|Case=Nom|Gender=Fem|Number=Sing	5	nsubj	_	_
+2	монет	монета	NOUN	NN	Animacy=Inan|Case=Gen|Gender=Fem|Number=Plur	1	nmod	_	_
+3	в	в	ADP	IN	_	4	case	_	_
+4	основном	основное	NOUN	NN	Animacy=Inan|Case=Loc|Gender=Neut|Number=Sing	5	obl	_	_
+5	имеет	иметь	VERB	VBC	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+6	нумизматическое	нумизматический	ADJ	JJ	Case=Acc|Degree=Pos|Gender=Neut|Number=Sing	7	amod	_	_
+7	значение	значение	NOUN	NN	Animacy=Inan|Case=Acc|Gender=Neut|Number=Sing	5	obj	_	_
+8	и	и	CCONJ	CC	_	9	cc	_	_
+9	ведется	вестись	VERB	VBC	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Pass	5	conj	_	_
+10	главным	главный	ADJ	JJ	Case=Ins|Degree=Pos|Gender=Masc|Number=Sing	11	amod	_	_
+11	образом	образ	NOUN	NN	Animacy=Inan|Case=Ins|Gender=Masc|Number=Sing	9	obl	_	_
+12	в	в	ADP	IN	_	13	case	_	_
+13	целях	цель	NOUN	NN	Animacy=Inan|Case=Loc|Gender=Fem|Number=Plur	9	obl	_	_
+14	продажи	продажа	NOUN	NN	Animacy=Inan|Case=Gen|Gender=Fem|Number=Sing	13	nmod	_	_
+15	коллекционерам	коллекционер	NOUN	NN	Animacy=Anim|Case=Dat|Gender=Masc|Number=Plur	14	iobj	_	SpaceAfter=No
+16	.	.	PUNCT	.	_	5	punct	_	_
+
+# sent_id = w01046056
+# parallel_id = pud/w01046056
+# text = Местное правительство Кейптауна расположено в городе Кейптаун, где находится столичный муниципалитет.
+# english_text = Cape Town's local government is the City of Cape Town, which is a metropolitan municipality.
+1	Местное	местный	ADJ	JJ	Case=Nom|Degree=Pos|Gender=Neut|Number=Sing	2	amod	_	_
+2	правительство	правительство	NOUN	NN	Animacy=Inan|Case=Nom|Gender=Neut|Number=Sing	4	nsubj:pass	_	_
+3	Кейптауна	Кейптаун	PROPN	NNP	Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing	2	nmod	_	_
+4	расположено	расположенный	ADJ	JJH	Degree=Pos|Gender=Neut|Number=Sing|Variant=Short	0	root	_	_
+5	в	в	ADP	IN	_	6	case	_	_
+6	городе	город	NOUN	NN	Animacy=Inan|Case=Loc|Gender=Masc|Number=Sing	4	obl	_	_
+7	Кейптаун	Кейптаун	PROPN	NNP	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	6	nmod	_	SpaceAfter=No
+8	,	,	PUNCT	,	_	10	punct	_	_
+9	где	где	ADV	WRB	Degree=Pos	10	advmod	_	_
+10	находится	находиться	VERB	VBC	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Mid	6	acl:relcl	_	_
+11	столичный	столичный	ADJ	JJ	Case=Nom|Degree=Pos|Gender=Masc|Number=Sing	12	amod	_	_
+12	муниципалитет	муниципалитет	NOUN	NN	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	10	nsubj	_	SpaceAfter=No
+13	.	.	PUNCT	.	_	4	punct	_	_
+
+# sent_id = w01029049
+# parallel_id = pud/w01029049
+# text = Коренные американцы по всей Северной и Южной Америке использовали его как основное лекарство.
+# english_text = Native Americans across the Americas relied on it as a staple of their medical treatments.
+1	Коренные	коренной	ADJ	JJ	Case=Nom|Degree=Pos|Number=Plur	2	amod	_	_
+2	американцы	американец	NOUN	NN	Animacy=Anim|Case=Nom|Gender=Masc|Number=Plur	9	nsubj	_	_
+3	по	по	ADP	IN	_	8	case	_	_
+4	всей	весь	DET	DT	Case=Dat|Gender=Fem|Number=Sing	8	det	_	_
+5	Северной	северный	ADJ	JJ	Case=Dat|Degree=Pos|Gender=Fem|Number=Sing	8	amod	_	Proper=True
+6	и	и	CCONJ	CC	_	7	cc	_	_
+7	Южной	южный	ADJ	JJ	Case=Dat|Degree=Pos|Gender=Fem|Number=Sing	5	conj	_	Proper=True
+8	Америке	Америка	PROPN	NNP	Animacy=Inan|Case=Dat|Gender=Fem|Number=Sing	2	nmod	_	_
+9	использовали	использовать	VERB	VBC	Aspect=Imp|Mood=Ind|Number=Plur|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	_
+10	его	он	PRON	PRP	Case=Acc|Gender=Masc|Number=Sing|Person=3	9	obj	_	_
+11	как	как	SCONJ	IN	_	13	case	_	_
+12	основное	основной	ADJ	JJ	Case=Acc|Degree=Pos|Gender=Neut|Number=Sing	13	amod	_	_
+13	лекарство	лекарство	NOUN	NN	Animacy=Inan|Case=Acc|Gender=Neut|Number=Sing	9	obl	_	SpaceAfter=No
+14	.	.	PUNCT	.	_	9	punct	_	_
+
+# sent_id = w01141137
+# parallel_id = pud/w01141137
+# text = Бушар потерпела сокрушительное поражение в трех сетах.
+# english_text = Bouchard suffered a shocking three-set loss.
+1	Бушар	Бушар	PROPN	NNP	Animacy=Anim|Case=Nom|Gender=Fem|Number=Sing	2	nsubj	_	_
+2	потерпела	потерпеть	VERB	VBC	Aspect=Perf|Gender=Fem|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	_
+3	сокрушительное	сокрушительный	ADJ	JJ	Case=Acc|Degree=Pos|Gender=Neut|Number=Sing	4	amod	_	_
+4	поражение	поражение	NOUN	NN	Animacy=Inan|Case=Acc|Gender=Neut|Number=Sing	2	obj	_	_
+5	в	в	ADP	IN	_	7	case	_	_
+6	трех	три	NUM	CD	Case=Loc	7	nummod	_	_
+7	сетах	сет	NOUN	NN	Animacy=Inan|Case=Loc|Gender=Masc|Number=Plur	2	obl	_	SpaceAfter=No
+8	.	.	PUNCT	.	_	2	punct	_	_
+
+# sent_id = w01150047
+# parallel_id = pud/w01150047
+# text = После того как стало очевидным, что Оттоманская империя потеряет всю Македонию и свою территориальную связь с Албанией, великие державы поняли, что им нужно поменять решение.
+# english_text = After it became obvious that Ottoman Empire would lose all of Macedonia and its territorial connection with Albania, the Great Powers realized they had to change their decision.
+1	После	после	ADP	IN	_	2	case	_	_
+2	того	то	PRON	DT	Case=Gen|Gender=Neut|Number=Sing	22	obl	_	_
+3	как	как	SCONJ	IN	_	4	mark	_	_
+4	стало	стать	VERB	VBC	Aspect=Perf|Gender=Neut|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Mid	2	acl	_	_
+5	очевидным	очевидный	ADJ	JJ	Case=Ins|Degree=Pos|Gender=Neut|Number=Sing	4	xcomp	_	SpaceAfter=No
+6	,	,	PUNCT	,	_	10	punct	_	_
+7	что	что	SCONJ	IN	_	10	mark	_	_
+8	Оттоманская	оттоманский	ADJ	JJ	Case=Nom|Degree=Pos|Gender=Fem|Number=Sing	9	amod	_	Proper=True
+9	империя	империя	NOUN	NN	Animacy=Inan|Case=Nom|Gender=Fem|Number=Sing	10	nsubj	_	_
+10	потеряет	потерять	VERB	VBC	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Fin|Voice=Act	5	ccomp	_	_
+11	всю	весь	DET	DT	Case=Acc|Gender=Fem|Number=Sing	12	det	_	_
+12	Македонию	Македония	PROPN	NNP	Animacy=Inan|Case=Acc|Gender=Fem|Number=Sing	10	obj	_	_
+13	и	и	CCONJ	CC	_	16	cc	_	_
+14	свою	свой	DET	PRP$	Case=Acc|Gender=Fem|Number=Sing	16	det	_	_
+15	территориальную	территориальный	ADJ	JJ	Case=Acc|Degree=Pos|Gender=Fem|Number=Sing	16	amod	_	_
+16	связь	связь	NOUN	NN	Animacy=Inan|Case=Acc|Gender=Fem|Number=Sing	12	conj	_	_
+17	с	с	ADP	IN	_	18	case	_	_
+18	Албанией	Албания	PROPN	NNP	Animacy=Inan|Case=Ins|Gender=Fem|Number=Sing	16	nmod	_	SpaceAfter=No
+19	,	,	PUNCT	,	_	10	punct	_	_
+20	великие	великий	ADJ	JJ	Case=Nom|Degree=Pos|Number=Plur	21	amod	_	_
+21	державы	держава	NOUN	NN	Animacy=Inan|Case=Nom|Gender=Fem|Number=Plur	22	nsubj	_	_
+22	поняли	понять	VERB	VBC	Aspect=Perf|Mood=Ind|Number=Plur|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	SpaceAfter=No
+23	,	,	PUNCT	,	_	26	punct	_	_
+24	что	что	SCONJ	IN	_	26	mark	_	_
+25	им	они	PRON	PRP	Case=Dat|Number=Plur|Person=3	26	iobj	_	_
+26	нужно	нужный	ADJ	PRED	Degree=Pos|Gender=Neut|Number=Sing|Variant=Short	22	ccomp	_	_
+27	поменять	поменять	VERB	VB	Aspect=Perf|VerbForm=Inf|Voice=Act	26	csubj	_	_
+28	решение	решение	NOUN	NN	Animacy=Inan|Case=Acc|Gender=Neut|Number=Sing	27	obj	_	SpaceAfter=No
+29	.	.	PUNCT	.	_	22	punct	_	_
+
+# newdoc id = n01043
+# sent_id = n01043005
+# parallel_id = pud/n01043005
+# text = Руководители также получили так называемую «сдельную заработную плату» за выполнение или превышение ожиданий, разделив между собой сумму в 1,5 миллиона долларов США, или в среднем 15000 долларов США каждый.
+# english_text = The executives also received so-called "performance pay" for succeeding or surpassing expectations, sharing a pot of $1.5 million among them, or an estimated $15,000 each on average.
+1	Руководители	руководитель	NOUN	NN	Animacy=Anim|Case=Nom|Gender=Masc|Number=Plur	3	nsubj	_	_
+2	также	также	ADV	RB	Degree=Pos	3	advmod	_	_
+3	получили	получить	VERB	VBC	Aspect=Perf|Mood=Ind|Number=Plur|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	_
+4	так	так	ADV	RB	Degree=Pos	5	advmod	_	_
+5	называемую	называть	VERB	VBNL	Aspect=Imp|Case=Acc|Gender=Fem|Number=Sing|Tense=Pres|VerbForm=Part|Voice=Pass	9	acl	_	_
+6	«	«	PUNCT	``	_	9	punct	_	SpaceAfter=No
+7	сдельную	сдельный	ADJ	JJ	Case=Acc|Degree=Pos|Gender=Fem|Number=Sing	9	amod	_	_
+8	заработную	заработный	ADJ	JJ	Case=Acc|Degree=Pos|Gender=Fem|Number=Sing	9	amod	_	_
+9	плату	плата	NOUN	NN	Animacy=Inan|Case=Acc|Gender=Fem|Number=Sing	3	obj	_	SpaceAfter=No
+10	»	»	PUNCT	'	_	9	punct	_	_
+11	за	за	ADP	IN	_	12	case	_	_
+12	выполнение	выполнение	NOUN	NN	Animacy=Inan|Case=Acc|Gender=Neut|Number=Sing	9	nmod	_	_
+13	или	или	CCONJ	CC	_	14	cc	_	_
+14	превышение	превышение	NOUN	NN	Animacy=Inan|Case=Acc|Gender=Neut|Number=Sing	12	conj	_	_
+15	ожиданий	ожидание	NOUN	NN	Animacy=Inan|Case=Gen|Gender=Neut|Number=Plur	14	nmod	_	SpaceAfter=No
+16	,	,	PUNCT	,	_	17	punct	_	_
+17	разделив	разделить	VERB	VBG	Aspect=Perf|Tense=Past|VerbForm=Conv|Voice=Act	3	advcl	_	_
+18	между	между	ADP	IN	_	19	case	_	_
+19	собой	себя	PRON	PRP	Case=Ins	17	obl	_	_
+20	сумму	сумма	NOUN	NN	Animacy=Inan|Case=Acc|Gender=Fem|Number=Sing	17	obj	_	_
+21	в	в	ADP	IN	_	24	case	_	_
+22	1,5	1,5	NUM	CD	_	23	nummod:gov	_	_
+23	миллиона	миллион	NOUN	NN	Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing	24	nummod	_	_
+24	долларов	доллар	NOUN	NN	Animacy=Inan|Case=Gen|Gender=Masc|Number=Plur	20	nmod	_	_
+25	США	США	PROPN	NNP	Abbr=Yes|Animacy=Inan|Case=Gen|Gender=Masc|Number=Plur	24	nmod	_	SpaceAfter=No
+26	,	,	PUNCT	,	_	33	punct	_	_
+27	или	или	CCONJ	CC	_	33	cc	_	_
+28	в	в	ADP	IN	_	29	case	_	_
+29	среднем	среднее	NOUN	NN	Animacy=Inan|Case=Loc|Gender=Neut|Number=Sing	30	nmod	_	_
+30	15000	15000	NUM	CD	_	31	nummod	_	_
+31	долларов	доллар	NOUN	NN	Animacy=Inan|Case=Gen|Gender=Masc|Number=Plur	33	orphan	_	_
+32	США	США	PROPN	NNP	Abbr=Yes|Animacy=Inan|Case=Gen|Gender=Masc|Number=Plur	31	nmod	_	_
+33	каждый	каждый	DET	DT	Case=Nom|Gender=Masc|Number=Sing	3	conj	_	SpaceAfter=No
+34	.	.	PUNCT	.	_	3	punct	_	_
+
+# newdoc id = n03009
+# sent_id = n03009006
+# parallel_id = pud/n03009006
+# text = Еще он отметил, что «существование такого документа может привести к последствиям, которые настолько же возможны, насколько неприемлемы».
+# english_text = He also remarked that "the existence of such a document could lead to consequences that are as likely as they are unacceptable".
+1	Еще	еще	ADV	RB	Degree=Pos	3	advmod	_	_
+2	он	он	PRON	PRP	Case=Nom|Gender=Masc|Number=Sing|Person=3	3	nsubj	_	_
+3	отметил	отметить	VERB	VBC	Aspect=Perf|Gender=Masc|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	SpaceAfter=No
+4	,	,	PUNCT	,	_	10	punct	_	_
+5	что	что	SCONJ	IN	_	10	mark	_	_
+6	«	«	PUNCT	``	_	10	punct	_	SpaceAfter=No
+7	существование	существование	NOUN	NN	Animacy=Inan|Case=Nom|Gender=Neut|Number=Sing	10	nsubj	_	_
+8	такого	такой	DET	DT	Case=Gen|Gender=Masc|Number=Sing	9	det	_	_
+9	документа	документ	NOUN	NN	Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing	7	nmod	_	_
+10	может	мочь	VERB	VBC	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	ccomp	_	_
+11	привести	привести	VERB	VB	Aspect=Perf|VerbForm=Inf|Voice=Act	10	xcomp	_	_
+12	к	к	ADP	IN	_	13	case	_	_
+13	последствиям	последствие	NOUN	NN	Animacy=Inan|Case=Dat|Gender=Neut|Number=Plur	11	obl	_	SpaceAfter=No
+14	,	,	PUNCT	,	_	18	punct	_	_
+15	которые	который	PRON	WDT	Case=Nom|Number=Plur	18	nsubj	_	_
+16	настолько	настолько	ADV	RB	Degree=Pos	18	advmod	_	_
+17	же	же	PART	UH	_	16	advmod	_	_
+18	возможны	возможный	ADJ	JJH	Degree=Pos|Number=Plur|Variant=Short	13	acl:relcl	_	SpaceAfter=No
+19	,	,	PUNCT	,	_	20	punct	_	_
+20	насколько	насколько	ADV	RB	Degree=Pos	21	advmod	_	_
+21	неприемлемы	неприемлемый	ADJ	JJH	Degree=Pos|Number=Plur|Variant=Short	18	conj	_	SpaceAfter=No
+22	»	»	PUNCT	'	_	10	punct	_	SpaceAfter=No
+23	.	.	PUNCT	.	_	3	punct	_	_
+
+# sent_id = n01051006
+# parallel_id = pud/n01051006
+# text = Крестцово-копчиковая тератома представляет собой опухоль, которая развивается до рождения и вырастает из копчика младенца.
+# english_text = A sacrococcygeal teratoma is a tumour that develops before birth and grows from a baby's tailbone.
+1	Крестцово-копчиковая	крестцовый-копчиковый	ADJ	JJ	Case=Nom|Degree=Pos|Gender=Fem|Number=Sing	2	amod	_	_
+2	тератома	тератома	NOUN	NN	Animacy=Inan|Case=Nom|Gender=Fem|Number=Sing	3	nsubj	_	_
+3	представляет	представлять	VERB	VBC	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+4	собой	себя	PRON	PRP	Case=Ins	3	iobj	_	_
+5	опухоль	опухоль	NOUN	NN	Animacy=Inan|Case=Acc|Gender=Fem|Number=Sing	3	obj	_	SpaceAfter=No
+6	,	,	PUNCT	,	_	8	punct	_	_
+7	которая	который	PRON	WDT	Case=Nom|Gender=Fem|Number=Sing	8	nsubj	_	_
+8	развивается	развиваться	VERB	VBC	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Mid	5	acl:relcl	_	_
+9	до	до	ADP	IN	_	10	case	_	_
+10	рождения	рождение	NOUN	NN	Animacy=Inan|Case=Gen|Gender=Neut|Number=Sing	8	obl	_	_
+11	и	и	CCONJ	CC	_	12	cc	_	_
+12	вырастает	вырастать	VERB	VBC	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	8	conj	_	_
+13	из	из	ADP	IN	_	14	case	_	_
+14	копчика	копчик	NOUN	NN	Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing	12	obl	_	_
+15	младенца	младенец	NOUN	NN	Animacy=Anim|Case=Gen|Gender=Masc|Number=Sing	14	nmod	_	SpaceAfter=No
+16	.	.	PUNCT	.	_	3	punct	_	_
+
+# newdoc id = n01063
+# sent_id = n01063011
+# parallel_id = pud/n01063011
+# text = Продюссеры Miami Bass с клиническим упорством овладевают искусством двиганья задницами — это их главная забота.
+# english_text = Miami Bass producers were clinical in the art of moving butts—their main concern.
+1	Продюссеры	продюссер	NOUN	NN	Animacy=Anim|Case=Nom|Gender=Masc|Number=Plur	7	nsubj	_	_
+2	Miami	Miami	PROPN	NNP	Foreign=Yes	1	nmod	_	_
+3	Bass	Bass	PROPN	NNP	Foreign=Yes	2	flat:foreign	_	_
+4	с	с	ADP	IN	_	6	case	_	_
+5	клиническим	клинический	ADJ	JJ	Case=Ins|Degree=Pos|Gender=Neut|Number=Sing	6	amod	_	_
+6	упорством	упорство	NOUN	NN	Animacy=Inan|Case=Ins|Gender=Neut|Number=Sing	7	obl	_	_
+7	овладевают	овладевать	VERB	VBC	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+8	искусством	искусство	NOUN	NN	Animacy=Inan|Case=Ins|Gender=Neut|Number=Sing	7	iobj	_	_
+9	двиганья	двигание	NOUN	NN	Animacy=Inan|Case=Gen|Gender=Neut|Number=Sing	8	nmod	_	_
+10	задницами	задница	NOUN	NN	Animacy=Inan|Case=Ins|Gender=Fem|Number=Plur	9	nmod	_	_
+11	—	—	PUNCT	-	_	15	punct	_	_
+12	это	это	PRON	DT	Case=Nom|Gender=Neut|Number=Sing	15	expl	_	_
+13	их	их	DET	PRP$	_	15	det	_	_
+14	главная	главный	ADJ	JJ	Case=Nom|Degree=Pos|Gender=Fem|Number=Sing	15	amod	_	_
+15	забота	забота	NOUN	NN	Animacy=Inan|Case=Nom|Gender=Fem|Number=Sing	7	parataxis	_	SpaceAfter=No
+16	.	.	PUNCT	.	_	7	punct	_	_
+
+# newdoc id = n01011
+# sent_id = n01011004
+# parallel_id = pud/n01011004
+# text = Ей также предъявлено обвинение в покушении на убийство ее двухлетней дочери.
+# english_text = She has also been charged with trying to kill her two-year-old daughter.
+1	Ей	она	PRON	PRP	Case=Dat|Gender=Fem|Number=Sing|Person=3	3	iobj	_	_
+2	также	также	ADV	RB	Degree=Pos	3	advmod	_	_
+3	предъявлено	предъявить	VERB	VBNH	Aspect=Perf|Gender=Neut|Number=Sing|Tense=Past|Variant=Short|VerbForm=Part|Voice=Pass	0	root	_	_
+4	обвинение	обвинение	NOUN	NN	Animacy=Inan|Case=Nom|Gender=Neut|Number=Sing	3	nsubj:pass	_	_
+5	в	в	ADP	IN	_	6	case	_	_
+6	покушении	покушение	NOUN	NN	Animacy=Inan|Case=Loc|Gender=Neut|Number=Sing	4	nmod	_	_
+7	на	на	ADP	IN	_	8	case	_	_
+8	убийство	убийство	NOUN	NN	Animacy=Inan|Case=Acc|Gender=Neut|Number=Sing	6	nmod	_	_
+9	ее	ее	DET	PRP$	_	11	det	_	_
+10	двухлетней	двухлетний	ADJ	JJ	Case=Gen|Degree=Pos|Gender=Fem|Number=Sing	11	amod	_	_
+11	дочери	дочь	NOUN	NN	Animacy=Anim|Case=Gen|Gender=Fem|Number=Sing	8	nmod	_	SpaceAfter=No
+12	.	.	PUNCT	.	_	3	punct	_	_
+
+# newdoc id = n01028
+# sent_id = n01028022
+# parallel_id = pud/n01028022
+# text = «К счастью, кто-то в Sony Australia сказал: „Эй, ребята, а это вы, между прочим, заметили?“», — говорит Пэлл.
+# english_text = "Luckily, someone in Sony Australia was like, 'Hey, by the way, did you guys notice this?'" says Pall.
+1	«	«	PUNCT	``	_	9	punct	_	SpaceAfter=No
+2	К	к	ADP	IN	_	3	case	_	_
+3	счастью	счастие	NOUN	NN	Animacy=Inan|Case=Dat|Gender=Neut|Number=Sing	9	parataxis	_	SpaceAfter=No
+4	,	,	PUNCT	,	_	3	punct	_	_
+5	кто-то	кто-то	PRON	WP	Case=Nom	9	nsubj	_	_
+6	в	в	ADP	IN	_	7	case	_	_
+7	Sony	Sony	PROPN	NNP	Foreign=Yes	9	obl	_	_
+8	Australia	Australia	PROPN	NNP	Foreign=Yes	7	flat:foreign	_	_
+9	сказал	сказать	VERB	VBC	Aspect=Perf|Gender=Masc|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	SpaceAfter=No
+10	:	:	PUNCT	:	_	9	punct	_	_
+11	„	„	PUNCT	``	_	23	punct	_	SpaceAfter=No
+12	Эй	эй	INTJ	UH	_	23	discourse	_	SpaceAfter=No
+13	,	,	PUNCT	,	_	14	punct	_	_
+14	ребята	ребята	NOUN	NN	Animacy=Anim|Case=Nom|Gender=Neut|Number=Plur	23	vocative	_	SpaceAfter=No
+15	,	,	PUNCT	,	_	14	punct	_	_
+16	а	а	CCONJ	CC	_	23	cc	_	_
+17	это	это	PRON	DT	Case=Nom|Gender=Neut|Number=Sing	23	obj	_	_
+18	вы	вы	PRON	PRP	Case=Nom|Number=Plur|Person=2	23	nsubj	_	SpaceAfter=No
+19	,	,	PUNCT	,	_	20	punct	_	_
+20	между	между	ADP	IN	_	23	discourse	_	_
+21	прочим	прочее	PRON	DT	Case=Ins|Gender=Neut|Number=Sing	20	fixed	_	SpaceAfter=No
+22	,	,	PUNCT	,	_	20	punct	_	_
+23	заметили	заметить	VERB	VBC	Aspect=Perf|Mood=Ind|Number=Plur|Tense=Past|VerbForm=Fin|Voice=Act	9	parataxis	_	SpaceAfter=No
+24	?	?	PUNCT	.	_	23	punct	_	SpaceAfter=No
+25	“	“	PUNCT	``	_	23	punct	_	SpaceAfter=No
+26	»	»	PUNCT	'	_	9	punct	_	SpaceAfter=No
+27	,	,	PUNCT	,	_	29	punct	_	_
+28	—	—	PUNCT	-	_	29	punct	_	_
+29	говорит	говорить	VERB	VBC	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	9	parataxis	_	_
+30	Пэлл	Пэлл	PROPN	NNP	Animacy=Anim|Case=Nom|Gender=Masc|Number=Sing	29	nsubj	_	SpaceAfter=No
+31	.	.	PUNCT	.	_	9	punct	_	_
+
+# sent_id = n01119019
+# parallel_id = pud/n01119019
+# text = В результате вряд ли это кошачья пижама.
+# english_text = The result, then, is hardly the cat's pyjamas.
+1	В	в	ADP	IN	_	2	case	_	_
+2	результате	результат	NOUN	NN	Animacy=Inan|Case=Loc|Gender=Masc|Number=Sing	7	nmod	_	_
+3	вряд	вряд	ADV	RB	Degree=Pos	7	advmod	_	_
+4	ли	ли	PART	RP	_	3	fixed	_	_
+5	это	это	PRON	DT	Case=Nom|Gender=Neut|Number=Sing	7	nsubj	_	_
+6	кошачья	кошачий	ADJ	JJ	Case=Nom|Degree=Pos|Gender=Fem|Number=Sing	7	amod	_	_
+7	пижама	пижама	NOUN	NN	Animacy=Inan|Case=Nom|Gender=Fem|Number=Sing	0	root	_	SpaceAfter=No
+8	.	.	PUNCT	.	_	7	punct	_	_
+
+# sent_id = n01119017
+# parallel_id = pud/n01119017
+# text = И конечно же, еще есть Боб — постоянный источник развлечений.
+# english_text = And, of course, there's Bob, a constant source of entertainment.
+1	И	и	CCONJ	CC	_	6	cc	_	_
+2	конечно	конечно	ADV	PARENTH	Degree=Pos	6	parataxis	_	_
+3	же	же	PART	UH	_	2	advmod	_	SpaceAfter=No
+4	,	,	PUNCT	,	_	2	punct	_	_
+5	еще	еще	ADV	RB	Degree=Pos	6	advmod	_	_
+6	есть	быть	AUX	VBC	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+7	Боб	Боб	PROPN	NNP	Animacy=Anim|Case=Nom|Gender=Masc|Number=Sing	6	nsubj	_	_
+8	—	—	PUNCT	-	_	10	punct	_	_
+9	постоянный	постоянный	ADJ	JJ	Case=Nom|Degree=Pos|Gender=Masc|Number=Sing	10	amod	_	_
+10	источник	источник	NOUN	NN	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	6	appos	_	_
+11	развлечений	развлечение	NOUN	NN	Animacy=Inan|Case=Gen|Gender=Neut|Number=Plur	10	nmod	_	SpaceAfter=No
+12	.	.	PUNCT	.	_	6	punct	_	_
+
+# sent_id = w01079077
+# parallel_id = pud/w01079077
+# text = Испания выслала населяющих ее сефардов в 1492 году; многие из испанских евреев переехали из Испании в Португалию, но в конце концов подвергались преследованию и там.
+# english_text = Spain had expelled its Sephardic population in 1492; many of these Spanish Jews left Spain for Portugal but eventually were targeted there as well.
+1	Испания	Испания	PROPN	NNP	Animacy=Inan|Case=Nom|Gender=Fem|Number=Sing	2	nsubj	_	_
+2	выслала	выслать	VERB	VBC	Aspect=Perf|Gender=Fem|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	_
+3	населяющих	населять	VERB	VBNL	Animacy=Anim|Aspect=Imp|Case=Acc|Number=Plur|Tense=Pres|VerbForm=Part|Voice=Act	5	acl	_	_
+4	ее	она	PRON	PRP	Case=Acc|Gender=Fem|Number=Sing|Person=3	3	obj	_	_
+5	сефардов	сефард	NOUN	NN	Animacy=Anim|Case=Acc|Gender=Masc|Number=Plur	2	obj	_	_
+6	в	в	ADP	IN	_	8	case	_	_
+7	1492	1492	ADJ	ORD	_	8	amod	_	_
+8	году	год	NOUN	NN	Animacy=Inan|Case=Loc|Gender=Masc|Number=Sing	2	obl	_	SpaceAfter=No
+9	;	;	PUNCT	:	_	2	punct	_	_
+10	многие	многие	NOUN	NN	Animacy=Anim|Case=Nom|Gender=Masc|Number=Plur	14	nsubj	_	_
+11	из	из	ADP	IN	_	13	case	_	_
+12	испанских	испанский	ADJ	JJ	Case=Gen|Degree=Pos|Number=Plur	13	amod	_	_
+13	евреев	еврей	NOUN	NN	Animacy=Anim|Case=Gen|Gender=Masc|Number=Plur	10	nmod	_	_
+14	переехали	переехать	VERB	VBC	Aspect=Perf|Mood=Ind|Number=Plur|Tense=Past|VerbForm=Fin|Voice=Act	2	parataxis	_	_
+15	из	из	ADP	IN	_	16	case	_	_
+16	Испании	Испания	PROPN	NNP	Animacy=Inan|Case=Gen|Gender=Fem|Number=Sing	14	obl	_	_
+17	в	в	ADP	IN	_	18	case	_	_
+18	Португалию	Португалия	PROPN	NNP	Animacy=Inan|Case=Acc|Gender=Fem|Number=Sing	14	obl	_	SpaceAfter=No
+19	,	,	PUNCT	,	_	24	punct	_	_
+20	но	но	CCONJ	CC	_	24	cc	_	_
+21	в	в	ADP	IN	ExtPos=ADV	24	advmod	_	_
+22	конце	конец	NOUN	NN	Animacy=Inan|Case=Loc|Gender=Masc|Number=Sing	21	fixed	_	_
+23	концов	конец	NOUN	NN	Animacy=Inan|Case=Gen|Gender=Masc|Number=Plur	21	fixed	_	_
+24	подвергались	подвергаться	VERB	VBC	Aspect=Imp|Mood=Ind|Number=Plur|Tense=Past|VerbForm=Fin|Voice=Mid	14	conj	_	_
+25	преследованию	преследование	NOUN	NN	Animacy=Inan|Case=Dat|Gender=Neut|Number=Sing	24	iobj	_	_
+26	и	и	PART	UH	_	27	advmod	_	_
+27	там	там	ADV	RB	Degree=Pos	24	advmod	_	SpaceAfter=No
+28	.	.	PUNCT	.	_	2	punct	_	_
+
+# newdoc id = n01004
+# sent_id = n01004009
+# parallel_id = pud/n01004009
+# text = Вместо того чтобы изучать научный метод абстрактно, студенты постигают его суть, применяя его на практике.
+# english_text = Rather than teaching the scientific method as a separate unit, for example, students learn science content by applying it.
+1	Вместо	вместо	ADP	IN	_	2	case	_	_
+2	того	то	PRON	DT	Case=Gen|Gender=Neut|Number=Sing	10	obl	_	_
+3	чтобы	чтобы	SCONJ	IN	_	4	mark	_	_
+4	изучать	изучать	VERB	VB	Aspect=Imp|VerbForm=Inf|Voice=Act	2	advcl	_	_
+5	научный	научный	ADJ	JJ	Animacy=Inan|Case=Acc|Degree=Pos|Gender=Masc|Number=Sing	6	amod	_	_
+6	метод	метод	NOUN	NN	Animacy=Inan|Case=Acc|Gender=Masc|Number=Sing	4	obj	_	_
+7	абстрактно	абстрактно	ADV	RB	Degree=Pos	4	advmod	_	SpaceAfter=No
+8	,	,	PUNCT	,	_	4	punct	_	_
+9	студенты	студент	NOUN	NN	Animacy=Anim|Case=Nom|Gender=Masc|Number=Plur	10	nsubj	_	_
+10	постигают	постигать	VERB	VBC	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+11	его	он	DET	PRP$	_	12	det	_	_
+12	суть	суть	NOUN	NN	Animacy=Inan|Case=Acc|Gender=Fem|Number=Sing	10	obj	_	SpaceAfter=No
+13	,	,	PUNCT	,	_	14	punct	_	_
+14	применяя	применять	VERB	VBG	Aspect=Imp|Tense=Pres|VerbForm=Conv|Voice=Act	10	advcl	_	_
+15	его	он	PRON	PRP	Case=Acc|Gender=Masc|Number=Sing|Person=3	14	obj	_	_
+16	на	на	ADP	IN	_	17	case	_	_
+17	практике	практика	NOUN	NN	Animacy=Inan|Case=Loc|Gender=Fem|Number=Sing	14	obl	_	SpaceAfter=No
+18	.	.	PUNCT	.	_	10	punct	_	_
+
+# sent_id = n01038025
+# parallel_id = pud/n01038025
+# text = Он может также подождать до конца своего первого срока, чтобы использовать положение Парижского соглашения для выхода из договора.
+# english_text = He could also wait until the end of his first term to use a provision in the Paris agreement to pull out of the pact.
+1	Он	он	PRON	PRP	Case=Nom|Gender=Masc|Number=Sing|Person=3	2	nsubj	_	_
+2	может	мочь	VERB	VBC	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+3	также	также	ADV	RB	Degree=Pos	4	advmod	_	_
+4	подождать	подождать	VERB	VB	Aspect=Perf|VerbForm=Inf|Voice=Act	2	xcomp	_	_
+5	до	до	ADP	IN	_	6	case	_	_
+6	конца	конец	NOUN	NN	Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing	4	obl	_	_
+7	своего	свой	DET	PRP$	Case=Gen|Gender=Masc|Number=Sing	9	det	_	_
+8	первого	первый	ADJ	JJ	Case=Gen|Degree=Pos|Gender=Masc|Number=Sing	9	amod	_	_
+9	срока	срок	NOUN	NN	Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing	6	nmod	_	SpaceAfter=No
+10	,	,	PUNCT	,	_	12	punct	_	_
+11	чтобы	чтобы	SCONJ	IN	_	12	mark	_	_
+12	использовать	использовать	VERB	VB	Aspect=Imp|VerbForm=Inf|Voice=Act	4	advcl	_	_
+13	положение	положение	NOUN	NN	Animacy=Inan|Case=Acc|Gender=Neut|Number=Sing	12	obj	_	_
+14	Парижского	Парижский	ADJ	JJ	Case=Gen|Degree=Pos|Gender=Neut|Number=Sing	15	amod	_	Proper=True
+15	соглашения	соглашение	NOUN	NN	Animacy=Inan|Case=Gen|Gender=Neut|Number=Sing	13	nmod	_	_
+16	для	для	ADP	IN	_	17	case	_	_
+17	выхода	выход	NOUN	NN	Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing	12	obl	_	_
+18	из	из	ADP	IN	_	19	case	_	_
+19	договора	договор	NOUN	NN	Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing	17	nmod	_	SpaceAfter=No
+20	.	.	PUNCT	.	_	2	punct	_	_
+
+# sent_id = w01050069
+# parallel_id = pud/w01050069
+# text = Юань Шикай, президент Китайской Республики, считал, что новая республика станет преемницей Цин.
+# english_text = Yuan Shikai, the President of the Republic of China, considered the new republic to be the successor of the Qing.
+1	Юань	Юань	PROPN	NNP	Animacy=Anim|Case=Nom|Gender=Masc|Number=Sing	8	nsubj	_	_
+2	Шикай	Шикай	PROPN	NNP	Animacy=Anim|Case=Nom|Gender=Masc|Number=Sing	1	flat:name	_	SpaceAfter=No
+3	,	,	PUNCT	,	_	4	punct	_	_
+4	президент	президент	NOUN	NN	Animacy=Anim|Case=Nom|Gender=Masc|Number=Sing	1	appos	_	_
+5	Китайской	китайский	ADJ	JJ	Case=Gen|Degree=Pos|Gender=Fem|Number=Sing	6	amod	_	Proper=True
+6	Республики	республика	NOUN	NN	Animacy=Inan|Case=Gen|Gender=Fem|Number=Sing	4	nmod	_	SpaceAfter=No
+7	,	,	PUNCT	,	_	4	punct	_	_
+8	считал	считать	VERB	VBC	Aspect=Imp|Gender=Masc|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	SpaceAfter=No
+9	,	,	PUNCT	,	_	13	punct	_	_
+10	что	что	SCONJ	IN	_	13	mark	_	_
+11	новая	новый	ADJ	JJ	Case=Nom|Degree=Pos|Gender=Fem|Number=Sing	12	amod	_	_
+12	республика	республика	NOUN	NN	Animacy=Inan|Case=Nom|Gender=Fem|Number=Sing	13	nsubj	_	_
+13	станет	стать	VERB	VBC	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Fin|Voice=Mid	8	ccomp	_	_
+14	преемницей	преемница	NOUN	NN	Animacy=Anim|Case=Ins|Gender=Fem|Number=Sing	13	xcomp	_	_
+15	Цин	Цин	PROPN	NNP	Animacy=Inan|Case=Gen|Gender=Fem|Number=Sing	14	nmod	_	SpaceAfter=No
+16	.	.	PUNCT	.	_	8	punct	_	_
+
+# newdoc id = w03001
+# sent_id = w03001037
+# parallel_id = pud/w03001037
+# text = В районах Вигёр и Ла-Конт находится большая часть муниципального жилья города, население там в основном состоит из иммигрантов и лиц иммигрантского происхождения.
+# english_text = The Viguier and La Conte districts contain the majority of the city's social housing, where the population is mainly made up of immigrants or those of immigrant origin.
+1	В	в	ADP	IN	_	2	case	_	_
+2	районах	район	NOUN	NN	Animacy=Inan|Case=Loc|Gender=Masc|Number=Plur	6	obl	_	_
+3	Вигёр	Вигер	PROPN	NNP	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	2	nmod	_	_
+4	и	и	CCONJ	CC	_	5	cc	_	_
+5	Ла-Конт	Ла-Конт	PROPN	NNP	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	3	conj	_	Proper=True
+6	находится	находиться	VERB	VBC	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Mid	0	root	_	_
+7	большая	больший	ADJ	JJ	Case=Nom|Degree=Pos|Gender=Fem|Number=Sing	8	amod	_	_
+8	часть	часть	NOUN	NN	Animacy=Inan|Case=Nom|Gender=Fem|Number=Sing	6	nsubj	_	_
+9	муниципального	муниципальный	ADJ	JJ	Case=Gen|Degree=Pos|Gender=Neut|Number=Sing	10	amod	_	_
+10	жилья	жилье	NOUN	NN	Animacy=Inan|Case=Gen|Gender=Neut|Number=Sing	8	nmod	_	_
+11	города	город	NOUN	NN	Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing	10	nmod	_	SpaceAfter=No
+12	,	,	PUNCT	,	_	17	punct	_	_
+13	население	население	NOUN	NN	Animacy=Inan|Case=Nom|Gender=Neut|Number=Sing	17	nsubj	_	_
+14	там	там	ADV	RB	Degree=Pos	17	advmod	_	_
+15	в	в	ADP	IN	_	16	case	_	_
+16	основном	основное	NOUN	NN	Animacy=Inan|Case=Loc|Gender=Neut|Number=Sing	17	obl	_	_
+17	состоит	состоять	VERB	VBC	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	6	conj	_	_
+18	из	из	ADP	IN	_	19	case	_	_
+19	иммигрантов	иммигрант	NOUN	NN	Animacy=Anim|Case=Gen|Gender=Masc|Number=Plur	17	obl	_	_
+20	и	и	CCONJ	CC	_	21	cc	_	_
+21	лиц	лицо	NOUN	NN	Animacy=Anim|Case=Gen|Gender=Neut|Number=Plur	19	conj	_	_
+22	иммигрантского	иммигрантский	ADJ	JJ	Case=Gen|Degree=Pos|Gender=Neut|Number=Sing	23	amod	_	_
+23	происхождения	происхождение	NOUN	NN	Animacy=Inan|Case=Gen|Gender=Neut|Number=Sing	21	nmod	_	SpaceAfter=No
+24	.	.	PUNCT	.	_	6	punct	_	_
+
+# sent_id = n03009011
+# parallel_id = pud/n03009011
+# text = Французский совет по вопросам цифровых технологий, который консультирует по вопросам законодательства в области цифровых технологий, также мог его изучить.
+# english_text = The French Digital Council, which advises on bills in line with questions of digital technology, could also scrutinise it.
+1	Французский	французский	ADJ	JJ	Case=Nom|Degree=Pos|Gender=Masc|Number=Sing	2	amod	_	_
+2	совет	совет	NOUN	NN	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	19	nsubj	_	_
+3	по	по	ADP	IN	_	4	case	_	_
+4	вопросам	вопрос	NOUN	NN	Animacy=Inan|Case=Dat|Gender=Masc|Number=Plur	2	nmod	_	_
+5	цифровых	цифровой	ADJ	JJ	Case=Gen|Degree=Pos|Number=Plur	6	amod	_	_
+6	технологий	технология	NOUN	NN	Animacy=Inan|Case=Gen|Gender=Fem|Number=Plur	4	nmod	_	SpaceAfter=No
+7	,	,	PUNCT	,	_	9	punct	_	_
+8	который	который	PRON	WDT	Case=Nom|Number=Sing	9	nsubj	_	_
+9	консультирует	консультировать	VERB	VBC	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	2	acl:relcl	_	_
+10	по	по	ADP	IN	_	11	case	_	_
+11	вопросам	вопрос	NOUN	NN	Animacy=Inan|Case=Dat|Gender=Masc|Number=Plur	9	obl	_	_
+12	законодательства	законодательство	NOUN	NN	Animacy=Inan|Case=Gen|Gender=Neut|Number=Sing	11	nmod	_	_
+13	в	в	ADP	IN	_	14	case	_	_
+14	области	область	NOUN	NN	Animacy=Inan|Case=Loc|Gender=Fem|Number=Sing	12	nmod	_	_
+15	цифровых	цифровой	ADJ	JJ	Case=Gen|Degree=Pos|Number=Plur	16	amod	_	_
+16	технологий	технология	NOUN	NN	Animacy=Inan|Case=Gen|Gender=Fem|Number=Plur	14	nmod	_	SpaceAfter=No
+17	,	,	PUNCT	,	_	9	punct	_	_
+18	также	также	ADV	RB	Degree=Pos	19	advmod	_	_
+19	мог	мочь	VERB	VBC	Aspect=Imp|Gender=Masc|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	_
+20	его	он	PRON	PRP	Case=Acc|Gender=Masc|Number=Sing|Person=3	21	obj	_	_
+21	изучить	изучить	VERB	VB	Aspect=Perf|VerbForm=Inf|Voice=Act	19	xcomp	_	SpaceAfter=No
+22	.	.	PUNCT	.	_	19	punct	_	_
+
+# newdoc id = n01121
+# sent_id = n01121032
+# parallel_id = pud/n01121032
+# text = Когда Милликан умер, мы предположили, что это был последний раз, когда мы видим глючного и дерганого Оди.
+# english_text = When Millican died, we assumed that was the last we’d see of glitchy, twitchy Odi too.
+1	Когда	когда	ADV	WRB	Degree=Pos	3	mark	_	_
+2	Милликан	Милликан	PROPN	NNP	Animacy=Anim|Case=Nom|Gender=Masc|Number=Sing	3	nsubj	_	_
+3	умер	умереть	VERB	VBC	Aspect=Perf|Gender=Masc|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	6	advcl	_	SpaceAfter=No
+4	,	,	PUNCT	,	_	3	punct	_	_
+5	мы	мы	PRON	PRP	Case=Nom|Number=Plur|Person=1	6	nsubj	_	_
+6	предположили	предположить	VERB	VBC	Aspect=Perf|Mood=Ind|Number=Plur|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	SpaceAfter=No
+7	,	,	PUNCT	,	_	12	punct	_	_
+8	что	что	SCONJ	IN	_	12	mark	_	_
+9	это	это	PRON	DT	Case=Nom|Gender=Neut|Number=Sing	12	nsubj	_	_
+10	был	быть	AUX	VBC	Aspect=Imp|Gender=Masc|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	12	cop	_	_
+11	последний	последний	ADJ	JJ	Case=Nom|Degree=Pos|Gender=Masc|Number=Sing	12	amod	_	_
+12	раз	раз	NOUN	NN	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	6	ccomp	_	SpaceAfter=No
+13	,	,	PUNCT	,	_	16	punct	_	_
+14	когда	когда	SCONJ	IN	_	16	mark	_	_
+15	мы	мы	PRON	PRP	Case=Nom|Number=Plur|Person=1	16	nsubj	_	_
+16	видим	видеть	VERB	VBC	Aspect=Imp|Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	12	advcl	_	_
+17	глючного	глючный	ADJ	JJ	Animacy=Anim|Case=Acc|Degree=Pos|Gender=Masc|Number=Sing	20	amod	_	_
+18	и	и	CCONJ	CC	_	19	cc	_	_
+19	дерганого	дерганый	ADJ	JJ	Animacy=Anim|Case=Acc|Degree=Pos|Gender=Masc|Number=Sing	17	conj	_	_
+20	Оди	Оди	PROPN	NNP	Animacy=Anim|Case=Acc|Gender=Masc|Number=Sing	16	obj	_	SpaceAfter=No
+21	.	.	PUNCT	.	_	6	punct	_	_
+
+# newdoc id = n01066
+# sent_id = n01066045
+# parallel_id = pud/n01066045
+# text = В 2010 г. фонд выпустил типографское издание «Zettel’s Traum» и этим устранил барьер для тех, кого останавливала книга, представленная в виде фотокопии машинописных страниц.
+# english_text = In 2010, the foundation released a typeset edition of “Zettel’s Traum,” removing the bar to entry for those who balked at the draft-like feel of the photo-offset.
+1	В	в	ADP	IN	_	3	case	_	_
+2	2010	2010	ADJ	ORD	_	3	amod	_	_
+3	г.	год	NOUN	NN	Animacy=Inan|Case=Loc|Gender=Masc|Number=Sing	5	obl	_	_
+4	фонд	фонд	NOUN	NN	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	5	nsubj	_	_
+5	выпустил	выпустить	VERB	VBC	Aspect=Perf|Gender=Masc|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	_
+6	типографское	типографский	ADJ	JJ	Case=Acc|Degree=Pos|Gender=Neut|Number=Sing	7	amod	_	_
+7	издание	издание	NOUN	NN	Animacy=Inan|Case=Acc|Gender=Neut|Number=Sing	5	obj	_	_
+8	«	«	PUNCT	``	_	9	punct	_	SpaceAfter=No
+9	Zettel’s	Zettel’s	PROPN	NNP	Foreign=Yes	7	flat	_	_
+10	Traum	Traum	PROPN	NNP	Foreign=Yes	9	flat:foreign	_	SpaceAfter=No
+11	»	»	PUNCT	'	_	9	punct	_	_
+12	и	и	CCONJ	CC	_	14	cc	_	_
+13	этим	это	PRON	DT	Case=Ins|Gender=Neut|Number=Sing	14	obl	_	_
+14	устранил	устранить	VERB	VBC	Aspect=Perf|Gender=Masc|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	5	conj	_	_
+15	барьер	барьер	NOUN	NN	Animacy=Inan|Case=Acc|Gender=Masc|Number=Sing	14	obj	_	_
+16	для	для	ADP	IN	_	17	case	_	_
+17	тех	тот	DET	DT	Case=Gen|Number=Plur	14	obl	_	SpaceAfter=No
+18	,	,	PUNCT	,	_	20	punct	_	_
+19	кого	кто	PRON	WP	Case=Acc	20	obj	_	_
+20	останавливала	останавливать	VERB	VBC	Aspect=Imp|Gender=Fem|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	17	acl:relcl	_	_
+21	книга	книга	NOUN	NN	Animacy=Inan|Case=Nom|Gender=Fem|Number=Sing	20	nsubj	_	SpaceAfter=No
+22	,	,	PUNCT	,	_	23	punct	_	_
+23	представленная	представить	VERB	VBNL	Aspect=Perf|Case=Nom|Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part|Voice=Pass	21	acl	_	_
+24	в	в	ADP	IN	_	26	case	_	_
+25	виде	виде	NOUN	NN	Animacy=Inan|Case=Loc|Gender=Masc|Number=Sing	24	fixed	_	_
+26	фотокопии	фотокопия	NOUN	NN	Animacy=Inan|Case=Gen|Gender=Fem|Number=Sing	23	obl	_	_
+27	машинописных	машинописный	ADJ	JJ	Case=Gen|Degree=Pos|Number=Plur	28	amod	_	_
+28	страниц	страница	NOUN	NN	Animacy=Inan|Case=Gen|Gender=Fem|Number=Plur	26	nmod	_	SpaceAfter=No
+29	.	.	PUNCT	.	_	5	punct	_	_
+
+# newdoc id = w01027
+# sent_id = w01027007
+# parallel_id = pud/w01027007
+# text = Климат настолько сухой, что эти равнины иногда считают частью Сахары.
+# english_text = The climate is so dry that these plains are sometimes thought of as part of the Sahara.
+1	Климат	климат	NOUN	NN	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	3	nsubj	_	_
+2	настолько	настолько	ADV	RB	Degree=Pos	3	advmod	_	_
+3	сухой	сухой	ADJ	JJ	Case=Nom|Degree=Pos|Gender=Masc|Number=Sing	0	root	_	SpaceAfter=No
+4	,	,	PUNCT	,	_	9	punct	_	_
+5	что	что	SCONJ	IN	_	9	mark	_	_
+6	эти	этот	DET	DT	Animacy=Inan|Case=Acc|Number=Plur	7	det	_	_
+7	равнины	равнина	NOUN	NN	Animacy=Inan|Case=Acc|Gender=Fem|Number=Plur	9	obj	_	_
+8	иногда	иногда	ADV	RB	Degree=Pos	9	advmod	_	_
+9	считают	считать	VERB	VBC	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	advcl	_	_
+10	частью	часть	NOUN	NN	Animacy=Inan|Case=Ins|Gender=Fem|Number=Sing	9	xcomp	_	_
+11	Сахары	Сахара	PROPN	NNP	Animacy=Inan|Case=Gen|Gender=Fem|Number=Sing	10	nmod	_	SpaceAfter=No
+12	.	.	PUNCT	.	_	3	punct	_	_
+
+# sent_id = n01052006
+# parallel_id = pud/n01052006
+# text = Он описывал ее как «удивительную», а также «любящую и чудесную» женщину, оставившую своими рассказами след в литературном мире.
+# english_text = He described her as a "remarkable" and "loving and wonderful" woman who left her mark in the literary world with her stories.
+1	Он	он	PRON	PRP	Case=Nom|Gender=Masc|Number=Sing|Person=3	2	nsubj	_	_
+2	описывал	описывать	VERB	VBC	Aspect=Imp|Gender=Masc|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	_
+3	ее	она	PRON	PRP	Case=Acc|Gender=Fem|Number=Sing|Person=3	2	obj	_	_
+4	как	как	SCONJ	IN	_	16	case	_	_
+5	«	«	PUNCT	``	_	6	punct	_	SpaceAfter=No
+6	удивительную	удивительный	ADJ	JJ	Case=Acc|Degree=Pos|Gender=Fem|Number=Sing	16	amod	_	SpaceAfter=No
+7	»	»	PUNCT	'	_	6	punct	_	SpaceAfter=No
+8	,	,	PUNCT	,	_	12	punct	_	_
+9	а	а	CCONJ	CC	_	12	cc	_	_
+10	также	также	ADV	RB	Degree=Pos	9	fixed	_	_
+11	«	«	PUNCT	``	_	12	punct	_	SpaceAfter=No
+12	любящую	любить	VERB	VBNL	Aspect=Imp|Case=Acc|Gender=Fem|Number=Sing|Tense=Pres|VerbForm=Part|Voice=Act	6	conj	_	_
+13	и	и	CCONJ	CC	_	14	cc	_	_
+14	чудесную	чудесный	ADJ	JJ	Case=Acc|Degree=Pos|Gender=Fem|Number=Sing	12	conj	_	SpaceAfter=No
+15	»	»	PUNCT	'	_	12	punct	_	_
+16	женщину	женщина	NOUN	NN	Animacy=Anim|Case=Acc|Gender=Fem|Number=Sing	2	obl	_	SpaceAfter=No
+17	,	,	PUNCT	,	_	18	punct	_	_
+18	оставившую	оставить	VERB	VBNL	Aspect=Imp|Case=Acc|Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	16	acl	_	_
+19	своими	свой	DET	PRP$	Case=Ins|Number=Plur	20	det	_	_
+20	рассказами	рассказ	NOUN	NN	Animacy=Inan|Case=Ins|Gender=Masc|Number=Plur	18	obl	_	_
+21	след	след	NOUN	NN	Animacy=Inan|Case=Acc|Gender=Masc|Number=Sing	18	obj	_	_
+22	в	в	ADP	IN	_	24	case	_	_
+23	литературном	литературный	ADJ	JJ	Case=Loc|Degree=Pos|Gender=Masc|Number=Sing	24	amod	_	_
+24	мире	мир	NOUN	NN	Animacy=Inan|Case=Loc|Gender=Masc|Number=Sing	18	obl	_	SpaceAfter=No
+25	.	.	PUNCT	.	_	2	punct	_	_
+
+# sent_id = n04010016
+# parallel_id = pud/n04010016
+# text = Все больше и больше технологических компаний принимают ключевые решения на Уолл-стрит, и еще больше — в Силиконовой Долине.
+# english_text = More and more tech companies are calling the shots more than ever before on Wall Street, even more than in Silicon Valley.
+1	Все	все	ADV	RB	Degree=Pos	2	advmod	_	_
+2	больше	много	NUM	RBR	_	6	nummod	_	_
+3	и	и	CCONJ	CC	_	4	cc	_	_
+4	больше	много	NUM	RBR	_	2	conj	_	_
+5	технологических	технологический	ADJ	JJ	Case=Gen|Degree=Pos|Number=Plur	6	amod	_	_
+6	компаний	компания	NOUN	NN	Animacy=Inan|Case=Gen|Gender=Fem|Number=Plur	7	nsubj	_	_
+7	принимают	принимать	VERB	VBC	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+8	ключевые	ключевой	ADJ	JJ	Animacy=Inan|Case=Acc|Degree=Pos|Number=Plur	9	amod	_	_
+9	решения	решение	NOUN	NN	Animacy=Inan|Case=Acc|Gender=Neut|Number=Plur	7	obj	_	_
+10	на	на	ADP	IN	_	11	case	_	_
+11	Уолл-стрит	уолл-стрит	PROPN	NNP	Animacy=Inan|Case=Loc|Gender=Masc|Number=Sing	7	obl	_	Proper=True|SpaceAfter=No
+12	,	,	PUNCT	,	_	15	punct	_	_
+13	и	и	CCONJ	CC	_	15	cc	_	_
+14	еще	еще	ADV	RB	Degree=Pos	15	advmod	_	_
+15	больше	много	NUM	RBR	_	7	conj	_	orig_deprel=nummod
+16	—	—	PUNCT	-	_	19	punct	_	_
+17	в	в	ADP	IN	_	19	case	_	orig_deprel=obl
+18	Силиконовой	силиконовый	ADJ	JJ	Case=Loc|Degree=Pos|Gender=Fem|Number=Sing	19	amod	_	Proper=True
+19	Долине	долина	NOUN	NN	Animacy=Inan|Case=Loc|Gender=Fem|Number=Sing	15	orphan	_	orig_deprel=obl|SpaceAfter=No
+20	.	.	PUNCT	.	_	7	punct	_	_
+
+# sent_id = w02019085
+# parallel_id = pud/w02019085
+# text = В 1977 году он был награжден Американской медалью дружбы за выражаемую им в материалах дружественную позицию в отношении США.
+# english_text = In the following year, 1977, he received the distinction of the American Friendship Medal for the friendly position of his press toward the USA.
+1	В	в	ADP	IN	_	3	case	_	_
+2	1977	1977	ADJ	ORD	_	3	amod	_	_
+3	году	год	NOUN	NN	Animacy=Inan|Case=Loc|Gender=Masc|Number=Sing	6	obl	_	_
+4	он	он	PRON	PRP	Case=Nom|Gender=Masc|Number=Sing|Person=3	6	nsubj:pass	_	_
+5	был	быть	AUX	VBC	Aspect=Imp|Gender=Masc|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	6	aux:pass	_	_
+6	награжден	наградить	VERB	VBNH	Aspect=Perf|Gender=Masc|Number=Sing|Tense=Past|Variant=Short|VerbForm=Part|Voice=Pass	0	root	_	_
+7	Американской	американский	ADJ	JJ	Case=Ins|Degree=Pos|Gender=Fem|Number=Sing	8	amod	_	_
+8	медалью	медаль	NOUN	NN	Animacy=Inan|Case=Ins|Gender=Fem|Number=Sing	6	obj	_	_
+9	дружбы	дружба	NOUN	NN	Animacy=Inan|Case=Gen|Gender=Fem|Number=Sing	8	nmod	_	_
+10	за	за	ADP	IN	_	16	case	_	_
+11	выражаемую	выражать	VERB	VBNL	Aspect=Imp|Case=Acc|Gender=Fem|Number=Sing|Tense=Pres|VerbForm=Part|Voice=Pass	16	acl	_	_
+12	им	он	PRON	PRP	Case=Ins|Gender=Masc|Number=Sing|Person=3	11	iobj	_	_
+13	в	в	ADP	IN	_	14	case	_	_
+14	материалах	материал	NOUN	NN	Animacy=Inan|Case=Loc|Gender=Masc|Number=Plur	11	obl	_	_
+15	дружественную	дружественный	ADJ	JJ	Case=Acc|Degree=Pos|Gender=Fem|Number=Sing	16	amod	_	_
+16	позицию	позиция	NOUN	NN	Animacy=Inan|Case=Acc|Gender=Fem|Number=Sing	6	obl	_	_
+17	в	в	ADP	IN	_	19	case	_	_
+18	отношении	отношение	NOUN	NN	Animacy=Inan|Case=Loc|Gender=Neut|Number=Sing	17	fixed	_	_
+19	США	США	PROPN	NNP	Abbr=Yes|Animacy=Inan|Case=Gen|Gender=Masc|Number=Plur	16	nmod	_	SpaceAfter=No
+20	.	.	PUNCT	.	_	6	punct	_	_
+
+# sent_id = w02007074
+# parallel_id = pud/w02007074
+# text = Османская и Российская империи не имели права держать свои военные корабли в Черном море.
+# english_text = The Ottoman Empire and Russia were denied permission to keep their war fleet in the Black Sea.
+1	Османская	османский	ADJ	JJ	Case=Nom|Degree=Pos|Gender=Fem|Number=Sing	4	amod	_	_
+2	и	и	CCONJ	CC	_	3	cc	_	_
+3	Российская	российский	ADJ	JJ	Case=Nom|Degree=Pos|Gender=Fem|Number=Sing	1	conj	_	Proper=True
+4	империи	империя	NOUN	NN	Animacy=Inan|Case=Nom|Gender=Fem|Number=Plur	6	nsubj	_	_
+5	не	не	PART	NEG	Polarity=Neg	6	advmod	_	_
+6	имели	иметь	VERB	VBC	Aspect=Imp|Mood=Ind|Number=Plur|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	_
+7	права	право	NOUN	NN	Animacy=Inan|Case=Gen|Gender=Neut|Number=Sing	6	obj	_	_
+8	держать	держать	VERB	VB	Aspect=Imp|VerbForm=Inf|Voice=Act	7	xcomp	_	_
+9	свои	свой	DET	PRP$	Animacy=Inan|Case=Acc|Number=Plur	11	det	_	_
+10	военные	военный	ADJ	JJ	Animacy=Inan|Case=Acc|Degree=Pos|Number=Plur	11	amod	_	_
+11	корабли	корабль	NOUN	NN	Animacy=Inan|Case=Acc|Gender=Masc|Number=Plur	8	obj	_	_
+12	в	в	ADP	IN	_	14	case	_	_
+13	Черном	черный	ADJ	JJ	Case=Loc|Degree=Pos|Gender=Neut|Number=Sing	14	amod	_	Proper=True
+14	море	море	NOUN	NN	Animacy=Inan|Case=Loc|Gender=Neut|Number=Sing	8	obl	_	SpaceAfter=No
+15	.	.	PUNCT	.	_	6	punct	_	_
+
+# sent_id = w04002048
+# parallel_id = pud/w04002048
+# text = В 1928 году в северо-восточной части парка, рядом с ипподромом, было построено поле для гольфа площадью 90 гектаров.
+# english_text = In 1928, a 90-hectare golf course was built in the north-eastern part of the park, next to the racetrack.
+1	В	в	ADP	IN	_	3	case	_	_
+2	1928	1928	ADJ	ORD	_	3	amod	_	_
+3	году	год	NOUN	NN	Animacy=Inan|Case=Loc|Gender=Masc|Number=Sing	14	obl	_	_
+4	в	в	ADP	IN	_	6	case	_	_
+5	северо-восточной	северо-восточный	ADJ	JJ	Case=Loc|Degree=Pos|Gender=Fem|Number=Sing	6	amod	_	_
+6	части	часть	NOUN	NN	Animacy=Inan|Case=Loc|Gender=Fem|Number=Sing	14	obl	_	_
+7	парка	парк	NOUN	NN	Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing	6	nmod	_	SpaceAfter=No
+8	,	,	PUNCT	,	_	9	punct	_	_
+9	рядом	рядом	ADV	RB	Degree=Pos	6	appos	_	_
+10	с	с	ADP	IN	_	11	case	_	_
+11	ипподромом	ипподром	NOUN	NN	Animacy=Inan|Case=Ins|Gender=Masc|Number=Sing	9	obl	_	SpaceAfter=No
+12	,	,	PUNCT	,	_	9	punct	_	_
+13	было	быть	AUX	VBC	Aspect=Imp|Gender=Neut|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	14	aux:pass	_	_
+14	построено	построить	VERB	VBNH	Aspect=Perf|Gender=Neut|Number=Sing|Tense=Past|Variant=Short|VerbForm=Part|Voice=Pass	0	root	_	_
+15	поле	поле	NOUN	NN	Animacy=Inan|Case=Nom|Gender=Neut|Number=Sing	14	nsubj:pass	_	_
+16	для	для	ADP	IN	_	17	case	_	_
+17	гольфа	гольф	NOUN	NN	Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing	15	nmod	_	_
+18	площадью	площадь	NOUN	NN	Animacy=Inan|Case=Ins|Gender=Fem|Number=Sing	17	nmod	_	_
+19	90	90	NUM	CD	_	20	nummod	_	_
+20	гектаров	гектар	NOUN	NN	Animacy=Inan|Case=Gen|Gender=Masc|Number=Plur	18	nmod	_	SpaceAfter=No
+21	.	.	PUNCT	.	_	14	punct	_	_
+
+# sent_id = n01046036
+# parallel_id = pud/n01046036
+# text = «Это удивительно», — сообщила в прошлом месяце Линдсей Гей, клиент SaskTel, пользующаяся неограниченным трафиком.
+# english_text = "It is amazing," reported SaskTel unlimited data customer Lindsay Gay last month.
+1	«	«	PUNCT	``	_	3	punct	_	SpaceAfter=No
+2	Это	это	PRON	DT	Case=Nom|Gender=Neut|Number=Sing	3	nsubj	_	_
+3	удивительно	удивительный	ADJ	PRED	Degree=Pos|Gender=Neut|Number=Sing|Variant=Short	0	root	_	SpaceAfter=No
+4	»	»	PUNCT	'	_	3	punct	_	SpaceAfter=No
+5	,	,	PUNCT	,	_	7	punct	_	_
+6	—	—	PUNCT	-	_	7	punct	_	_
+7	сообщила	сообщить	VERB	VBC	Aspect=Perf|Gender=Fem|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	3	parataxis	_	_
+8	в	в	ADP	IN	_	10	case	_	_
+9	прошлом	прошлый	ADJ	JJ	Case=Loc|Degree=Pos|Gender=Masc|Number=Sing	10	amod	_	_
+10	месяце	месяц	NOUN	NN	Animacy=Inan|Case=Loc|Gender=Masc|Number=Sing	7	obl	_	_
+11	Линдсей	Линдсей	PROPN	NNP	Animacy=Anim|Case=Nom|Gender=Masc|Number=Sing	7	nsubj	_	_
+12	Гей	Гей	PROPN	NNP	Animacy=Anim|Case=Nom|Gender=Masc|Number=Sing	11	flat:name	_	SpaceAfter=No
+13	,	,	PUNCT	,	_	14	punct	_	_
+14	клиент	клиент	NOUN	NN	Animacy=Anim|Case=Nom|Gender=Masc|Number=Sing	11	appos	_	_
+15	SaskTel	SaskTel	PROPN	NNP	Foreign=Yes	14	nmod	_	SpaceAfter=No
+16	,	,	PUNCT	,	_	17	punct	_	_
+17	пользующаяся	пользоваться	VERB	VBNL	Aspect=Imp|Case=Nom|Gender=Fem|Number=Sing|Tense=Pres|VerbForm=Part|Voice=Mid	11	acl	_	_
+18	неограниченным	неограниченный	ADJ	JJ	Case=Ins|Degree=Pos|Gender=Masc|Number=Sing	19	amod	_	_
+19	трафиком	трафик	NOUN	NN	Animacy=Inan|Case=Ins|Gender=Masc|Number=Sing	17	iobj	_	SpaceAfter=No
+20	.	.	PUNCT	.	_	3	punct	_	_
+
+# newdoc id = n01041
+# sent_id = n01041006
+# parallel_id = pud/n01041006
+# text = «Это катастрофа для пациентов с болями», — сказал Майлис в интервью с CBC News в четверг.
+# english_text = "This is a disaster for pain patients," Mailis said in an interview Thursday with CBC News.
+1	«	«	PUNCT	``	_	3	punct	_	SpaceAfter=No
+2	Это	это	PRON	DT	Case=Nom|Gender=Neut|Number=Sing	3	nsubj	_	_
+3	катастрофа	катастрофа	NOUN	NN	Animacy=Inan|Case=Nom|Gender=Fem|Number=Sing	0	root	_	_
+4	для	для	ADP	IN	_	5	case	_	_
+5	пациентов	пациент	NOUN	NN	Animacy=Anim|Case=Gen|Gender=Masc|Number=Plur	3	nmod	_	_
+6	с	с	ADP	IN	_	7	case	_	_
+7	болями	боль	NOUN	NN	Animacy=Inan|Case=Ins|Gender=Fem|Number=Plur	5	nmod	_	SpaceAfter=No
+8	»	»	PUNCT	'	_	3	punct	_	SpaceAfter=No
+9	,	,	PUNCT	,	_	11	punct	_	_
+10	—	—	PUNCT	-	_	11	punct	_	_
+11	сказал	сказать	VERB	VBC	Aspect=Perf|Gender=Masc|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	3	parataxis	_	_
+12	Майлис	Майлис	PROPN	NNP	Animacy=Anim|Case=Nom|Gender=Masc|Number=Sing	11	nsubj	_	_
+13	в	в	ADP	IN	_	14	case	_	_
+14	интервью	интервью	NOUN	NN	Animacy=Inan|Case=Loc|Gender=Neut|Number=Sing	11	obl	_	_
+15	с	с	ADP	IN	_	16	case	_	_
+16	CBC	CBC	PROPN	NNP	Abbr=Yes|Foreign=Yes	14	nmod	_	_
+17	News	News	PROPN	NNP	Foreign=Yes	16	flat:foreign	_	_
+18	в	в	ADP	IN	_	19	case	_	_
+19	четверг	четверг	NOUN	NN	Animacy=Inan|Case=Acc|Gender=Masc|Number=Sing	11	obl	_	SpaceAfter=No
+20	.	.	PUNCT	.	_	3	punct	_	_
+
+# sent_id = w01142063
+# parallel_id = pud/w01142063
+# text = Рыцарь Ливет был освобожден, а его последователь брошен в Тауэр.
+# english_text = The knight Lyvet was released and his follower thrown into the Tower.
+1	Рыцарь	рыцарь	NOUN	NN	Animacy=Anim|Case=Nom|Gender=Masc|Number=Sing	4	nsubj:pass	_	_
+2	Ливет	Ливет	PROPN	NNP	Animacy=Anim|Case=Nom|Gender=Masc|Number=Sing	1	flat:name	_	_
+3	был	быть	AUX	VBC	Aspect=Imp|Gender=Masc|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	4	aux:pass	_	_
+4	освобожден	освободить	VERB	VBNH	Aspect=Perf|Gender=Masc|Number=Sing|Tense=Past|Variant=Short|VerbForm=Part|Voice=Pass	0	root	_	SpaceAfter=No
+5	,	,	PUNCT	,	_	9	punct	_	_
+6	а	а	CCONJ	CC	_	9	cc	_	_
+7	его	его	DET	PRP$	_	8	det	_	_
+8	последователь	последователь	NOUN	NN	Animacy=Anim|Case=Nom|Gender=Masc|Number=Sing	9	nsubj:pass	_	_
+9	брошен	бросить	VERB	VBNH	Aspect=Perf|Gender=Masc|Number=Sing|Tense=Past|Variant=Short|VerbForm=Part|Voice=Pass	4	conj	_	_
+10	в	в	ADP	IN	_	11	case	_	_
+11	Тауэр	Тауэр	PROPN	NNP	Animacy=Inan|Case=Acc|Gender=Masc|Number=Sing	9	obl	_	SpaceAfter=No
+12	.	.	PUNCT	.	_	4	punct	_	_
+
+# newdoc id = w01056
+# sent_id = w01056103
+# parallel_id = pud/w01056103
+# text = Он заложил основы для интеграции, где можно было бы применять экономические и судебные механизмы государства по всему Средиземноморью, как это было когда-то сделано от Лация и до Италии.
+# english_text = It set the basis for integration where the economic and judicial mechanisms of the state could be applied throughout the Mediterranean as was once done from Latium into all Italy.
+1	Он	он	PRON	PRP	Case=Nom|Gender=Masc|Number=Sing|Person=3	2	nsubj	_	_
+2	заложил	заложить	VERB	VBC	Aspect=Perf|Gender=Masc|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	_
+3	основы	основа	NOUN	NN	Animacy=Inan|Case=Acc|Gender=Fem|Number=Plur	2	obj	_	_
+4	для	для	ADP	IN	_	5	case	_	_
+5	интеграции	интеграция	NOUN	NN	Animacy=Inan|Case=Gen|Gender=Fem|Number=Sing	3	nmod	_	SpaceAfter=No
+6	,	,	PUNCT	,	_	8	punct	_	_
+7	где	где	ADV	WRB	Degree=Pos	8	advmod	_	_
+8	можно	можно	VERB	PRED	_	5	acl:relcl	_	_
+9	было	быть	AUX	VBC	Aspect=Imp|Gender=Neut|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	8	aux	_	_
+10	бы	бы	AUX	RP	Mood=Cnd	8	aux	_	_
+11	применять	применять	VERB	VB	Aspect=Imp|VerbForm=Inf|Voice=Act	8	xcomp	_	_
+12	экономические	экономический	ADJ	JJ	Animacy=Inan|Case=Acc|Degree=Pos|Number=Plur	15	amod	_	_
+13	и	и	CCONJ	CC	_	14	cc	_	_
+14	судебные	судебный	ADJ	JJ	Animacy=Inan|Case=Acc|Degree=Pos|Number=Plur	12	conj	_	_
+15	механизмы	механизм	NOUN	NN	Animacy=Inan|Case=Acc|Gender=Masc|Number=Plur	11	obj	_	_
+16	государства	государство	NOUN	NN	Animacy=Inan|Case=Gen|Gender=Neut|Number=Sing	15	nmod	_	_
+17	по	по	ADP	IN	_	19	case	_	_
+18	всему	весь	DET	DT	Case=Dat|Gender=Neut|Number=Sing	19	det	_	_
+19	Средиземноморью	средиземноморье	PROPN	NNP	Animacy=Inan|Case=Dat|Gender=Neut|Number=Sing	11	obl	_	SpaceAfter=No
+20	,	,	PUNCT	,	_	25	punct	_	_
+21	как	как	SCONJ	IN	_	25	mark	_	_
+22	это	это	PRON	DT	Case=Nom|Gender=Neut|Number=Sing	25	nsubj:pass	_	_
+23	было	быть	AUX	VBC	Aspect=Imp|Gender=Neut|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	25	aux:pass	_	_
+24	когда-то	когда-то	ADV	WRB	Degree=Pos	25	advmod	_	_
+25	сделано	сделать	VERB	VBNH	Aspect=Perf|Gender=Neut|Number=Sing|Tense=Past|Variant=Short|VerbForm=Part|Voice=Pass	11	advcl	_	_
+26	от	от	ADP	IN	_	27	case	_	_
+27	Лация	Лаций	PROPN	NNP	Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing	25	obl	_	_
+28	и	и	CCONJ	CC	_	30	cc	_	_
+29	до	до	ADP	IN	_	30	case	_	_
+30	Италии	Италия	PROPN	NNP	Animacy=Inan|Case=Gen|Gender=Fem|Number=Sing	27	obj	_	SpaceAfter=No
+31	.	.	PUNCT	.	_	2	punct	_	_
+
+# sent_id = w01125035
+# parallel_id = pud/w01125035
+# text = Правительство Графтона распалось в 1770 году, что позволило тори вернуться к власти под предводительством лорда Норта.
+# english_text = Grafton's government disintegrated in 1770, allowing the Tories led by Lord North to return to power.
+1	Правительство	правительство	NOUN	NN	Animacy=Inan|Case=Nom|Gender=Neut|Number=Sing	3	nsubj	_	_
+2	Графтона	Графтон	PROPN	NNP	Animacy=Anim|Case=Gen|Gender=Masc|Number=Sing	1	nmod	_	_
+3	распалось	распасться	VERB	VBC	Aspect=Perf|Gender=Neut|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Mid	0	root	_	_
+4	в	в	ADP	IN	_	6	case	_	_
+5	1770	1770	ADJ	ORD	_	6	amod	_	_
+6	году	год	NOUN	NN	Animacy=Inan|Case=Loc|Gender=Masc|Number=Sing	3	obl	_	SpaceAfter=No
+7	,	,	PUNCT	,	_	9	punct	_	_
+8	что	что	PRON	WP	Case=Nom	9	nsubj	_	_
+9	позволило	позволить	VERB	VBC	Aspect=Perf|Gender=Neut|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	3	ccomp	_	_
+10	тори	тори	NOUN	NN	Animacy=Anim|Case=Dat|Gender=Masc|Number=Plur	9	iobj	_	_
+11	вернуться	вернуться	VERB	VB	Aspect=Perf|VerbForm=Inf|Voice=Mid	9	xcomp	_	_
+12	к	к	ADP	IN	_	13	case	_	_
+13	власти	власть	NOUN	NN	Animacy=Inan|Case=Dat|Gender=Fem|Number=Sing	11	obl	_	_
+14	под	под	ADP	IN	_	15	case	_	_
+15	предводительством	предводительство	NOUN	NN	Animacy=Inan|Case=Ins|Gender=Neut|Number=Sing	11	obl	_	_
+16	лорда	лорд	NOUN	NN	Animacy=Anim|Case=Gen|Gender=Masc|Number=Sing	15	nmod	_	_
+17	Норта	Норт	PROPN	NNP	Animacy=Anim|Case=Gen|Gender=Masc|Number=Sing	16	flat:name	_	SpaceAfter=No
+18	.	.	PUNCT	.	_	3	punct	_	_
+
+# sent_id = w02017061
+# parallel_id = pud/w02017061
+# text = Пятна крови на одежде имели именно ту форму, которая была указана в протоколах с места преступления.
+# english_text = The traces of blood on the clothes were in the shape that they were reported to have by the news reports on the day of the murder.
+1	Пятна	пятно	NOUN	NN	Animacy=Inan|Case=Nom|Gender=Neut|Number=Plur	5	nsubj	_	_
+2	крови	кровь	NOUN	NN	Animacy=Inan|Case=Gen|Gender=Fem|Number=Sing	1	nmod	_	_
+3	на	на	ADP	IN	_	4	case	_	_
+4	одежде	одежда	NOUN	NN	Animacy=Inan|Case=Loc|Gender=Fem|Number=Sing	1	nmod	_	_
+5	имели	иметь	VERB	VBC	Aspect=Imp|Mood=Ind|Number=Plur|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	_
+6	именно	именно	PART	UH	_	7	advmod	_	_
+7	ту	тот	DET	DT	Case=Acc|Gender=Fem|Number=Sing	8	det	_	_
+8	форму	форма	NOUN	NN	Animacy=Inan|Case=Acc|Gender=Fem|Number=Sing	5	obj	_	SpaceAfter=No
+9	,	,	PUNCT	,	_	12	punct	_	_
+10	которая	который	PRON	WDT	Case=Nom|Gender=Fem|Number=Sing	12	nsubj:pass	_	_
+11	была	быть	AUX	VBC	Aspect=Imp|Gender=Fem|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	12	aux:pass	_	_
+12	указана	указать	VERB	VBNH	Aspect=Perf|Gender=Fem|Number=Sing|Tense=Past|Variant=Short|VerbForm=Part|Voice=Pass	8	acl:relcl	_	_
+13	в	в	ADP	IN	_	14	case	_	_
+14	протоколах	протокол	NOUN	NN	Animacy=Inan|Case=Loc|Gender=Masc|Number=Plur	12	obl	_	_
+15	с	с	ADP	IN	_	16	case	_	_
+16	места	место	NOUN	NN	Animacy=Inan|Case=Gen|Gender=Neut|Number=Sing	14	nmod	_	_
+17	преступления	преступление	NOUN	NN	Animacy=Inan|Case=Gen|Gender=Neut|Number=Sing	16	nmod	_	SpaceAfter=No
+18	.	.	PUNCT	.	_	5	punct	_	_
+
+# sent_id = w02002093
+# parallel_id = pud/w02002093
+# text = В 1992 году помещения бывшего кукольного театра, оставленные местными органами власти, стали использоваться его актерами и сотрудниками.
+# english_text = In 1992, grounds of the former puppet theater, which had been left to the commune, were taken over by players and employees.
+1	В	в	ADP	IN	_	3	case	_	_
+2	1992	1992	ADJ	ORD	_	3	amod	_	_
+3	году	год	NOUN	NN	Animacy=Inan|Case=Loc|Gender=Masc|Number=Sing	14	obl	_	_
+4	помещения	помещение	NOUN	NN	Animacy=Inan|Case=Nom|Gender=Neut|Number=Plur	14	nsubj	_	_
+5	бывшего	бывший	ADJ	JJ	Case=Gen|Degree=Pos|Gender=Masc|Number=Sing	7	amod	_	_
+6	кукольного	кукольный	ADJ	JJ	Case=Gen|Degree=Pos|Gender=Masc|Number=Sing	7	amod	_	_
+7	театра	театр	NOUN	NN	Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing	4	nmod	_	SpaceAfter=No
+8	,	,	PUNCT	,	_	9	punct	_	_
+9	оставленные	оставить	VERB	VBNL	Aspect=Perf|Case=Nom|Number=Plur|Tense=Past|VerbForm=Part|Voice=Pass	4	acl	_	_
+10	местными	местный	ADJ	JJ	Case=Ins|Degree=Pos|Number=Plur	11	amod	_	_
+11	органами	орган	NOUN	NN	Animacy=Inan|Case=Ins|Gender=Masc|Number=Plur	9	iobj	_	_
+12	власти	власть	NOUN	NN	Animacy=Inan|Case=Gen|Gender=Fem|Number=Sing	11	nmod	_	SpaceAfter=No
+13	,	,	PUNCT	,	_	9	punct	_	_
+14	стали	стать	VERB	VBC	Aspect=Perf|Mood=Ind|Number=Plur|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	_
+15	использоваться	использоваться	VERB	VB	Aspect=Imp|VerbForm=Inf|Voice=Pass	14	xcomp	_	_
+16	его	его	DET	PRP$	_	17	det	_	_
+17	актерами	актер	NOUN	NN	Animacy=Anim|Case=Ins|Gender=Masc|Number=Plur	15	iobj	_	_
+18	и	и	CCONJ	CC	_	19	cc	_	_
+19	сотрудниками	сотрудник	NOUN	NN	Animacy=Anim|Case=Ins|Gender=Masc|Number=Plur	17	conj	_	SpaceAfter=No
+20	.	.	PUNCT	.	_	14	punct	_	_
+
+# sent_id = w01045005
+# parallel_id = pud/w01045005
+# text = С 16-го века европейцы, посетившие Карибский регион, различали Южное море (Тихий океан, к югу от Панамского перешейка) и Северное море (Карибское море, к северу от того же перешейка).
+# english_text = From the 16th century, Europeans visiting the Caribbean region identified the "South Sea" (the Pacific Ocean, to the south of the isthmus of Panama) as opposed to the "North Sea" (the Caribbean Sea, to the north of the same isthmus).
+1	С	с	ADP	IN	_	3	case	_	_
+2	16-го	16-ый	ADJ	ORD	Case=Gen|Degree=Pos|Gender=Masc|Number=Sing	3	amod	_	_
+3	века	век	NOUN	NN	Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing	10	obl	_	_
+4	европейцы	европеец	NOUN	NN	Animacy=Anim|Case=Nom|Gender=Masc|Number=Plur	10	nsubj	_	SpaceAfter=No
+5	,	,	PUNCT	,	_	6	punct	_	_
+6	посетившие	посетить	VERB	VBNL	Aspect=Perf|Case=Nom|Number=Plur|Tense=Past|VerbForm=Part|Voice=Act	4	acl	_	_
+7	Карибский	карибский	ADJ	JJ	Animacy=Inan|Case=Acc|Degree=Pos|Gender=Masc|Number=Sing	8	amod	_	Proper=True
+8	регион	регион	NOUN	NN	Animacy=Inan|Case=Acc|Gender=Masc|Number=Sing	6	obj	_	SpaceAfter=No
+9	,	,	PUNCT	,	_	6	punct	_	_
+10	различали	различать	VERB	VBC	Aspect=Imp|Mood=Ind|Number=Plur|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	_
+11	Южное	южный	ADJ	JJ	Case=Acc|Degree=Pos|Gender=Neut|Number=Sing	12	amod	_	Proper=True
+12	море	море	NOUN	NN	Animacy=Inan|Case=Acc|Gender=Neut|Number=Sing	10	obj	_	_
+13	(	(	PUNCT	(	_	15	punct	_	SpaceAfter=No
+14	Тихий	тихий	ADJ	JJ	Animacy=Inan|Case=Acc|Degree=Pos|Gender=Masc|Number=Sing	15	amod	_	Proper=True
+15	океан	океан	NOUN	NN	Animacy=Inan|Case=Acc|Gender=Masc|Number=Sing	12	appos	_	SpaceAfter=No
+16	,	,	PUNCT	,	_	18	punct	_	_
+17	к	к	ADP	IN	_	18	case	_	_
+18	югу	юг	NOUN	NN	Animacy=Inan|Case=Dat|Gender=Masc|Number=Sing	15	appos	_	_
+19	от	от	ADP	IN	_	21	case	_	_
+20	Панамского	панамский	ADJ	JJ	Case=Gen|Degree=Pos|Gender=Masc|Number=Sing	21	amod	_	Proper=True
+21	перешейка	перешеек	NOUN	NN	Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing	18	nmod	_	SpaceAfter=No
+22	)	)	PUNCT	)	_	15	punct	_	_
+23	и	и	CCONJ	CC	_	25	cc	_	_
+24	Северное	северный	ADJ	JJ	Animacy=Inan|Case=Acc|Degree=Pos|Gender=Neut|Number=Sing	25	amod	_	Proper=True
+25	море	море	NOUN	NN	Animacy=Inan|Case=Acc|Gender=Neut|Number=Sing	12	conj	_	_
+26	(	(	PUNCT	(	_	28	punct	_	SpaceAfter=No
+27	Карибское	карибский	ADJ	JJ	Animacy=Inan|Case=Acc|Degree=Pos|Gender=Neut|Number=Sing	28	amod	_	Proper=True
+28	море	море	NOUN	NN	Animacy=Inan|Case=Acc|Gender=Neut|Number=Sing	25	appos	_	SpaceAfter=No
+29	,	,	PUNCT	,	_	31	punct	_	_
+30	к	к	ADP	IN	_	31	case	_	orig_deprel=appos
+31	северу	север	NOUN	NN	Animacy=Inan|Case=Dat|Gender=Masc|Number=Sing	28	appos	_	_
+32	от	от	ADP	IN	_	35	case	_	_
+33	того	тот	DET	DT	Case=Gen|Gender=Masc|Number=Sing	35	det	_	_
+34	же	же	PART	UH	_	33	advmod	_	_
+35	перешейка	перешеек	NOUN	NN	Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing	31	nmod	_	SpaceAfter=No
+36	)	)	PUNCT	)	_	28	punct	_	SpaceAfter=No
+37	.	.	PUNCT	.	_	10	punct	_	_
+
+# sent_id = n04006016
+# parallel_id = pud/n04006016
+# text = Значительно большая стоимость, которая явно превышает средний показатель по странам, в которых имеет хождение единая валюта, составляет эквивалент 1335 евро за литр.
+# english_text = A significantly higher cost which clearly exceeds the average of the countries that adopt the single currency, which is equal to 1,365 euros per litre.
+1	Значительно	значительно	ADV	RB	Degree=Pos	2	advmod	_	_
+2	большая	больший	ADJ	JJR	Case=Nom|Degree=Pos|Gender=Fem|Number=Sing	3	amod	_	_
+3	стоимость	стоимость	NOUN	NN	Animacy=Inan|Case=Nom|Gender=Fem|Number=Sing	20	nsubj	_	SpaceAfter=No
+4	,	,	PUNCT	,	_	7	punct	_	_
+5	которая	который	PRON	WDT	Case=Nom|Gender=Fem|Number=Sing	7	nsubj	_	_
+6	явно	явно	ADV	RB	Degree=Pos	7	advmod	_	_
+7	превышает	превышать	VERB	VBC	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	acl:relcl	_	_
+8	средний	средний	ADJ	JJ	Animacy=Inan|Case=Acc|Degree=Pos|Gender=Masc|Number=Sing	9	amod	_	_
+9	показатель	показатель	NOUN	NN	Animacy=Inan|Case=Acc|Gender=Masc|Number=Sing	7	obj	_	_
+10	по	по	ADP	IN	_	11	case	_	_
+11	странам	страна	NOUN	NN	Animacy=Inan|Case=Dat|Gender=Fem|Number=Plur	9	nmod	_	SpaceAfter=No
+12	,	,	PUNCT	,	_	15	punct	_	_
+13	в	в	ADP	IN	_	14	case	_	_
+14	которых	который	PRON	WDT	Case=Loc|Number=Plur	15	obl	_	_
+15	имеет	иметь	VERB	VBC	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	11	acl:relcl	_	_
+16	хождение	хождение	NOUN	NN	Animacy=Inan|Case=Acc|Gender=Neut|Number=Sing	15	obj	_	_
+17	единая	единый	ADJ	JJ	Case=Nom|Degree=Pos|Gender=Fem|Number=Sing	18	amod	_	_
+18	валюта	валюта	NOUN	NN	Animacy=Inan|Case=Nom|Gender=Fem|Number=Sing	15	nsubj	_	SpaceAfter=No
+19	,	,	PUNCT	,	_	15	punct	_	_
+20	составляет	составлять	VERB	VBC	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+21	эквивалент	эквивалент	NOUN	NN	Animacy=Inan|Case=Acc|Gender=Masc|Number=Sing	20	obj	_	_
+22	1335	1335	NUM	CD	_	23	nummod	_	_
+23	евро	евро	NOUN	NN	Animacy=Inan|Case=Gen|Gender=Masc|Number=Plur	21	nmod	_	_
+24	за	за	ADP	IN	_	25	case	_	_
+25	литр	литр	NOUN	NN	Animacy=Inan|Case=Acc|Gender=Masc|Number=Sing	23	nmod	_	SpaceAfter=No
+26	.	.	PUNCT	.	_	20	punct	_	_
+
+# sent_id = w01105057
+# parallel_id = pud/w01105057
+# text = Она была настолько успешной, что военные использовали ее много лет после войны, а в некоторых странах она использовалась и в 1980-х годах.
+# english_text = It was so successful that the military continued to use it for many years after the war, and it was still in use in some countries in the 1980s.
+1	Она	она	PRON	PRP	Case=Nom|Gender=Fem|Number=Sing|Person=3	4	nsubj	_	_
+2	была	быть	AUX	VBC	Aspect=Imp|Gender=Fem|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	4	cop	_	_
+3	настолько	настолько	ADV	RB	Degree=Pos	4	advmod	_	_
+4	успешной	успешный	ADJ	JJ	Case=Ins|Degree=Pos|Gender=Fem|Number=Sing	0	root	_	SpaceAfter=No
+5	,	,	PUNCT	,	_	8	punct	_	_
+6	что	что	SCONJ	IN	_	8	mark	_	_
+7	военные	военный	NOUN	NN	Animacy=Anim|Case=Nom|Gender=Masc|Number=Plur	8	nsubj	_	_
+8	использовали	использовать	VERB	VBC	Aspect=Imp|Mood=Ind|Number=Plur|Tense=Past|VerbForm=Fin|Voice=Act	4	advcl	_	_
+9	ее	она	PRON	PRP	Case=Acc|Gender=Fem|Number=Sing|Person=3	8	obj	_	_
+10	много	много	NUM	RB	Animacy=Inan|Case=Acc	11	nummod:gov	_	_
+11	лет	год	NOUN	NN	Animacy=Inan|Case=Gen|Gender=Masc|Number=Plur	8	obl	_	_
+12	после	после	ADP	IN	_	13	case	_	_
+13	войны	война	NOUN	NN	Animacy=Inan|Case=Gen|Gender=Fem|Number=Sing	11	obl	_	SpaceAfter=No
+14	,	,	PUNCT	,	_	20	punct	_	_
+15	а	а	CCONJ	CC	_	20	cc	_	_
+16	в	в	ADP	IN	_	18	case	_	_
+17	некоторых	некоторый	DET	DT	Case=Loc|Number=Plur	18	det	_	_
+18	странах	страна	NOUN	NN	Animacy=Inan|Case=Loc|Gender=Fem|Number=Plur	20	obl	_	_
+19	она	она	PRON	PRP	Case=Nom|Gender=Fem|Number=Sing|Person=3	20	nsubj:pass	_	_
+20	использовалась	использоваться	VERB	VBC	Aspect=Imp|Gender=Fem|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Pass	8	conj	_	_
+21	и	и	PART	UH	_	24	advmod	_	_
+22	в	в	ADP	IN	_	24	case	_	_
+23	1980-х	1980-й	ADJ	ORD	Case=Loc|Degree=Pos|Number=Plur	24	amod	_	_
+24	годах	год	NOUN	NN	Animacy=Inan|Case=Loc|Gender=Masc|Number=Plur	20	obl	_	SpaceAfter=No
+25	.	.	PUNCT	.	_	4	punct	_	_
+
+# sent_id = w04002055
+# parallel_id = pud/w04002055
+# text = В 1976 году ипподром больше не использовался; в 1990 году пожар уничтожил остатки деревянных трибун, которые позже были снесены вместе с конюшнями.
+# english_text = In 1976, the racecourse was no longer used; in 1990, a fire destroyed what remained of the wooden grandstands, which were later demolished along with the stables.
+1	В	в	ADP	IN	_	3	case	_	_
+2	1976	1976	ADJ	ORD	_	3	amod	_	_
+3	году	год	NOUN	NN	Animacy=Inan|Case=Loc|Gender=Masc|Number=Sing	7	obl	_	_
+4	ипподром	ипподром	NOUN	NN	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	7	nsubj:pass	_	_
+5	больше	больше	ADV	RBR	Degree=Cmp	7	advmod	_	_
+6	не	не	PART	NEG	Polarity=Neg	7	advmod	_	_
+7	использовался	использоваться	VERB	VBC	Aspect=Imp|Gender=Masc|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Pass	0	root	_	SpaceAfter=No
+8	;	;	PUNCT	:	_	7	punct	_	_
+9	в	в	ADP	IN	_	11	case	_	_
+10	1990	1990	ADJ	ORD	_	11	amod	_	_
+11	году	год	NOUN	NN	Animacy=Inan|Case=Loc|Gender=Masc|Number=Sing	13	obl	_	_
+12	пожар	пожар	NOUN	NN	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	13	nsubj	_	_
+13	уничтожил	уничтожить	VERB	VBC	Aspect=Perf|Gender=Masc|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	7	parataxis	_	_
+14	остатки	остаток	NOUN	NN	Animacy=Inan|Case=Acc|Gender=Masc|Number=Plur	13	obj	_	_
+15	деревянных	деревянный	ADJ	JJ	Case=Gen|Degree=Pos|Number=Plur	16	amod	_	_
+16	трибун	трибуна	NOUN	NN	Animacy=Inan|Case=Gen|Gender=Fem|Number=Plur	14	nmod	_	SpaceAfter=No
+17	,	,	PUNCT	,	_	21	punct	_	_
+18	которые	который	PRON	WDT	Case=Nom|Number=Plur	21	nsubj:pass	_	_
+19	позже	поздно	ADV	RBR	Degree=Cmp	21	advmod	_	_
+20	были	быть	AUX	VBC	Aspect=Imp|Mood=Ind|Number=Plur|Tense=Past|VerbForm=Fin|Voice=Act	21	aux:pass	_	_
+21	снесены	снести	VERB	VBNH	Aspect=Perf|Number=Plur|Tense=Past|Variant=Short|VerbForm=Part|Voice=Pass	16	acl:relcl	_	_
+22	вместе	вместе	ADV	RB	Degree=Pos	21	advmod	_	_
+23	с	с	ADP	IN	_	24	case	_	_
+24	конюшнями	конюшня	NOUN	NN	Animacy=Inan|Case=Ins|Gender=Fem|Number=Plur	22	obl	_	SpaceAfter=No
+25	.	.	PUNCT	.	_	7	punct	_	_
+
+# sent_id = w04010028
+# parallel_id = pud/w04010028
+# text = Между ними возникли многолетние профессиональные и дружеские отношения.
+# english_text = Between them bloomed a long professional and amicable relationship that lasted for years.
+1	Между	между	ADP	IN	_	2	case	_	_
+2	ними	они	PRON	PRP	Case=Ins|Number=Plur|Person=3	3	obl	_	_
+3	возникли	возникать	VERB	VBC	Aspect=Perf|Mood=Ind|Number=Plur|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	_
+4	многолетние	многолетний	ADJ	JJ	Case=Nom|Degree=Pos|Number=Plur	8	amod	_	_
+5	профессиональные	профессиональный	ADJ	JJ	Case=Nom|Degree=Pos|Number=Plur	8	amod	_	_
+6	и	и	CCONJ	CC	_	7	cc	_	_
+7	дружеские	дружеский	ADJ	JJ	Case=Nom|Degree=Pos|Number=Plur	5	conj	_	_
+8	отношения	отношение	NOUN	NN	Animacy=Inan|Case=Nom|Gender=Neut|Number=Plur	3	nsubj	_	SpaceAfter=No
+9	.	.	PUNCT	.	_	3	punct	_	_
+
+# sent_id = w01095093
+# parallel_id = pud/w01095093
+# text = Вне Японии после императора Сёва императоров часто называли по их именам, и при жизни, и посмертно.
+# english_text = Outside Japan, beginning with Emperor Shōwa, the Emperors are often referred to by their given names, both whilst alive and posthumously.
+1	Вне	вне	ADP	IN	_	2	case	_	_
+2	Японии	Япония	PROPN	NNP	Animacy=Inan|Case=Gen|Gender=Fem|Number=Sing	8	obl	_	_
+3	после	после	ADP	IN	_	4	case	_	_
+4	императора	император	NOUN	NN	Animacy=Anim|Case=Gen|Gender=Masc|Number=Sing	8	obl	_	_
+5	Сёва	Сёва	PROPN	NNP	Animacy=Anim|Case=Gen|Gender=Masc|Number=Sing	4	flat:name	_	_
+6	императоров	император	NOUN	NN	Animacy=Anim|Case=Acc|Gender=Masc|Number=Plur	8	obj	_	_
+7	часто	часто	ADV	RB	Degree=Pos	8	advmod	_	_
+8	называли	называть	VERB	VBC	Aspect=Imp|Mood=Ind|Number=Plur|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	_
+9	по	по	ADP	IN	_	11	case	_	_
+10	их	их	DET	PRP$	_	11	det	_	_
+11	именам	имя	NOUN	NN	Animacy=Inan|Case=Dat|Gender=Neut|Number=Plur	8	obl	_	SpaceAfter=No
+12	,	,	PUNCT	,	_	15	punct	_	_
+13	и	и	CCONJ	CC	_	15	cc	_	_
+14	при	при	ADP	IN	_	15	case	_	_
+15	жизни	жизнь	NOUN	NN	Animacy=Inan|Case=Loc|Gender=Fem|Number=Sing	8	obl	_	SpaceAfter=No
+16	,	,	PUNCT	,	_	18	punct	_	_
+17	и	и	CCONJ	CC	_	18	cc	_	_
+18	посмертно	посмертно	ADV	RB	Degree=Pos	15	conj	_	SpaceAfter=No
+19	.	.	PUNCT	.	_	8	punct	_	_
+
+# sent_id = n01039018
+# parallel_id = pud/n01039018
+# text = Это не то, что нужно нашей стране, ребята.
+# english_text = That's not what we need in our country, folks.
+1	Это	это	PRON	DT	Case=Nom|Gender=Neut|Number=Sing	3	nsubj	_	_
+2	не	не	PART	NEG	Polarity=Neg	3	advmod	_	_
+3	то	то	PRON	DT	Case=Nom|Gender=Neut|Number=Sing	0	root	_	SpaceAfter=No
+4	,	,	PUNCT	,	_	6	punct	_	_
+5	что	что	PRON	WP	Case=Nom	6	nsubj	_	_
+6	нужно	нужный	ADJ	PRED	Degree=Pos|Gender=Neut|Number=Sing|Variant=Short	3	ccomp	_	_
+7	нашей	наш	DET	PRP$	Case=Dat|Gender=Fem|Number=Sing	8	det	_	_
+8	стране	страна	NOUN	NN	Animacy=Inan|Case=Dat|Gender=Fem|Number=Sing	6	iobj	_	SpaceAfter=No
+9	,	,	PUNCT	,	_	10	punct	_	_
+10	ребята	ребята	NOUN	NN	Animacy=Anim|Case=Nom|Gender=Neut|Number=Plur	3	vocative	_	SpaceAfter=No
+11	.	.	PUNCT	.	_	3	punct	_	_
+
+# sent_id = n04006004
+# parallel_id = pud/n04006004
+# text = В своем докладе КГМСХИ Местре указали, что увеличения ставки НДС не будет, по крайней мере в 2017 году.
+# english_text = The CGI Mestre have stated in a note, that there will be no rise in VAT, for 2017 at least.
+1	В	в	ADP	IN	_	3	case	_	_
+2	своем	свой	DET	PRP$	Case=Loc|Gender=Masc|Number=Sing	3	det	_	_
+3	докладе	доклад	NOUN	NN	Animacy=Inan|Case=Loc|Gender=Masc|Number=Sing	6	obl	_	_
+4	КГМСХИ	КГМСХИ	PROPN	NNP	Abbr=Yes|Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing	6	nsubj	_	_
+5	Местре	Местре	PROPN	NNP	Animacy=Anim|Case=Nom|Gender=Masc|Number=Sing	4	flat	_	_
+6	указали	указать	VERB	VBC	Aspect=Perf|Mood=Ind|Number=Plur|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	SpaceAfter=No
+7	,	,	PUNCT	,	_	13	punct	_	_
+8	что	что	SCONJ	IN	_	13	mark	_	_
+9	увеличения	увеличение	NOUN	NN	Animacy=Inan|Case=Gen|Gender=Neut|Number=Sing	13	nsubj	_	_
+10	ставки	ставка	NOUN	NN	Animacy=Inan|Case=Gen|Gender=Fem|Number=Sing	9	nmod	_	_
+11	НДС	НДС	PROPN	NNP	Abbr=Yes|Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing	10	nmod	_	_
+12	не	не	PART	NEG	Polarity=Neg	13	advmod	_	_
+13	будет	быть	AUX	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Fin|Voice=Act	6	ccomp	_	SpaceAfter=No
+14	,	,	PUNCT	,	_	20	punct	_	_
+15	по	по	ADP	IN	ExtPos=ADV	20	advmod	_	_
+16	крайней	крайний	ADJ	JJ	Case=Dat|Degree=Pos|Gender=Fem|Number=Sing	15	fixed	_	_
+17	мере	мера	NOUN	NN	Animacy=Inan|Case=Dat|Gender=Fem|Number=Sing	15	fixed	_	_
+18	в	в	ADP	IN	_	20	case	_	_
+19	2017	2017	ADJ	ORD	_	20	amod	_	_
+20	году	год	NOUN	NN	Animacy=Inan|Case=Loc|Gender=Masc|Number=Sing	13	obl	_	SpaceAfter=No
+21	.	.	PUNCT	.	_	6	punct	_	_
+
+# newdoc id = w04008
+# sent_id = w04008006
+# parallel_id = pud/w04008006
+# text = Что касается религиозных обрядов, Фьорелло получил образование в рамках Епископальной церкви и всю жизнь оставался членом Протестантской церкви.
+# english_text = With regards to religious practices, Fiorello was educated within the Episcopal Church, and remained a member of the Protestant Church throughout his life.
+1	Что	что	PRON	WP	Case=Nom	2	nsubj	_	_
+2	касается	касаться	VERB	VBC	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Mid	7	advcl	_	_
+3	религиозных	религиозный	ADJ	JJ	Case=Gen|Degree=Pos|Number=Plur	4	amod	_	_
+4	обрядов	обряд	NOUN	NN	Animacy=Inan|Case=Gen|Gender=Masc|Number=Plur	2	obj	_	SpaceAfter=No
+5	,	,	PUNCT	,	_	2	punct	_	_
+6	Фьорелло	Фьорелло	PROPN	NNP	Animacy=Anim|Case=Nom|Gender=Masc|Number=Sing	7	nsubj	_	_
+7	получил	получить	VERB	VBC	Aspect=Perf|Gender=Masc|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	_
+8	образование	образование	NOUN	NN	Animacy=Inan|Case=Acc|Gender=Neut|Number=Sing	7	obj	_	_
+9	в	в	ADP	IN	_	10	case	_	_
+10	рамках	рамка	NOUN	NN	Animacy=Inan|Case=Loc|Gender=Fem|Number=Plur	7	obl	_	_
+11	Епископальной	епископальный	ADJ	JJ	Case=Gen|Degree=Pos|Gender=Fem|Number=Sing	12	amod	_	Proper=True
+12	церкви	церковь	NOUN	NN	Animacy=Inan|Case=Gen|Gender=Fem|Number=Sing	10	nmod	_	_
+13	и	и	CCONJ	CC	_	16	cc	_	_
+14	всю	весь	DET	DT	Case=Acc|Gender=Fem|Number=Sing	15	det	_	_
+15	жизнь	жизнь	NOUN	NN	Animacy=Inan|Case=Acc|Gender=Fem|Number=Sing	16	obl	_	_
+16	оставался	оставаться	VERB	VBC	Aspect=Imp|Gender=Masc|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Mid	7	conj	_	_
+17	членом	член	NOUN	NN	Animacy=Anim|Case=Ins|Gender=Masc|Number=Sing	16	iobj	_	_
+18	Протестантской	протестантский	ADJ	JJ	Case=Gen|Degree=Pos|Gender=Fem|Number=Sing	19	amod	_	Proper=True
+19	церкви	церковь	NOUN	NN	Animacy=Inan|Case=Gen|Gender=Fem|Number=Sing	17	nmod	_	SpaceAfter=No
+20	.	.	PUNCT	.	_	7	punct	_	_
+
+# newdoc id = w01102
+# sent_id = w01102020
+# parallel_id = pud/w01102020
+# text = Жозеф Дарнан, который стал офицером СС и возглавил военизированную милицию, преследовавшую членов Сопротивления, был расстрелян в октябре 1945 года.
+# english_text = Joseph Darnand, who became an SS officer and led the Milice paramilitaries who hunted down members of the Resistance, was executed in October 1945.
+1	Жозеф	Жозеф	PROPN	NNP	Animacy=Anim|Case=Nom|Gender=Masc|Number=Sing	18	nsubj:pass	_	_
+2	Дарнан	Дарнан	PROPN	NNP	Animacy=Anim|Case=Nom|Gender=Masc|Number=Sing	1	flat:name	_	SpaceAfter=No
+3	,	,	PUNCT	,	_	5	punct	_	_
+4	который	который	PRON	WDT	Case=Nom|Number=Sing	5	nsubj	_	_
+5	стал	стать	VERB	VBC	Aspect=Perf|Gender=Masc|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Mid	1	acl:relcl	_	_
+6	офицером	офицер	NOUN	NN	Animacy=Anim|Case=Ins|Gender=Masc|Number=Sing	5	xcomp	_	_
+7	СС	СС	PROPN	NNP	Animacy=Inan|Case=Gen|Gender=Fem|Number=Sing	6	nmod	_	_
+8	и	и	CCONJ	CC	_	9	cc	_	_
+9	возглавил	возглавить	VERB	VBC	Aspect=Perf|Gender=Masc|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	5	conj	_	_
+10	военизированную	военизированный	ADJ	JJ	Case=Acc|Degree=Pos|Gender=Fem|Number=Sing	11	amod	_	_
+11	милицию	милиция	NOUN	NN	Animacy=Inan|Case=Acc|Gender=Fem|Number=Sing	9	obj	_	SpaceAfter=No
+12	,	,	PUNCT	,	_	13	punct	_	_
+13	преследовавшую	преследовать	VERB	VBNL	Aspect=Imp|Case=Acc|Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	11	acl	_	_
+14	членов	член	NOUN	NN	Animacy=Anim|Case=Acc|Gender=Masc|Number=Plur	13	obj	_	_
+15	Сопротивления	Сопротивление	PROPN	NNP	Animacy=Inan|Case=Gen|Gender=Neut|Number=Sing	14	nmod	_	SpaceAfter=No
+16	,	,	PUNCT	,	_	5	punct	_	_
+17	был	быть	AUX	VBC	Aspect=Imp|Gender=Masc|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	18	aux:pass	_	_
+18	расстрелян	расстреливать	VERB	VBNH	Aspect=Perf|Gender=Masc|Number=Sing|Tense=Past|Variant=Short|VerbForm=Part|Voice=Pass	0	root	_	_
+19	в	в	ADP	IN	_	20	case	_	_
+20	октябре	октябрь	NOUN	NN	Animacy=Inan|Case=Loc|Gender=Masc|Number=Sing	18	obl	_	_
+21	1945	1945	ADJ	ORD	_	22	amod	_	_
+22	года	год	NOUN	NN	Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing	20	nmod	_	SpaceAfter=No
+23	.	.	PUNCT	.	_	18	punct	_	_
+
+# newdoc id = n01024
+# sent_id = n01024010
+# parallel_id = pud/n01024010
+# text = Через 17 дней чуть более 70% растений, выращенных из семян с Земли, остались живыми, что лишь немного превысило 66-процентное количество оставшихся живыми растений, выращенных из семян из космоса.
+# english_text = Just over 70% of the plants grown from Earth seeds were alive after 17 days - just slightly more than the plants grown from space seeds - just over 66%.
+1	Через	через	ADP	IN	_	3	case	_	_
+2	17	17	NUM	CD	_	3	nummod	_	_
+3	дней	день	NOUN	NN	Animacy=Inan|Case=Gen|Gender=Masc|Number=Plur	16	obl	_	_
+4	чуть	чуть	ADV	RB	Degree=Pos	5	advmod	_	_
+5	более	более	ADV	RBR	Degree=Cmp	6	advmod	_	_
+6	70	70	NUM	CD	_	7	nummod	_	SpaceAfter=No
+7	%	%	SYM	SYM	_	16	nsubj	_	_
+8	растений	растение	NOUN	NN	Animacy=Inan|Case=Gen|Gender=Neut|Number=Plur	7	nmod	_	SpaceAfter=No
+9	,	,	PUNCT	,	_	10	punct	_	_
+10	выращенных	вырастить	VERB	VBNL	Aspect=Perf|Case=Gen|Number=Plur|Tense=Past|VerbForm=Part|Voice=Pass	8	acl	_	_
+11	из	из	ADP	IN	_	12	case	_	_
+12	семян	семя	NOUN	NN	Animacy=Inan|Case=Gen|Gender=Neut|Number=Plur	10	obl	_	_
+13	с	с	ADP	IN	_	14	case	_	_
+14	Земли	Земля	PROPN	NNP	Animacy=Inan|Case=Gen|Gender=Fem|Number=Sing	12	nmod	_	SpaceAfter=No
+15	,	,	PUNCT	,	_	10	punct	_	_
+16	остались	остаться	VERB	VBC	Aspect=Perf|Mood=Ind|Number=Plur|Tense=Past|VerbForm=Fin|Voice=Mid	0	root	_	_
+17	живыми	живой	ADJ	JJ	Case=Ins|Degree=Pos|Number=Plur	16	obl	_	SpaceAfter=No
+18	,	,	PUNCT	,	_	22	punct	_	_
+19	что	что	PRON	WP	Case=Nom	22	nsubj	_	_
+20	лишь	лишь	PART	UH	_	21	advmod	_	_
+21	немного	немного	ADV	RB	Degree=Pos	22	advmod	_	_
+22	превысило	превысить	VERB	VBC	Aspect=Perf|Gender=Neut|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	16	advcl	_	_
+23	66-процентное	66-процентный	ADJ	JJ	Case=Nom|Degree=Pos|Gender=Neut|Number=Sing	24	amod	_	_
+24	количество	количество	NOUN	NN	Animacy=Inan|Case=Acc|Gender=Neut|Number=Sing	22	obj	_	_
+25	оставшихся	остаться	VERB	VBNL	Aspect=Perf|Case=Gen|Number=Plur|Tense=Past|VerbForm=Part|Voice=Mid	27	acl	_	_
+26	живыми	живой	ADJ	JJ	Case=Ins|Degree=Pos|Number=Plur	25	obl	_	_
+27	растений	растение	NOUN	NN	Animacy=Inan|Case=Gen|Gender=Neut|Number=Plur	24	nmod	_	SpaceAfter=No
+28	,	,	PUNCT	,	_	29	punct	_	_
+29	выращенных	вырастить	VERB	VBNL	Aspect=Perf|Case=Gen|Number=Plur|Tense=Past|VerbForm=Part|Voice=Pass	27	acl	_	_
+30	из	из	ADP	IN	_	31	case	_	_
+31	семян	семя	NOUN	NN	Animacy=Inan|Case=Gen|Gender=Neut|Number=Plur	29	obl	_	_
+32	из	из	ADP	IN	_	33	case	_	_
+33	космоса	космос	NOUN	NN	Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing	31	nmod	_	SpaceAfter=No
+34	.	.	PUNCT	.	_	22	punct	_	_
+
+# sent_id = w01095091
+# parallel_id = pud/w01095091
+# text = Со времен Императора Мейдзи обычным было относить одну эру на имя императора и изменять имя императора после его смерти на имя эры, в которую он правил.
+# english_text = Since Emperor Meiji, it has been customary to have one era per Emperor and to rename each Emperor after his death using the name of the era over which he presided.
+1	Со	со	ADP	IN	_	2	case	_	_
+2	времен	время	NOUN	NN	Animacy=Inan|Case=Gen|Gender=Neut|Number=Plur	5	obl	_	_
+3	Императора	император	NOUN	NN	Animacy=Anim|Case=Gen|Gender=Masc|Number=Sing	2	nmod	_	_
+4	Мейдзи	Мейдзи	PROPN	NNP	Animacy=Anim|Case=Gen|Gender=Masc|Number=Sing	3	flat:name	_	_
+5	обычным	обычный	ADJ	JJ	Case=Ins|Degree=Pos|Gender=Neut|Number=Sing	0	root	_	_
+6	было	быть	AUX	VBC	Aspect=Imp|Gender=Neut|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	5	cop	_	_
+7	относить	относить	VERB	VB	Aspect=Imp|VerbForm=Inf|Voice=Act	5	csubj	_	_
+8	одну	один	NUM	CD	Case=Acc|Gender=Fem|Number=Sing	9	nummod:gov	_	_
+9	эру	эра	NOUN	NN	Animacy=Inan|Case=Acc|Gender=Fem|Number=Sing	7	obj	_	_
+10	на	на	ADP	IN	_	11	case	_	_
+11	имя	имя	NOUN	NN	Animacy=Inan|Case=Acc|Gender=Neut|Number=Sing	7	obl	_	_
+12	императора	император	NOUN	NN	Animacy=Anim|Case=Gen|Gender=Masc|Number=Sing	11	nmod	_	_
+13	и	и	CCONJ	CC	_	14	cc	_	_
+14	изменять	изменять	VERB	VB	Aspect=Imp|VerbForm=Inf|Voice=Act	7	conj	_	_
+15	имя	имя	NOUN	NN	Animacy=Inan|Case=Acc|Gender=Neut|Number=Sing	14	obj	_	_
+16	императора	император	NOUN	NN	Animacy=Anim|Case=Gen|Gender=Masc|Number=Sing	15	nmod	_	_
+17	после	после	ADP	IN	_	19	case	_	_
+18	его	его	DET	PRP$	_	19	det	_	_
+19	смерти	смерть	NOUN	NN	Animacy=Inan|Case=Gen|Gender=Fem|Number=Sing	14	obl	_	_
+20	на	на	ADP	IN	_	21	case	_	_
+21	имя	имя	NOUN	NN	Animacy=Inan|Case=Acc|Gender=Neut|Number=Sing	14	obl	_	_
+22	эры	эра	NOUN	NN	Animacy=Inan|Case=Gen|Gender=Fem|Number=Sing	21	nmod	_	SpaceAfter=No
+23	,	,	PUNCT	,	_	27	punct	_	_
+24	в	в	ADP	IN	_	25	case	_	_
+25	которую	который	PRON	WDT	Case=Acc|Gender=Fem|Number=Sing	27	obl	_	_
+26	он	он	PRON	PRP	Case=Nom|Gender=Masc|Number=Sing|Person=3	27	nsubj	_	_
+27	правил	править	VERB	VBC	Aspect=Perf|Gender=Masc|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	22	acl:relcl	_	SpaceAfter=No
+28	.	.	PUNCT	.	_	5	punct	_	_
+
+# sent_id = w04007021
+# parallel_id = pud/w04007021
+# text = Хотя французская победа в битве при Маренго и не разрешила конфликт, она вынудила австрийцев во второй раз отдать Италию.
+# english_text = Although not a resolver of the conflict, the French victory at the Battle of Marengo forced the Austrians to give Italy up for the second time.
+1	Хотя	хотя	SCONJ	IN	_	10	mark	_	_
+2	французская	французский	ADJ	JJ	Case=Nom|Degree=Pos|Gender=Fem|Number=Sing	3	amod	_	_
+3	победа	победа	NOUN	NN	Animacy=Inan|Case=Nom|Gender=Fem|Number=Sing	10	nsubj	_	_
+4	в	в	ADP	IN	_	5	case	_	_
+5	битве	битва	NOUN	NN	Animacy=Inan|Case=Loc|Gender=Fem|Number=Sing	3	nmod	_	_
+6	при	при	ADP	IN	_	7	case	_	_
+7	Маренго	Маренго	PROPN	NNP	Animacy=Inan|Case=Loc|Gender=Masc|Number=Sing	5	nmod	_	_
+8	и	и	PART	UH	_	10	advmod	_	_
+9	не	не	PART	NEG	Polarity=Neg	10	advmod	_	_
+10	разрешила	разрешить	VERB	VBC	Aspect=Perf|Gender=Fem|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	14	advcl	_	_
+11	конфликт	конфликт	NOUN	NN	Animacy=Inan|Case=Acc|Gender=Masc|Number=Sing	10	obj	_	SpaceAfter=No
+12	,	,	PUNCT	,	_	10	punct	_	_
+13	она	она	PRON	PRP	Case=Nom|Gender=Fem|Number=Sing|Person=3	14	nsubj	_	_
+14	вынудила	вынудить	VERB	VBC	Aspect=Perf|Gender=Fem|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	_
+15	австрийцев	австриец	NOUN	NN	Animacy=Anim|Case=Acc|Gender=Masc|Number=Plur	14	obj	_	_
+16	во	во	ADP	IN	_	18	case	_	_
+17	второй	второй	ADJ	JJ	Animacy=Inan|Case=Acc|Degree=Pos|Gender=Masc|Number=Sing	18	amod	_	_
+18	раз	раз	NOUN	NN	Animacy=Inan|Case=Acc|Gender=Masc|Number=Sing	19	obl	_	_
+19	отдать	отдать	VERB	VB	Aspect=Perf|VerbForm=Inf|Voice=Act	14	xcomp	_	_
+20	Италию	Италия	PROPN	NNP	Animacy=Inan|Case=Acc|Gender=Fem|Number=Sing	19	obj	_	SpaceAfter=No
+21	.	.	PUNCT	.	_	14	punct	_	_
+
+# newdoc id = w03006
+# sent_id = w03006024
+# parallel_id = pud/w03006024
+# text = В средние века у большинства христиан не было доступа к Библии на их родном языке.
+# english_text = In the Middle Ages, most Christians did not have access to the Bible in their mother tongue.
+1	В	в	ADP	IN	_	3	case	_	_
+2	средние	средний	ADJ	JJ	Animacy=Inan|Case=Acc|Degree=Pos|Number=Plur	3	amod	_	_
+3	века	век	NOUN	NN	Animacy=Inan|Case=Acc|Gender=Masc|Number=Plur	8	obl	_	_
+4	у	у	ADP	IN	_	5	case	_	_
+5	большинства	большинство	NOUN	NN	Animacy=Inan|Case=Gen|Gender=Neut|Number=Sing	8	obl	_	_
+6	христиан	христианин	NOUN	NN	Animacy=Anim|Case=Gen|Gender=Masc|Number=Plur	5	nmod	_	_
+7	не	не	PART	NEG	Polarity=Neg	8	advmod	_	_
+8	было	быть	AUX	VBC	Aspect=Imp|Gender=Neut|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	_
+9	доступа	доступ	NOUN	NN	Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing	8	nsubj	_	_
+10	к	к	ADP	IN	_	11	case	_	_
+11	Библии	Библия	PROPN	NNP	Animacy=Inan|Case=Dat|Gender=Fem|Number=Sing	9	nmod	_	_
+12	на	на	ADP	IN	_	15	case	_	_
+13	их	их	DET	PRP$	_	15	det	_	_
+14	родном	родной	ADJ	JJ	Case=Loc|Degree=Pos|Gender=Masc|Number=Sing	15	amod	_	_
+15	языке	язык	NOUN	NN	Animacy=Inan|Case=Loc|Gender=Masc|Number=Sing	11	nmod	_	SpaceAfter=No
+16	.	.	PUNCT	.	_	8	punct	_	_
+
+# newdoc id = n01110
+# sent_id = n01110006
+# parallel_id = pud/n01110006
+# text = Обладающий обычным везением и имеющий 10000 фунтов стерлингов в облигациях инвестор мог рассчитывать на доход в 125 фунтов в год.
+# english_text = An investor with average luck and £10,000 in bonds could expect to receive £125 in prizes per year.
+1	Обладающий	обладать	VERB	VBNL	Aspect=Imp|Case=Nom|Gender=Masc|Number=Sing|Tense=Pres|VerbForm=Part|Voice=Act	11	acl	_	_
+2	обычным	обычный	ADJ	JJ	Case=Ins|Degree=Pos|Gender=Neut|Number=Sing	3	amod	_	_
+3	везением	везение	NOUN	NN	Animacy=Inan|Case=Ins|Gender=Neut|Number=Sing	1	xcomp	_	_
+4	и	и	CCONJ	CC	_	5	cc	_	_
+5	имеющий	иметь	VERB	VBNL	Aspect=Imp|Case=Nom|Gender=Masc|Number=Sing|Tense=Pres|VerbForm=Part|Voice=Act	1	conj	_	_
+6	10000	10000	NUM	CD	_	7	nummod	_	_
+7	фунтов	фунт	NOUN	NN	Animacy=Inan|Case=Gen|Gender=Masc|Number=Plur	5	obj	_	_
+8	стерлингов	стерлинг	NOUN	NN	Animacy=Inan|Case=Gen|Gender=Masc|Number=Plur	7	nmod	_	_
+9	в	в	ADP	IN	_	10	case	_	_
+10	облигациях	облигация	NOUN	NN	Animacy=Inan|Case=Loc|Gender=Fem|Number=Plur	7	nmod	_	_
+11	инвестор	инвестор	NOUN	NN	Animacy=Anim|Case=Nom|Gender=Masc|Number=Sing	12	nsubj	_	_
+12	мог	мочь	VERB	VBC	Aspect=Imp|Gender=Masc|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	_
+13	рассчитывать	рассчитывать	VERB	VB	Aspect=Imp|VerbForm=Inf|Voice=Act	12	xcomp	_	_
+14	на	на	ADP	IN	_	15	case	_	_
+15	доход	доход	NOUN	NN	Animacy=Inan|Case=Acc|Gender=Masc|Number=Sing	13	obl	_	_
+16	в	в	ADP	IN	_	18	case	_	_
+17	125	125	NUM	CD	_	18	nummod	_	_
+18	фунтов	фунт	NOUN	NN	Animacy=Inan|Case=Gen|Gender=Masc|Number=Plur	15	nmod	_	_
+19	в	в	ADP	IN	_	20	case	_	_
+20	год	год	NOUN	NN	Animacy=Inan|Case=Acc|Gender=Masc|Number=Sing	18	nmod	_	SpaceAfter=No
+21	.	.	PUNCT	.	_	12	punct	_	_
+
+# sent_id = w01065021
+# parallel_id = pud/w01065021
+# text = Самое раннее упоминание города можно найти в надписи на завоеванных объектах в храме Тутмоса в Карнаке.
+# english_text = The oldest known historical reference to the city is to be found on an inscription of conquered sites at Thutmose's temple at Karnak.
+1	Самое	самый	ADJ	JJ	Case=Acc|Degree=Pos|Gender=Neut|Number=Sing	2	amod	_	_
+2	раннее	ранний	ADJ	JJ	Case=Acc|Degree=Pos|Gender=Neut|Number=Sing	3	amod	_	_
+3	упоминание	упоминание	NOUN	NN	Animacy=Inan|Case=Acc|Gender=Neut|Number=Sing	6	obj	_	_
+4	города	город	NOUN	NN	Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing	3	nmod	_	_
+5	можно	можно	VERB	PRED	_	0	root	_	_
+6	найти	найти	VERB	VB	Aspect=Perf|VerbForm=Inf|Voice=Act	5	csubj	_	_
+7	в	в	ADP	IN	_	8	case	_	_
+8	надписи	надпись	NOUN	NN	Animacy=Inan|Case=Loc|Gender=Fem|Number=Sing	6	obl	_	_
+9	на	на	ADP	IN	_	11	case	_	_
+10	завоеванных	завоевать	VERB	VBNL	Aspect=Perf|Case=Loc|Number=Plur|Tense=Past|VerbForm=Part|Voice=Pass	11	acl	_	_
+11	объектах	объект	NOUN	NN	Animacy=Inan|Case=Loc|Gender=Masc|Number=Plur	8	nmod	_	_
+12	в	в	ADP	IN	_	13	case	_	_
+13	храме	храм	NOUN	NN	Animacy=Inan|Case=Loc|Gender=Masc|Number=Sing	6	obl	_	_
+14	Тутмоса	Тутмос	PROPN	NNP	Animacy=Anim|Case=Gen|Gender=Masc|Number=Sing	13	nmod	_	_
+15	в	в	ADP	IN	_	16	case	_	_
+16	Карнаке	Карнака	PROPN	NNP	Animacy=Inan|Case=Loc|Gender=Fem|Number=Sing	13	nmod	_	SpaceAfter=No
+17	.	.	PUNCT	.	_	5	punct	_	_
+
+# sent_id = n01118017
+# parallel_id = pud/n01118017
+# text = Кино изменилось так резко, что Голливуд забыл о семейной аудитории.
+# english_text = "Cinema had changed so drastically that Hollywood had alienated the family audience."
+1	Кино	кино	NOUN	NN	Animacy=Inan|Case=Nom|Gender=Neut|Number=Sing	2	nsubj	_	_
+2	изменилось	изменяться	VERB	VBC	Aspect=Perf|Gender=Neut|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Mid	0	root	_	_
+3	так	так	ADV	RB	Degree=Pos	4	advmod	_	_
+4	резко	резко	ADV	RB	Degree=Pos	2	advmod	_	SpaceAfter=No
+5	,	,	PUNCT	,	_	8	punct	_	_
+6	что	что	SCONJ	IN	_	8	mark	_	_
+7	Голливуд	Голливуд	PROPN	NNP	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	8	nsubj	_	_
+8	забыл	забыть	VERB	VBC	Aspect=Perf|Gender=Masc|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	4	advcl	_	_
+9	о	о	ADP	IN	_	11	case	_	_
+10	семейной	семейный	ADJ	JJ	Case=Loc|Degree=Pos|Gender=Fem|Number=Sing	11	amod	_	_
+11	аудитории	аудитория	NOUN	NN	Animacy=Inan|Case=Loc|Gender=Fem|Number=Sing	8	obl	_	SpaceAfter=No
+12	.	.	PUNCT	.	_	2	punct	_	_
+
+# sent_id = n01109022
+# parallel_id = pud/n01109022
+# text = Это дорогие нормативы или же тариф с предоплатой?
+# english_text = Or is it an expensive standard or prepayment tariff?
+1	Это	это	PRON	DT	Case=Nom|Gender=Neut|Number=Sing	3	nsubj	_	_
+2	дорогие	дорогой	ADJ	JJ	Case=Nom|Degree=Pos|Number=Plur	3	amod	_	_
+3	нормативы	норматив	NOUN	NN	Animacy=Inan|Case=Nom|Gender=Masc|Number=Plur	0	root	_	_
+4	или	или	CCONJ	CC	_	6	cc	_	_
+5	же	же	PART	UH	_	6	advmod	_	_
+6	тариф	тариф	NOUN	NN	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	3	conj	_	_
+7	с	с	ADP	IN	_	8	case	_	_
+8	предоплатой	предоплата	NOUN	NN	Animacy=Inan|Case=Ins|Gender=Fem|Number=Sing	6	nmod	_	SpaceAfter=No
+9	?	?	PUNCT	.	_	3	punct	_	_
+
+# sent_id = w03004107
+# parallel_id = pud/w03004107
+# text = Однако Пирр был вынужден покинуть Сицилию, чтобы заняться делами в южной Италии.
+# english_text = However, Pyrrhus was forced to leave Sicily in order to attend to business in southern Italy.
+1	Однако	однако	CCONJ	CC	_	4	advmod	_	_
+2	Пирр	Пирр	PROPN	NNP	Animacy=Anim|Case=Nom|Gender=Masc|Number=Sing	4	nsubj:pass	_	_
+3	был	быть	AUX	VBC	Aspect=Imp|Gender=Masc|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	4	aux:pass	_	_
+4	вынужден	вынудить	VERB	VBNH	Aspect=Perf|Gender=Masc|Number=Sing|Tense=Past|Variant=Short|VerbForm=Part|Voice=Pass	0	root	_	_
+5	покинуть	покинуть	VERB	VB	Aspect=Perf|VerbForm=Inf|Voice=Act	4	xcomp	_	_
+6	Сицилию	Сицилия	PROPN	NNP	Animacy=Inan|Case=Acc|Gender=Fem|Number=Sing	5	obj	_	SpaceAfter=No
+7	,	,	PUNCT	,	_	9	punct	_	_
+8	чтобы	чтобы	SCONJ	IN	_	9	mark	_	_
+9	заняться	заняться	VERB	VB	Aspect=Perf|VerbForm=Inf|Voice=Mid	5	advcl	_	_
+10	делами	дело	NOUN	NN	Animacy=Inan|Case=Ins|Gender=Neut|Number=Plur	9	obj	_	_
+11	в	в	ADP	IN	_	13	case	_	_
+12	южной	южный	ADJ	JJ	Case=Loc|Degree=Pos|Gender=Fem|Number=Sing	13	amod	_	_
+13	Италии	Италия	PROPN	NNP	Animacy=Inan|Case=Loc|Gender=Fem|Number=Sing	9	obl	_	SpaceAfter=No
+14	.	.	PUNCT	.	_	4	punct	_	_
+
+# newdoc id = w03010
+# sent_id = w03010096
+# parallel_id = pud/w03010096
+# text = Чтобы уйти от всего этого, Реми жил в Швейцарии большую часть лета 1947 года.
+# english_text = To get away from it all, the Remis resided in Switzerland for most of summer 1947.
+1	Чтобы	чтобы	SCONJ	IN	_	2	mark	_	_
+2	уйти	уйти	VERB	VB	Aspect=Perf|VerbForm=Inf|Voice=Act	8	advcl	_	_
+3	от	от	ADP	IN	_	5	case	_	_
+4	всего	весь	DET	DT	Case=Gen|Gender=Neut|Number=Sing	5	det	_	_
+5	этого	это	PRON	DT	Case=Gen|Gender=Neut|Number=Sing	2	obl	_	SpaceAfter=No
+6	,	,	PUNCT	,	_	2	punct	_	_
+7	Реми	Реми	PROPN	NNP	Animacy=Anim|Case=Nom|Gender=Masc|Number=Sing	8	nsubj	_	_
+8	жил	жить	VERB	VBC	Aspect=Imp|Gender=Masc|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	_
+9	в	в	ADP	IN	_	10	case	_	_
+10	Швейцарии	Швейцария	PROPN	NNP	Animacy=Inan|Case=Loc|Gender=Fem|Number=Sing	8	obl	_	_
+11	большую	большой	ADJ	JJ	Case=Acc|Degree=Pos|Gender=Fem|Number=Sing	12	amod	_	_
+12	часть	часть	NOUN	NN	Animacy=Inan|Case=Acc|Gender=Fem|Number=Sing	8	obl	_	_
+13	лета	лето	NOUN	NN	Animacy=Inan|Case=Gen|Gender=Neut|Number=Sing	12	nmod	_	_
+14	1947	1947	ADJ	ORD	_	15	amod	_	_
+15	года	год	NOUN	NN	Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing	13	nmod	_	SpaceAfter=No
+16	.	.	PUNCT	.	_	8	punct	_	_
+
+# newdoc id = n03006
+# sent_id = n03006003
+# parallel_id = pud/n03006003
+# text = Каковы пределы, которые могут ограничивать выражение религиозных верований в частных компаниях?
+# english_text = What are the limits that could inhibit the expression of religious beliefs in private companies?
+1	Каковы	каков	DET	WDT	Number=Plur|Variant=Short	0	root	_	_
+2	пределы	предел	NOUN	NN	Animacy=Inan|Case=Nom|Gender=Masc|Number=Plur	1	nsubj	_	SpaceAfter=No
+3	,	,	PUNCT	,	_	5	punct	_	_
+4	которые	который	PRON	WDT	Case=Nom|Number=Plur	5	nsubj	_	_
+5	могут	мочь	VERB	VBC	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	2	acl:relcl	_	_
+6	ограничивать	ограничивать	VERB	VB	Aspect=Imp|VerbForm=Inf|Voice=Act	5	xcomp	_	_
+7	выражение	выражение	NOUN	NN	Animacy=Inan|Case=Acc|Gender=Neut|Number=Sing	6	obj	_	_
+8	религиозных	религиозный	ADJ	JJ	Case=Gen|Degree=Pos|Number=Plur	9	amod	_	_
+9	верований	верование	NOUN	NN	Animacy=Inan|Case=Gen|Gender=Neut|Number=Plur	7	nmod	_	_
+10	в	в	ADP	IN	_	12	case	_	_
+11	частных	частный	ADJ	JJ	Case=Loc|Degree=Pos|Number=Plur	12	amod	_	_
+12	компаниях	компания	NOUN	NN	Animacy=Inan|Case=Loc|Gender=Fem|Number=Plur	6	obl	_	SpaceAfter=No
+13	?	?	PUNCT	.	_	1	punct	_	_
+
+# newdoc id = n04008
+# sent_id = n04008007
+# parallel_id = pud/n04008007
+# text = Студентам Университета ЛУИСС в рамках их курса рассказали о встрече, которая произошла в Риме.
+# english_text = Students at LUISS University were told during the course of a meeting which took place in Rome.
+1	Студентам	студент	NOUN	NN	Animacy=Anim|Case=Dat|Gender=Masc|Number=Plur	8	iobj	_	_
+2	Университета	университет	NOUN	NN	Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing	1	nmod	_	_
+3	ЛУИСС	Луисс	PROPN	NNP	Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing	2	nmod	_	_
+4	в	в	ADP	IN	_	5	case	_	_
+5	рамках	рамка	NOUN	NN	Animacy=Inan|Case=Loc|Gender=Fem|Number=Plur	8	obl	_	_
+6	их	их	DET	PRP$	_	7	det	_	_
+7	курса	курс	NOUN	NN	Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing	5	nmod	_	_
+8	рассказали	рассказать	VERB	VBC	Aspect=Perf|Mood=Ind|Number=Plur|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	_
+9	о	о	ADP	IN	_	10	case	_	_
+10	встрече	встреча	NOUN	NN	Animacy=Inan|Case=Loc|Gender=Fem|Number=Sing	8	obl	_	SpaceAfter=No
+11	,	,	PUNCT	,	_	13	punct	_	_
+12	которая	который	PRON	WDT	Case=Nom|Gender=Fem|Number=Sing	13	nsubj	_	_
+13	произошла	произойти	VERB	VBC	Aspect=Perf|Gender=Fem|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	10	acl:relcl	_	_
+14	в	в	ADP	IN	_	15	case	_	_
+15	Риме	Рим	PROPN	NNP	Animacy=Inan|Case=Loc|Gender=Masc|Number=Sing	13	obl	_	SpaceAfter=No
+16	.	.	PUNCT	.	_	8	punct	_	_
+
+# sent_id = w01073054
+# parallel_id = pud/w01073054
+# text = Стивен Уилер, редактор, загружал Киплинга работой, но Киплинга невозможно было остановить.
+# english_text = Stephen Wheeler, the editor, worked Kipling hard, but Kipling's need to write was unstoppable.
+1	Стивен	Стивен	PROPN	NNP	Animacy=Anim|Case=Nom|Gender=Masc|Number=Sing	6	nsubj	_	_
+2	Уилер	Уилер	PROPN	NNP	Animacy=Anim|Case=Nom|Gender=Masc|Number=Sing	1	flat:name	_	SpaceAfter=No
+3	,	,	PUNCT	,	_	4	punct	_	_
+4	редактор	редактор	NOUN	NN	Animacy=Anim|Case=Nom|Gender=Masc|Number=Sing	1	appos	_	SpaceAfter=No
+5	,	,	PUNCT	,	_	4	punct	_	_
+6	загружал	загружать	VERB	VBC	Aspect=Imp|Gender=Masc|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	_
+7	Киплинга	Киплинг	PROPN	NNP	Animacy=Anim|Case=Acc|Gender=Masc|Number=Sing	6	obj	_	_
+8	работой	работа	NOUN	NN	Animacy=Inan|Case=Ins|Gender=Fem|Number=Sing	6	iobj	_	SpaceAfter=No
+9	,	,	PUNCT	,	_	12	punct	_	_
+10	но	но	CCONJ	CC	_	12	cc	_	_
+11	Киплинга	Киплинг	PROPN	NNP	Animacy=Anim|Case=Acc|Gender=Masc|Number=Sing	14	obj	_	_
+12	невозможно	невозможный	ADJ	JJH	Degree=Pos|Gender=Neut|Number=Sing|Variant=Short	6	conj	_	_
+13	было	быть	AUX	VBC	Aspect=Imp|Gender=Neut|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	12	aux	_	_
+14	остановить	остановить	VERB	VB	Aspect=Perf|VerbForm=Inf|Voice=Act	12	csubj	_	SpaceAfter=No
+15	.	.	PUNCT	.	_	6	punct	_	_
+
+# sent_id = w01022055
+# parallel_id = pud/w01022055
+# text = В датском языке это слово может быть применено даже к мелководным лагунам.
+# english_text = In Danish, the word may even apply to shallow lagoons.
+1	В	в	ADP	IN	_	3	case	_	_
+2	датском	датский	ADJ	JJ	Case=Loc|Degree=Pos|Gender=Masc|Number=Sing	3	amod	_	_
+3	языке	язык	NOUN	NN	Animacy=Inan|Case=Loc|Gender=Masc|Number=Sing	6	obl	_	_
+4	это	этот	DET	DT	Case=Nom|Gender=Neut|Number=Sing	5	det	_	_
+5	слово	слово	NOUN	NN	Animacy=Inan|Case=Nom|Gender=Neut|Number=Sing	6	nsubj:pass	_	_
+6	может	мочь	VERB	VBC	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+7	быть	быть	AUX	VB	Aspect=Imp|VerbForm=Inf|Voice=Act	8	aux:pass	_	_
+8	применено	применить	VERB	VBNH	Aspect=Perf|Gender=Neut|Number=Sing|Tense=Past|Variant=Short|VerbForm=Part|Voice=Pass	6	xcomp	_	_
+9	даже	даже	PART	UH	_	12	advmod	_	_
+10	к	к	ADP	IN	_	12	case	_	_
+11	мелководным	мелководный	ADJ	JJ	Case=Dat|Degree=Pos|Number=Plur	12	amod	_	_
+12	лагунам	лагуна	NOUN	NN	Animacy=Inan|Case=Dat|Gender=Fem|Number=Plur	8	obl	_	SpaceAfter=No
+13	.	.	PUNCT	.	_	6	punct	_	_
+
+# newdoc id = w03003
+# sent_id = w03003023
+# parallel_id = pud/w03003023
+# text = Фон Беллинсгаузен увидел Антарктиду 27 января 1820 года, за три дня до того, как землю увидел Брансфилд, и за десять месяцев до того, как туда добрался Палмер в ноябре 1820 года.
+# english_text = Von Bellingshausen sighted Antarctica on the 27th of January 1820, three days before Bransfield sighted land, and ten months before Palmer did so in November 1820.
+1	Фон	Фон	PROPN	NNP	Animacy=Anim|Case=Nom|Gender=Masc|Number=Sing	3	nsubj	_	_
+2	Беллинсгаузен	Беллинсгаузен	PROPN	NNP	Animacy=Anim|Case=Nom|Gender=Masc|Number=Sing	1	flat:name	_	_
+3	увидел	увидеть	VERB	VBC	Aspect=Perf|Gender=Masc|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	_
+4	Антарктиду	Антарктида	PROPN	NNP	Animacy=Anim|Case=Acc|Gender=Fem|Number=Sing	3	obj	_	_
+5	27	27	ADJ	ORD	_	6	amod	_	_
+6	января	январь	NOUN	NN	Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing	3	obl	_	_
+7	1820	1820	ADJ	ORD	_	8	amod	_	_
+8	года	год	NOUN	NN	Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing	6	nmod	_	SpaceAfter=No
+9	,	,	PUNCT	,	_	12	punct	_	_
+10	за	за	ADP	IN	_	12	case	_	_
+11	три	три	NUM	CD	Animacy=Inan|Case=Acc	12	nummod:gov	_	_
+12	дня	день	NOUN	NN	Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing	6	appos	_	_
+13	до	до	ADP	IN	_	14	case	_	_
+14	того	то	PRON	DT	Case=Gen|Gender=Neut|Number=Sing	12	nmod	_	SpaceAfter=No
+15	,	,	PUNCT	,	_	18	punct	_	_
+16	как	как	SCONJ	IN	_	18	mark	_	_
+17	землю	земля	NOUN	NN	Animacy=Inan|Case=Acc|Gender=Fem|Number=Sing	18	obj	_	_
+18	увидел	увидеть	VERB	VBC	Aspect=Perf|Gender=Masc|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	14	acl	_	_
+19	Брансфилд	Брансфилд	PROPN	NNP	Animacy=Anim|Case=Nom|Gender=Masc|Number=Sing	18	nsubj	_	SpaceAfter=No
+20	,	,	PUNCT	,	_	24	punct	_	_
+21	и	и	CCONJ	CC	_	24	cc	_	_
+22	за	за	ADP	IN	_	24	case	_	_
+23	десять	десять	NUM	CD	Case=Acc	24	nummod	_	_
+24	месяцев	месяц	NOUN	NN	Animacy=Inan|Case=Gen|Gender=Masc|Number=Plur	12	conj	_	_
+25	до	до	ADP	IN	_	26	case	_	_
+26	того	то	PRON	DT	Case=Gen|Gender=Neut|Number=Sing	24	nmod	_	SpaceAfter=No
+27	,	,	PUNCT	,	_	30	punct	_	_
+28	как	как	SCONJ	IN	_	30	mark	_	_
+29	туда	туда	ADV	RB	Degree=Pos	30	advmod	_	_
+30	добрался	добраться	VERB	VBC	Aspect=Perf|Gender=Masc|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Mid	26	acl	_	_
+31	Палмер	Палмер	PROPN	NNP	Animacy=Anim|Case=Nom|Gender=Masc|Number=Sing	30	nsubj	_	_
+32	в	в	ADP	IN	_	33	case	_	_
+33	ноябре	ноябрь	NOUN	NN	Animacy=Inan|Case=Loc|Gender=Masc|Number=Sing	30	obl	_	_
+34	1820	1820	ADJ	ORD	_	35	amod	_	_
+35	года	год	NOUN	NN	Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing	33	nmod	_	SpaceAfter=No
+36	.	.	PUNCT	.	_	3	punct	_	_
+
+# sent_id = n01025045
+# parallel_id = pud/n01025045
+# text = «На протяжении всей истории, на международном рынке волосы всегда имели политическое измерение», — говорит Тарло.
+# english_text = Throughout history, the international hair market has always had a political dimension, says Tarlo.
+1	«	«	PUNCT	``	_	12	punct	_	SpaceAfter=No
+2	На	на	ADP	IN	_	3	case	_	_
+3	протяжении	протяжение	NOUN	NN	Animacy=Inan|Case=Loc|Gender=Neut|Number=Sing	12	obl	_	_
+4	всей	весь	DET	DT	Case=Gen|Gender=Fem|Number=Sing	5	det	_	_
+5	истории	история	NOUN	NN	Animacy=Inan|Case=Gen|Gender=Fem|Number=Sing	3	nmod	_	SpaceAfter=No
+6	,	,	PUNCT	,	_	3	punct	_	_
+7	на	на	ADP	IN	_	9	case	_	_
+8	международном	международный	ADJ	JJ	Case=Loc|Degree=Pos|Gender=Masc|Number=Sing	9	amod	_	_
+9	рынке	рынок	NOUN	NN	Animacy=Inan|Case=Loc|Gender=Masc|Number=Sing	12	obl	_	_
+10	волосы	волос	NOUN	NN	Animacy=Inan|Case=Nom|Gender=Masc|Number=Plur	12	nsubj	_	_
+11	всегда	всегда	ADV	RB	Degree=Pos	12	advmod	_	_
+12	имели	иметь	VERB	VBC	Aspect=Imp|Mood=Ind|Number=Plur|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	_
+13	политическое	политический	ADJ	JJ	Case=Acc|Degree=Pos|Gender=Neut|Number=Sing	14	amod	_	_
+14	измерение	измерение	NOUN	NN	Animacy=Inan|Case=Acc|Gender=Neut|Number=Sing	12	obj	_	SpaceAfter=No
+15	»	»	PUNCT	'	_	12	punct	_	SpaceAfter=No
+16	,	,	PUNCT	,	_	18	punct	_	_
+17	—	—	PUNCT	-	_	18	punct	_	_
+18	говорит	говорить	VERB	VBC	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	12	parataxis	_	_
+19	Тарло	Тарло	PROPN	NNP	Animacy=Anim|Case=Nom|Gender=Masc|Number=Sing	18	nsubj	_	SpaceAfter=No
+20	.	.	PUNCT	.	_	12	punct	_	_
+
+# sent_id = n01134020
+# parallel_id = pud/n01134020
+# text = Однако это стало известно лишь после того, как Агентство по охране окружающей среды США сообщило об этом всему миру.
+# english_text = But it only came forward after the U.S. Environmental Protection Agency alerted the world to the issue.
+1	Однако	однако	CCONJ	CC	_	3	advmod	_	_
+2	это	это	PRON	DT	Case=Nom|Gender=Neut|Number=Sing	3	nsubj	_	_
+3	стало	стать	VERB	VBC	Aspect=Perf|Gender=Neut|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Mid	0	root	_	_
+4	известно	известный	ADJ	JJH	Degree=Pos|Gender=Neut|Number=Sing|Variant=Short	3	xcomp	_	_
+5	лишь	лишь	PART	UH	_	7	advmod	_	_
+6	после	после	ADP	IN	_	7	case	_	_
+7	того	то	PRON	DT	Case=Gen|Gender=Neut|Number=Sing	4	obl	_	SpaceAfter=No
+8	,	,	PUNCT	,	_	16	punct	_	_
+9	как	как	SCONJ	IN	_	16	mark	_	_
+10	Агентство	агентство	NOUN	NN	Animacy=Inan|Case=Nom|Gender=Neut|Number=Sing	16	nsubj	_	_
+11	по	по	ADP	IN	_	12	case	_	Proper=True
+12	охране	охрана	NOUN	NN	Animacy=Inan|Case=Dat|Gender=Fem|Number=Sing	10	nmod	_	_
+13	окружающей	окружающий	ADJ	JJ	Case=Gen|Degree=Pos|Gender=Fem|Number=Sing	14	amod	_	Proper=True
+14	среды	среда	NOUN	NN	Animacy=Inan|Case=Gen|Gender=Fem|Number=Sing	12	nmod	_	_
+15	США	США	PROPN	NNP	Abbr=Yes|Animacy=Inan|Case=Gen|Gender=Masc|Number=Plur	14	nmod	_	_
+16	сообщило	сообщить	VERB	VBC	Aspect=Perf|Gender=Neut|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	7	advcl	_	_
+17	об	об	ADP	IN	_	18	case	_	_
+18	этом	это	PRON	DT	Case=Loc|Gender=Neut|Number=Sing	16	obl	_	_
+19	всему	весь	DET	DT	Case=Dat|Gender=Masc|Number=Sing	20	amod	_	_
+20	миру	мир	NOUN	NN	Animacy=Inan|Case=Dat|Gender=Masc|Number=Sing	16	iobj	_	SpaceAfter=No
+21	.	.	PUNCT	.	_	3	punct	_	_
+
+# newdoc id = w01127
+# sent_id = w01127071
+# parallel_id = pud/w01127071
+# text = Вышедший в 1981 году альбом «Wild West» был одним из самых продаваемых ее альбомов.
+# english_text = Her 1981 album Wild West was one of her biggest sellers.
+1	Вышедший	выйти	VERB	VBNL	Aspect=Perf|Case=Nom|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	5	acl	_	_
+2	в	в	ADP	IN	_	4	case	_	_
+3	1981	1981	ADJ	ORD	_	4	amod	_	_
+4	году	год	NOUN	NN	Animacy=Inan|Case=Loc|Gender=Masc|Number=Sing	1	obl	_	_
+5	альбом	альбом	NOUN	NN	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	11	nsubj	_	_
+6	«	«	PUNCT	``	_	7	punct	_	SpaceAfter=No
+7	Wild	wild	X	JJ	Foreign=Yes	5	flat	_	Proper=True
+8	West	West	X	NNP	Foreign=Yes	7	flat:foreign	_	SpaceAfter=No
+9	»	»	PUNCT	'	_	7	punct	_	_
+10	был	быть	AUX	VBC	Aspect=Imp|Gender=Masc|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	11	cop	_	_
+11	одним	один	NUM	CD	Case=Ins|Gender=Masc|Number=Sing	0	root	_	_
+12	из	из	ADP	IN	_	16	case	_	_
+13	самых	самый	ADJ	JJ	Case=Gen|Degree=Pos|Number=Plur	14	amod	_	_
+14	продаваемых	продавать	VERB	VBNL	Aspect=Imp|Case=Gen|Number=Plur|Tense=Pres|VerbForm=Part|Voice=Pass	16	amod	_	_
+15	ее	ее	DET	PRP$	_	16	det	_	_
+16	альбомов	альбом	NOUN	NN	Animacy=Inan|Case=Gen|Gender=Masc|Number=Plur	11	nmod	_	SpaceAfter=No
+17	.	.	PUNCT	.	_	11	punct	_	_
+
+# newdoc id = w01036
+# sent_id = w01036044
+# parallel_id = pud/w01036044
+# text = Папуа — Новую Гвинею часто называют потенциально худшим местом в мире в плане гендерного насилия.
+# english_text = Papua New Guinea is often labelled as potentially the worst place in the world for gender violence.
+1	Папуа	Папуа	PROPN	NNP	Animacy=Inan|Case=Acc|Gender=Masc|Number=Sing	6	iobj	_	_
+2	—	—	PUNCT	-	_	4	punct	_	Proper=True
+3	Новую	новый	ADJ	JJ	Case=Acc|Degree=Pos|Gender=Fem|Number=Sing	4	amod	_	Proper=True
+4	Гвинею	Гвинея	PROPN	NNP	Animacy=Inan|Case=Acc|Gender=Fem|Number=Sing	1	flat	_	_
+5	часто	часто	ADV	RB	Degree=Pos	6	advmod	_	_
+6	называют	называть	VERB	VBC	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+7	потенциально	потенциально	ADV	RB	Degree=Pos	8	advmod	_	_
+8	худшим	худший	ADJ	JJS	Case=Ins|Degree=Sup|Gender=Neut|Number=Sing	9	amod	_	_
+9	местом	место	NOUN	NN	Animacy=Inan|Case=Ins|Gender=Neut|Number=Sing	6	xcomp	_	_
+10	в	в	ADP	IN	_	11	case	_	_
+11	мире	мир	NOUN	NN	Animacy=Inan|Case=Loc|Gender=Masc|Number=Sing	9	nmod	_	_
+12	в	в	ADP	IN	_	13	case	_	_
+13	плане	план	NOUN	NN	Animacy=Inan|Case=Loc|Gender=Masc|Number=Sing	6	obl	_	_
+14	гендерного	гендерный	ADJ	JJ	Case=Gen|Degree=Pos|Gender=Neut|Number=Sing	15	amod	_	_
+15	насилия	насилие	NOUN	NN	Animacy=Inan|Case=Gen|Gender=Neut|Number=Sing	13	nmod	_	SpaceAfter=No
+16	.	.	PUNCT	.	_	6	punct	_	_
+
+# sent_id = w01007035
+# parallel_id = pud/w01007035
+# text = Исполнительная власть состоит из Министра государства в качестве главы правительства, который председательствует над пятью членами Совета правительств.
+# english_text = The executive branch consists of a Minister of State as the head of government, who presides over a five-member Council of Government.
+1	Исполнительная	исполнительный	ADJ	JJ	Case=Nom|Degree=Pos|Gender=Fem|Number=Sing	2	amod	_	_
+2	власть	власть	NOUN	NN	Animacy=Inan|Case=Nom|Gender=Fem|Number=Sing	3	nsubj	_	_
+3	состоит	состоять	VERB	VBC	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+4	из	из	ADP	IN	_	5	case	_	_
+5	Министра	министр	NOUN	NN	Animacy=Anim|Case=Gen|Gender=Masc|Number=Sing	3	obl	_	_
+6	государства	государство	NOUN	NN	Animacy=Inan|Case=Gen|Gender=Neut|Number=Sing	5	nmod	_	_
+7	в	в	ADP	IN	_	9	case	_	_
+8	качестве	качество	NOUN	NN	Animacy=Inan|Case=Loc|Gender=Neut|Number=Sing	7	fixed	_	_
+9	главы	глава	NOUN	NN	Animacy=Anim|Case=Gen|Gender=Masc|Number=Sing	5	nmod	_	_
+10	правительства	правительство	NOUN	NN	Animacy=Inan|Case=Gen|Gender=Neut|Number=Sing	9	nmod	_	SpaceAfter=No
+11	,	,	PUNCT	,	_	13	punct	_	_
+12	который	который	PRON	WDT	Case=Nom|Number=Sing	13	nsubj	_	_
+13	председательствует	председательствовать	VERB	VBC	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	5	acl:relcl	_	_
+14	над	над	ADP	IN	_	16	case	_	_
+15	пятью	пять	NUM	CD	Case=Ins	16	nummod	_	_
+16	членами	член	NOUN	NN	Animacy=Anim|Case=Ins|Gender=Masc|Number=Plur	13	obl	_	_
+17	Совета	совет	NOUN	NN	Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing	16	nmod	_	_
+18	правительств	правительство	NOUN	NN	Animacy=Inan|Case=Gen|Gender=Neut|Number=Plur	17	nmod	_	SpaceAfter=No
+19	.	.	PUNCT	.	_	3	punct	_	_
+
+# sent_id = w01115023
+# parallel_id = pud/w01115023
+# text = Барри поступил в Университет Эдинбурга, где он писал театральные рецензии для газеты «Эдинбургский вечерний курьер».
+# english_text = Barrie enrolled at the University of Edinburgh where he wrote drama reviews for the Edinburgh Evening Courant.
+1	Барри	Барри	PROPN	NNP	Animacy=Anim|Case=Nom|Gender=Masc|Number=Sing	2	nsubj	_	_
+2	поступил	поступать	VERB	VBC	Aspect=Perf|Gender=Masc|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	_
+3	в	в	ADP	IN	_	4	case	_	_
+4	Университет	университет	NOUN	NN	Animacy=Inan|Case=Acc|Gender=Masc|Number=Sing	2	obl	_	_
+5	Эдинбурга	Эдинбург	PROPN	NNP	Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing	4	nmod	_	SpaceAfter=No
+6	,	,	PUNCT	,	_	9	punct	_	_
+7	где	где	ADV	WRB	Degree=Pos	9	advmod	_	_
+8	он	он	PRON	PRP	Case=Nom|Gender=Masc|Number=Sing|Person=3	9	nsubj	_	_
+9	писал	писать	VERB	VBC	Aspect=Imp|Gender=Masc|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	4	acl:relcl	_	_
+10	театральные	театральный	ADJ	JJ	Animacy=Inan|Case=Acc|Degree=Pos|Number=Plur	11	amod	_	_
+11	рецензии	рецензия	NOUN	NN	Animacy=Inan|Case=Acc|Gender=Fem|Number=Plur	9	obj	_	_
+12	для	для	ADP	IN	_	13	case	_	_
+13	газеты	газета	NOUN	NN	Animacy=Inan|Case=Gen|Gender=Fem|Number=Sing	9	obl	_	_
+14	«	«	PUNCT	``	_	17	punct	_	SpaceAfter=No
+15	Эдинбургский	эдинбургский	ADJ	JJ	Case=Nom|Degree=Pos|Gender=Masc|Number=Sing	17	amod	_	Proper=True
+16	вечерний	вечерний	ADJ	JJ	Case=Nom|Degree=Pos|Gender=Masc|Number=Sing	17	amod	_	Proper=True
+17	курьер	курьер	NOUN	NN	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	13	nmod	_	SpaceAfter=No
+18	»	»	PUNCT	'	_	17	punct	_	SpaceAfter=No
+19	.	.	PUNCT	.	_	2	punct	_	_
+
+# sent_id = w01049066
+# parallel_id = pud/w01049066
+# text = Королевский национальный парк Австралии, основанный в 1879 году, был вторым официально учрежденным национальным парком в мире.
+# english_text = Australia's Royal National Park, established in 1879, was the world's second officially established national park.
+1	Королевский	королевский	ADJ	JJ	Case=Nom|Degree=Pos|Gender=Masc|Number=Sing	3	amod	_	Proper=True
+2	национальный	национальный	ADJ	JJ	Case=Nom|Degree=Pos|Gender=Masc|Number=Sing	3	amod	_	Proper=True
+3	парк	парк	NOUN	NN	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	16	nsubj	_	_
+4	Австралии	Австралия	PROPN	NNP	Animacy=Inan|Case=Gen|Gender=Fem|Number=Sing	3	nmod	_	SpaceAfter=No
+5	,	,	PUNCT	,	_	6	punct	_	_
+6	основанный	основать	VERB	VBNL	Aspect=Perf|Case=Nom|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Pass	3	acl	_	_
+7	в	в	ADP	IN	_	9	case	_	_
+8	1879	1879	ADJ	ORD	_	9	amod	_	_
+9	году	год	NOUN	NN	Animacy=Inan|Case=Loc|Gender=Masc|Number=Sing	6	obl	_	SpaceAfter=No
+10	,	,	PUNCT	,	_	6	punct	_	_
+11	был	быть	AUX	VBC	Aspect=Imp|Gender=Masc|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	16	cop	_	_
+12	вторым	второй	ADJ	JJ	Case=Ins|Degree=Pos|Gender=Masc|Number=Sing	16	amod	_	_
+13	официально	официально	ADV	RB	Degree=Pos	14	advmod	_	_
+14	учрежденным	учредить	VERB	VBNL	Aspect=Perf|Case=Ins|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Pass	16	acl	_	_
+15	национальным	национальный	ADJ	JJ	Case=Ins|Degree=Pos|Gender=Masc|Number=Sing	16	amod	_	_
+16	парком	парк	NOUN	NN	Animacy=Inan|Case=Ins|Gender=Masc|Number=Sing	0	root	_	_
+17	в	в	ADP	IN	_	18	case	_	_
+18	мире	мир	NOUN	NN	Animacy=Inan|Case=Loc|Gender=Masc|Number=Sing	12	nmod	_	SpaceAfter=No
+19	.	.	PUNCT	.	_	16	punct	_	_
+
+# newdoc id = n01144
+# sent_id = n01144021
+# parallel_id = pud/n01144021
+# text = Сноумен без труда перепрыгивал высокое ограждение, разделявшее два участка, и всегда возвращался туда, где он чувствовал себя как дома.
+# english_text = Snowman would jump the high fencing that separated the two properties and always return to where he felt was home.
+1	Сноумен	Сноумен	PROPN	NNP	Animacy=Anim|Case=Nom|Gender=Masc|Number=Sing	4	nsubj	_	_
+2	без	без	ADP	IN	_	3	case	_	_
+3	труда	труд	NOUN	NN	Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing	4	obl	_	_
+4	перепрыгивал	перепрыгивать	VERB	VBC	Aspect=Imp|Gender=Masc|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	_
+5	высокое	высокий	ADJ	JJ	Case=Acc|Degree=Pos|Gender=Neut|Number=Sing	6	amod	_	_
+6	ограждение	ограждение	NOUN	NN	Animacy=Inan|Case=Acc|Gender=Neut|Number=Sing	4	obj	_	SpaceAfter=No
+7	,	,	PUNCT	,	_	8	punct	_	_
+8	разделявшее	разделять	VERB	VBNL	Aspect=Imp|Case=Acc|Gender=Neut|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	6	acl	_	_
+9	два	два	NUM	CD	Animacy=Inan|Case=Acc|Gender=Masc	10	nummod:gov	_	_
+10	участка	участок	NOUN	NN	Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing	8	obj	_	SpaceAfter=No
+11	,	,	PUNCT	,	_	8	punct	_	_
+12	и	и	CCONJ	CC	_	14	cc	_	_
+13	всегда	всегда	ADV	RB	Degree=Pos	14	advmod	_	_
+14	возвращался	возвращаться	VERB	VBC	Aspect=Imp|Gender=Masc|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Pass	4	conj	_	_
+15	туда	туда	ADV	RB	Degree=Pos	14	advmod	_	SpaceAfter=No
+16	,	,	PUNCT	,	_	19	punct	_	_
+17	где	где	ADV	WRB	Degree=Pos	19	advmod	_	_
+18	он	он	PRON	PRP	Case=Nom|Gender=Masc|Number=Sing|Person=3	19	nsubj	_	_
+19	чувствовал	чувствовать	VERB	VBC	Aspect=Imp|Gender=Masc|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	15	acl	_	_
+20	себя	себя	PRON	PRP	Case=Acc	19	obj	_	_
+21	как	как	SCONJ	IN	_	22	case	_	_
+22	дома	дома	ADV	RB	Degree=Pos	19	obl	_	SpaceAfter=No
+23	.	.	PUNCT	.	_	4	punct	_	_
+
+# newdoc id = n02044
+# sent_id = n02044008
+# parallel_id = pud/n02044008
+# text = Для Кербер финал сезона является завершением невероятного года.
+# english_text = For Kerber, the season finale nevertheless marks the end of an unbelievable year.
+1	Для	для	ADP	IN	_	2	case	_	_
+2	Кербер	Кербер	PROPN	NNP	Animacy=Anim|Case=Gen|Gender=Fem|Number=Sing	5	obl	_	_
+3	финал	финал	NOUN	NN	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	5	nsubj	_	_
+4	сезона	сезон	NOUN	NN	Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing	3	nmod	_	_
+5	является	являться	VERB	VBC	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Mid	0	root	_	_
+6	завершением	завершение	NOUN	NN	Animacy=Inan|Case=Ins|Gender=Neut|Number=Sing	5	xcomp	_	_
+7	невероятного	невероятный	ADJ	JJ	Case=Gen|Degree=Pos|Gender=Masc|Number=Sing	8	amod	_	_
+8	года	год	NOUN	NN	Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing	6	nmod	_	SpaceAfter=No
+9	.	.	PUNCT	.	_	5	punct	_	_
+
+# newdoc id = w01088
+# sent_id = w01088099
+# parallel_id = pud/w01088099
+# text = Однако был проведен обширный статистический анализ демографических и популяционных данных, включавших данные по женщинам, особенно в их материнской функции.
+# english_text = There has, however, been extensive statistical analysis of demographic and population data which includes women, especially in their childbearing roles.
+1	Однако	однако	CCONJ	CC	_	3	advmod	_	_
+2	был	быть	AUX	VBC	Aspect=Imp|Gender=Masc|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	3	aux:pass	_	_
+3	проведен	провести	VERB	VBNH	Aspect=Perf|Gender=Masc|Number=Sing|Tense=Past|Variant=Short|VerbForm=Part|Voice=Pass	0	root	_	_
+4	обширный	обширный	ADJ	JJ	Case=Nom|Degree=Pos|Gender=Masc|Number=Sing	6	amod	_	_
+5	статистический	статистический	ADJ	JJ	Case=Nom|Degree=Pos|Gender=Masc|Number=Sing	6	amod	_	_
+6	анализ	анализ	NOUN	NN	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	3	nsubj:pass	_	_
+7	демографических	демографический	ADJ	JJ	Case=Gen|Degree=Pos|Number=Plur	10	amod	_	_
+8	и	и	CCONJ	CC	_	9	cc	_	_
+9	популяционных	популяционный	ADJ	JJ	Case=Gen|Degree=Pos|Number=Plur	7	conj	_	_
+10	данных	данные	NOUN	NN	Animacy=Inan|Case=Gen|Gender=Neut|Number=Plur	6	nmod	_	SpaceAfter=No
+11	,	,	PUNCT	,	_	12	punct	_	_
+12	включавших	включать	VERB	VBNL	Aspect=Imp|Case=Gen|Number=Plur|Tense=Past|VerbForm=Part|Voice=Act	10	acl	_	_
+13	данные	данные	NOUN	NN	Animacy=Inan|Case=Acc|Gender=Neut|Number=Plur	12	obj	_	_
+14	по	по	ADP	IN	_	15	case	_	_
+15	женщинам	женщина	NOUN	NN	Animacy=Anim|Case=Dat|Gender=Fem|Number=Plur	13	nmod	_	SpaceAfter=No
+16	,	,	PUNCT	,	_	21	punct	_	_
+17	особенно	особенно	ADV	RB	Degree=Pos	21	advmod	_	_
+18	в	в	ADP	IN	_	21	case	_	_
+19	их	они	DET	PRP$	_	21	det	_	_
+20	материнской	материнский	ADJ	JJ	Case=Loc|Degree=Pos|Gender=Fem|Number=Sing	21	amod	_	_
+21	функции	функция	NOUN	NN	Animacy=Inan|Case=Loc|Gender=Fem|Number=Sing	15	parataxis	_	SpaceAfter=No
+22	.	.	PUNCT	.	_	3	punct	_	_
+
+# newdoc id = n02082
+# sent_id = n02082017
+# parallel_id = pud/n02082017
+# text = Загрязняющие вещества негативно влияют не только на несформировавшиеся до конца легкие детей, но и на развитие мозга ребенка в долгосрочной перспективе.
+# english_text = The contaminants not only attack the undeveloped lungs of the little ones; they can also lead to long-term impairment in the development of the adolescent brain.
+1	Загрязняющие	загрязнять	VERB	VBNL	Aspect=Imp|Case=Nom|Number=Plur|Tense=Pres|VerbForm=Part|Voice=Act	2	acl	_	_
+2	вещества	вещество	NOUN	NN	Animacy=Inan|Case=Nom|Gender=Neut|Number=Plur	4	nsubj	_	_
+3	негативно	негативно	ADV	RB	Degree=Pos	4	advmod	_	_
+4	влияют	влиять	VERB	VBC	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+5	не	не	PART	NEG	Polarity=Neg	6	advmod	_	_
+6	только	только	PART	UH	_	11	advmod	_	_
+7	на	на	ADP	IN	_	11	case	_	_
+8	несформировавшиеся	несформировавшийся	ADJ	JJ	Animacy=Inan|Case=Acc|Degree=Pos|Number=Plur	11	acl	_	_
+9	до	до	ADP	IN	_	10	case	_	_
+10	конца	конец	NOUN	NN	Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing	8	obl	_	_
+11	легкие	легкое	NOUN	NN	Animacy=Inan|Case=Acc|Gender=Neut|Number=Plur	4	obl	_	_
+12	детей	ребенок	NOUN	NN	Animacy=Anim|Case=Gen|Gender=Masc|Number=Plur	11	nmod	_	SpaceAfter=No
+13	,	,	PUNCT	,	_	17	punct	_	_
+14	но	но	CCONJ	CC	_	17	cc	_	_
+15	и	и	PART	UH	_	14	fixed	_	_
+16	на	на	ADP	IN	_	17	case	_	_
+17	развитие	развитие	NOUN	NN	Animacy=Inan|Case=Acc|Gender=Neut|Number=Sing	11	conj	_	_
+18	мозга	мозг	NOUN	NN	Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing	17	nmod	_	_
+19	ребенка	ребенок	NOUN	NN	Animacy=Anim|Case=Gen|Gender=Masc|Number=Sing	18	nmod	_	_
+20	в	в	ADP	IN	_	22	case	_	_
+21	долгосрочной	долгосрочный	ADJ	JJ	Case=Loc|Degree=Pos|Gender=Fem|Number=Sing	22	amod	_	_
+22	перспективе	перспектива	NOUN	NN	Animacy=Inan|Case=Loc|Gender=Fem|Number=Sing	17	nmod	_	SpaceAfter=No
+23	.	.	PUNCT	.	_	4	punct	_	_
+
+# sent_id = n01144038
+# parallel_id = pud/n01144038
+# text = «Сноумену же было абсолютно все равно, что Джонни Карсон залезает на него с помощью лестницы и садится задом наперед», — добавил он.
+# english_text = "Snowman didn't think anything of Johnny Carson getting a step ladder and sitting back to front on him," he adds.
+1	«	«	PUNCT	``	_	6	punct	_	SpaceAfter=No
+2	Сноумену	Сноумен	PROPN	NNP	Animacy=Anim|Case=Dat|Gender=Masc|Number=Sing	6	iobj	_	_
+3	же	же	PART	UH	_	2	advmod	_	_
+4	было	быть	AUX	VBC	Aspect=Imp|Gender=Neut|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	6	cop	_	_
+5	абсолютно	абсолютно	ADV	RB	Degree=Pos	6	advmod	_	_
+6	все	все	PRON	DT	Animacy=Inan|Case=Nom|Gender=Neut|Number=Sing	0	root	_	_
+7	равно	равный	ADJ	JJH	Degree=Pos|Gender=Neut|Number=Sing|Variant=Short	6	fixed	_	SpaceAfter=No
+8	,	,	PUNCT	,	_	12	punct	_	_
+9	что	что	SCONJ	IN	_	12	mark	_	_
+10	Джонни	Джонни	PROPN	NNP	Animacy=Anim|Case=Nom|Gender=Masc|Number=Sing	12	nsubj	_	_
+11	Карсон	Карсон	PROPN	NNP	Animacy=Anim|Case=Nom|Gender=Masc|Number=Sing	10	flat:name	_	_
+12	залезает	залезать	VERB	VBC	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	6	csubj	_	_
+13	на	на	ADP	IN	_	14	case	_	_
+14	него	он	PRON	PRP	Case=Acc|Gender=Masc|Number=Sing|Person=3	12	obl	_	_
+15	с	с	ADP	IN	_	17	case	_	_
+16	помощью	помощь	NOUN	NN	Animacy=Inan|Case=Ins|Gender=Fem|Number=Sing	15	fixed	_	_
+17	лестницы	лестница	NOUN	NN	Animacy=Inan|Case=Gen|Gender=Fem|Number=Sing	12	obl	_	_
+18	и	и	CCONJ	CC	_	19	cc	_	_
+19	садится	садиться	VERB	VBC	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Mid	12	conj	_	_
+20	задом	зад	NOUN	NN	Animacy=Inan|Case=Ins|Gender=Masc|Number=Sing	21	obl	_	_
+21	наперед	наперед	ADV	RB	Degree=Pos	19	advmod	_	SpaceAfter=No
+22	»	»	PUNCT	'	_	6	punct	_	SpaceAfter=No
+23	,	,	PUNCT	,	_	25	punct	_	_
+24	—	—	PUNCT	-	_	25	punct	_	_
+25	добавил	добавить	VERB	VBC	Aspect=Perf|Gender=Masc|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	6	parataxis	_	_
+26	он	он	PRON	PRP	Case=Nom|Gender=Masc|Number=Sing|Person=3	25	nsubj	_	SpaceAfter=No
+27	.	.	PUNCT	.	_	6	punct	_	_
+
+# sent_id = w01095090
+# parallel_id = pud/w01095090
+# text = В случае с императорской семьей использование имени считается совершенно неприемлемым.
+# english_text = In the case of the imperial family, it is considered extremely inappropriate to use the given name.
+1	В	в	ADP	IN	_	2	case	_	_
+2	случае	случай	NOUN	NN	Animacy=Inan|Case=Loc|Gender=Masc|Number=Sing	8	obl	_	_
+3	с	с	ADP	IN	_	5	case	_	_
+4	императорской	императорский	ADJ	JJ	Case=Ins|Degree=Pos|Gender=Fem|Number=Sing	5	amod	_	_
+5	семьей	семья	NOUN	NN	Animacy=Inan|Case=Ins|Gender=Fem|Number=Sing	2	nmod	_	_
+6	использование	использование	NOUN	NN	Animacy=Inan|Case=Nom|Gender=Neut|Number=Sing	8	nsubj:pass	_	_
+7	имени	имя	NOUN	NN	Animacy=Inan|Case=Gen|Gender=Neut|Number=Sing	6	nmod	_	_
+8	считается	считаться	VERB	VBC	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Pass	0	root	_	_
+9	совершенно	совершенно	ADV	RB	Degree=Pos	10	advmod	_	_
+10	неприемлемым	неприемлемый	ADJ	JJ	Case=Ins|Degree=Pos|Gender=Neut|Number=Sing	8	xcomp	_	SpaceAfter=No
+11	.	.	PUNCT	.	_	8	punct	_	_
+

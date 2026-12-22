@@ -1,0 +1,2425 @@
+# newdoc id = n04007
+# sent_id = n04007015
+# text = 正如指出的那样，这个决定是欧洲央行的权力，如果银行从自己的角度考虑而排除了其他的选项的可能性，这样是不合适的。
+# translit = zhèngrúzhǐchūdenàyàng,zhègèjuédìngshì'ōuzhōuyāngxíngdequánlì,rúguǒyínxíngcóngzìjǐdejiǎodùkǎolǜ'érpáichúleqítādexuǎnxiàngdekěnéngxìng,zhèyàngshìbùhéshìde.
+# text_en = As stated, the decision is the prerogative of the ECB and would appear inappropriate for the Bank to speak on its behalf by excluding the possibility of looking at other alternatives.
+1	正	正	ADV	RB	_	2	advmod	_	SpaceAfter=No|Translit=zhèng|LTranslit=zhèng
+2	如	如	VERB	VV	_	14	acl	_	SpaceAfter=No|Translit=rú|LTranslit=rú
+3	指出	指出	VERB	VV	_	5	acl:relcl	_	SpaceAfter=No|Translit=zhǐchū|LTranslit=zhǐchū
+4	的	的	PART	DEC	_	3	mark:rel	_	SpaceAfter=No|Translit=de|LTranslit=de
+5	那样	那样	PRON	PRD	_	2	obj	_	SpaceAfter=No|Translit=nàyàng|LTranslit=nàyàng
+6	，	，	PUNCT	,	_	2	punct	_	SpaceAfter=No|Translit=,|LTranslit=,
+7	这	这	DET	DT	_	8	det	_	SpaceAfter=No|Translit=zhè|LTranslit=zhè
+8	个	个	NOUN	NNB	_	9	clf	_	SpaceAfter=No|Translit=gè|LTranslit=gè
+9	决定	决定	NOUN	NN	_	14	nsubj	_	SpaceAfter=No|Translit=juédìng|LTranslit=juédìng
+10	是	是	AUX	VC	_	14	cop	_	SpaceAfter=No|Translit=shì|LTranslit=shì
+11	欧洲	欧洲	PROPN	NNP	_	12	compound	_	SpaceAfter=No|Translit='ōuzhōu|LTranslit='ōuzhōu
+12	央行	央行	NOUN	NN	_	14	nmod	_	Proper=True|SpaceAfter=No|Translit=yāngxíng|LTranslit=yāngxíng
+13	的	的	PART	DEC	Case=Gen	12	case	_	SpaceAfter=No|Translit=de|LTranslit=de
+14	权力	权力	NOUN	NN	_	35	dep	_	SpaceAfter=No|Translit=quánlì|LTranslit=quánlì
+15	，	，	PUNCT	,	_	14	punct	_	SpaceAfter=No|Translit=,|LTranslit=,
+16	如果	如果	ADP	IN	_	24	mark	_	SpaceAfter=No|Translit=rúguǒ|LTranslit=rúguǒ
+17	银行	银行	NOUN	NN	_	24	nsubj	_	SpaceAfter=No|Translit=yínxíng|LTranslit=yínxíng
+18	从	从	ADP	IN	_	21	case	_	SpaceAfter=No|Translit=cóng|LTranslit=cóng
+19	自己	自己	PRON	PRD	_	21	nmod	_	SpaceAfter=No|Translit=zìjǐ|LTranslit=zìjǐ
+20	的	的	PART	DEC	Case=Gen	19	case	_	SpaceAfter=No|Translit=de|LTranslit=de
+21	角度	角度	NOUN	NN	_	22	obl	_	SpaceAfter=No|Translit=jiǎodù|LTranslit=jiǎodù
+22	考虑	考虑	VERB	VV	_	24	advcl	_	SpaceAfter=No|Translit=kǎolǜ|LTranslit=kǎolǜ
+23	而	而	ADV	RB	_	24	advmod	_	SpaceAfter=No|Translit='ér|LTranslit='ér
+24	排除	排除	VERB	VV	_	35	xcomp	_	SpaceAfter=No|Translit=páichú|LTranslit=páichú
+25	了	了	AUX	AS	Aspect=Perf	24	aux	_	SpaceAfter=No|Translit=le|LTranslit=le
+26	其他	其他	DET	DT	_	28	nmod	_	SpaceAfter=No|Translit=qítā|LTranslit=qítā
+27	的	的	PART	DEC	Case=Gen	26	case	_	SpaceAfter=No|Translit=de|LTranslit=de
+28	选项	选项	NOUN	NN	_	30	nmod	_	SpaceAfter=No|Translit=xuǎnxiàng|LTranslit=xuǎnxiàng
+29	的	的	PART	DEC	Case=Gen	28	case	_	SpaceAfter=No|Translit=de|LTranslit=de
+30	可能性	可能性	NOUN	NN	_	24	obj	_	SpaceAfter=No|Translit=kěnéngxìng|LTranslit=kěnéngxìng
+31	，	，	PUNCT	,	_	24	punct	_	SpaceAfter=No|Translit=,|LTranslit=,
+32	这样	这样	PRON	PRD	_	35	nsubj	_	SpaceAfter=No|Translit=zhèyàng|LTranslit=zhèyàng
+33	是	是	AUX	VC	_	35	cop	_	SpaceAfter=No|Translit=shì|LTranslit=shì
+34	不	不	ADV	RB	Polarity=Neg	35	advmod	_	SpaceAfter=No|Translit=bù|LTranslit=bù
+35	合适	合适	ADJ	JJ	_	0	root	_	SpaceAfter=No|Translit=héshì|LTranslit=héshì
+36	的	的	PART	UH	_	35	discourse:sp	_	SpaceAfter=No|Translit=de|LTranslit=de
+37	。	。	PUNCT	.	_	35	punct	_	Translit=.|LTranslit=.
+
+# newdoc id = w01109
+# sent_id = w01109036
+# text = 莱尼一直缺乏女人缘，打著光棍。
+# translit = láiníyīzhíquēfánǚrényuán,dǎzheguānggùn.
+# text_en = Lenny is a persistent bachelor who has poor luck with women.
+1	莱尼	莱尼	PROPN	NNP	_	7	nsubj	_	SpaceAfter=No|Translit=láiní|LTranslit=láiní
+2	一直	一直	ADV	RB	_	7	advmod	_	SpaceAfter=No|Translit=yīzhí|LTranslit=yīzhí
+3	缺乏	缺乏	VERB	VV	_	7	advcl	_	SpaceAfter=No|Translit=quēfá|LTranslit=quēfá
+4	女人	女人	NOUN	NN	_	5	compound	_	SpaceAfter=No|Translit=nǚrén|LTranslit=nǚrén
+5	缘	缘	PART	SFN	_	3	obj	_	SpaceAfter=No|Translit=yuán|LTranslit=yuán
+6	，	，	PUNCT	,	_	3	punct	_	SpaceAfter=No|Translit=,|LTranslit=,
+7	打	打	VERB	VV	_	0	root	_	SpaceAfter=No|Translit=dǎ|LTranslit=dǎ
+8	著	著	AUX	AS	Aspect=Prog	7	aux	_	SpaceAfter=No|Translit=zhe|LTranslit=zhe
+9	光棍	光棍	NOUN	NN	_	7	obj	_	SpaceAfter=No|Translit=guānggùn|LTranslit=guānggùn
+10	。	。	PUNCT	.	_	7	punct	_	Translit=.|LTranslit=.
+
+# newdoc id = w01050
+# sent_id = w01050069
+# text = 时任中华民国总统的袁世凯认为新共和国是清朝的继承者。
+# translit = shírènzhōnghuámínguózǒngtǒngde袁shì凯rènwèixīngònghéguóshìqīngcháodejìchéngzhě.
+# text_en = Yuan Shikai, the President of the Republic of China, considered the new republic to be the successor of the Qing.
+1	时任	时任	VERB	VV	_	6	acl:relcl	_	SpaceAfter=No|Translit=shírèn|LTranslit=shírèn
+2	中华	中华	PROPN	NNP	_	4	compound	_	SpaceAfter=No|Translit=zhōnghuá|LTranslit=zhōnghuá
+3	民国	民国	NOUN	NN	_	4	compound	_	Proper=True|SpaceAfter=No|Translit=mínguó|LTranslit=mínguó
+4	总统	总统	NOUN	NN	_	1	obj	_	SpaceAfter=No|Translit=zǒngtǒng|LTranslit=zǒngtǒng
+5	的	的	PART	DEC	_	1	mark:rel	_	SpaceAfter=No|Translit=de|LTranslit=de
+6	袁	袁	PROPN	NNP	_	8	nsubj	_	SpaceAfter=No|Translit=袁|LTranslit=袁
+7	世凯	世凯	PROPN	NNP	_	6	flat:name	_	SpaceAfter=No|Translit=shì凯|LTranslit=shì凯
+8	认为	为	VERB	VV	_	0	root	_	SpaceAfter=No|Translit=rènwèi|LTranslit=wèi
+9	新共和国	新共和国	NOUN	NN	_	13	nsubj	_	Proper=True|SpaceAfter=No|Translit=xīngònghéguó|LTranslit=xīngònghéguó
+10	是	是	AUX	VC	_	13	cop	_	SpaceAfter=No|Translit=shì|LTranslit=shì
+11	清朝	清朝	PROPN	NNP	_	13	obl	_	SpaceAfter=No|Translit=qīngcháo|LTranslit=qīngcháo
+12	的	的	PART	DEC	Case=Gen	11	case	_	SpaceAfter=No|Translit=de|LTranslit=de
+13	继承者	继承者	VERB	VV	_	8	ccomp	_	SpaceAfter=No|Translit=jìchéngzhě|LTranslit=jìchéngzhě
+14	。	。	PUNCT	.	_	8	punct	_	Translit=.|LTranslit=.
+
+# newdoc id = w01065
+# sent_id = w01065019
+# text = 这个巨碑的具体作用仍然在讨论当中，但是它们可能在中期青铜时代组成了迦南人的“高地”，即约公元前1600年。
+# translit = zhègèjùbēidejùtǐzuòyòngréngránzàitǎolùndāngzhōng,dànshìtāmenkěnéngzàizhōngqīqīngtóngshídàizǔchéngle迦nánrénde“gāode”,jíyuēgōngyuánqián1600nián.
+# text_en = The exact purpose of these megaliths is still debated, but they may have constituted a Canaanite "high place" from the Middle Bronze Age, ca. 1600 B.C.E.
+1	这	这	DET	DT	_	2	det	_	SpaceAfter=No|Translit=zhè|LTranslit=zhè
+2	个	个	NOUN	NNB	_	3	clf	_	SpaceAfter=No|Translit=gè|LTranslit=gè
+3	巨碑	巨碑	NOUN	NN	_	6	nmod	_	SpaceAfter=No|Translit=jùbēi|LTranslit=jùbēi
+4	的	的	PART	DEC	Case=Gen	3	case	_	SpaceAfter=No|Translit=de|LTranslit=de
+5	具体	具体	ADJ	JJ	_	6	amod	_	SpaceAfter=No|Translit=jùtǐ|LTranslit=jùtǐ
+6	作用	作用	NOUN	NN	_	8	nsubj	_	SpaceAfter=No|Translit=zuòyòng|LTranslit=zuòyòng
+7	仍然	仍然	ADV	RB	_	8	advmod	_	SpaceAfter=No|Translit=réngrán|LTranslit=réngrán
+8	在	在	VERB	VV	_	32	dep	_	SpaceAfter=No|Translit=zài|LTranslit=zài
+9	讨论	讨论	NOUN	NN	_	10	compound	_	SpaceAfter=No|Translit=tǎolùn|LTranslit=tǎolùn
+10	当中	当中	NOUN	NN	_	8	obj	_	SpaceAfter=No|Translit=dāngzhōng|LTranslit=dāngzhōng
+11	，	，	PUNCT	,	_	8	punct	_	SpaceAfter=No|Translit=,|LTranslit=,
+12	但是	但是	ADV	RB	_	27	advmod	_	SpaceAfter=No|Translit=dànshì|LTranslit=dànshì
+13	它们	它	PRON	PRP	Number=Plur|Person=3	19	nsubj	_	SpaceAfter=No|Translit=tāmen|LTranslit=tā
+14	可能	可能	AUX	MD	_	19	aux	_	SpaceAfter=No|Translit=kěnéng|LTranslit=kěnéng
+15	在	在	ADP	IN	_	18	case	_	SpaceAfter=No|Translit=zài|LTranslit=zài
+16	中期	中期	NOUN	NN	_	18	compound	_	SpaceAfter=No|Translit=zhōngqī|LTranslit=zhōngqī
+17	青铜	青铜	NOUN	NN	_	18	compound	_	Proper=True|SpaceAfter=No|Translit=qīngtóng|LTranslit=qīngtóng
+18	时代	时代	NOUN	NN	_	19	obl	_	SpaceAfter=No|Translit=shídài|LTranslit=shídài
+19	组成	组成	VERB	VV	_	32	dep	_	SpaceAfter=No|Translit=zǔchéng|LTranslit=zǔchéng
+20	了	了	AUX	AS	Aspect=Perf	19	aux	_	SpaceAfter=No|Translit=le|LTranslit=le
+21	迦南人	迦南人	PROPN	NNP	_	24	nmod	_	SpaceAfter=No|Translit=迦nánrén|LTranslit=迦nánrén
+22	的	的	PART	DEC	Case=Gen	21	case	_	SpaceAfter=No|Translit=de|LTranslit=de
+23	“	“	PUNCT	``	_	24	punct	_	SpaceAfter=No|Translit=“|LTranslit=“
+24	高地	高地	NOUN	NN	_	19	obj	_	SpaceAfter=No|Translit=gāode|LTranslit=gāode
+25	”	”	PUNCT	''	_	24	punct	_	SpaceAfter=No|Translit=”|LTranslit=”
+26	，	，	PUNCT	,	_	19	punct	_	SpaceAfter=No|Translit=,|LTranslit=,
+27	即	即	VERB	VC	_	0	root	_	SpaceAfter=No|Translit=jí|LTranslit=jí
+28	约	约	ADV	RB	_	27	advmod	_	SpaceAfter=No|Translit=yuē|LTranslit=yuē
+29	公元	公元	NOUN	NN	_	32	compound	_	SpaceAfter=No|Translit=gōngyuán|LTranslit=gōngyuán
+30	前	前	ADP	IN	_	29	case:loc	_	SpaceAfter=No|Translit=qián|LTranslit=qián
+31	1600	1600	NUM	CD	NumType=Card	32	nummod	_	SpaceAfter=No|Translit=1600|LTranslit=1600
+32	年	年	NOUN	NNB	_	27	xcomp	_	SpaceAfter=No|Translit=nián|LTranslit=nián
+33	。	。	PUNCT	.	_	27	punct	_	Translit=.|LTranslit=.
+
+# newdoc id = w01071
+# sent_id = w01071036
+# text = 其重要性在两个事实中反应出来。
+# translit = qízhòngyàoxìngzàiliǎnggèshìshízhōngfǎnyīngchūlái.
+# text_en = Its importance resides in two facts.
+1	其	其	PRON	PRP	Person=3	2	compound	_	SpaceAfter=No|Translit=qí|LTranslit=qí
+2	重要性	重要性	ADJ	JJ	_	8	nsubj	_	SpaceAfter=No|Translit=zhòngyàoxìng|LTranslit=zhòngyàoxìng
+3	在	在	ADP	IN	_	6	case	_	SpaceAfter=No|Translit=zài|LTranslit=zài
+4	两	两	NUM	CD	NumType=Card	5	nummod	_	SpaceAfter=No|Translit=liǎng|LTranslit=liǎng
+5	个	个	NOUN	NNB	_	6	clf	_	SpaceAfter=No|Translit=gè|LTranslit=gè
+6	事实	事实	NOUN	NN	_	8	obl	_	SpaceAfter=No|Translit=shìshí|LTranslit=shìshí
+7	中	中	ADP	IN	_	6	case:loc	_	SpaceAfter=No|Translit=zhōng|LTranslit=zhōng
+8	反应	反应	VERB	VV	_	0	root	_	SpaceAfter=No|Translit=fǎnyīng|LTranslit=fǎnyīng
+9	出来	出来	VERB	VV	_	8	mark:prt	_	SpaceAfter=No|Translit=chūlái|LTranslit=chūlái
+10	。	。	PUNCT	.	_	8	punct	_	Translit=.|LTranslit=.
+
+# newdoc id = w01125
+# sent_id = w01125036
+# text = 乔治极度虔诚，花费数个小时来祈祷，但是他的兄弟们并没有被他的虔诚所感染。
+# translit = 乔zhìjídù虔chéng,huāfèishùgèxiǎoshílái祈祷,dànshìtādexiōngdìmenbìngméiyǒubèitāde虔chéngsuǒgǎnrǎn.
+# text_en = George was deeply devout and spent hours in prayer, but his piety was not shared by his brothers.
+1	乔治	乔治	PROPN	NNP	_	10	nsubj	_	SpaceAfter=No|Translit=乔zhì|LTranslit=乔zhì
+2	极度	极度	ADV	RB	_	3	advmod	_	SpaceAfter=No|Translit=jídù|LTranslit=jídù
+3	虔诚	虔诚	ADJ	JJ	_	10	advcl	_	SpaceAfter=No|Translit=虔chéng|LTranslit=虔chéng
+4	，	，	PUNCT	,	_	3	punct	_	SpaceAfter=No|Translit=,|LTranslit=,
+5	花费	花费	VERB	VV	_	10	advcl	_	SpaceAfter=No|Translit=huāfèi|LTranslit=huāfèi
+6	数	数	NUM	CD	NumType=Card	7	nummod	_	SpaceAfter=No|Translit=shù|LTranslit=shù
+7	个	个	NOUN	NNB	_	8	clf	_	SpaceAfter=No|Translit=gè|LTranslit=gè
+8	小时	小时	NOUN	NN	_	5	obj	_	SpaceAfter=No|Translit=xiǎoshí|LTranslit=xiǎoshí
+9	来	来	ADV	RB	_	10	mark:prt	_	SpaceAfter=No|Translit=lái|LTranslit=lái
+10	祈祷	祈祷	VERB	VV	_	17	dep	_	SpaceAfter=No|Translit=祈祷|LTranslit=祈祷
+11	，	，	PUNCT	,	_	10	punct	_	SpaceAfter=No|Translit=,|LTranslit=,
+12	但是	但是	ADV	RB	_	17	advmod	_	SpaceAfter=No|Translit=dànshì|LTranslit=dànshì
+13	他	他	PRON	PRP	Person=3	15	nmod	_	SpaceAfter=No|Translit=tā|LTranslit=tā
+14	的	的	PART	DEC	Case=Gen	13	case	_	SpaceAfter=No|Translit=de|LTranslit=de
+15	兄弟们	兄弟们	NOUN	NN	_	17	nsubj	_	SpaceAfter=No|Translit=xiōngdìmen|LTranslit=xiōngdìmen
+16	并	并	ADV	RB	_	17	advmod	_	SpaceAfter=No|Translit=bìng|LTranslit=bìng
+17	没有	有	VERB	VV	Polarity=Neg	0	root	_	SpaceAfter=No|Translit=méiyǒu|LTranslit=yǒu
+18	被	被	ADP	BB	Voice=Pass	21	case	_	SpaceAfter=No|Translit=bèi|LTranslit=bèi
+19	他	他	PRON	PRP	Person=3	21	nmod	_	SpaceAfter=No|Translit=tā|LTranslit=tā
+20	的	的	PART	DEC	Case=Gen	19	case	_	SpaceAfter=No|Translit=de|LTranslit=de
+21	虔诚	虔诚	NOUN	NN	_	23	obl:agent	_	SpaceAfter=No|Translit=虔chéng|LTranslit=虔chéng
+22	所	所	ADV	RB	_	23	mark:prt	_	SpaceAfter=No|Translit=suǒ|LTranslit=suǒ
+23	感染	感染	VERB	VV	_	17	xcomp	_	SpaceAfter=No|Translit=gǎnrǎn|LTranslit=gǎnrǎn
+24	。	。	PUNCT	.	_	17	punct	_	Translit=.|LTranslit=.
+
+# newdoc id = n02042
+# sent_id = n02042028
+# text = 另一方面，Vine是一个六秒钟的艺术。
+# translit = lìngyīfāngmiàn,Vineshìyīgèliùmiǎozhōngdeyìshù.
+# text_en = On the other hand, Vine was art in six seconds.
+1	另	另	DET	DT	_	3	det	_	SpaceAfter=No|Translit=lìng|LTranslit=lìng
+2	一	一	NUM	CD	NumType=Card	3	nummod	_	SpaceAfter=No|Translit=yī|LTranslit=yī
+3	方面	方面	NOUN	NN	_	12	obl	_	SpaceAfter=No|Translit=fāngmiàn|LTranslit=fāngmiàn
+4	，	，	PUNCT	,	_	3	punct	_	SpaceAfter=No|Translit=,|LTranslit=,
+5	Vine	Vine	X	FW	_	12	nsubj	_	Proper=True|SpaceAfter=No|Translit=Vine|LTranslit=Vine
+6	是	是	AUX	VC	_	12	cop	_	SpaceAfter=No|Translit=shì|LTranslit=shì
+7	一	一	NUM	CD	NumType=Card	8	nummod	_	SpaceAfter=No|Translit=yī|LTranslit=yī
+8	个	个	NOUN	NNB	_	12	clf	_	SpaceAfter=No|Translit=gè|LTranslit=gè
+9	六	六	NUM	CD	NumType=Card	10	nummod	_	SpaceAfter=No|Translit=liù|LTranslit=liù
+10	秒钟	秒钟	NOUN	NNB	_	12	nmod	_	SpaceAfter=No|Translit=miǎozhōng|LTranslit=miǎozhōng
+11	的	的	PART	DEC	Case=Gen	10	case	_	SpaceAfter=No|Translit=de|LTranslit=de
+12	艺术	艺术	NOUN	NN	_	0	root	_	SpaceAfter=No|Translit=yìshù|LTranslit=yìshù
+13	。	。	PUNCT	.	_	12	punct	_	Translit=.|LTranslit=.
+
+# newdoc id = w01067
+# sent_id = w01067103
+# text = 除此之外，他们两者似乎都至少占有下埃及的一些区域。
+# translit = chúcǐzhīwài,tāmenliǎngzhěshìhudōuzhìshǎozhànyǒuxià'āijídeyīxiēqūyù.
+# text_en = Despite this, they both seem to have held at least parts of lower Egypt.
+1	除	除	VERB	VV	_	11	advcl	_	SpaceAfter=No|Translit=chú|LTranslit=chú
+2	此	此	PRON	PRD	_	1	obj	_	SpaceAfter=No|Translit=cǐ|LTranslit=cǐ
+3	之外	之外	ADP	IN	_	1	mark	_	SpaceAfter=No|Translit=zhīwài|LTranslit=zhīwài
+4	，	，	PUNCT	,	_	1	punct	_	SpaceAfter=No|Translit=,|LTranslit=,
+5	他们	他	PRON	PRP	Number=Plur|Person=3	11	nsubj	_	SpaceAfter=No|Translit=tāmen|LTranslit=tā
+6	两	两	NUM	CD	NumType=Card	7	nummod	_	SpaceAfter=No|Translit=liǎng|LTranslit=liǎng
+7	者	者	NOUN	NN	_	5	appos	_	SpaceAfter=No|Translit=zhě|LTranslit=zhě
+8	似乎	似乎	ADV	RB	_	11	advmod	_	SpaceAfter=No|Translit=shìhu|LTranslit=shìhu
+9	都	都	ADV	RB	_	11	advmod	_	SpaceAfter=No|Translit=dōu|LTranslit=dōu
+10	至少	至少	ADV	RB	_	11	advmod	_	SpaceAfter=No|Translit=zhìshǎo|LTranslit=zhìshǎo
+11	占有	占有	VERB	VV	_	0	root	_	SpaceAfter=No|Translit=zhànyǒu|LTranslit=zhànyǒu
+12	下	下	NOUN	NN	_	13	compound	_	Proper=True|SpaceAfter=No|Translit=xià|LTranslit=xià
+13	埃及	埃及	PROPN	NNP	_	16	nmod	_	SpaceAfter=No|Translit='āijí|LTranslit='āijí
+14	的	的	PART	DEC	Case=Gen	13	case	_	SpaceAfter=No|Translit=de|LTranslit=de
+15	一些	一些	ADJ	JJ	_	16	amod	_	SpaceAfter=No|Translit=yīxiē|LTranslit=yīxiē
+16	区域	区域	NOUN	NN	_	11	obj	_	SpaceAfter=No|Translit=qūyù|LTranslit=qūyù
+17	。	。	PUNCT	.	_	11	punct	_	Translit=.|LTranslit=.
+
+# newdoc id = n01040
+# sent_id = n01040028
+# text = 像Rai一样的学生已经在学校与辅导员会面，谈论发生了什么事，但她说，最大安慰是可以见到她的朋友们。
+# translit = xiàngRaiyīyàngdexuéshēngyǐjīngzàixuéxiàoyǔfǔdǎoyuánhuìmiàn,tánlùnfāshēngleshénmeshì,dàntāshuō,zuìdà'ānwèishìkěyǐjiàndàotādepéngyoumen.
+# text_en = Students like Rai have been meeting with counsellors at the school to talk about what happened, but she said the biggest comfort has come from seeing her friends.
+1	像	像	ADP	IN	_	2	case	_	SpaceAfter=No|Translit=xiàng|LTranslit=xiàng
+2	Rai	Rai	X	FW	_	3	nmod	_	Proper=True|SpaceAfter=No|Translit=Rai|LTranslit=Rai
+3	一样	一样	ADJ	JJ	_	5	acl:relcl	_	SpaceAfter=No|Translit=yīyàng|LTranslit=yīyàng
+4	的	的	PART	DEC	_	3	mark:rel	_	SpaceAfter=No|Translit=de|LTranslit=de
+5	学生	学生	NOUN	NN	_	13	nsubj	_	SpaceAfter=No|Translit=xuéshēng|LTranslit=xuéshēng
+6	已经	已经	ADV	RB	_	13	advmod	_	SpaceAfter=No|Translit=yǐjīng|LTranslit=yǐjīng
+7	在	在	VERB	VV	_	13	advcl	_	SpaceAfter=No|Translit=zài|LTranslit=zài
+8	学校	学校	NOUN	NN	_	7	obj	_	SpaceAfter=No|Translit=xuéxiào|LTranslit=xuéxiào
+9	与	与	ADP	IN	_	10	mark	_	SpaceAfter=No|Translit=yǔ|LTranslit=yǔ
+10	辅导员	辅导员	VERB	VV	_	11	obl	_	SpaceAfter=No|Translit=fǔdǎoyuán|LTranslit=fǔdǎoyuán
+11	会面	会面	VERB	VV	_	13	advcl	_	SpaceAfter=No|Translit=huìmiàn|LTranslit=huìmiàn
+12	，	，	PUNCT	,	_	11	punct	_	SpaceAfter=No|Translit=,|LTranslit=,
+13	谈论	谈论	VERB	VV	_	21	dep	_	SpaceAfter=No|Translit=tánlùn|LTranslit=tánlùn
+14	发生	发生	VERB	VV	_	13	xcomp	_	SpaceAfter=No|Translit=fāshēng|LTranslit=fāshēng
+15	了	了	AUX	AS	Aspect=Perf	14	aux	_	SpaceAfter=No|Translit=le|LTranslit=le
+16	什么	什么	PRON	WP	_	17	det	_	SpaceAfter=No|Translit=shénme|LTranslit=shénme
+17	事	事	NOUN	NN	_	14	obj	_	SpaceAfter=No|Translit=shì|LTranslit=shì
+18	，	，	PUNCT	,	_	13	punct	_	SpaceAfter=No|Translit=,|LTranslit=,
+19	但	但	ADV	RB	_	21	advmod	_	SpaceAfter=No|Translit=dàn|LTranslit=dàn
+20	她	她	PRON	PRP	Person=3	21	nsubj	_	SpaceAfter=No|Translit=tā|LTranslit=tā
+21	说	说	VERB	VV	_	0	root	_	SpaceAfter=No|Translit=shuō|LTranslit=shuō
+22	，	，	PUNCT	,	_	25	punct	_	SpaceAfter=No|Translit=,|LTranslit=,
+23	最大	最大	ADJ	JJ	_	24	amod	_	SpaceAfter=No|Translit=zuìdà|LTranslit=zuìdà
+24	安慰	安慰	NOUN	NN	_	25	nsubj	_	SpaceAfter=No|Translit='ānwèi|LTranslit='ānwèi
+25	是	是	VERB	VC	_	21	ccomp	_	SpaceAfter=No|Translit=shì|LTranslit=shì
+26	可以	可以	AUX	MD	_	27	aux	_	SpaceAfter=No|Translit=kěyǐ|LTranslit=kěyǐ
+27	见到	见到	VERB	VV	_	25	xcomp	_	SpaceAfter=No|Translit=jiàndào|LTranslit=jiàndào
+28	她	她	PRON	PRP	Person=3	30	nmod	_	SpaceAfter=No|Translit=tā|LTranslit=tā
+29	的	的	PART	DEC	Case=Gen	28	case	_	SpaceAfter=No|Translit=de|LTranslit=de
+30	朋友们	朋友们	NOUN	NN	_	27	obj	_	SpaceAfter=No|Translit=péngyoumen|LTranslit=péngyoumen
+31	。	。	PUNCT	.	_	21	punct	_	Translit=.|LTranslit=.
+
+# newdoc id = n01105
+# sent_id = n01105003
+# text = 那一定是安迪（Andy）四月在蒙特卡罗（Monte Carlo）与伯诺瓦·帕尔雷（Benoît Paire）对打时的情景。
+# translit = nàyīdìngshì'āndí(Andy)sìyuèzàiméngtèkǎluó(Monte Carlo)yǔbónuòwǎ·pà'ěrléi(Benoît Paire)duìdǎshídeqíngjǐng.
+# text_en = That was definitely the case for Andy when he played Benoît Paire in Monte Carlo in April.
+1	那	那	PRON	PRD	_	27	nsubj	_	SpaceAfter=No|Translit=nà|LTranslit=nà
+2	一定	一定	ADV	RB	_	27	advmod	_	SpaceAfter=No|Translit=yīdìng|LTranslit=yīdìng
+3	是	是	AUX	VC	_	27	cop	_	SpaceAfter=No|Translit=shì|LTranslit=shì
+4	安迪	安迪	PROPN	NNP	_	24	nsubj	_	SpaceAfter=No|Translit='āndí|LTranslit='āndí
+5	（	（	PUNCT	(	_	6	punct	_	SpaceAfter=No|Translit=(|LTranslit=(
+6	Andy	Andy	X	FW	_	4	appos	_	Proper=True|SpaceAfter=No|Translit=Andy|LTranslit=Andy
+7	）	）	PUNCT	)	_	6	punct	_	SpaceAfter=No|Translit=)|LTranslit=)
+8	四	四	NUM	CD	NumType=Card	9	nummod	_	SpaceAfter=No|Translit=sì|LTranslit=sì
+9	月	月	NOUN	NNB	_	24	obl:tmod	_	SpaceAfter=No|Translit=yuè|LTranslit=yuè
+10	在	在	VERB	VV	_	24	advcl	_	SpaceAfter=No|Translit=zài|LTranslit=zài
+11	蒙特卡罗	蒙特卡罗	PROPN	NNP	_	10	obj	_	SpaceAfter=No|Translit=méngtèkǎluó|LTranslit=méngtèkǎluó
+12	（	（	PUNCT	(	_	13	punct	_	SpaceAfter=No|Translit=(|LTranslit=(
+13	Monte	Monte	X	FW	_	11	appos	_	Proper=True|Translit=Monte|LTranslit=Monte
+14	Carlo	Carlo	X	FW	Foreign=Yes	13	flat	_	Proper=True|SpaceAfter=No|Translit=Carlo|LTranslit=Carlo
+15	）	）	PUNCT	)	_	13	punct	_	SpaceAfter=No|Translit=)|LTranslit=)
+16	与	与	ADP	IN	_	17	case	_	SpaceAfter=No|Translit=yǔ|LTranslit=yǔ
+17	伯诺瓦	伯诺瓦	PROPN	NNP	_	24	obl	_	SpaceAfter=No|Translit=bónuòwǎ|LTranslit=bónuòwǎ
+18	·	·	PUNCT	/	_	19	punct	_	Proper=True|SpaceAfter=No|Translit=·|LTranslit=·
+19	帕尔雷	帕尔雷	PROPN	NNP	_	17	flat:name	_	SpaceAfter=No|Translit=pà'ěrléi|LTranslit=pà'ěrléi
+20	（	（	PUNCT	(	_	21	punct	_	SpaceAfter=No|Translit=(|LTranslit=(
+21	Benoît	Benoît	X	FW	_	17	appos	_	Proper=True|Translit=Benoît|LTranslit=Benoît
+22	Paire	Paire	X	FW	Foreign=Yes	21	flat	_	Proper=True|SpaceAfter=No|Translit=Paire|LTranslit=Paire
+23	）	）	PUNCT	)	_	21	punct	_	SpaceAfter=No|Translit=)|LTranslit=)
+24	对打	对打	VERB	VV	_	27	acl:relcl	_	SpaceAfter=No|Translit=duìdǎ|LTranslit=duìdǎ
+25	时	时	ADP	IN	_	24	mark	_	SpaceAfter=No|Translit=shí|LTranslit=shí
+26	的	的	PART	DEC	_	24	mark:rel	_	SpaceAfter=No|Translit=de|LTranslit=de
+27	情景	情景	NOUN	NN	_	0	root	_	SpaceAfter=No|Translit=qíngjǐng|LTranslit=qíngjǐng
+28	。	。	PUNCT	.	_	27	punct	_	Translit=.|LTranslit=.
+
+# newdoc id = n01068
+# sent_id = n01068038
+# text = 人们一定会怀念他为纳税人找到答案的能力。
+# translit = rénmenyīdìnghuìhuáiniàntāwèinàshuìrénzhǎodàodá'àndenénglì.
+# text_en = His skill in getting answers for taxpayers will be sorely missed.
+1	人们	人	NOUN	NN	Number=Plur	4	nsubj	_	SpaceAfter=No|Translit=rénmen|LTranslit=rén
+2	一定	一定	ADV	RB	_	4	advmod	_	SpaceAfter=No|Translit=yīdìng|LTranslit=yīdìng
+3	会	会	AUX	MD	_	4	aux	_	SpaceAfter=No|Translit=huì|LTranslit=huì
+4	怀念	怀念	VERB	VV	_	0	root	_	SpaceAfter=No|Translit=huáiniàn|LTranslit=huáiniàn
+5	他	他	PRON	PRP	Person=3	11	compound	_	SpaceAfter=No|Translit=tā|LTranslit=tā
+6	为	为	ADP	IN	_	7	mark	_	SpaceAfter=No|Translit=wèi|LTranslit=wèi
+7	纳税人	纳税人	VERB	VV	_	8	obl	_	SpaceAfter=No|Translit=nàshuìrén|LTranslit=nàshuìrén
+8	找到	找到	VERB	VV	_	11	acl:relcl	_	SpaceAfter=No|Translit=zhǎodào|LTranslit=zhǎodào
+9	答案	答案	NOUN	NN	_	8	obj	_	SpaceAfter=No|Translit=dá'àn|LTranslit=dá'àn
+10	的	的	PART	DEC	_	8	mark:rel	_	SpaceAfter=No|Translit=de|LTranslit=de
+11	能力	能力	NOUN	NN	_	4	obj	_	SpaceAfter=No|Translit=nénglì|LTranslit=nénglì
+12	。	。	PUNCT	.	_	4	punct	_	Translit=.|LTranslit=.
+
+# newdoc id = w01057
+# sent_id = w01057016
+# text = 后世的剧作家、史学家和其他知识分子会以特洛伊战争为原型进行作品创作。
+# translit = hòushìdejùzuòjiā,shǐxuéjiāhéqítāzhīshifēnzihuìyǐtèluòyīzhànzhēngwèiyuánxíngjìnxíngzuòpǐnchuàngzuò.
+# text_en = In later ages playwrights, historians, and other intellectuals would create works inspired by the Trojan War.
+1	后世	后世	NOUN	NN	_	4	nmod	_	SpaceAfter=No|Translit=hòushì|LTranslit=hòushì
+2	的	的	PART	DEC	Case=Gen	1	case	_	SpaceAfter=No|Translit=de|LTranslit=de
+3	剧	剧	NOUN	NN	_	4	compound	_	SpaceAfter=No|Translit=jù|LTranslit=jù
+4	作家	作家	NOUN	NN	_	17	nsubj	_	SpaceAfter=No|Translit=zuòjiā|LTranslit=zuòjiā
+5	、	、	PUNCT	EC	_	6	punct	_	SpaceAfter=No|Translit=,|LTranslit=,
+6	史学家	史学家	NOUN	NN	_	4	conj	_	SpaceAfter=No|Translit=shǐxuéjiā|LTranslit=shǐxuéjiā
+7	和	和	CCONJ	CC	_	10	cc	_	SpaceAfter=No|Translit=hé|LTranslit=hé
+8	其他	其他	DET	DT	_	10	det	_	SpaceAfter=No|Translit=qítā|LTranslit=qítā
+9	知识	知识	NOUN	NN	_	10	compound	_	SpaceAfter=No|Translit=zhīshi|LTranslit=zhīshi
+10	分子	分子	NOUN	NN	_	4	conj	_	SpaceAfter=No|Translit=fēnzi|LTranslit=fēnzi
+11	会	会	AUX	MD	_	17	aux	_	SpaceAfter=No|Translit=huì|LTranslit=huì
+12	以	以	VERB	VV	Voice=Cau	17	advcl	_	SpaceAfter=No|Translit=yǐ|LTranslit=yǐ
+13	特洛伊	特洛伊	PROPN	NNP	_	14	compound	_	SpaceAfter=No|Translit=tèluòyī|LTranslit=tèluòyī
+14	战争	战争	NOUN	NN	_	16	nsubj	_	Proper=True|SpaceAfter=No|Translit=zhànzhēng|LTranslit=zhànzhēng
+15	为	为	AUX	VC	_	16	cop	_	SpaceAfter=No|Translit=wèi|LTranslit=wèi
+16	原型	原型	NOUN	NN	_	12	ccomp	_	SpaceAfter=No|Translit=yuánxíng|LTranslit=yuánxíng
+17	进行	进行	VERB	VV	_	0	root	_	SpaceAfter=No|Translit=jìnxíng|LTranslit=jìnxíng
+18	作品	作品	NOUN	NN	_	19	compound	_	SpaceAfter=No|Translit=zuòpǐn|LTranslit=zuòpǐn
+19	创作	创作	NOUN	NN	_	17	obj	_	SpaceAfter=No|Translit=chuàngzuò|LTranslit=chuàngzuò
+20	。	。	PUNCT	.	_	17	punct	_	Translit=.|LTranslit=.
+
+# newdoc id = n01137
+# sent_id = n01137003
+# text = 在这个假期，很多名人、粉丝甚至CNN的记者都穿戴得像《怪奇物语》里面的人物一样。
+# translit = zàizhègèjiǎqī,hěnduōmíngrén,fěnsīshénzhìCNNdejìzhědōuchuāndàidexiàng«guàiqíwùyǔ»limiànderénwùyīyàng.
+# text_en = Celebrities, fans and even CNN reporters are dressing up like "Stranger Things" characters this holiday.
+1	在	在	ADP	IN	_	4	case	_	SpaceAfter=No|Translit=zài|LTranslit=zài
+2	这	这	DET	DT	_	3	det	_	SpaceAfter=No|Translit=zhè|LTranslit=zhè
+3	个	个	NOUN	NNB	_	4	clf	_	SpaceAfter=No|Translit=gè|LTranslit=gè
+4	假期	假期	NOUN	NN	_	15	obl	_	SpaceAfter=No|Translit=jiǎqī|LTranslit=jiǎqī
+5	，	，	PUNCT	,	_	4	punct	_	SpaceAfter=No|Translit=,|LTranslit=,
+6	很多	很多	NUM	CD	NumType=Card	7	nummod	_	SpaceAfter=No|Translit=hěnduō|LTranslit=hěnduō
+7	名人	名人	NOUN	NN	_	15	nsubj	_	SpaceAfter=No|Translit=míngrén|LTranslit=míngrén
+8	、	、	PUNCT	EC	_	9	punct	_	SpaceAfter=No|Translit=,|LTranslit=,
+9	粉丝	粉丝	NOUN	NN	_	7	conj	_	SpaceAfter=No|Translit=fěnsī|LTranslit=fěnsī
+10	甚至	甚至	CCONJ	CC	_	13	cc	_	SpaceAfter=No|Translit=shénzhì|LTranslit=shénzhì
+11	CNN	CNN	X	FW	_	13	nmod	_	Proper=True|SpaceAfter=No|Translit=CNN|LTranslit=CNN
+12	的	的	PART	DEC	Case=Gen	11	case	_	SpaceAfter=No|Translit=de|LTranslit=de
+13	记者	记者	NOUN	NN	_	7	conj	_	SpaceAfter=No|Translit=jìzhě|LTranslit=jìzhě
+14	都	都	ADV	RB	_	15	advmod	_	SpaceAfter=No|Translit=dōu|LTranslit=dōu
+15	穿戴	穿戴	VERB	VV	_	0	root	_	SpaceAfter=No|Translit=chuāndài|LTranslit=chuāndài
+16	得	得	PART	DEV	_	15	mark:prt	_	SpaceAfter=No|Translit=de|LTranslit=de
+17	像	像	ADP	IN	_	24	case	_	SpaceAfter=No|Translit=xiàng|LTranslit=xiàng
+18	《	《	PUNCT	(	_	20	punct	_	SpaceAfter=No|Translit=«|LTranslit=«
+19	怪奇	怪奇	ADJ	JJ	_	20	amod	_	Proper=True|SpaceAfter=No|Translit=guàiqí|LTranslit=guàiqí
+20	物语	物语	NOUN	NN	_	22	compound	_	Proper=True|SpaceAfter=No|Translit=wùyǔ|LTranslit=wùyǔ
+21	》	》	PUNCT	)	_	20	punct	_	SpaceAfter=No|Translit=»|LTranslit=»
+22	里面	里面	NOUN	NN	_	24	nmod	_	SpaceAfter=No|Translit=limiàn|LTranslit=limiàn
+23	的	的	PART	DEC	Case=Gen	22	case	_	SpaceAfter=No|Translit=de|LTranslit=de
+24	人物	人物	NOUN	NN	_	25	nmod	_	SpaceAfter=No|Translit=rénwù|LTranslit=rénwù
+25	一样	一样	ADJ	JJ	_	15	xcomp	_	SpaceAfter=No|Translit=yīyàng|LTranslit=yīyàng
+26	。	。	PUNCT	.	_	15	punct	_	Translit=.|LTranslit=.
+
+# newdoc id = n01003
+# sent_id = n01003007
+# text = 最高限额为每人5,000美元。
+# translit = zuìgāoxiàn'éwèiměirén5,000měiyuán.
+# text_en = $5,000 per person, the maximum allowed.
+1	最高	最高	ADJ	JJ	_	2	amod	_	SpaceAfter=No|Translit=zuìgāo|LTranslit=zuìgāo
+2	限额	限额	NOUN	NN	_	7	nsubj	_	SpaceAfter=No|Translit=xiàn'é|LTranslit=xiàn'é
+3	为	为	AUX	VC	_	7	cop	_	SpaceAfter=No|Translit=wèi|LTranslit=wèi
+4	每人	每人	NOUN	NN	_	7	compound	_	SpaceAfter=No|Translit=měirén|LTranslit=měirén
+5	5,000	5,000	NUM	CD	NumType=Card	7	nummod	_	SpaceAfter=No|Translit=5,000|LTranslit=5,000
+6	美	美	PROPN	NNP	_	7	compound	_	SpaceAfter=No|Translit=měi|LTranslit=měi
+7	元	元	NOUN	NNB	_	0	root	_	Proper=True|SpaceAfter=No|Translit=yuán|LTranslit=yuán
+8	。	。	PUNCT	.	_	7	punct	_	Translit=.|LTranslit=.
+
+# newdoc id = n01144
+# sent_id = n01144041
+# text = 我只是一个穿著泥鞋的小男孩。
+# translit = wǒzhǐshìyīgèchuānzheníxiédexiǎonánhái.
+# text_en = I was just a boy with muddy shoes.
+1	我	我	PRON	PRP	Person=1	10	nsubj	_	SpaceAfter=No|Translit=wǒ|LTranslit=wǒ
+2	只	只	ADV	RB	_	10	advmod	_	SpaceAfter=No|Translit=zhǐ|LTranslit=zhǐ
+3	是	是	AUX	VC	_	10	cop	_	SpaceAfter=No|Translit=shì|LTranslit=shì
+4	一	一	NUM	CD	NumType=Card	5	nummod	_	SpaceAfter=No|Translit=yī|LTranslit=yī
+5	个	个	NOUN	NNB	_	10	clf	_	SpaceAfter=No|Translit=gè|LTranslit=gè
+6	穿	穿	VERB	VV	_	10	acl:relcl	_	SpaceAfter=No|Translit=chuān|LTranslit=chuān
+7	著	著	AUX	AS	Aspect=Prog	6	aux	_	SpaceAfter=No|Translit=zhe|LTranslit=zhe
+8	泥鞋	泥鞋	NOUN	NN	_	6	obj	_	SpaceAfter=No|Translit=níxié|LTranslit=níxié
+9	的	的	PART	DEC	_	6	mark:rel	_	SpaceAfter=No|Translit=de|LTranslit=de
+10	小男孩	小男孩	NOUN	NN	_	0	root	_	SpaceAfter=No|Translit=xiǎonánhái|LTranslit=xiǎonánhái
+11	。	。	PUNCT	.	_	10	punct	_	Translit=.|LTranslit=.
+
+# newdoc id = n01043
+# sent_id = n01043014
+# text = 它的年度预算超过十四亿美元，员工超过6000人。
+# translit = tādeniándùyùsuànchāoguòshísìyìměiyuán,yuángōngchāoguò6000rén.
+# text_en = Its annual budget is more than $1.4 billion, and it employs more than 6,000 people.
+1	它	它	PRON	PRP	Person=3	4	nmod	_	SpaceAfter=No|Translit=tā|LTranslit=tā
+2	的	的	PART	DEC	Case=Gen	1	case	_	SpaceAfter=No|Translit=de|LTranslit=de
+3	年度	年度	NOUN	NN	_	4	compound	_	SpaceAfter=No|Translit=niándù|LTranslit=niándù
+4	预算	预算	NOUN	NN	_	5	nsubj	_	SpaceAfter=No|Translit=yùsuàn|LTranslit=yùsuàn
+5	超过	超过	VERB	VV	_	11	dep	_	SpaceAfter=No|Translit=chāoguò|LTranslit=chāoguò
+6	十四亿	十四亿	NUM	CD	NumType=Card	8	nummod	_	SpaceAfter=No|Translit=shísìyì|LTranslit=shísìyì
+7	美	美	PROPN	NNP	_	8	compound	_	SpaceAfter=No|Translit=měi|LTranslit=měi
+8	元	元	NOUN	NNB	_	5	obj	_	Proper=True|SpaceAfter=No|Translit=yuán|LTranslit=yuán
+9	，	，	PUNCT	,	_	5	punct	_	SpaceAfter=No|Translit=,|LTranslit=,
+10	员工	员工	NOUN	NN	_	11	nsubj	_	SpaceAfter=No|Translit=yuángōng|LTranslit=yuángōng
+11	超过	超过	VERB	VV	_	0	root	_	SpaceAfter=No|Translit=chāoguò|LTranslit=chāoguò
+12	6000	6000	NUM	CD	NumType=Card	13	nummod	_	SpaceAfter=No|Translit=6000|LTranslit=6000
+13	人	人	NOUN	NN	_	11	obj	_	SpaceAfter=No|Translit=rén|LTranslit=rén
+14	。	。	PUNCT	.	_	11	punct	_	Translit=.|LTranslit=.
+
+# newdoc id = n01110
+# sent_id = n01110008
+# text = 如果他们这样做了，那么有奖债券奖与其他普通储蓄账户将没有任何区别。
+# translit = rúguǒtāmenzhèyàngzuòle,nàmeyǒujiǎngzhài券jiǎngyǔqítāpǔtōngchǔxù账hùjiāngméiyǒurènhéqūbié.
+# text_en = If they did, Premium Bonds would be indistinguishable from ordinary savings accounts.
+1	如果	如果	ADP	IN	_	4	mark	_	SpaceAfter=No|Translit=rúguǒ|LTranslit=rúguǒ
+2	他们	他	PRON	PRP	Number=Plur|Person=3	4	nsubj	_	SpaceAfter=No|Translit=tāmen|LTranslit=tā
+3	这样	这样	PRON	PRD	_	4	obl	_	SpaceAfter=No|Translit=zhèyàng|LTranslit=zhèyàng
+4	做	做	VERB	VV	_	16	xcomp	_	SpaceAfter=No|Translit=zuò|LTranslit=zuò
+5	了	了	PART	UH	_	4	discourse:sp	_	SpaceAfter=No|Translit=le|LTranslit=le
+6	，	，	PUNCT	,	_	4	punct	_	SpaceAfter=No|Translit=,|LTranslit=,
+7	那么	那么	ADV	RB	_	16	advmod	_	SpaceAfter=No|Translit=nàme|LTranslit=nàme
+8	有奖	有奖	NOUN	NN	_	9	compound	_	SpaceAfter=No|Translit=yǒujiǎng|LTranslit=yǒujiǎng
+9	债券奖	债券奖	NOUN	NN	_	16	nsubj	_	SpaceAfter=No|Translit=zhài券jiǎng|LTranslit=zhài券jiǎng
+10	与	与	ADP	IN	_	14	case	_	SpaceAfter=No|Translit=yǔ|LTranslit=yǔ
+11	其他	其他	DET	DT	_	14	det	_	SpaceAfter=No|Translit=qítā|LTranslit=qítā
+12	普通	普通	ADJ	JJ	_	14	amod	_	SpaceAfter=No|Translit=pǔtōng|LTranslit=pǔtōng
+13	储蓄	储蓄	NOUN	NN	_	14	compound	_	SpaceAfter=No|Translit=chǔxù|LTranslit=chǔxù
+14	账户	账户	NOUN	NN	_	16	obl	_	SpaceAfter=No|Translit=账hù|LTranslit=账hù
+15	将	将	ADV	RB	_	16	advmod	_	SpaceAfter=No|Translit=jiāng|LTranslit=jiāng
+16	没有	有	VERB	VV	Polarity=Neg	0	root	_	SpaceAfter=No|Translit=méiyǒu|LTranslit=yǒu
+17	任何	任何	DET	DT	_	18	det	_	SpaceAfter=No|Translit=rènhé|LTranslit=rènhé
+18	区别	区别	NOUN	NN	_	16	obj	_	SpaceAfter=No|Translit=qūbié|LTranslit=qūbié
+19	。	。	PUNCT	.	_	16	punct	_	Translit=.|LTranslit=.
+
+# newdoc id = w01137
+# sent_id = w01137050
+# text = 枢密院议长哈利法克斯勋爵于11月秘密访问了德国，会见了希特勒和其他德国官员。
+# translit = shūmìyuànyìzhǎnghālìfǎkèsī勋juéyú11yuèmìmìfǎngwènledéguó,huìjiànlexītèlēihéqítādéguóguānyuán.
+# text_en = Lord Halifax, the Lord President of the Council, visited Germany privately in November and met Hitler and other German officials.
+1	枢密院	枢密院	NOUN	NN	_	2	compound	_	Proper=True|SpaceAfter=No|Translit=shūmìyuàn|LTranslit=shūmìyuàn
+2	议长	议长	NOUN	NN	_	13	nsubj	_	SpaceAfter=No|Translit=yìzhǎng|LTranslit=yìzhǎng
+3	哈利法克斯	哈利法克斯	PROPN	NNP	_	2	compound	_	SpaceAfter=No|Translit=hālìfǎkèsī|LTranslit=hālìfǎkèsī
+4	勋爵	勋爵	NOUN	NN	_	2	appos	_	SpaceAfter=No|Translit=勋jué|LTranslit=勋jué
+5	于	于	ADP	IN	_	7	case	_	SpaceAfter=No|Translit=yú|LTranslit=yú
+6	11	11	NUM	CD	NumType=Card	7	nummod	_	SpaceAfter=No|Translit=11|LTranslit=11
+7	月	月	NOUN	NNB	_	9	obl	_	SpaceAfter=No|Translit=yuè|LTranslit=yuè
+8	秘密	秘密	NOUN	NN	_	9	obl	_	SpaceAfter=No|Translit=mìmì|LTranslit=mìmì
+9	访问	访问	VERB	VV	_	13	advcl	_	SpaceAfter=No|Translit=fǎngwèn|LTranslit=fǎngwèn
+10	了	了	AUX	AS	Aspect=Perf	9	aux	_	SpaceAfter=No|Translit=le|LTranslit=le
+11	德国	德国	PROPN	NNP	_	9	obj	_	SpaceAfter=No|Translit=déguó|LTranslit=déguó
+12	，	，	PUNCT	,	_	9	punct	_	SpaceAfter=No|Translit=,|LTranslit=,
+13	会见	会见	VERB	VV	_	0	root	_	SpaceAfter=No|Translit=huìjiàn|LTranslit=huìjiàn
+14	了	了	AUX	AS	Aspect=Perf	13	aux	_	SpaceAfter=No|Translit=le|LTranslit=le
+15	希特勒	希特勒	PROPN	NNP	_	13	obj	_	SpaceAfter=No|Translit=xītèlēi|LTranslit=xītèlēi
+16	和	和	CCONJ	CC	_	19	cc	_	SpaceAfter=No|Translit=hé|LTranslit=hé
+17	其他	其他	DET	DT	_	19	det	_	SpaceAfter=No|Translit=qítā|LTranslit=qítā
+18	德国	德国	PROPN	NNP	_	19	compound	_	SpaceAfter=No|Translit=déguó|LTranslit=déguó
+19	官员	官员	NOUN	NN	_	15	conj	_	SpaceAfter=No|Translit=guānyuán|LTranslit=guānyuán
+20	。	。	PUNCT	.	_	13	punct	_	Translit=.|LTranslit=.
+
+# newdoc id = n01062
+# sent_id = n01062049
+# text = 之后，广告结束了。
+# translit = zhīhòu,guǎnggàojiéshùle.
+# text_en = Then the commercial ends.
+1	之后	之后	NOUN	NN	_	4	obl:tmod	_	SpaceAfter=No|Translit=zhīhòu|LTranslit=zhīhòu
+2	，	，	PUNCT	,	_	1	punct	_	SpaceAfter=No|Translit=,|LTranslit=,
+3	广告	广告	NOUN	NN	_	4	nsubj	_	SpaceAfter=No|Translit=guǎnggào|LTranslit=guǎnggào
+4	结束	结束	VERB	VV	_	0	root	_	SpaceAfter=No|Translit=jiéshù|LTranslit=jiéshù
+5	了	了	PART	UH	_	4	discourse:sp	_	SpaceAfter=No|Translit=le|LTranslit=le
+6	。	。	PUNCT	.	_	4	punct	_	Translit=.|LTranslit=.
+
+# newdoc id = w01095
+# sent_id = w01095092
+# text = 明治天皇以前，朝代年号经常改变，天皇的谥号也起自不同的方式。
+# translit = míngzhìtiānhuángyǐqián,cháodàiniánhàojīngchánggǎibiàn,tiānhuángde谥hàoyěqǐzìbùtóngdefāngshì.
+# text_en = Prior to Emperor Meiji, the names of the eras were changed more frequently, and the posthumous names of the Emperors were chosen in a different manner.
+1	明治	明治	PROPN	NNP	_	2	compound	_	SpaceAfter=No|Translit=míngzhì|LTranslit=míngzhì
+2	天皇	天皇	NOUN	NN	_	14	obl:tmod	_	Proper=True|SpaceAfter=No|Translit=tiānhuáng|LTranslit=tiānhuáng
+3	以前	以前	ADP	IN	_	2	case:loc	_	SpaceAfter=No|Translit=yǐqián|LTranslit=yǐqián
+4	，	，	PUNCT	,	_	2	punct	_	SpaceAfter=No|Translit=,|LTranslit=,
+5	朝代	朝代	NOUN	NN	_	6	compound	_	SpaceAfter=No|Translit=cháodài|LTranslit=cháodài
+6	年号	年号	NOUN	NN	_	8	nsubj	_	SpaceAfter=No|Translit=niánhào|LTranslit=niánhào
+7	经常	经常	ADV	RB	_	8	advmod	_	SpaceAfter=No|Translit=jīngcháng|LTranslit=jīngcháng
+8	改变	改变	VERB	VV	_	14	dep	_	SpaceAfter=No|Translit=gǎibiàn|LTranslit=gǎibiàn
+9	，	，	PUNCT	,	_	8	punct	_	SpaceAfter=No|Translit=,|LTranslit=,
+10	天皇	天皇	NOUN	NN	_	12	nmod	_	SpaceAfter=No|Translit=tiānhuáng|LTranslit=tiānhuáng
+11	的	的	PART	DEC	Case=Gen	10	case	_	SpaceAfter=No|Translit=de|LTranslit=de
+12	谥号	谥号	NOUN	NN	_	14	nsubj	_	SpaceAfter=No|Translit=谥hào|LTranslit=谥hào
+13	也	也	ADV	RB	_	14	advmod	_	SpaceAfter=No|Translit=yě|LTranslit=yě
+14	起	起	VERB	VV	_	0	root	_	SpaceAfter=No|Translit=qǐ|LTranslit=qǐ
+15	自	自	VERB	VV	_	14	mark:prt	_	SpaceAfter=No|Translit=zì|LTranslit=zì
+16	不同	不同	ADJ	JJ	_	18	amod	_	SpaceAfter=No|Translit=bùtóng|LTranslit=bùtóng
+17	的	的	PART	DEC	_	16	mark:rel	_	SpaceAfter=No|Translit=de|LTranslit=de
+18	方式	方式	NOUN	NN	_	14	obj	_	SpaceAfter=No|Translit=fāngshì|LTranslit=fāngshì
+19	。	。	PUNCT	.	_	14	punct	_	Translit=.|LTranslit=.
+
+# newdoc id = w04009
+# sent_id = w04009042
+# text = 那个男人告诉他，正如他和Walter预测的那样，两个宇宙之间的战争将要来临；正因为如此，Olivia和其他人都是被当作孩子来受训的。
+# translit = nàgènánréngàosutā,zhèngrútāhéWalteryùcèdenàyàng,liǎnggèyǔzhòuzhījiāndezhànzhēngjiāngyàoláilín;zhèngyīnwèirúcǐ,Oliviahéqítāréndōushìbèidāngzuòháiziláishòuxunde.
+# text_en = The man told him that a war between the two universes is coming, as he and Walter had predicted; it is for this reason that Olivia, among others, was trained as a child.
+1	那	那	DET	DT	_	2	det	_	SpaceAfter=No|Translit=nà|LTranslit=nà
+2	个	个	NOUN	NNB	_	3	clf	_	SpaceAfter=No|Translit=gè|LTranslit=gè
+3	男人	男人	NOUN	NN	_	4	nsubj	_	SpaceAfter=No|Translit=nánrén|LTranslit=nánrén
+4	告诉	告诉	VERB	VV	_	0	root	_	SpaceAfter=No|Translit=gàosu|LTranslit=gàosu
+5	他	他	PRON	PRP	Person=3	4	obj	_	SpaceAfter=No|Translit=tā|LTranslit=tā
+6	，	，	PUNCT	,	_	34	punct	_	SpaceAfter=No|Translit=,|LTranslit=,
+7	正	正	ADV	RB	_	8	advmod	_	SpaceAfter=No|Translit=zhèng|LTranslit=zhèng
+8	如	如	VERB	VV	_	24	advcl	_	SpaceAfter=No|Translit=rú|LTranslit=rú
+9	他	他	PRON	PRP	Person=3	12	nsubj	_	SpaceAfter=No|Translit=tā|LTranslit=tā
+10	和	和	CCONJ	CC	_	11	cc	_	SpaceAfter=No|Translit=hé|LTranslit=hé
+11	Walter	Walter	X	FW	_	9	conj	_	Proper=True|SpaceAfter=No|Translit=Walter|LTranslit=Walter
+12	预测	预测	VERB	VV	_	14	acl:relcl	_	SpaceAfter=No|Translit=yùcè|LTranslit=yùcè
+13	的	的	PART	DEC	_	12	mark:rel	_	SpaceAfter=No|Translit=de|LTranslit=de
+14	那样	那样	PRON	PRD	_	8	obj	_	SpaceAfter=No|Translit=nàyàng|LTranslit=nàyàng
+15	，	，	PUNCT	,	_	8	punct	_	SpaceAfter=No|Translit=,|LTranslit=,
+16	两	两	NUM	CD	NumType=Card	17	nummod	_	SpaceAfter=No|Translit=liǎng|LTranslit=liǎng
+17	个	个	NOUN	NNB	_	18	clf	_	SpaceAfter=No|Translit=gè|LTranslit=gè
+18	宇宙	宇宙	NOUN	NN	_	21	nmod	_	SpaceAfter=No|Translit=yǔzhòu|LTranslit=yǔzhòu
+19	之间	之间	ADP	IN	_	18	case:loc	_	SpaceAfter=No|Translit=zhījiān|LTranslit=zhījiān
+20	的	的	PART	DEC	Case=Gen	18	case	_	SpaceAfter=No|Translit=de|LTranslit=de
+21	战争	战争	NOUN	NN	_	24	nsubj	_	SpaceAfter=No|Translit=zhànzhēng|LTranslit=zhànzhēng
+22	将	将	ADV	RB	_	24	advmod	_	SpaceAfter=No|Translit=jiāng|LTranslit=jiāng
+23	要	要	AUX	MD	_	24	aux	_	SpaceAfter=No|Translit=yào|LTranslit=yào
+24	来临	来临	VERB	VV	_	34	dep	_	SpaceAfter=No|Translit=láilín|LTranslit=láilín
+25	；	；	PUNCT	:	_	24	punct	_	SpaceAfter=No|Translit=;|LTranslit=;
+26	正	正	ADV	RB	_	28	advmod	_	SpaceAfter=No|Translit=zhèng|LTranslit=zhèng
+27	因为	因为	ADP	IN	_	28	mark	_	SpaceAfter=No|Translit=yīnwèi|LTranslit=yīnwèi
+28	如此	如此	VERB	VV	_	34	xcomp	_	SpaceAfter=No|Translit=rúcǐ|LTranslit=rúcǐ
+29	，	，	PUNCT	,	_	28	punct	_	SpaceAfter=No|Translit=,|LTranslit=,
+30	Olivia	Olivia	X	FW	_	34	nsubj	_	Proper=True|SpaceAfter=No|Translit=Olivia|LTranslit=Olivia
+31	和	和	CCONJ	CC	_	33	cc	_	SpaceAfter=No|Translit=hé|LTranslit=hé
+32	其他	其他	DET	DT	_	33	det	_	SpaceAfter=No|Translit=qítā|LTranslit=qítā
+33	人	人	NOUN	NN	_	30	conj	_	SpaceAfter=No|Translit=rén|LTranslit=rén
+34	都是	是	VERB	VC	_	4	ccomp	_	SpaceAfter=No|Translit=dōushì|LTranslit=shì
+35	被	被	AUX	BB	Voice=Pass	36	aux:pass	_	SpaceAfter=No|Translit=bèi|LTranslit=bèi
+36	当作	当作	VERB	VV	_	39	advcl	_	SpaceAfter=No|Translit=dāngzuò|LTranslit=dāngzuò
+37	孩子	孩子	NOUN	NN	_	36	obj	_	SpaceAfter=No|Translit=háizi|LTranslit=háizi
+38	来	来	ADV	RB	_	39	mark:prt	_	SpaceAfter=No|Translit=lái|LTranslit=lái
+39	受训	受训	VERB	VV	_	34	xcomp	_	SpaceAfter=No|Translit=shòuxun|LTranslit=shòuxun
+40	的	的	PART	UH	_	34	discourse:sp	_	SpaceAfter=No|Translit=de|LTranslit=de
+41	。	。	PUNCT	.	_	4	punct	_	Translit=.|LTranslit=.
+
+# newdoc id = n02078
+# sent_id = n02078011
+# text = 有人预测繁荣发展的房地产市场会遭遇不顺，联邦开支也会增加。
+# translit = yǒurényùcèfánróngfāzhǎndefángdechǎnshìchǎnghuìzāoyùbùshùn,liánbāngkāizhīyěhuìzēngjiā.
+# text_en = One expects a bump from the booming real estate market and increasing federal expenditures.
+1	有	有	VERB	VV	_	0	root	_	SpaceAfter=No|Translit=yǒu|LTranslit=yǒu
+2	人	人	NOUN	NN	_	3	nsubj	_	SpaceAfter=No|Translit=rén|LTranslit=rén
+3	预测	预测	VERB	VV	_	1	ccomp	_	SpaceAfter=No|Translit=yùcè|LTranslit=yùcè
+4	繁荣	繁荣	ADV	RB	_	5	advmod	_	SpaceAfter=No|Translit=fánróng|LTranslit=fánróng
+5	发展	发展	VERB	VV	_	8	acl:relcl	_	SpaceAfter=No|Translit=fāzhǎn|LTranslit=fāzhǎn
+6	的	的	PART	DEC	_	5	mark:rel	_	SpaceAfter=No|Translit=de|LTranslit=de
+7	房地产	房地产	NOUN	NN	_	8	compound	_	SpaceAfter=No|Translit=fángdechǎn|LTranslit=fángdechǎn
+8	市场	市场	NOUN	NN	_	10	nsubj	_	SpaceAfter=No|Translit=shìchǎng|LTranslit=shìchǎng
+9	会	会	AUX	MD	_	10	aux	_	SpaceAfter=No|Translit=huì|LTranslit=huì
+10	遭遇	遭遇	VERB	VV	_	17	dep	_	SpaceAfter=No|Translit=zāoyù|LTranslit=zāoyù
+11	不顺	不顺	NOUN	NN	_	10	obj	_	SpaceAfter=No|Translit=bùshùn|LTranslit=bùshùn
+12	，	，	PUNCT	,	_	10	punct	_	SpaceAfter=No|Translit=,|LTranslit=,
+13	联邦	联邦	NOUN	NN	_	14	compound	_	SpaceAfter=No|Translit=liánbāng|LTranslit=liánbāng
+14	开支	开支	NOUN	NN	_	17	nsubj	_	SpaceAfter=No|Translit=kāizhī|LTranslit=kāizhī
+15	也	也	ADV	RB	_	17	advmod	_	SpaceAfter=No|Translit=yě|LTranslit=yě
+16	会	会	AUX	MD	_	17	aux	_	SpaceAfter=No|Translit=huì|LTranslit=huì
+17	增加	增加	VERB	VV	_	3	ccomp	_	SpaceAfter=No|Translit=zēngjiā|LTranslit=zēngjiā
+18	。	。	PUNCT	.	_	1	punct	_	Translit=.|LTranslit=.
+
+# newdoc id = n05002
+# sent_id = n05002004
+# text = 在过去六年间失业率头一次降到了20%以下，和去年相比，已经有60万人找到了新工作。
+# translit = zàiguòqùliùniánjiānshīyèlǜtóuyīcìjiàngdàole20%yǐxià,héqùniánxiāngbǐ,yǐjīngyǒu60wànrénzhǎodàolexīngōngzuò.
+# text_en = For the first time in the last six years the rate of unemployment has dropped below 20%, and there are already 600,000 more people employed than there were a year ago.
+1	在	在	ADP	IN	_	4	case	_	SpaceAfter=No|Translit=zài|LTranslit=zài
+2	过去	过去	NOUN	NN	_	4	compound	_	SpaceAfter=No|Translit=guòqù|LTranslit=guòqù
+3	六	六	NUM	CD	NumType=Card	4	nummod	_	SpaceAfter=No|Translit=liù|LTranslit=liù
+4	年	年	NOUN	NNB	_	10	obl	_	SpaceAfter=No|Translit=nián|LTranslit=nián
+5	间	间	ADP	IN	_	4	case:loc	_	SpaceAfter=No|Translit=jiān|LTranslit=jiān
+6	失业率	失业率	VERB	VV	_	10	nsubj	_	SpaceAfter=No|Translit=shīyèlǜ|LTranslit=shīyèlǜ
+7	头	头	DET	DT	_	9	det	_	SpaceAfter=No|Translit=tóu|LTranslit=tóu
+8	一	一	NUM	CD	NumType=Card	9	nummod	_	SpaceAfter=No|Translit=yī|LTranslit=yī
+9	次	次	NOUN	NNB	_	10	obl	_	SpaceAfter=No|Translit=cì|LTranslit=cì
+10	降到	降到	VERB	VV	_	20	dep	_	SpaceAfter=No|Translit=jiàngdào|LTranslit=jiàngdào
+11	了	了	AUX	AS	Aspect=Perf	10	aux	_	SpaceAfter=No|Translit=le|LTranslit=le
+12	20%	20%	NUM	CD	NumType=Card	10	obj	_	SpaceAfter=No|Translit=20%|LTranslit=20%
+13	以下	以下	ADP	IN	_	12	case:loc	_	SpaceAfter=No|Translit=yǐxià|LTranslit=yǐxià
+14	，	，	PUNCT	,	_	10	punct	_	SpaceAfter=No|Translit=,|LTranslit=,
+15	和	和	ADP	IN	_	16	case	_	SpaceAfter=No|Translit=hé|LTranslit=hé
+16	去年	去年	NOUN	NN	_	17	obl	_	SpaceAfter=No|Translit=qùnián|LTranslit=qùnián
+17	相比	相比	VERB	VV	_	20	advcl	_	SpaceAfter=No|Translit=xiāngbǐ|LTranslit=xiāngbǐ
+18	，	，	PUNCT	,	_	17	punct	_	SpaceAfter=No|Translit=,|LTranslit=,
+19	已经	已经	ADV	RB	_	20	advmod	_	SpaceAfter=No|Translit=yǐjīng|LTranslit=yǐjīng
+20	有	有	VERB	VV	_	0	root	_	SpaceAfter=No|Translit=yǒu|LTranslit=yǒu
+21	60万	60万	NUM	CD	NumType=Card	22	nummod	_	SpaceAfter=No|Translit=60wàn|LTranslit=60wàn
+22	人	人	NOUN	NN	_	23	nsubj	_	SpaceAfter=No|Translit=rén|LTranslit=rén
+23	找到	找到	VERB	VV	_	20	ccomp	_	SpaceAfter=No|Translit=zhǎodào|LTranslit=zhǎodào
+24	了	了	AUX	AS	Aspect=Perf	23	aux	_	SpaceAfter=No|Translit=le|LTranslit=le
+25	新工作	新工作	NOUN	NN	_	23	obj	_	SpaceAfter=No|Translit=xīngōngzuò|LTranslit=xīngōngzuò
+26	。	。	PUNCT	.	_	20	punct	_	Translit=.|LTranslit=.
+
+# newdoc id = w02015
+# sent_id = w02015086
+# text = 鲁帕斯堡（Rupertsberg）修道院于1632年在三十年战争中被瑞典军队摧毁。
+# translit = lǔpàsībǎo(Rupertsberg)xiūdàoyuànyú1632niánzàisānshíniánzhànzhēngzhōngbèiruìdiǎnjūnduìcuīhuǐ.
+# text_en = The Rupertsberg cloister was destroyed during the Thirty Years' War in 1632 by Swedish troops.
+1	鲁帕斯堡	鲁帕斯堡	PROPN	NNP	_	5	compound	_	SpaceAfter=No|Translit=lǔpàsībǎo|LTranslit=lǔpàsībǎo
+2	（	（	PUNCT	(	_	3	punct	_	SpaceAfter=No|Translit=(|LTranslit=(
+3	Rupertsberg	Rupertsberg	X	FW	_	1	appos	_	Proper=True|SpaceAfter=No|Translit=Rupertsberg|LTranslit=Rupertsberg
+4	）	）	PUNCT	)	_	3	punct	_	SpaceAfter=No|Translit=)|LTranslit=)
+5	修道院	修道院	VERB	VV	_	17	nsubj:pass	_	SpaceAfter=No|Translit=xiūdàoyuàn|LTranslit=xiūdàoyuàn
+6	于	于	ADP	IN	_	8	case	_	SpaceAfter=No|Translit=yú|LTranslit=yú
+7	1632	1632	NUM	CD	NumType=Card	8	nummod	_	SpaceAfter=No|Translit=1632|LTranslit=1632
+8	年	年	NOUN	NNB	_	17	obl	_	SpaceAfter=No|Translit=nián|LTranslit=nián
+9	在	在	ADP	IN	_	12	case	_	SpaceAfter=No|Translit=zài|LTranslit=zài
+10	三十	三十	NUM	CD	NumType=Card	11	nummod	_	Proper=True|SpaceAfter=No|Translit=sānshí|LTranslit=sānshí
+11	年	年	NOUN	NNB	_	12	compound	_	Proper=True|SpaceAfter=No|Translit=nián|LTranslit=nián
+12	战争	战争	NOUN	NN	_	17	obl	_	Proper=True|SpaceAfter=No|Translit=zhànzhēng|LTranslit=zhànzhēng
+13	中	中	ADP	IN	_	12	case:loc	_	SpaceAfter=No|Translit=zhōng|LTranslit=zhōng
+14	被	被	ADP	BB	Voice=Pass	16	case	_	SpaceAfter=No|Translit=bèi|LTranslit=bèi
+15	瑞典	瑞典	PROPN	NNP	_	16	compound	_	SpaceAfter=No|Translit=ruìdiǎn|LTranslit=ruìdiǎn
+16	军队	军队	NOUN	NN	_	17	obl:agent	_	Proper=True|SpaceAfter=No|Translit=jūnduì|LTranslit=jūnduì
+17	摧毁	摧毁	VERB	VV	_	0	root	_	SpaceAfter=No|Translit=cuīhuǐ|LTranslit=cuīhuǐ
+18	。	。	PUNCT	.	_	17	punct	_	Translit=.|LTranslit=.
+
+# newdoc id = w02017
+# sent_id = w02017061
+# text = 衣服上的血迹与谋杀案案发当天报导上的描述一样。
+# translit = yīfúshàngdexuèjīyǔmóushā'àn'ànfādāngtiānbàodǎoshàngdemiáoshùyīyàng.
+# text_en = The traces of blood on the clothes were in the shape that they were reported to have by the news reports on the day of the murder.
+1	衣服	衣服	NOUN	NN	_	4	nmod	_	SpaceAfter=No|Translit=yīfú|LTranslit=yīfú
+2	上	上	ADP	NN	_	1	case:loc	_	SpaceAfter=No|Translit=shàng|LTranslit=shàng
+3	的	的	PART	DEC	Case=Gen	1	case	_	SpaceAfter=No|Translit=de|LTranslit=de
+4	血迹	血迹	NOUN	NN	_	13	nsubj	_	SpaceAfter=No|Translit=xuèjī|LTranslit=xuèjī
+5	与	与	ADP	IN	_	12	case	_	SpaceAfter=No|Translit=yǔ|LTranslit=yǔ
+6	谋杀案	谋杀案	VERB	VV	_	9	compound	_	SpaceAfter=No|Translit=móushā'àn|LTranslit=móushā'àn
+7	案发	案发	NOUN	NN	_	9	compound	_	SpaceAfter=No|Translit='ànfā|LTranslit='ànfā
+8	当天	当天	NOUN	NN	_	9	compound	_	SpaceAfter=No|Translit=dāngtiān|LTranslit=dāngtiān
+9	报导	报导	NOUN	NN	_	12	nmod	_	SpaceAfter=No|Translit=bàodǎo|LTranslit=bàodǎo
+10	上	上	ADP	IN	_	9	case:loc	_	SpaceAfter=No|Translit=shàng|LTranslit=shàng
+11	的	的	PART	DEC	Case=Gen	9	case	_	SpaceAfter=No|Translit=de|LTranslit=de
+12	描述	描述	NOUN	NN	_	13	obl	_	SpaceAfter=No|Translit=miáoshù|LTranslit=miáoshù
+13	一样	一样	ADJ	JJ	_	0	root	_	SpaceAfter=No|Translit=yīyàng|LTranslit=yīyàng
+14	。	。	PUNCT	.	_	13	punct	_	Translit=.|LTranslit=.
+
+# newdoc id = n01145
+# sent_id = n01145012
+# text = 它是一个墨西哥希望最终将能与巴西狂欢节相匹敌的活动。
+# translit = tāshìyīgèmòxigēxīwàngzuìzhōngjiāngnéngyǔbaxikuánghuanjiéxiāngpǐdídehuódòng.
+# text_en = It's an event Mexico hopes will eventually rival the Carnival of Brazil.
+1	它	它	PRON	PRP	Person=3	16	nsubj	_	SpaceAfter=No|Translit=tā|LTranslit=tā
+2	是	是	AUX	VC	_	16	cop	_	SpaceAfter=No|Translit=shì|LTranslit=shì
+3	一	一	NUM	CD	NumType=Card	4	nummod	_	SpaceAfter=No|Translit=yī|LTranslit=yī
+4	个	个	NOUN	NNB	_	16	clf	_	SpaceAfter=No|Translit=gè|LTranslit=gè
+5	墨西哥	墨西哥	PROPN	NNP	_	6	nsubj	_	SpaceAfter=No|Translit=mòxigē|LTranslit=mòxigē
+6	希望	希望	VERB	VV	_	16	acl:relcl	_	SpaceAfter=No|Translit=xīwàng|LTranslit=xīwàng
+7	最终	最终	NOUN	NN	_	14	obl:tmod	_	SpaceAfter=No|Translit=zuìzhōng|LTranslit=zuìzhōng
+8	将	将	ADV	RB	_	14	advmod	_	SpaceAfter=No|Translit=jiāng|LTranslit=jiāng
+9	能	能	AUX	MD	_	14	aux	_	SpaceAfter=No|Translit=néng|LTranslit=néng
+10	与	与	ADP	IN	_	12	mark	_	SpaceAfter=No|Translit=yǔ|LTranslit=yǔ
+11	巴西	巴西	PROPN	NNP	_	12	compound	_	SpaceAfter=No|Translit=baxi|LTranslit=baxi
+12	狂欢节	狂欢节	VERB	VV	_	14	obl	_	Proper=True|SpaceAfter=No|Translit=kuánghuanjié|LTranslit=kuánghuanjié
+13	相	相	ADV	RB	_	14	advmod	_	SpaceAfter=No|Translit=xiāng|LTranslit=xiāng
+14	匹敌	匹敌	VERB	VV	_	6	xcomp	_	SpaceAfter=No|Translit=pǐdí|LTranslit=pǐdí
+15	的	的	PART	DEC	_	6	mark:rel	_	SpaceAfter=No|Translit=de|LTranslit=de
+16	活动	活动	NOUN	NN	_	0	root	_	SpaceAfter=No|Translit=huódòng|LTranslit=huódòng
+17	。	。	PUNCT	.	_	16	punct	_	Translit=.|LTranslit=.
+
+# newdoc id = w01066
+# sent_id = w01066003
+# text = 泰国出生证明记录的是出生的月份、日期和时间，然后是星期几、农历日期以及生肖。
+# translit = tàiguóchūshēngzhèngmíngjìlùdeshìchūshēngdeyuèfèn,rìqīhéshíjiān,ránhòushìxīngqījǐ,nóng历rìqīyǐjíshēngxiào.
+# text_en = Thai birth certificates record the date, month and time of birth, followed by the day of the week, lunar date, and the applicable zodiac animal name.
+1	泰国	泰国	PROPN	NNP	_	3	compound	_	SpaceAfter=No|Translit=tàiguó|LTranslit=tàiguó
+2	出生	出生	NOUN	NN	_	3	compound	_	SpaceAfter=No|Translit=chūshēng|LTranslit=chūshēng
+3	证明	证明	NOUN	NN	_	4	nsubj	_	SpaceAfter=No|Translit=zhèngmíng|LTranslit=zhèngmíng
+4	记录	记录	VERB	VV	_	17	csubj	_	SpaceAfter=No|Translit=jìlù|LTranslit=jìlù
+5	的	的	PART	DEC	_	4	mark:rel	_	SpaceAfter=No|Translit=de|LTranslit=de
+6	是	是	AUX	VC	_	9	cop	_	SpaceAfter=No|Translit=shì|LTranslit=shì
+7	出生	出生	VERB	VV	_	9	acl:relcl	_	SpaceAfter=No|Translit=chūshēng|LTranslit=chūshēng
+8	的	的	PART	DEC	_	7	mark:rel	_	SpaceAfter=No|Translit=de|LTranslit=de
+9	月份	月份	NOUN	NN	_	17	acl	_	SpaceAfter=No|Translit=yuèfèn|LTranslit=yuèfèn
+10	、	、	PUNCT	EC	_	11	punct	_	SpaceAfter=No|Translit=,|LTranslit=,
+11	日期	日期	NOUN	NN	_	9	conj	_	SpaceAfter=No|Translit=rìqī|LTranslit=rìqī
+12	和	和	CCONJ	CC	_	13	cc	_	SpaceAfter=No|Translit=hé|LTranslit=hé
+13	时间	时间	NOUN	NN	_	9	conj	_	SpaceAfter=No|Translit=shíjiān|LTranslit=shíjiān
+14	，	，	PUNCT	,	_	9	punct	_	SpaceAfter=No|Translit=,|LTranslit=,
+15	然后	然后	ADV	RB	_	17	advmod	_	SpaceAfter=No|Translit=ránhòu|LTranslit=ránhòu
+16	是	是	AUX	VC	_	17	cop	_	SpaceAfter=No|Translit=shì|LTranslit=shì
+17	星期	星期	NOUN	NN	_	0	root	_	SpaceAfter=No|Translit=xīngqī|LTranslit=xīngqī
+18	几	几	NUM	CD	NumType=Card	17	nummod	_	SpaceAfter=No|Translit=jǐ|LTranslit=jǐ
+19	、	、	PUNCT	EC	_	21	punct	_	SpaceAfter=No|Translit=,|LTranslit=,
+20	农历	农历	NOUN	NN	_	21	compound	_	SpaceAfter=No|Translit=nóng历|LTranslit=nóng历
+21	日期	日期	NOUN	NN	_	17	conj	_	SpaceAfter=No|Translit=rìqī|LTranslit=rìqī
+22	以及	以及	CCONJ	CC	_	23	cc	_	SpaceAfter=No|Translit=yǐjí|LTranslit=yǐjí
+23	生肖	生肖	NOUN	NN	_	17	conj	_	SpaceAfter=No|Translit=shēngxiào|LTranslit=shēngxiào
+24	。	。	PUNCT	.	_	17	punct	_	Translit=.|LTranslit=.
+
+# newdoc id = n01059
+# sent_id = n01059019
+# text = 共和党经济学家告诫不要采用这一数据，来证明他们政党蹩脚的经济政策。
+# translit = gònghédǎngjīngjìxuéjiāgàojièbùyàocǎiyòngzhèyīshùjù,láizhèngmíngtāmenzhèngdǎng蹩jiǎodejīngjìzhèngcè.
+# text_en = Republican economists caution against taking this data as proof that their party is lousy at economic policy.
+1	共和党	共和党	NOUN	NN	_	2	compound	_	Proper=True|SpaceAfter=No|Translit=gònghédǎng|LTranslit=gònghédǎng
+2	经济学家	经济学家	NOUN	NN	_	3	nsubj	_	SpaceAfter=No|Translit=jīngjìxuéjiā|LTranslit=jīngjìxuéjiā
+3	告诫	告诫	VERB	VV	_	0	root	_	SpaceAfter=No|Translit=gàojiè|LTranslit=gàojiè
+4	不要	要	AUX	MD	Polarity=Neg	5	aux	_	SpaceAfter=No|Translit=bùyào|LTranslit=yào
+5	采用	采用	VERB	VV	_	11	advcl	_	SpaceAfter=No|Translit=cǎiyòng|LTranslit=cǎiyòng
+6	这	这	DET	DT	_	8	det	_	SpaceAfter=No|Translit=zhè|LTranslit=zhè
+7	一	一	NUM	CD	NumType=Card	8	nummod	_	SpaceAfter=No|Translit=yī|LTranslit=yī
+8	数据	数据	NOUN	NN	_	5	obj	_	SpaceAfter=No|Translit=shùjù|LTranslit=shùjù
+9	，	，	PUNCT	,	_	5	punct	_	SpaceAfter=No|Translit=,|LTranslit=,
+10	来	来	ADV	RB	_	11	mark:prt	_	SpaceAfter=No|Translit=lái|LTranslit=lái
+11	证明	证明	VERB	VV	_	3	xcomp	_	SpaceAfter=No|Translit=zhèngmíng|LTranslit=zhèngmíng
+12	他们	他	PRON	PRP	Number=Plur|Person=3	17	compound	_	SpaceAfter=No|Translit=tāmen|LTranslit=tā
+13	政党	政党	NOUN	NN	_	17	compound	_	SpaceAfter=No|Translit=zhèngdǎng|LTranslit=zhèngdǎng
+14	蹩脚	蹩脚	ADJ	JJ	_	17	acl:relcl	_	SpaceAfter=No|Translit=蹩jiǎo|LTranslit=蹩jiǎo
+15	的	的	PART	DEC	_	14	mark:rel	_	SpaceAfter=No|Translit=de|LTranslit=de
+16	经济	经济	NOUN	NN	_	17	compound	_	SpaceAfter=No|Translit=jīngjì|LTranslit=jīngjì
+17	政策	政策	NOUN	NN	_	11	obj	_	SpaceAfter=No|Translit=zhèngcè|LTranslit=zhèngcè
+18	。	。	PUNCT	.	_	3	punct	_	Translit=.|LTranslit=.
+
+# newdoc id = w01105
+# sent_id = w01105055
+# text = 利用阿尔瓦雷茨的偶极天线，地面控制进场系统能够取得很高的角坐标分辨率，从而使得地面雷达控制员能够通过观察高精度显示器，向飞行员发送语音指令，指引正在著陆的飞机进入跑道。
+# translit = lìyòng'ā'ěrwǎléi茨de'ǒujítiānxiàn,demiànkòngzhìjìnchǎngxìtǒngnénggòuqǔdehěngāodejiǎozuòbiāofēnbiànlǜ,cóng'érshǐdedemiànléidákòngzhìyuánnénggòutōngguòguānchágāojīngdùxiǎnshìqì,xiàngfēixíngyuánfāsòngyǔyīnzhǐlìng,zhǐyǐnzhèngzàizhelùdefēijījìnrùpǎodào.
+# text_en = Using Alvarez's dipole antenna to achieve a very high angular resolution, GCA allows ground-based radar operators watching special precision displays to guide a landing airplane to the runway by transmitting verbal commands to the pilot.
+1	利用	利用	VERB	VV	_	20	advcl	_	SpaceAfter=No|Translit=lìyòng|LTranslit=lìyòng
+2	阿尔瓦雷茨	阿尔瓦雷茨	PROPN	NNP	_	5	nmod	_	SpaceAfter=No|Translit='ā'ěrwǎléi茨|LTranslit='ā'ěrwǎléi茨
+3	的	的	PART	DEC	Case=Gen	2	case	_	SpaceAfter=No|Translit=de|LTranslit=de
+4	偶极	偶极	NOUN	NN	_	5	compound	_	SpaceAfter=No|Translit='ǒují|LTranslit='ǒují
+5	天线	天线	NOUN	NN	_	1	obj	_	SpaceAfter=No|Translit=tiānxiàn|LTranslit=tiānxiàn
+6	，	，	PUNCT	,	_	1	punct	_	SpaceAfter=No|Translit=,|LTranslit=,
+7	地面	地面	NOUN	NN	_	10	compound	_	SpaceAfter=No|Translit=demiàn|LTranslit=demiàn
+8	控制	控制	NOUN	NN	_	10	compound	_	SpaceAfter=No|Translit=kòngzhì|LTranslit=kòngzhì
+9	进场	进场	NOUN	NN	_	10	compound	_	SpaceAfter=No|Translit=jìnchǎng|LTranslit=jìnchǎng
+10	系统	系统	NOUN	NN	_	20	nsubj	_	SpaceAfter=No|Translit=xìtǒng|LTranslit=xìtǒng
+11	能够	能够	AUX	MD	_	20	aux	_	SpaceAfter=No|Translit=nénggòu|LTranslit=nénggòu
+12	取得	取得	VERB	VV	_	20	advcl	_	SpaceAfter=No|Translit=qǔde|LTranslit=qǔde
+13	很高	很高	ADJ	JJ	_	17	amod	_	SpaceAfter=No|Translit=hěngāo|LTranslit=hěngāo
+14	的	的	PART	DEC	_	13	mark:rel	_	SpaceAfter=No|Translit=de|LTranslit=de
+15	角	角	NOUN	NN	_	17	compound	_	SpaceAfter=No|Translit=jiǎo|LTranslit=jiǎo
+16	坐标	坐标	NOUN	NN	_	17	compound	_	SpaceAfter=No|Translit=zuòbiāo|LTranslit=zuòbiāo
+17	分辨率	分辨率	VERB	VV	_	12	obj	_	SpaceAfter=No|Translit=fēnbiànlǜ|LTranslit=fēnbiànlǜ
+18	，	，	PUNCT	,	_	12	punct	_	SpaceAfter=No|Translit=,|LTranslit=,
+19	从而	从而	ADV	RB	_	20	advmod	_	SpaceAfter=No|Translit=cóng'ér|LTranslit=cóng'ér
+20	使得	使得	VERB	VV	Voice=Cau	0	root	_	SpaceAfter=No|Translit=shǐde|LTranslit=shǐde
+21	地面	地面	NOUN	NN	_	23	compound	_	SpaceAfter=No|Translit=demiàn|LTranslit=demiàn
+22	雷达	雷达	NOUN	NN	_	23	compound	_	SpaceAfter=No|Translit=léidá|LTranslit=léidá
+23	控制员	控制员	VERB	VV	_	36	nsubj	_	SpaceAfter=No|Translit=kòngzhìyuán|LTranslit=kòngzhìyuán
+24	能够	能够	AUX	MD	_	36	aux	_	SpaceAfter=No|Translit=nénggòu|LTranslit=nénggòu
+25	通过	通过	ADP	IN	_	26	mark	_	SpaceAfter=No|Translit=tōngguò|LTranslit=tōngguò
+26	观察	观察	VERB	VV	_	36	xcomp	_	SpaceAfter=No|Translit=guānchá|LTranslit=guānchá
+27	高精度	高精度	NOUN	NN	_	28	compound	_	SpaceAfter=No|Translit=gāojīngdù|LTranslit=gāojīngdù
+28	显示器	显示器	VERB	VV	_	26	obj	_	SpaceAfter=No|Translit=xiǎnshìqì|LTranslit=xiǎnshìqì
+29	，	，	PUNCT	,	_	26	punct	_	SpaceAfter=No|Translit=,|LTranslit=,
+30	向	向	ADP	IN	_	31	mark	_	SpaceAfter=No|Translit=xiàng|LTranslit=xiàng
+31	飞行员	飞行员	VERB	VV	_	32	obl	_	SpaceAfter=No|Translit=fēixíngyuán|LTranslit=fēixíngyuán
+32	发送	发送	VERB	VV	_	36	advcl	_	SpaceAfter=No|Translit=fāsòng|LTranslit=fāsòng
+33	语音	语音	NOUN	NN	_	34	compound	_	SpaceAfter=No|Translit=yǔyīn|LTranslit=yǔyīn
+34	指令	指令	NOUN	NN	_	32	obj	_	SpaceAfter=No|Translit=zhǐlìng|LTranslit=zhǐlìng
+35	，	，	PUNCT	,	_	32	punct	_	SpaceAfter=No|Translit=,|LTranslit=,
+36	指引	指引	VERB	VV	_	20	ccomp	_	SpaceAfter=No|Translit=zhǐyǐn|LTranslit=zhǐyǐn
+37	正	正	ADV	RB	_	39	advmod	_	SpaceAfter=No|Translit=zhèng|LTranslit=zhèng
+38	在	在	ADV	RB	_	39	advmod	_	SpaceAfter=No|Translit=zài|LTranslit=zài
+39	著陆	著陆	VERB	VV	_	41	acl:relcl	_	SpaceAfter=No|Translit=zhelù|LTranslit=zhelù
+40	的	的	PART	DEC	_	39	mark:rel	_	SpaceAfter=No|Translit=de|LTranslit=de
+41	飞机	飞机	NOUN	NN	_	42	nsubj	_	SpaceAfter=No|Translit=fēijī|LTranslit=fēijī
+42	进入	进入	VERB	VV	_	36	ccomp	_	SpaceAfter=No|Translit=jìnrù|LTranslit=jìnrù
+43	跑道	跑道	NOUN	NN	_	42	obj	_	SpaceAfter=No|Translit=pǎodào|LTranslit=pǎodào
+44	。	。	PUNCT	.	_	20	punct	_	Translit=.|LTranslit=.
+
+# newdoc id = n01108
+# sent_id = n01108015
+# text = 但是，他的支出能力将会受限，因为政府仍旧有很大的预算赤字。
+# translit = dànshì,tādezhīchūnénglìjiānghuìshòuxiàn,yīnwèizhèngfǔréngjiùyǒuhěndàdeyùsuànchìzì.
+# text_en = There will be limits to his ability to spend, however, as the Government is still running a substantial budget deficit.
+1	但是	但是	ADV	RB	_	9	advmod	_	SpaceAfter=No|Translit=dànshì|LTranslit=dànshì
+2	，	，	PUNCT	,	_	1	punct	_	SpaceAfter=No|Translit=,|LTranslit=,
+3	他	他	PRON	PRP	Person=3	6	nmod	_	SpaceAfter=No|Translit=tā|LTranslit=tā
+4	的	的	PART	DEC	Case=Gen	3	case	_	SpaceAfter=No|Translit=de|LTranslit=de
+5	支出	支出	NOUN	NN	_	6	compound	_	SpaceAfter=No|Translit=zhīchū|LTranslit=zhīchū
+6	能力	能力	NOUN	NN	_	9	nsubj	_	SpaceAfter=No|Translit=nénglì|LTranslit=nénglì
+7	将	将	ADV	RB	_	9	advmod	_	SpaceAfter=No|Translit=jiāng|LTranslit=jiāng
+8	会	会	AUX	MD	_	9	aux	_	SpaceAfter=No|Translit=huì|LTranslit=huì
+9	受限	受限	VERB	VV	_	0	root	_	SpaceAfter=No|Translit=shòuxiàn|LTranslit=shòuxiàn
+10	，	，	PUNCT	,	_	14	punct	_	SpaceAfter=No|Translit=,|LTranslit=,
+11	因为	因为	ADP	IN	_	14	mark	_	SpaceAfter=No|Translit=yīnwèi|LTranslit=yīnwèi
+12	政府	政府	NOUN	NN	_	14	nsubj	_	SpaceAfter=No|Translit=zhèngfǔ|LTranslit=zhèngfǔ
+13	仍旧	仍旧	ADV	RB	_	14	advmod	_	SpaceAfter=No|Translit=réngjiù|LTranslit=réngjiù
+14	有	有	VERB	VV	_	9	xcomp	_	SpaceAfter=No|Translit=yǒu|LTranslit=yǒu
+15	很大	很大	ADJ	JJ	_	18	amod	_	SpaceAfter=No|Translit=hěndà|LTranslit=hěndà
+16	的	的	PART	DEC	_	15	mark:rel	_	SpaceAfter=No|Translit=de|LTranslit=de
+17	预算	预算	NOUN	NN	_	18	compound	_	SpaceAfter=No|Translit=yùsuàn|LTranslit=yùsuàn
+18	赤字	赤字	NOUN	NN	_	14	obj	_	SpaceAfter=No|Translit=chìzì|LTranslit=chìzì
+19	。	。	PUNCT	.	_	9	punct	_	Translit=.|LTranslit=.
+
+# newdoc id = w02013
+# sent_id = w02013015
+# text = 英国的工业革命比其他任何国家的工业革命都早。
+# translit = yīngguódegōngyègémìngbǐqítārènhéguójiādegōngyègémìngdōuzǎo.
+# text_en = The Industrial Revolution took place in Great Britain earlier than in any other country.
+1	英国	英国	PROPN	NNP	_	4	nmod	_	SpaceAfter=No|Translit=yīngguó|LTranslit=yīngguó
+2	的	的	PART	DEC	Case=Gen	1	case	_	SpaceAfter=No|Translit=de|LTranslit=de
+3	工业	工业	NOUN	NN	_	4	compound	_	Proper=True|SpaceAfter=No|Translit=gōngyè|LTranslit=gōngyè
+4	革命	革命	NOUN	NN	_	13	nsubj	_	Proper=True|SpaceAfter=No|Translit=gémìng|LTranslit=gémìng
+5	比	比	ADP	IN	_	11	case	_	SpaceAfter=No|Translit=bǐ|LTranslit=bǐ
+6	其他	其他	DET	DT	_	8	det	_	SpaceAfter=No|Translit=qítā|LTranslit=qítā
+7	任何	任何	DET	DT	_	8	det	_	SpaceAfter=No|Translit=rènhé|LTranslit=rènhé
+8	国家	国家	NOUN	NN	_	11	nmod	_	SpaceAfter=No|Translit=guójiā|LTranslit=guójiā
+9	的	的	PART	DEC	Case=Gen	8	case	_	SpaceAfter=No|Translit=de|LTranslit=de
+10	工业	工业	NOUN	NN	_	11	compound	_	Proper=True|SpaceAfter=No|Translit=gōngyè|LTranslit=gōngyè
+11	革命	革命	NOUN	NN	_	13	obl	_	Proper=True|SpaceAfter=No|Translit=gémìng|LTranslit=gémìng
+12	都	都	ADV	RB	_	13	advmod	_	SpaceAfter=No|Translit=dōu|LTranslit=dōu
+13	早	早	ADJ	JJ	_	0	root	_	SpaceAfter=No|Translit=zǎo|LTranslit=zǎo
+14	。	。	PUNCT	.	_	13	punct	_	Translit=.|LTranslit=.
+
+# newdoc id = n01055
+# sent_id = n01055047
+# text = 毕竟，互联网并不是奢侈品；它是一个必不可少的工具。
+# translit = bìjìng,hùliánwǎngbìngbùshì奢侈pǐn;tāshìyīgèbìbùkěshǎodegōngjù.
+# text_en = After all, the internet is not a luxury; it is an essential tool.
+1	毕竟	毕竟	ADV	RB	_	6	advmod	_	SpaceAfter=No|Translit=bìjìng|LTranslit=bìjìng
+2	，	，	PUNCT	,	_	1	punct	_	SpaceAfter=No|Translit=,|LTranslit=,
+3	互联网	互联网	VERB	VV	_	6	nsubj	_	SpaceAfter=No|Translit=hùliánwǎng|LTranslit=hùliánwǎng
+4	并	并	ADV	RB	_	6	advmod	_	SpaceAfter=No|Translit=bìng|LTranslit=bìng
+5	不是	是	AUX	VC	Polarity=Neg	6	cop	_	SpaceAfter=No|Translit=bùshì|LTranslit=shì
+6	奢侈品	奢侈品	ADJ	JJ	_	16	dep	_	SpaceAfter=No|Translit=奢侈pǐn|LTranslit=奢侈pǐn
+7	；	；	PUNCT	:	_	6	punct	_	SpaceAfter=No|Translit=;|LTranslit=;
+8	它	它	PRON	PRP	Person=3	16	nsubj	_	SpaceAfter=No|Translit=tā|LTranslit=tā
+9	是	是	AUX	VC	_	16	cop	_	SpaceAfter=No|Translit=shì|LTranslit=shì
+10	一	一	NUM	CD	NumType=Card	11	nummod	_	SpaceAfter=No|Translit=yī|LTranslit=yī
+11	个	个	NOUN	NNB	_	16	clf	_	SpaceAfter=No|Translit=gè|LTranslit=gè
+12	必	必	AUX	MD	_	14	aux	_	SpaceAfter=No|Translit=bì|LTranslit=bì
+13	不可	可	AUX	MD	Polarity=Neg	14	aux	_	SpaceAfter=No|Translit=bùkě|LTranslit=kě
+14	少	少	VERB	VV	_	16	acl:relcl	_	SpaceAfter=No|Translit=shǎo|LTranslit=shǎo
+15	的	的	PART	DEC	_	14	mark:rel	_	SpaceAfter=No|Translit=de|LTranslit=de
+16	工具	工具	NOUN	NN	_	0	root	_	SpaceAfter=No|Translit=gōngjù|LTranslit=gōngjù
+17	。	。	PUNCT	.	_	16	punct	_	Translit=.|LTranslit=.
+
+# newdoc id = n01068
+# sent_id = n01068029
+# text = 选区位于克斯蒂文以北，那里的选民有62％支持离开欧盟。
+# translit = xuǎnqūwèiyúkèsīdìwényǐběi,nàlidexuǎnmínyǒu62%zhīchílíkāi'ōuméng.
+# text_en = The constituency is in the council area of North Kesteven, where 62% of voters backed leaving the EU.
+1	选区	选区	NOUN	NN	_	2	nsubj	_	SpaceAfter=No|Translit=xuǎnqū|LTranslit=xuǎnqū
+2	位	位	VERB	VV	_	10	dep	_	SpaceAfter=No|Translit=wèi|LTranslit=wèi
+3	于	于	VERB	VV	_	2	mark:prt	_	SpaceAfter=No|Translit=yú|LTranslit=yú
+4	克斯蒂文	克斯蒂文	PROPN	NNP	_	2	obj	_	SpaceAfter=No|Translit=kèsīdìwén|LTranslit=kèsīdìwén
+5	以北	以北	ADP	NN	_	4	case:loc	_	SpaceAfter=No|Translit=yǐběi|LTranslit=yǐběi
+6	，	，	PUNCT	,	_	2	punct	_	SpaceAfter=No|Translit=,|LTranslit=,
+7	那里	那里	PRON	PRD	_	9	nmod	_	SpaceAfter=No|Translit=nàli|LTranslit=nàli
+8	的	的	PART	DEC	Case=Gen	7	case	_	SpaceAfter=No|Translit=de|LTranslit=de
+9	选民	选民	NOUN	NN	_	10	nsubj	_	SpaceAfter=No|Translit=xuǎnmín|LTranslit=xuǎnmín
+10	有	有	VERB	VV	_	0	root	_	SpaceAfter=No|Translit=yǒu|LTranslit=yǒu
+11	62％	62％	NUM	CD	NumType=Card	12	nsubj	_	SpaceAfter=No|Translit=62%|LTranslit=62%
+12	支持	支持	VERB	VV	_	10	ccomp	_	SpaceAfter=No|Translit=zhīchí|LTranslit=zhīchí
+13	离开	离开	VERB	VV	_	12	xcomp	_	SpaceAfter=No|Translit=líkāi|LTranslit=líkāi
+14	欧盟	欧盟	PROPN	NNP	_	13	obj	_	SpaceAfter=No|Translit='ōuméng|LTranslit='ōuméng
+15	。	。	PUNCT	.	_	10	punct	_	Translit=.|LTranslit=.
+
+# newdoc id = n04003
+# sent_id = n04003043
+# text = 大热的歌曲是由Sheppard演唱的《Geronimo》。
+# translit = dàrèdegēqūshìyóuSheppardyǎnchàngde«Geronimo».
+# text_en = The hit song is "Geronimo" by Sheppard.
+1	大热	大热	NOUN	NN	_	3	nmod	_	SpaceAfter=No|Translit=dàrè|LTranslit=dàrè
+2	的	的	PART	DEC	Case=Gen	1	case	_	SpaceAfter=No|Translit=de|LTranslit=de
+3	歌曲	歌曲	NOUN	NN	_	10	nsubj	_	SpaceAfter=No|Translit=gēqū|LTranslit=gēqū
+4	是	是	AUX	VC	_	10	cop	_	SpaceAfter=No|Translit=shì|LTranslit=shì
+5	由	由	VERB	VV	_	10	acl:relcl	_	SpaceAfter=No|Translit=yóu|LTranslit=yóu
+6	Sheppard	Sheppard	X	FW	_	7	nsubj	_	Proper=True|SpaceAfter=No|Translit=Sheppard|LTranslit=Sheppard
+7	演唱	演唱	VERB	VV	_	5	ccomp	_	SpaceAfter=No|Translit=yǎnchàng|LTranslit=yǎnchàng
+8	的	的	PART	DEC	_	5	mark:rel	_	SpaceAfter=No|Translit=de|LTranslit=de
+9	《	《	PUNCT	(	_	10	punct	_	SpaceAfter=No|Translit=«|LTranslit=«
+10	Geronimo	Geronimo	X	FW	_	0	root	_	Proper=True|SpaceAfter=No|Translit=Geronimo|LTranslit=Geronimo
+11	》	》	PUNCT	)	_	10	punct	_	SpaceAfter=No|Translit=»|LTranslit=»
+12	。	。	PUNCT	.	_	10	punct	_	Translit=.|LTranslit=.
+
+# newdoc id = w01033
+# sent_id = w01033061
+# text = 这个岛屿的调查与考察工作正在继续。
+# translit = zhègèdǎoyǔdediàocháyǔkǎochágōngzuòzhèngzàijìxù.
+# text_en = Investigation and expeditions to the island continue.
+1	这	这	DET	DT	_	2	det	_	SpaceAfter=No|Translit=zhè|LTranslit=zhè
+2	个	个	NOUN	NNB	_	3	clf	_	SpaceAfter=No|Translit=gè|LTranslit=gè
+3	岛屿	岛屿	NOUN	NN	_	8	nmod	_	SpaceAfter=No|Translit=dǎoyǔ|LTranslit=dǎoyǔ
+4	的	的	PART	DEC	Case=Gen	3	case	_	SpaceAfter=No|Translit=de|LTranslit=de
+5	调查	调查	NOUN	NN	_	8	compound	_	SpaceAfter=No|Translit=diàochá|LTranslit=diàochá
+6	与	与	CCONJ	CC	_	7	cc	_	SpaceAfter=No|Translit=yǔ|LTranslit=yǔ
+7	考察	考察	NOUN	NN	_	5	conj	_	SpaceAfter=No|Translit=kǎochá|LTranslit=kǎochá
+8	工作	工作	NOUN	NN	_	11	nsubj	_	SpaceAfter=No|Translit=gōngzuò|LTranslit=gōngzuò
+9	正	正	ADV	RB	_	11	advmod	_	SpaceAfter=No|Translit=zhèng|LTranslit=zhèng
+10	在	在	ADV	RB	_	11	advmod	_	SpaceAfter=No|Translit=zài|LTranslit=zài
+11	继续	继续	VERB	VV	_	0	root	_	SpaceAfter=No|Translit=jìxù|LTranslit=jìxù
+12	。	。	PUNCT	.	_	11	punct	_	Translit=.|LTranslit=.
+
+# newdoc id = w01013
+# sent_id = w01013096
+# text = 也有源于芬兰语并独立演化的语言，如瑞典的托尔讷河谷芬兰语(Meänkieli)以及挪威的克温斯语(Kven)。
+# translit = yěyǒuyuányúfēnlányǔbìngdúlìyǎnhuàdeyǔyán,rúruìdiǎndetuō'ěr讷hégǔfēnlányǔ(Meänkieli)yǐjí挪wēidekèwēnsīyǔ(Kven).
+# text_en = There are also languages derived from Finnish, having evolved separately, known as Meänkieli in Sweden and Kven in Norway.
+1	也	也	ADV	RB	_	2	advmod	_	SpaceAfter=No|Translit=yě|LTranslit=yě
+2	有	有	VERB	VV	_	0	root	_	SpaceAfter=No|Translit=yǒu|LTranslit=yǒu
+3	源	源	VERB	VV	_	8	advcl	_	SpaceAfter=No|Translit=yuán|LTranslit=yuán
+4	于	于	VERB	VV	_	3	mark:prt	_	SpaceAfter=No|Translit=yú|LTranslit=yú
+5	芬兰语	芬兰语	PROPN	NNP	_	3	obj	_	SpaceAfter=No|Translit=fēnlányǔ|LTranslit=fēnlányǔ
+6	并	并	ADV	RB	_	8	advmod	_	SpaceAfter=No|Translit=bìng|LTranslit=bìng
+7	独立	独立	VERB	VV	_	8	advcl	_	SpaceAfter=No|Translit=dúlì|LTranslit=dúlì
+8	演化	演化	VERB	VV	_	10	acl:relcl	_	SpaceAfter=No|Translit=yǎnhuà|LTranslit=yǎnhuà
+9	的	的	PART	DEC	_	8	mark:rel	_	SpaceAfter=No|Translit=de|LTranslit=de
+10	语言	语言	NOUN	NN	_	12	nsubj	_	SpaceAfter=No|Translit=yǔyán|LTranslit=yǔyán
+11	，	，	PUNCT	,	_	10	punct	_	SpaceAfter=No|Translit=,|LTranslit=,
+12	如	如	VERB	VV	_	2	ccomp	_	SpaceAfter=No|Translit=rú|LTranslit=rú
+13	瑞典	瑞典	PROPN	NNP	_	17	nmod	_	SpaceAfter=No|Translit=ruìdiǎn|LTranslit=ruìdiǎn
+14	的	的	PART	DEC	Case=Gen	13	case	_	SpaceAfter=No|Translit=de|LTranslit=de
+15	托尔讷	托尔讷	PROPN	NNP	_	17	compound	_	SpaceAfter=No|Translit=tuō'ěr讷|LTranslit=tuō'ěr讷
+16	河谷	河谷	NOUN	NN	_	17	compound	_	Proper=True|SpaceAfter=No|Translit=hégǔ|LTranslit=hégǔ
+17	芬兰语	芬兰语	PROPN	NNP	_	12	obj	_	SpaceAfter=No|Translit=fēnlányǔ|LTranslit=fēnlányǔ
+18	(	(	PUNCT	(	_	19	punct	_	SpaceAfter=No|Translit=(|LTranslit=(
+19	Meänkieli	Meänkieli	X	FW	_	17	appos	_	Proper=True|SpaceAfter=No|Translit=Meänkieli|LTranslit=Meänkieli
+20	)	)	PUNCT	)	_	19	punct	_	SpaceAfter=No|Translit=)|LTranslit=)
+21	以及	以及	CCONJ	CC	_	24	cc	_	SpaceAfter=No|Translit=yǐjí|LTranslit=yǐjí
+22	挪威	挪威	PROPN	NNP	_	24	nmod	_	SpaceAfter=No|Translit=挪wēi|LTranslit=挪wēi
+23	的	的	PART	DEC	Case=Gen	22	case	_	SpaceAfter=No|Translit=de|LTranslit=de
+24	克温斯语	克温斯语	PROPN	NNP	_	17	conj	_	SpaceAfter=No|Translit=kèwēnsīyǔ|LTranslit=kèwēnsīyǔ
+25	(	(	PUNCT	(	_	26	punct	_	SpaceAfter=No|Translit=(|LTranslit=(
+26	Kven	Kven	X	FW	_	24	appos	_	Proper=True|SpaceAfter=No|Translit=Kven|LTranslit=Kven
+27	)	)	PUNCT	)	_	26	punct	_	SpaceAfter=No|Translit=)|LTranslit=)
+28	。	。	PUNCT	.	_	2	punct	_	Translit=.|LTranslit=.
+
+# newdoc id = w01092
+# sent_id = w01092019
+# text = 苏格兰人詹姆斯·瓦特从根本上改变了其工作原理。
+# translit = sūgélánrén詹mǔsī·wǎtècónggēnběnshànggǎibiànleqígōngzuòyuánlǐ.
+# text_en = A fundamental change in working principles was brought about by Scotsman James Watt.
+1	苏格兰人	苏格兰人	PROPN	NNP	_	8	nsubj	_	SpaceAfter=No|Translit=sūgélánrén|LTranslit=sūgélánrén
+2	詹姆斯	詹姆斯	PROPN	NNP	_	1	appos	_	SpaceAfter=No|Translit=詹mǔsī|LTranslit=詹mǔsī
+3	·	·	PUNCT	/	_	4	punct	_	Proper=True|SpaceAfter=No|Translit=·|LTranslit=·
+4	瓦特	瓦特	PROPN	NNP	_	1	flat:name	_	SpaceAfter=No|Translit=wǎtè|LTranslit=wǎtè
+5	从	从	ADP	IN	_	6	case	_	SpaceAfter=No|Translit=cóng|LTranslit=cóng
+6	根本	根本	NOUN	NN	_	8	obl	_	SpaceAfter=No|Translit=gēnběn|LTranslit=gēnběn
+7	上	上	ADP	IN	_	6	case:loc	_	SpaceAfter=No|Translit=shàng|LTranslit=shàng
+8	改变	改变	VERB	VV	_	0	root	_	SpaceAfter=No|Translit=gǎibiàn|LTranslit=gǎibiàn
+9	了	了	AUX	AS	Aspect=Perf	8	aux	_	SpaceAfter=No|Translit=le|LTranslit=le
+10	其	其	PRON	PRP	Person=3	12	compound	_	SpaceAfter=No|Translit=qí|LTranslit=qí
+11	工作	工作	NOUN	NN	_	12	compound	_	SpaceAfter=No|Translit=gōngzuò|LTranslit=gōngzuò
+12	原理	原理	NOUN	NN	_	8	obj	_	SpaceAfter=No|Translit=yuánlǐ|LTranslit=yuánlǐ
+13	。	。	PUNCT	.	_	8	punct	_	Translit=.|LTranslit=.
+
+# newdoc id = w01040
+# sent_id = w01040101
+# text = 沙尘暴通常在沙漠边缘形成，而不是在沙漠里，因为那里更微小的尘埃都已被吹走。
+# translit = shāchénbàotōngchángzàishāmòbiānyuánxíngchéng,'érbùshìzàishāmòli,yīnwèinàligèngwēixiǎodechén'āidōuyǐbèichuīzǒu.
+# text_en = Dust storms usually start in desert margins rather than the deserts themselves where the finer materials have already been blown away.
+1	沙尘暴	沙尘暴	NOUN	NN	_	9	nsubj	_	SpaceAfter=No|Translit=shāchénbào|LTranslit=shāchénbào
+2	通常	通常	ADV	RB	_	9	advmod	_	SpaceAfter=No|Translit=tōngcháng|LTranslit=tōngcháng
+3	在	在	VERB	VV	_	6	advcl	_	SpaceAfter=No|Translit=zài|LTranslit=zài
+4	沙漠	沙漠	NOUN	NN	_	5	compound	_	SpaceAfter=No|Translit=shāmò|LTranslit=shāmò
+5	边缘	边缘	NOUN	NN	_	3	obj	_	SpaceAfter=No|Translit=biānyuán|LTranslit=biānyuán
+6	形成	形成	VERB	VV	_	9	advcl	_	SpaceAfter=No|Translit=xíngchéng|LTranslit=xíngchéng
+7	，	，	PUNCT	,	_	6	punct	_	SpaceAfter=No|Translit=,|LTranslit=,
+8	而	而	ADV	RB	_	9	advmod	_	SpaceAfter=No|Translit='ér|LTranslit='ér
+9	不是	是	VERB	VC	Polarity=Neg	0	root	_	SpaceAfter=No|Translit=bùshì|LTranslit=shì
+10	在	在	VERB	VV	_	9	xcomp	_	SpaceAfter=No|Translit=zài|LTranslit=zài
+11	沙漠	沙漠	NOUN	NN	_	10	obj	_	SpaceAfter=No|Translit=shāmò|LTranslit=shāmò
+12	里	里	ADP	NN	_	11	case:loc	_	SpaceAfter=No|Translit=li|LTranslit=li
+13	，	，	PUNCT	,	_	23	punct	_	SpaceAfter=No|Translit=,|LTranslit=,
+14	因为	因为	ADP	IN	_	23	mark	_	SpaceAfter=No|Translit=yīnwèi|LTranslit=yīnwèi
+15	那里	那里	PRON	PRD	_	19	compound	_	SpaceAfter=No|Translit=nàli|LTranslit=nàli
+16	更	更	ADV	RB	_	17	advmod	_	SpaceAfter=No|Translit=gèng|LTranslit=gèng
+17	微小	微小	ADJ	JJ	_	19	amod	_	SpaceAfter=No|Translit=wēixiǎo|LTranslit=wēixiǎo
+18	的	的	PART	DEC	_	17	mark:rel	_	SpaceAfter=No|Translit=de|LTranslit=de
+19	尘埃	尘埃	NOUN	NN	_	23	nsubj:pass	_	SpaceAfter=No|Translit=chén'āi|LTranslit=chén'āi
+20	都	都	ADV	RB	_	23	advmod	_	SpaceAfter=No|Translit=dōu|LTranslit=dōu
+21	已	已	ADV	RB	_	23	advmod	_	SpaceAfter=No|Translit=yǐ|LTranslit=yǐ
+22	被	被	AUX	BB	Voice=Pass	23	aux:pass	_	SpaceAfter=No|Translit=bèi|LTranslit=bèi
+23	吹走	吹走	VERB	VV	_	9	xcomp	_	SpaceAfter=No|Translit=chuīzǒu|LTranslit=chuīzǒu
+24	。	。	PUNCT	.	_	9	punct	_	Translit=.|LTranslit=.
+
+# newdoc id = w05001
+# sent_id = w05001045
+# text = 传统是要选出一个主题来，因为住在帕尔马的皈依犹太教的人数众多。
+# translit = chuántǒngshìyàoxuǎnchūyīgèzhǔtílái,yīnwèizhùzàipà'ěrmǎde皈yīyóutàijiàoderénshùzhòngduō.
+# text_en = Tradition has it that the theme was selected intentionally because of the great number of converted Jews who lived in Palma.
+1	传统	传统	NOUN	NN	_	2	nsubj	_	SpaceAfter=No|Translit=chuántǒng|LTranslit=chuántǒng
+2	是	是	VERB	VC	_	0	root	_	SpaceAfter=No|Translit=shì|LTranslit=shì
+3	要	要	AUX	MD	_	4	aux	_	SpaceAfter=No|Translit=yào|LTranslit=yào
+4	选出	选出	VERB	VV	_	2	xcomp	_	SpaceAfter=No|Translit=xuǎnchū|LTranslit=xuǎnchū
+5	一	一	NUM	CD	NumType=Card	6	nummod	_	SpaceAfter=No|Translit=yī|LTranslit=yī
+6	个	个	NOUN	NNB	_	7	clf	_	SpaceAfter=No|Translit=gè|LTranslit=gè
+7	主题	主题	NOUN	NN	_	4	obj	_	SpaceAfter=No|Translit=zhǔtí|LTranslit=zhǔtí
+8	来	来	VERB	VV	_	4	mark:prt	_	SpaceAfter=No|Translit=lái|LTranslit=lái
+9	，	，	PUNCT	,	_	19	punct	_	SpaceAfter=No|Translit=,|LTranslit=,
+10	因为	因为	ADP	IN	_	19	mark	_	SpaceAfter=No|Translit=yīnwèi|LTranslit=yīnwèi
+11	住	住	VERB	VV	_	18	acl:relcl	_	SpaceAfter=No|Translit=zhù|LTranslit=zhù
+12	在	在	ADP	IN	_	13	case	_	SpaceAfter=No|Translit=zài|LTranslit=zài
+13	帕尔马	帕尔马	PROPN	NNP	_	11	obl	_	SpaceAfter=No|Translit=pà'ěrmǎ|LTranslit=pà'ěrmǎ
+14	的	的	PART	DEC	_	11	mark:rel	_	SpaceAfter=No|Translit=de|LTranslit=de
+15	皈依	皈依	VERB	VV	_	18	acl:relcl	_	SpaceAfter=No|Translit=皈yī|LTranslit=皈yī
+16	犹太教	犹太教	PROPN	NNP	_	15	obj	_	SpaceAfter=No|Translit=yóutàijiào|LTranslit=yóutàijiào
+17	的	的	PART	DEC	_	15	mark:rel	_	SpaceAfter=No|Translit=de|LTranslit=de
+18	人数	人数	NOUN	NN	_	19	nsubj	_	SpaceAfter=No|Translit=rénshù|LTranslit=rénshù
+19	众多	众多	ADJ	JJ	_	2	xcomp	_	SpaceAfter=No|Translit=zhòngduō|LTranslit=zhòngduō
+20	。	。	PUNCT	.	_	2	punct	_	Translit=.|LTranslit=.
+
+# newdoc id = w03004
+# sent_id = w03004107
+# text = 但是，为了参加南意大利的商业会务，皮洛士不得不离开了西西里。
+# translit = dànshì,wèilecānjiānányìdàlìdeshāngyèhuìwu,píluòshìbùdebùlíkāilexixilǐ.
+# text_en = However, Pyrrhus was forced to leave Sicily in order to attend to business in southern Italy.
+1	但是	但是	ADV	RB	_	14	advmod	_	SpaceAfter=No|Translit=dànshì|LTranslit=dànshì
+2	，	，	PUNCT	,	_	1	punct	_	SpaceAfter=No|Translit=,|LTranslit=,
+3	为了	为了	ADP	IN	_	4	mark	_	SpaceAfter=No|Translit=wèile|LTranslit=wèile
+4	参加	参加	VERB	VV	_	14	xcomp	_	SpaceAfter=No|Translit=cānjiā|LTranslit=cānjiā
+5	南	南	NOUN	NN	_	6	compound	_	Proper=True|SpaceAfter=No|Translit=nán|LTranslit=nán
+6	意大利	意大利	PROPN	NNP	_	9	nmod	_	SpaceAfter=No|Translit=yìdàlì|LTranslit=yìdàlì
+7	的	的	PART	DEC	Case=Gen	6	case	_	SpaceAfter=No|Translit=de|LTranslit=de
+8	商业	商业	NOUN	NN	_	9	compound	_	SpaceAfter=No|Translit=shāngyè|LTranslit=shāngyè
+9	会务	会务	NOUN	NN	_	4	obj	_	SpaceAfter=No|Translit=huìwu|LTranslit=huìwu
+10	，	，	PUNCT	,	_	4	punct	_	SpaceAfter=No|Translit=,|LTranslit=,
+11	皮洛士	皮洛士	PROPN	NNP	_	14	nsubj	_	SpaceAfter=No|Translit=píluòshì|LTranslit=píluòshì
+12	不得	得	AUX	MD	Polarity=Neg	14	aux	_	SpaceAfter=No|Translit=bùde|LTranslit=de
+13	不	不	ADV	RB	Polarity=Neg	14	advmod	_	SpaceAfter=No|Translit=bù|LTranslit=bù
+14	离开	离开	VERB	VV	_	0	root	_	SpaceAfter=No|Translit=líkāi|LTranslit=líkāi
+15	了	了	AUX	AS	Aspect=Perf	14	aux	_	SpaceAfter=No|Translit=le|LTranslit=le
+16	西西里	西西里	PROPN	NNP	_	14	obj	_	SpaceAfter=No|Translit=xixilǐ|LTranslit=xixilǐ
+17	。	。	PUNCT	.	_	14	punct	_	Translit=.|LTranslit=.
+
+# newdoc id = w01009
+# sent_id = w01009027
+# text = 季风是季节性的盛行风，可持续数月之久，它为地区带来多雨的季节。
+# translit = jìfēngshìjìjiéxìngdeshèngxíngfēng,kěchíxùshùyuèzhījiǔ,tāwèideqūdàiláiduōyǔdejìjié.
+# text_en = A monsoon is a seasonal prevailing wind which lasts for several months, ushering in a region's rainy season.
+1	季风	季风	NOUN	NN	_	8	nsubj	_	SpaceAfter=No|Translit=jìfēng|LTranslit=jìfēng
+2	是	是	AUX	VC	_	5	cop	_	SpaceAfter=No|Translit=shì|LTranslit=shì
+3	季节性	季节性	NOUN	NN	_	5	nmod	_	SpaceAfter=No|Translit=jìjiéxìng|LTranslit=jìjiéxìng
+4	的	的	PART	DEC	Case=Gen	3	case	_	SpaceAfter=No|Translit=de|LTranslit=de
+5	盛行风	盛行风	ADJ	JJ	_	8	advcl	_	SpaceAfter=No|Translit=shèngxíngfēng|LTranslit=shèngxíngfēng
+6	，	，	PUNCT	,	_	5	punct	_	SpaceAfter=No|Translit=,|LTranslit=,
+7	可	可	AUX	MD	_	8	aux	_	SpaceAfter=No|Translit=kě|LTranslit=kě
+8	持续	持续	VERB	VV	_	17	dep	_	SpaceAfter=No|Translit=chíxù|LTranslit=chíxù
+9	数	数	NUM	CD	NumType=Card	10	nummod	_	SpaceAfter=No|Translit=shù|LTranslit=shù
+10	月	月	NOUN	NNB	_	12	nmod	_	SpaceAfter=No|Translit=yuè|LTranslit=yuè
+11	之	之	PART	DEC	Case=Gen	10	case	_	SpaceAfter=No|Translit=zhī|LTranslit=zhī
+12	久	久	NOUN	NN	_	8	obj	_	SpaceAfter=No|Translit=jiǔ|LTranslit=jiǔ
+13	，	，	PUNCT	,	_	8	punct	_	SpaceAfter=No|Translit=,|LTranslit=,
+14	它	它	PRON	PRP	Person=3	17	nsubj	_	SpaceAfter=No|Translit=tā|LTranslit=tā
+15	为	为	ADP	IN	_	16	case	_	SpaceAfter=No|Translit=wèi|LTranslit=wèi
+16	地区	地区	NOUN	NN	_	17	obl	_	SpaceAfter=No|Translit=deqū|LTranslit=deqū
+17	带来	带来	VERB	VV	_	0	root	_	SpaceAfter=No|Translit=dàilái|LTranslit=dàilái
+18	多	多	NUM	CD	NumType=Card	19	nummod	_	SpaceAfter=No|Translit=duō|LTranslit=duō
+19	雨	雨	NOUN	NN	_	21	nmod	_	SpaceAfter=No|Translit=yǔ|LTranslit=yǔ
+20	的	的	PART	DEC	Case=Gen	19	case	_	SpaceAfter=No|Translit=de|LTranslit=de
+21	季节	季节	NOUN	NN	_	17	obj	_	SpaceAfter=No|Translit=jìjié|LTranslit=jìjié
+22	。	。	PUNCT	.	_	17	punct	_	Translit=.|LTranslit=.
+
+# newdoc id = w02004
+# sent_id = w02004065
+# text = 对于离开这个地方的原因，大家有很多不同的理解。
+# translit = duìyúlíkāizhègèdefāngdeyuányīn,dàjiāyǒuhěnduōbùtóngdelǐjiě.
+# text_en = There are different theories about the reasons for leaving the place.
+1	对于	对于	ADP	IN	_	7	case	_	SpaceAfter=No|Translit=duìyú|LTranslit=duìyú
+2	离开	离开	VERB	VV	_	7	acl:relcl	_	SpaceAfter=No|Translit=líkāi|LTranslit=líkāi
+3	这	这	DET	DT	_	4	det	_	SpaceAfter=No|Translit=zhè|LTranslit=zhè
+4	个	个	NOUN	NNB	_	5	clf	_	SpaceAfter=No|Translit=gè|LTranslit=gè
+5	地方	地方	NOUN	NN	_	2	obj	_	SpaceAfter=No|Translit=defāng|LTranslit=defāng
+6	的	的	PART	DEC	_	2	mark:rel	_	SpaceAfter=No|Translit=de|LTranslit=de
+7	原因	原因	NOUN	NN	_	10	obl	_	SpaceAfter=No|Translit=yuányīn|LTranslit=yuányīn
+8	，	，	PUNCT	,	_	7	punct	_	SpaceAfter=No|Translit=,|LTranslit=,
+9	大家	大家	PRON	PRD	_	10	nsubj	_	SpaceAfter=No|Translit=dàjiā|LTranslit=dàjiā
+10	有	有	VERB	VV	_	0	root	_	SpaceAfter=No|Translit=yǒu|LTranslit=yǒu
+11	很多	很多	NUM	CD	NumType=Card	14	nummod	_	SpaceAfter=No|Translit=hěnduō|LTranslit=hěnduō
+12	不同	不同	ADJ	JJ	_	14	amod	_	SpaceAfter=No|Translit=bùtóng|LTranslit=bùtóng
+13	的	的	PART	DEC	_	12	mark:rel	_	SpaceAfter=No|Translit=de|LTranslit=de
+14	理解	理解	NOUN	NN	_	10	obj	_	SpaceAfter=No|Translit=lǐjiě|LTranslit=lǐjiě
+15	。	。	PUNCT	.	_	10	punct	_	Translit=.|LTranslit=.
+
+# newdoc id = n02030
+# sent_id = n02030005
+# text = 据说，这是一个政治过程，我决定不参与其中。
+# translit = jùshuō,zhèshìyīgèzhèngzhìguòchéng,wǒjuédìngbùcānyǔqízhōng.
+# text_en = It is a political process and I have decided not to be present, so it was said.
+1	据说	据说	VERB	VV	_	11	dep	_	SpaceAfter=No|Translit=jùshuō|LTranslit=jùshuō
+2	，	，	PUNCT	,	_	8	punct	_	SpaceAfter=No|Translit=,|LTranslit=,
+3	这	这	PRON	PRD	_	8	nsubj	_	SpaceAfter=No|Translit=zhè|LTranslit=zhè
+4	是	是	AUX	VC	_	8	cop	_	SpaceAfter=No|Translit=shì|LTranslit=shì
+5	一	一	NUM	CD	NumType=Card	6	nummod	_	SpaceAfter=No|Translit=yī|LTranslit=yī
+6	个	个	NOUN	NNB	_	8	clf	_	SpaceAfter=No|Translit=gè|LTranslit=gè
+7	政治	政治	NOUN	NN	_	8	compound	_	SpaceAfter=No|Translit=zhèngzhì|LTranslit=zhèngzhì
+8	过程	过程	NOUN	NN	_	1	ccomp	_	SpaceAfter=No|Translit=guòchéng|LTranslit=guòchéng
+9	，	，	PUNCT	,	_	1	punct	_	SpaceAfter=No|Translit=,|LTranslit=,
+10	我	我	PRON	PRP	Person=1	11	nsubj	_	SpaceAfter=No|Translit=wǒ|LTranslit=wǒ
+11	决定	决定	VERB	VV	_	0	root	_	SpaceAfter=No|Translit=juédìng|LTranslit=juédìng
+12	不	不	ADV	RB	Polarity=Neg	13	advmod	_	SpaceAfter=No|Translit=bù|LTranslit=bù
+13	参与	参与	VERB	VV	_	11	xcomp	_	SpaceAfter=No|Translit=cānyǔ|LTranslit=cānyǔ
+14	其中	其中	NOUN	NN	_	13	obj	_	SpaceAfter=No|Translit=qízhōng|LTranslit=qízhōng
+15	。	。	PUNCT	.	_	11	punct	_	Translit=.|LTranslit=.
+
+# newdoc id = w01002
+# sent_id = w01002008
+# text = 矿物资源尤为丰富，蕴含大量的黄金、钻石、锰矿、铅矿、锌矿、镍矿、钴矿以及钼矿。
+# translit = kuàngwùzīyuányóuwèi丰fù,yùnhándàliàngdehuángjīn,zuānshí,锰kuàng,qiānkuàng,xīnkuàng,镍kuàng,gǔkuàngyǐjí钼kuàng.
+# text_en = It is exceptionally rich in minerals, containing large deposits of gold, diamonds, and ores of manganese, lead, zinc, nickel, cobalt and molybdenum.
+1	矿物	矿物	NOUN	NN	_	2	compound	_	SpaceAfter=No|Translit=kuàngwù|LTranslit=kuàngwù
+2	资源	资源	NOUN	NN	_	7	nsubj	_	SpaceAfter=No|Translit=zīyuán|LTranslit=zīyuán
+3	尤	尤	ADV	RB	_	5	advmod	_	SpaceAfter=No|Translit=yóu|LTranslit=yóu
+4	为	为	AUX	VC	_	5	cop	_	SpaceAfter=No|Translit=wèi|LTranslit=wèi
+5	丰富	丰富	ADJ	JJ	_	7	advcl	_	SpaceAfter=No|Translit=丰fù|LTranslit=丰fù
+6	，	，	PUNCT	,	_	5	punct	_	SpaceAfter=No|Translit=,|LTranslit=,
+7	蕴含	蕴含	VERB	VV	_	0	root	_	SpaceAfter=No|Translit=yùnhán|LTranslit=yùnhán
+8	大量	大量	ADJ	JJ	_	10	nmod	_	SpaceAfter=No|Translit=dàliàng|LTranslit=dàliàng
+9	的	的	PART	DEC	Case=Gen	8	case	_	SpaceAfter=No|Translit=de|LTranslit=de
+10	黄金	黄金	NOUN	NN	_	7	obj	_	SpaceAfter=No|Translit=huángjīn|LTranslit=huángjīn
+11	、	、	PUNCT	EC	_	12	punct	_	SpaceAfter=No|Translit=,|LTranslit=,
+12	钻石	钻石	NOUN	NN	_	10	conj	_	SpaceAfter=No|Translit=zuānshí|LTranslit=zuānshí
+13	、	、	PUNCT	EC	_	14	punct	_	SpaceAfter=No|Translit=,|LTranslit=,
+14	锰矿	锰矿	NOUN	NN	_	10	conj	_	SpaceAfter=No|Translit=锰kuàng|LTranslit=锰kuàng
+15	、	、	PUNCT	EC	_	16	punct	_	SpaceAfter=No|Translit=,|LTranslit=,
+16	铅矿	铅矿	NOUN	NN	_	10	conj	_	SpaceAfter=No|Translit=qiānkuàng|LTranslit=qiānkuàng
+17	、	、	PUNCT	EC	_	18	punct	_	SpaceAfter=No|Translit=,|LTranslit=,
+18	锌矿	锌矿	NOUN	NN	_	10	conj	_	SpaceAfter=No|Translit=xīnkuàng|LTranslit=xīnkuàng
+19	、	、	PUNCT	EC	_	20	punct	_	SpaceAfter=No|Translit=,|LTranslit=,
+20	镍矿	镍矿	NOUN	NN	_	10	conj	_	SpaceAfter=No|Translit=镍kuàng|LTranslit=镍kuàng
+21	、	、	PUNCT	EC	_	22	punct	_	SpaceAfter=No|Translit=,|LTranslit=,
+22	钴矿	钴矿	NOUN	NN	_	10	conj	_	SpaceAfter=No|Translit=gǔkuàng|LTranslit=gǔkuàng
+23	以及	以及	CCONJ	CC	_	24	cc	_	SpaceAfter=No|Translit=yǐjí|LTranslit=yǐjí
+24	钼矿	钼矿	NOUN	NN	_	10	conj	_	SpaceAfter=No|Translit=钼kuàng|LTranslit=钼kuàng
+25	。	。	PUNCT	.	_	7	punct	_	Translit=.|LTranslit=.
+
+# newdoc id = w01069
+# sent_id = w01069094
+# text = 它与奥斯曼帝国在地中海的斗争，大大限制了其部署兵力对抗荷兰叛军的军事能力。
+# translit = tāyǔ'àosīmàndìguózàidezhōnghǎidedòuzhēng,dàdàxiànzhìleqíbùshǔbīnglìduìkànghélánpànjūndejūnshìnénglì.
+# text_en = Its struggle against the Ottoman Empire in the Mediterranean Sea put serious limits on the military power it could deploy against the rebels in the Netherlands.
+1	它	它	PRON	PRP	Person=3	8	compound	_	SpaceAfter=No|Translit=tā|LTranslit=tā
+2	与	与	ADP	IN	_	4	case	_	SpaceAfter=No|Translit=yǔ|LTranslit=yǔ
+3	奥斯曼	奥斯曼	PROPN	NNP	_	4	compound	_	SpaceAfter=No|Translit='àosīmàn|LTranslit='àosīmàn
+4	帝国	帝国	NOUN	NN	_	8	nmod	_	Proper=True|SpaceAfter=No|Translit=dìguó|LTranslit=dìguó
+5	在	在	VERB	VV	_	8	acl:relcl	_	SpaceAfter=No|Translit=zài|LTranslit=zài
+6	地中海	地中海	PROPN	NNP	_	5	obj	_	SpaceAfter=No|Translit=dezhōnghǎi|LTranslit=dezhōnghǎi
+7	的	的	PART	DEC	_	5	mark:rel	_	SpaceAfter=No|Translit=de|LTranslit=de
+8	斗争	斗争	NOUN	NN	_	11	nsubj	_	SpaceAfter=No|Translit=dòuzhēng|LTranslit=dòuzhēng
+9	，	，	PUNCT	,	_	8	punct	_	SpaceAfter=No|Translit=,|LTranslit=,
+10	大大	大大	ADV	RB	_	11	advmod	_	SpaceAfter=No|Translit=dàdà|LTranslit=dàdà
+11	限制	限制	VERB	VV	_	0	root	_	SpaceAfter=No|Translit=xiànzhì|LTranslit=xiànzhì
+12	了	了	AUX	AS	Aspect=Perf	11	aux	_	SpaceAfter=No|Translit=le|LTranslit=le
+13	其	其	PRON	PRP	Person=3	16	nsubj	_	SpaceAfter=No|Translit=qí|LTranslit=qí
+14	部署	部署	VERB	VV	_	16	advcl	_	SpaceAfter=No|Translit=bùshǔ|LTranslit=bùshǔ
+15	兵力	兵力	NOUN	NN	_	14	obj	_	SpaceAfter=No|Translit=bīnglì|LTranslit=bīnglì
+16	对抗	对抗	VERB	VV	_	21	acl:relcl	_	SpaceAfter=No|Translit=duìkàng|LTranslit=duìkàng
+17	荷兰	荷兰	PROPN	NNP	_	18	compound	_	SpaceAfter=No|Translit=hélán|LTranslit=hélán
+18	叛军	叛军	NOUN	NN	_	16	obl	_	SpaceAfter=No|Translit=pànjūn|LTranslit=pànjūn
+19	的	的	PART	DEC	_	16	mark:rel	_	SpaceAfter=No|Translit=de|LTranslit=de
+20	军事	军事	NOUN	NN	_	21	compound	_	SpaceAfter=No|Translit=jūnshì|LTranslit=jūnshì
+21	能力	能力	NOUN	NN	_	11	obj	_	SpaceAfter=No|Translit=nénglì|LTranslit=nénglì
+22	。	。	PUNCT	.	_	11	punct	_	Translit=.|LTranslit=.
+
+# newdoc id = w01106
+# sent_id = w01106052
+# text = 解放刚果民主力量同盟叛军于1997年4月占领了卢本巴希。
+# translit = jiěfànggāngguǒmínzhǔlìliàngtóngméngpànjūnyú1997nián4yuèzhànlǐngle卢běnbaxī.
+# text_en = The Alliance of Democratic Forces for the Liberation of Congo rebels captured Lubumbashi in April 1997.
+1	解放	解放	NOUN	NN	_	6	compound	_	Proper=True|SpaceAfter=No|Translit=jiěfàng|LTranslit=jiěfàng
+2	刚果	刚果	PROPN	NNP	_	6	compound	_	SpaceAfter=No|Translit=gāngguǒ|LTranslit=gāngguǒ
+3	民主	民主	NOUN	NN	_	6	compound	_	Proper=True|SpaceAfter=No|Translit=mínzhǔ|LTranslit=mínzhǔ
+4	力量	力量	NOUN	NN	_	6	compound	_	Proper=True|SpaceAfter=No|Translit=lìliàng|LTranslit=lìliàng
+5	同盟	同盟	NOUN	NN	_	6	compound	_	Proper=True|SpaceAfter=No|Translit=tóngméng|LTranslit=tóngméng
+6	叛军	叛军	NOUN	NN	_	12	nsubj	_	SpaceAfter=No|Translit=pànjūn|LTranslit=pànjūn
+7	于	于	ADP	IN	_	11	case	_	SpaceAfter=No|Translit=yú|LTranslit=yú
+8	1997	1997	NUM	CD	NumType=Card	9	nummod	_	SpaceAfter=No|Translit=1997|LTranslit=1997
+9	年	年	NOUN	NNB	_	11	compound	_	SpaceAfter=No|Translit=nián|LTranslit=nián
+10	4	4	NUM	CD	NumType=Card	11	nummod	_	SpaceAfter=No|Translit=4|LTranslit=4
+11	月	月	NOUN	NNB	_	12	obl	_	SpaceAfter=No|Translit=yuè|LTranslit=yuè
+12	占领	占领	VERB	VV	_	0	root	_	SpaceAfter=No|Translit=zhànlǐng|LTranslit=zhànlǐng
+13	了	了	AUX	AS	Aspect=Perf	12	aux	_	SpaceAfter=No|Translit=le|LTranslit=le
+14	卢本巴希	卢本巴希	PROPN	NNP	_	12	obj	_	SpaceAfter=No|Translit=卢běnbaxī|LTranslit=卢běnbaxī
+15	。	。	PUNCT	.	_	12	punct	_	Translit=.|LTranslit=.
+
+# newdoc id = w05008
+# sent_id = w05008107
+# text = 他也讨论了布宜诺斯艾利斯的联邦化、商业条约的延续以及任命军队的新将军的事宜。
+# translit = tāyětǎolùnlebùyinuòsī'àilìsīdeliánbānghuà,shāngyètiáoyuēdeyánxùyǐjírènmìngjūnduìdexīnjiāngjūndeshìyi.
+# text_en = He also discussed the federalization of the City of Buenos Aires, the extension of the commercial code and the appointment of new generals to the army.
+1	他	他	PRON	PRP	Person=3	3	nsubj	_	SpaceAfter=No|Translit=tā|LTranslit=tā
+2	也	也	ADV	RB	_	3	advmod	_	SpaceAfter=No|Translit=yě|LTranslit=yě
+3	讨论	讨论	VERB	VV	_	0	root	_	SpaceAfter=No|Translit=tǎolùn|LTranslit=tǎolùn
+4	了	了	AUX	AS	Aspect=Perf	3	aux	_	SpaceAfter=No|Translit=le|LTranslit=le
+5	布宜诺斯艾利斯	布宜诺斯艾利斯	PROPN	NNP	_	7	nmod	_	SpaceAfter=No|Translit=bùyinuòsī'àilìsī|LTranslit=bùyinuòsī'àilìsī
+6	的	的	PART	DEC	Case=Gen	5	case	_	SpaceAfter=No|Translit=de|LTranslit=de
+7	联邦化	联邦化	NOUN	NN	_	3	obj	_	SpaceAfter=No|Translit=liánbānghuà|LTranslit=liánbānghuà
+8	、	、	PUNCT	EC	_	12	punct	_	SpaceAfter=No|Translit=,|LTranslit=,
+9	商业	商业	NOUN	NN	_	10	compound	_	SpaceAfter=No|Translit=shāngyè|LTranslit=shāngyè
+10	条约	条约	NOUN	NN	_	12	nmod	_	SpaceAfter=No|Translit=tiáoyuē|LTranslit=tiáoyuē
+11	的	的	PART	DEC	Case=Gen	10	case	_	SpaceAfter=No|Translit=de|LTranslit=de
+12	延续	延续	NOUN	NN	_	7	conj	_	SpaceAfter=No|Translit=yánxù|LTranslit=yánxù
+13	以及	以及	CCONJ	CC	_	19	cc	_	SpaceAfter=No|Translit=yǐjí|LTranslit=yǐjí
+14	任命	任命	VERB	VV	Voice=Cau	19	acl:relcl	_	SpaceAfter=No|Translit=rènmìng|LTranslit=rènmìng
+15	军队	军队	NOUN	NN	_	17	nmod	_	SpaceAfter=No|Translit=jūnduì|LTranslit=jūnduì
+16	的	的	PART	DEC	Case=Gen	15	case	_	SpaceAfter=No|Translit=de|LTranslit=de
+17	新将军	新将军	NOUN	NN	_	14	obj	_	SpaceAfter=No|Translit=xīnjiāngjūn|LTranslit=xīnjiāngjūn
+18	的	的	PART	DEC	_	14	mark:rel	_	SpaceAfter=No|Translit=de|LTranslit=de
+19	事宜	事宜	NOUN	NN	_	7	conj	_	SpaceAfter=No|Translit=shìyi|LTranslit=shìyi
+20	。	。	PUNCT	.	_	3	punct	_	Translit=.|LTranslit=.
+
+# newdoc id = w01144
+# sent_id = w01144084
+# text = 身体康复后，他在4月11日出院，成为了第一位在暗杀中幸存下来的时任美国总统。
+# translit = shēntǐkāngfùhòu,tāzài4yuè11rìchūyuàn,chéngwèiledìyīwèizài'ànshāzhōng幸cúnxiàláideshírènměiguózǒngtǒng.
+# text_en = He recovered and was released from the hospital on April 11, becoming the first serving U.S. president to survive being shot in an assassination attempt.
+1	身体	身体	NOUN	NN	_	2	nsubj	_	SpaceAfter=No|Translit=shēntǐ|LTranslit=shēntǐ
+2	康复	康复	VERB	VV	_	13	dep	_	SpaceAfter=No|Translit=kāngfù|LTranslit=kāngfù
+3	后	后	ADP	IN	_	2	mark	_	SpaceAfter=No|Translit=hòu|LTranslit=hòu
+4	，	，	PUNCT	,	_	2	punct	_	SpaceAfter=No|Translit=,|LTranslit=,
+5	他	他	PRON	PRP	Person=3	13	nsubj	_	SpaceAfter=No|Translit=tā|LTranslit=tā
+6	在	在	ADP	IN	_	10	case	_	SpaceAfter=No|Translit=zài|LTranslit=zài
+7	4	4	NUM	CD	NumType=Card	8	nummod	_	SpaceAfter=No|Translit=4|LTranslit=4
+8	月	月	NOUN	NNB	_	10	compound	_	SpaceAfter=No|Translit=yuè|LTranslit=yuè
+9	11	11	NUM	CD	NumType=Card	10	nummod	_	SpaceAfter=No|Translit=11|LTranslit=11
+10	日	日	NOUN	NNB	_	11	obl	_	SpaceAfter=No|Translit=rì|LTranslit=rì
+11	出院	出院	VERB	VV	_	13	advcl	_	SpaceAfter=No|Translit=chūyuàn|LTranslit=chūyuàn
+12	，	，	PUNCT	,	_	11	punct	_	SpaceAfter=No|Translit=,|LTranslit=,
+13	成	成	VERB	VV	_	0	root	_	SpaceAfter=No|Translit=chéng|LTranslit=chéng
+14	为	为	VERB	VC	_	13	mark:prt	_	SpaceAfter=No|Translit=wèi|LTranslit=wèi
+15	了	了	AUX	AS	Aspect=Perf	13	aux	_	SpaceAfter=No|Translit=le|LTranslit=le
+16	第一	第一	ADJ	CD	NumType=Ord	17	amod	_	SpaceAfter=No|Translit=dìyī|LTranslit=dìyī
+17	位	位	NOUN	NNB	_	26	clf	_	SpaceAfter=No|Translit=wèi|LTranslit=wèi
+18	在	在	ADP	IN	_	19	case	_	SpaceAfter=No|Translit=zài|LTranslit=zài
+19	暗杀	暗杀	NOUN	NN	_	21	obl	_	SpaceAfter=No|Translit='ànshā|LTranslit='ànshā
+20	中	中	ADP	IN	_	19	case:loc	_	SpaceAfter=No|Translit=zhōng|LTranslit=zhōng
+21	幸存	幸存	VERB	VV	_	26	acl:relcl	_	SpaceAfter=No|Translit=幸cún|LTranslit=幸cún
+22	下来	下来	VERB	VV	_	21	mark:prt	_	SpaceAfter=No|Translit=xiàlái|LTranslit=xiàlái
+23	的	的	PART	DEC	_	21	mark:rel	_	SpaceAfter=No|Translit=de|LTranslit=de
+24	时任	时任	NOUN	NN	_	26	compound	_	SpaceAfter=No|Translit=shírèn|LTranslit=shírèn
+25	美国	美国	PROPN	NNP	_	26	compound	_	SpaceAfter=No|Translit=měiguó|LTranslit=měiguó
+26	总统	总统	NOUN	NN	_	13	obj	_	SpaceAfter=No|Translit=zǒngtǒng|LTranslit=zǒngtǒng
+27	。	。	PUNCT	.	_	13	punct	_	Translit=.|LTranslit=.
+
+# newdoc id = n01150
+# sent_id = n01150007
+# text = 但是，建筑能建立生者与死者之间的桥梁，并某种程度上模糊他们之间的界限。
+# translit = dànshì,jiànzhúnéngjiànlìshēngzhěyǔsǐzhězhījiāndeqiáo梁,bìngmǒuzhǒngchéngdùshàngmóhutāmenzhījiāndejièxiàn.
+# text_en = "But architecture can build a bridge between the living and the dead and, to some extent, blur the boundaries."
+1	但是	但是	ADV	RB	_	17	advmod	_	SpaceAfter=No|Translit=dànshì|LTranslit=dànshì
+2	，	，	PUNCT	,	_	1	punct	_	SpaceAfter=No|Translit=,|LTranslit=,
+3	建筑	建筑	NOUN	NN	_	17	nsubj	_	SpaceAfter=No|Translit=jiànzhú|LTranslit=jiànzhú
+4	能	能	AUX	MD	_	17	aux	_	SpaceAfter=No|Translit=néng|LTranslit=néng
+5	建立	建立	VERB	VV	_	17	advcl	_	SpaceAfter=No|Translit=jiànlì|LTranslit=jiànlì
+6	生者	生者	NOUN	NN	_	11	nmod	_	SpaceAfter=No|Translit=shēngzhě|LTranslit=shēngzhě
+7	与	与	CCONJ	CC	_	8	cc	_	SpaceAfter=No|Translit=yǔ|LTranslit=yǔ
+8	死者	死者	NOUN	NN	_	6	conj	_	SpaceAfter=No|Translit=sǐzhě|LTranslit=sǐzhě
+9	之间	之间	ADP	IN	_	6	case:loc	_	SpaceAfter=No|Translit=zhījiān|LTranslit=zhījiān
+10	的	的	PART	DEC	Case=Gen	6	case	_	SpaceAfter=No|Translit=de|LTranslit=de
+11	桥梁	桥梁	NOUN	NN	_	5	obj	_	SpaceAfter=No|Translit=qiáo梁|LTranslit=qiáo梁
+12	，	，	PUNCT	,	_	5	punct	_	SpaceAfter=No|Translit=,|LTranslit=,
+13	并	并	ADV	RB	_	17	advmod	_	SpaceAfter=No|Translit=bìng|LTranslit=bìng
+14	某种	某种	DET	DT	_	15	det	_	SpaceAfter=No|Translit=mǒuzhǒng|LTranslit=mǒuzhǒng
+15	程度	程度	NOUN	NN	_	17	obl	_	SpaceAfter=No|Translit=chéngdù|LTranslit=chéngdù
+16	上	上	ADP	IN	_	15	case:loc	_	SpaceAfter=No|Translit=shàng|LTranslit=shàng
+17	模糊	模糊	VERB	VV	_	0	root	_	SpaceAfter=No|Translit=móhu|LTranslit=móhu
+18	他们	他	PRON	PRP	Number=Plur|Person=3	21	nmod	_	SpaceAfter=No|Translit=tāmen|LTranslit=tā
+19	之间	之间	ADP	IN	_	18	case:loc	_	SpaceAfter=No|Translit=zhījiān|LTranslit=zhījiān
+20	的	的	PART	DEC	Case=Gen	18	case	_	SpaceAfter=No|Translit=de|LTranslit=de
+21	界限	界限	NOUN	NN	_	17	obj	_	SpaceAfter=No|Translit=jièxiàn|LTranslit=jièxiàn
+22	。	。	PUNCT	.	_	17	punct	_	Translit=.|LTranslit=.
+
+# newdoc id = n01119
+# sent_id = n01119012
+# text = 从某种层面上来说，它和蔼可亲含蓄谦逊暖人心房，似乎为周日下午的观赏而特制。
+# translit = cóngmǒuzhǒngcéngmiànshàngláishuō,tāhé'ǎikěqīnhánxùqiānxùnnuǎnrénxīnfáng,shìhuwèizhōurìxiàwǔdeguānshǎng'értèzhì.
+# text_en = On one level, it works as an amiable, unpretentious heartwarmer that seems tailor-made for Sunday afternoon viewing.
+1	从	从	ADP	IN	_	3	case	_	SpaceAfter=No|Translit=cóng|LTranslit=cóng
+2	某种	某种	DET	DT	_	3	det	_	SpaceAfter=No|Translit=mǒuzhǒng|LTranslit=mǒuzhǒng
+3	层面	层面	NOUN	NN	_	6	obl	_	SpaceAfter=No|Translit=céngmiàn|LTranslit=céngmiàn
+4	上	上	ADP	IN	_	3	case:loc	_	SpaceAfter=No|Translit=shàng|LTranslit=shàng
+5	来	来	ADV	RB	_	6	mark:prt	_	SpaceAfter=No|Translit=lái|LTranslit=lái
+6	说	说	VERB	VV	_	23	advcl	_	SpaceAfter=No|Translit=shuō|LTranslit=shuō
+7	，	，	PUNCT	,	_	6	punct	_	SpaceAfter=No|Translit=,|LTranslit=,
+8	它	它	PRON	PRP	Person=3	23	nsubj	_	SpaceAfter=No|Translit=tā|LTranslit=tā
+9	和蔼可亲	和蔼可亲	VERB	VV	_	12	advcl	_	SpaceAfter=No|Translit=hé'ǎikěqīn|LTranslit=hé'ǎikěqīn
+10	含蓄	含蓄	ADJ	JJ	_	12	advcl	_	SpaceAfter=No|Translit=hánxù|LTranslit=hánxù
+11	谦逊	谦逊	ADJ	JJ	_	12	advcl	_	SpaceAfter=No|Translit=qiānxùn|LTranslit=qiānxùn
+12	暖	暖	VERB	VV	_	23	advcl	_	SpaceAfter=No|Translit=nuǎn|LTranslit=nuǎn
+13	人	人	NOUN	NN	_	14	compound	_	SpaceAfter=No|Translit=rén|LTranslit=rén
+14	心房	心房	NOUN	NN	_	12	obj	_	SpaceAfter=No|Translit=xīnfáng|LTranslit=xīnfáng
+15	，	，	PUNCT	,	_	12	punct	_	SpaceAfter=No|Translit=,|LTranslit=,
+16	似乎	似乎	ADV	RB	_	23	advmod	_	SpaceAfter=No|Translit=shìhu|LTranslit=shìhu
+17	为	为	ADP	IN	_	21	mark	_	SpaceAfter=No|Translit=wèi|LTranslit=wèi
+18	周日	周日	NOUN	NN	_	19	compound	_	SpaceAfter=No|Translit=zhōurì|LTranslit=zhōurì
+19	下午	下午	NOUN	NN	_	21	obl	_	SpaceAfter=No|Translit=xiàwǔ|LTranslit=xiàwǔ
+20	的	的	PART	DEC	Case=Gen	19	case	_	SpaceAfter=No|Translit=de|LTranslit=de
+21	观赏	观赏	VERB	VV	_	23	obl	_	SpaceAfter=No|Translit=guānshǎng|LTranslit=guānshǎng
+22	而	而	ADV	RB	_	23	mark:prt	_	SpaceAfter=No|Translit='ér|LTranslit='ér
+23	特制	特制	VERB	VV	_	0	root	_	SpaceAfter=No|Translit=tèzhì|LTranslit=tèzhì
+24	。	。	PUNCT	.	_	23	punct	_	Translit=.|LTranslit=.
+
+# newdoc id = n01001
+# sent_id = n01001011
+# text = "虽然美国的许多数字化转型都是史无前例的，但权力的和平转移却存在先例，”奥巴马的特别助理科瑞·舒尔曼在周一发布的博客中写道。
+# translit = "suīránměiguódexǔduōshùzìhuàzhuǎnxíngdōushìshǐwúqiánlìde,dànquánlìdehépíngzhuǎnyíquècúnzàixiānlì,”'àobamǎdetèbiézhùlǐkēruì·shū'ěrmànzàizhōuyīfābùdebókèzhōngxiědào.
+# text_en = “While much of the digital transition is unprecedented in the United States, the peaceful transition of power is not,” Obama special assistant Kori Schulman wrote in a blog post Monday.
+1	"	"	PUNCT	``	_	18	punct	_	SpaceAfter=No|Translit="|LTranslit="
+2	虽然	虽然	SCONJ	IN	_	8	mark	_	SpaceAfter=No|Translit=suīrán|LTranslit=suīrán
+3	美国	美国	PROPN	NNP	_	7	nmod	_	SpaceAfter=No|Translit=měiguó|LTranslit=měiguó
+4	的	的	PART	DEC	Case=Gen	3	case	_	SpaceAfter=No|Translit=de|LTranslit=de
+5	许多	许多	NUM	CD	NumType=Card	7	nummod	_	SpaceAfter=No|Translit=xǔduō|LTranslit=xǔduō
+6	数字化	数字化	NOUN	NN	_	7	compound	_	SpaceAfter=No|Translit=shùzìhuà|LTranslit=shùzìhuà
+7	转型	转型	NOUN	NN	_	8	nsubj	_	SpaceAfter=No|Translit=zhuǎnxíng|LTranslit=zhuǎnxíng
+8	都是	是	VERB	VC	_	18	advcl	_	SpaceAfter=No|Translit=dōushì|LTranslit=shì
+9	史无前例	史无前例	VERB	VV	_	8	xcomp	_	SpaceAfter=No|Translit=shǐwúqiánlì|LTranslit=shǐwúqiánlì
+10	的	的	PART	UH	_	8	discourse:sp	_	SpaceAfter=No|Translit=de|LTranslit=de
+11	，	，	PUNCT	,	_	8	punct	_	SpaceAfter=No|Translit=,|LTranslit=,
+12	但	但	ADV	RB	_	18	advmod	_	SpaceAfter=No|Translit=dàn|LTranslit=dàn
+13	权力	权力	NOUN	NN	_	16	nmod	_	SpaceAfter=No|Translit=quánlì|LTranslit=quánlì
+14	的	的	PART	DEC	Case=Gen	13	case	_	SpaceAfter=No|Translit=de|LTranslit=de
+15	和平	和平	NOUN	NN	_	16	compound	_	SpaceAfter=No|Translit=hépíng|LTranslit=hépíng
+16	转移	转移	NOUN	NN	_	18	nsubj	_	SpaceAfter=No|Translit=zhuǎnyí|LTranslit=zhuǎnyí
+17	却	却	ADV	RB	_	18	advmod	_	SpaceAfter=No|Translit=què|LTranslit=què
+18	存在	存在	VERB	VV	_	36	dep	_	SpaceAfter=No|Translit=cúnzài|LTranslit=cúnzài
+19	先例	先例	NOUN	NN	_	18	obj	_	SpaceAfter=No|Translit=xiānlì|LTranslit=xiānlì
+20	，	，	PUNCT	,	_	18	punct	_	SpaceAfter=No|Translit=,|LTranslit=,
+21	”	”	PUNCT	''	_	18	punct	_	SpaceAfter=No|Translit=”|LTranslit=”
+22	奥巴马	奥巴马	PROPN	NNP	_	25	nmod	_	SpaceAfter=No|Translit='àobamǎ|LTranslit='àobamǎ
+23	的	的	PART	DEC	Case=Gen	22	case	_	SpaceAfter=No|Translit=de|LTranslit=de
+24	特别	特别	ADJ	JJ	_	25	amod	_	SpaceAfter=No|Translit=tèbié|LTranslit=tèbié
+25	助理	助理	NOUN	NN	_	36	nsubj	_	SpaceAfter=No|Translit=zhùlǐ|LTranslit=zhùlǐ
+26	科瑞	科瑞	PROPN	NNP	_	25	appos	_	SpaceAfter=No|Translit=kēruì|LTranslit=kēruì
+27	·	·	PUNCT	/	_	28	punct	_	Proper=True|SpaceAfter=No|Translit=·|LTranslit=·
+28	舒尔曼	舒尔曼	PROPN	NNP	_	25	flat:name	_	SpaceAfter=No|Translit=shū'ěrmàn|LTranslit=shū'ěrmàn
+29	在	在	ADP	IN	_	34	case	_	SpaceAfter=No|Translit=zài|LTranslit=zài
+30	周	周	NOUN	NN	_	32	obl:tmod	_	SpaceAfter=No|Translit=zhōu|LTranslit=zhōu
+31	一	一	NUM	CD	NumType=Card	30	nummod	_	SpaceAfter=No|Translit=yī|LTranslit=yī
+32	发布	发布	VERB	VV	_	34	acl:relcl	_	SpaceAfter=No|Translit=fābù|LTranslit=fābù
+33	的	的	PART	DEC	_	32	mark:rel	_	SpaceAfter=No|Translit=de|LTranslit=de
+34	博客	博客	NOUN	NN	_	36	obl	_	SpaceAfter=No|Translit=bókè|LTranslit=bókè
+35	中	中	ADP	IN	_	34	case:loc	_	SpaceAfter=No|Translit=zhōng|LTranslit=zhōng
+36	写道	写道	VERB	VV	_	0	root	_	SpaceAfter=No|Translit=xiědào|LTranslit=xiědào
+37	。	。	PUNCT	.	_	36	punct	_	Translit=.|LTranslit=.
+
+# newdoc id = n01066
+# sent_id = n01066045
+# text = 2010年，该基金会发布了排字版的“Zettel's Traum，”为不愿看见草稿风格似的影印版照片的人而取消了进入标准。
+# translit = 2010nián,gāijījīnhuìfābùlepáizìbǎnde“Zettel's Traum,”wèibù愿kànjiàncǎogǎofēnggéshìdeyǐngyìnbǎnzhàopiànderén'érqǔxiāolejìnrùbiāozhǔn.
+# text_en = In 2010, the foundation released a typeset edition of “Zettel’s Traum,” removing the bar to entry for those who balked at the draft-like feel of the photo-offset.
+1	2010	2010	NUM	CD	NumType=Card	2	nummod	_	SpaceAfter=No|Translit=2010|LTranslit=2010
+2	年	年	NOUN	NNB	_	26	obl:tmod	_	SpaceAfter=No|Translit=nián|LTranslit=nián
+3	，	，	PUNCT	,	_	2	punct	_	SpaceAfter=No|Translit=,|LTranslit=,
+4	该	该	DET	DT	_	5	det	_	SpaceAfter=No|Translit=gāi|LTranslit=gāi
+5	基金会	基金会	NOUN	NN	_	6	nsubj	_	Proper=True|SpaceAfter=No|Translit=jījīnhuì|LTranslit=jījīnhuì
+6	发布	发布	VERB	VV	_	26	advcl	_	SpaceAfter=No|Translit=fābù|LTranslit=fābù
+7	了	了	AUX	AS	Aspect=Perf	6	aux	_	SpaceAfter=No|Translit=le|LTranslit=le
+8	排字版	排字版	VERB	VV	_	11	nmod	_	SpaceAfter=No|Translit=páizìbǎn|LTranslit=páizìbǎn
+9	的	的	PART	DEC	Case=Gen	8	case	_	SpaceAfter=No|Translit=de|LTranslit=de
+10	“	“	PUNCT	``	_	11	punct	_	SpaceAfter=No|Translit=“|LTranslit=“
+11	Zettel's	Zettel's	X	FW	_	6	obj	_	Proper=True|Translit=Zettel's|LTranslit=Zettel's
+12	Traum，	Traum，	X	FW	Foreign=Yes	11	flat	_	Proper=True|SpaceAfter=No|Translit=Traum,|LTranslit=Traum,
+13	”	”	PUNCT	''	_	11	punct	_	SpaceAfter=No|Translit=”|LTranslit=”
+14	为	为	ADP	IN	_	24	case	_	SpaceAfter=No|Translit=wèi|LTranslit=wèi
+15	不愿	愿	AUX	MD	Polarity=Neg	16	aux	_	SpaceAfter=No|Translit=bù愿|LTranslit=愿
+16	看见	看见	VERB	VV	_	24	acl:relcl	_	SpaceAfter=No|Translit=kànjiàn|LTranslit=kànjiàn
+17	草稿	草稿	NOUN	NN	_	18	compound	_	SpaceAfter=No|Translit=cǎogǎo|LTranslit=cǎogǎo
+18	风格	风格	NOUN	NN	_	19	nsubj	_	SpaceAfter=No|Translit=fēnggé|LTranslit=fēnggé
+19	似	似	VERB	VV	_	22	acl:relcl	_	SpaceAfter=No|Translit=shì|LTranslit=shì
+20	的	的	PART	DEC	_	19	mark:rel	_	SpaceAfter=No|Translit=de|LTranslit=de
+21	影印版	影印版	VERB	VV	_	22	compound	_	SpaceAfter=No|Translit=yǐngyìnbǎn|LTranslit=yǐngyìnbǎn
+22	照片	照片	NOUN	NN	_	16	obj	_	SpaceAfter=No|Translit=zhàopiàn|LTranslit=zhàopiàn
+23	的	的	PART	DEC	_	16	mark:rel	_	SpaceAfter=No|Translit=de|LTranslit=de
+24	人	人	NOUN	NN	_	26	obl	_	SpaceAfter=No|Translit=rén|LTranslit=rén
+25	而	而	ADV	RB	_	26	mark:prt	_	SpaceAfter=No|Translit='ér|LTranslit='ér
+26	取消	取消	VERB	VV	_	0	root	_	SpaceAfter=No|Translit=qǔxiāo|LTranslit=qǔxiāo
+27	了	了	AUX	AS	Aspect=Perf	26	aux	_	SpaceAfter=No|Translit=le|LTranslit=le
+28	进入	进入	NOUN	NN	_	29	compound	_	SpaceAfter=No|Translit=jìnrù|LTranslit=jìnrù
+29	标准	标准	NOUN	NN	_	26	obj	_	SpaceAfter=No|Translit=biāozhǔn|LTranslit=biāozhǔn
+30	。	。	PUNCT	.	_	26	punct	_	Translit=.|LTranslit=.
+
+# newdoc id = w01045
+# sent_id = w01045004
+# text = 在头个世纪的发展中，西班牙对该地区的控制不存在争议。
+# translit = zàitóugèshìjìdefāzhǎnzhōng,xibānyáduìgāideqūdekòngzhìbùcúnzàizhēngyì.
+# text_en = During the first century of development, Spanish dominance in the region remained undisputed.
+1	在	在	ADP	IN	_	5	case	_	SpaceAfter=No|Translit=zài|LTranslit=zài
+2	头个	头个	DET	DT	_	3	det	_	SpaceAfter=No|Translit=tóugè|LTranslit=tóugè
+3	世纪	世纪	NOUN	NN	_	5	nmod	_	SpaceAfter=No|Translit=shìjì|LTranslit=shìjì
+4	的	的	PART	DEC	Case=Gen	3	case	_	SpaceAfter=No|Translit=de|LTranslit=de
+5	发展	发展	NOUN	NN	_	15	obl	_	SpaceAfter=No|Translit=fāzhǎn|LTranslit=fāzhǎn
+6	中	中	ADP	IN	_	5	case:loc	_	SpaceAfter=No|Translit=zhōng|LTranslit=zhōng
+7	，	，	PUNCT	,	_	5	punct	_	SpaceAfter=No|Translit=,|LTranslit=,
+8	西班牙	西班牙	PROPN	NNP	_	13	compound	_	SpaceAfter=No|Translit=xibānyá|LTranslit=xibānyá
+9	对	对	ADP	IN	_	13	nmod	_	SpaceAfter=No|Translit=duì|LTranslit=duì
+10	该	该	DET	DT	_	11	det	_	SpaceAfter=No|Translit=gāi|LTranslit=gāi
+11	地区	地区	NOUN	NN	_	9	obj	_	SpaceAfter=No|Translit=deqū|LTranslit=deqū
+12	的	的	PART	DEC	Case=Gen	9	case	_	SpaceAfter=No|Translit=de|LTranslit=de
+13	控制	控制	NOUN	NN	_	15	nsubj	_	SpaceAfter=No|Translit=kòngzhì|LTranslit=kòngzhì
+14	不	不	ADV	RB	Polarity=Neg	15	advmod	_	SpaceAfter=No|Translit=bù|LTranslit=bù
+15	存在	存在	VERB	VV	_	0	root	_	SpaceAfter=No|Translit=cúnzài|LTranslit=cúnzài
+16	争议	争议	NOUN	NN	_	15	obj	_	SpaceAfter=No|Translit=zhēngyì|LTranslit=zhēngyì
+17	。	。	PUNCT	.	_	15	punct	_	Translit=.|LTranslit=.
+
+# newdoc id = n01045
+# sent_id = n01045010
+# text = 不应该因为他们给政治家和政党提供财务的捐助，而有给予这些个人或组织优先进入政府的权利，或是明显的进入优先权，指南上这样写道。
+# translit = bùyīnggāiyīnwèitāmengěizhèngzhìjiāhézhèngdǎngtígōngcáiwudejuānzhù,'éryǒugěiyǔzhèxiēgèrénhuòzǔzhīyōuxiānjìnrùzhèngfǔdequánlì,huòshìmíngxiǎndejìnrùyōuxiānquán,zhǐnánshàngzhèyàngxiědào.
+# text_en = "There should be no preferential access to government, or appearance of preferential access, accorded to individuals or organizations because they have made financial contributions to politicians and political parties," the guidelines read.
+1	不	不	ADV	RB	Polarity=Neg	15	advmod	_	SpaceAfter=No|Translit=bù|LTranslit=bù
+2	应该	应该	AUX	MD	_	15	aux	_	SpaceAfter=No|Translit=yīnggāi|LTranslit=yīnggāi
+3	因为	因为	ADP	IN	_	9	mark	_	SpaceAfter=No|Translit=yīnwèi|LTranslit=yīnwèi
+4	他们	他	PRON	PRP	Number=Plur|Person=3	9	nsubj	_	SpaceAfter=No|Translit=tāmen|LTranslit=tā
+5	给	给	VERB	VV	_	9	advcl	_	SpaceAfter=No|Translit=gěi|LTranslit=gěi
+6	政治家	政治家	NOUN	NN	_	5	obj	_	SpaceAfter=No|Translit=zhèngzhìjiā|LTranslit=zhèngzhìjiā
+7	和	和	CCONJ	CC	_	8	cc	_	SpaceAfter=No|Translit=hé|LTranslit=hé
+8	政党	政党	NOUN	NN	_	6	conj	_	SpaceAfter=No|Translit=zhèngdǎng|LTranslit=zhèngdǎng
+9	提供	提供	VERB	VV	_	15	xcomp	_	SpaceAfter=No|Translit=tígōng|LTranslit=tígōng
+10	财务	财务	NOUN	NN	_	12	nmod	_	SpaceAfter=No|Translit=cáiwu|LTranslit=cáiwu
+11	的	的	PART	DEC	Case=Gen	10	case	_	SpaceAfter=No|Translit=de|LTranslit=de
+12	捐助	捐助	NOUN	NN	_	9	obj	_	SpaceAfter=No|Translit=juānzhù|LTranslit=juānzhù
+13	，	，	PUNCT	,	_	9	punct	_	SpaceAfter=No|Translit=,|LTranslit=,
+14	而	而	ADV	RB	_	15	advmod	_	SpaceAfter=No|Translit='ér|LTranslit='ér
+15	有	有	VERB	VV	_	36	dep	_	SpaceAfter=No|Translit=yǒu|LTranslit=yǒu
+16	给予	给予	VERB	VV	_	15	xcomp	_	SpaceAfter=No|Translit=gěiyǔ|LTranslit=gěiyǔ
+17	这些	这些	DET	DT	_	18	det	_	SpaceAfter=No|Translit=zhèxiē|LTranslit=zhèxiē
+18	个人	个人	PRON	PRD	_	16	iobj	_	SpaceAfter=No|Translit=gèrén|LTranslit=gèrén
+19	或	或	CCONJ	CC	_	20	cc	_	SpaceAfter=No|Translit=huò|LTranslit=huò
+20	组织	组织	NOUN	NN	_	18	conj	_	SpaceAfter=No|Translit=zǔzhī|LTranslit=zǔzhī
+21	优先	优先	VERB	VV	_	22	advcl	_	SpaceAfter=No|Translit=yōuxiān|LTranslit=yōuxiān
+22	进入	进入	VERB	VV	_	25	acl:relcl	_	SpaceAfter=No|Translit=jìnrù|LTranslit=jìnrù
+23	政府	政府	NOUN	NN	_	22	obj	_	SpaceAfter=No|Translit=zhèngfǔ|LTranslit=zhèngfǔ
+24	的	的	PART	DEC	_	22	mark:rel	_	SpaceAfter=No|Translit=de|LTranslit=de
+25	权利	权利	NOUN	NN	_	16	obj	_	SpaceAfter=No|Translit=quánlì|LTranslit=quánlì
+26	，	，	PUNCT	,	_	31	punct	_	SpaceAfter=No|Translit=,|LTranslit=,
+27	或是	或是	CCONJ	CC	_	31	cc	_	SpaceAfter=No|Translit=huòshì|LTranslit=huòshì
+28	明显	明显	ADJ	JJ	_	31	amod	_	SpaceAfter=No|Translit=míngxiǎn|LTranslit=míngxiǎn
+29	的	的	PART	DEC	_	28	mark:rel	_	SpaceAfter=No|Translit=de|LTranslit=de
+30	进入	进入	NOUN	NN	_	31	compound	_	SpaceAfter=No|Translit=jìnrù|LTranslit=jìnrù
+31	优先权	优先权	VERB	VV	_	25	conj	_	SpaceAfter=No|Translit=yōuxiānquán|LTranslit=yōuxiānquán
+32	，	，	PUNCT	,	_	15	punct	_	SpaceAfter=No|Translit=,|LTranslit=,
+33	指南	指南	NOUN	NN	_	36	nsubj	_	SpaceAfter=No|Translit=zhǐnán|LTranslit=zhǐnán
+34	上	上	ADP	NN	_	33	case:loc	_	SpaceAfter=No|Translit=shàng|LTranslit=shàng
+35	这样	这样	PRON	PRD	_	36	obl	_	SpaceAfter=No|Translit=zhèyàng|LTranslit=zhèyàng
+36	写道	写道	VERB	VV	_	0	root	_	SpaceAfter=No|Translit=xiědào|LTranslit=xiědào
+37	。	。	PUNCT	.	_	36	punct	_	Translit=.|LTranslit=.
+
+# newdoc id = n01083
+# sent_id = n01083035
+# text = 在这种情况下，反贸易是合理的。
+# translit = zàizhèzhǒngqíngkuàngxià,fǎnmàoyìshìhélǐde.
+# text_en = In this context, railing against trade makes sense.
+1	在	在	ADP	IN	_	4	case	_	SpaceAfter=No|Translit=zài|LTranslit=zài
+2	这	这	DET	DT	_	3	det	_	SpaceAfter=No|Translit=zhè|LTranslit=zhè
+3	种	种	NOUN	NNB	_	4	clf	_	SpaceAfter=No|Translit=zhǒng|LTranslit=zhǒng
+4	情况	情况	NOUN	NN	_	10	obl	_	SpaceAfter=No|Translit=qíngkuàng|LTranslit=qíngkuàng
+5	下	下	ADP	IN	_	4	case:loc	_	SpaceAfter=No|Translit=xià|LTranslit=xià
+6	，	，	PUNCT	,	_	4	punct	_	SpaceAfter=No|Translit=,|LTranslit=,
+7	反	反	VERB	VV	_	10	csubj	_	SpaceAfter=No|Translit=fǎn|LTranslit=fǎn
+8	贸易	贸易	NOUN	NN	_	7	obj	_	SpaceAfter=No|Translit=màoyì|LTranslit=màoyì
+9	是	是	AUX	VC	_	10	cop	_	SpaceAfter=No|Translit=shì|LTranslit=shì
+10	合理	合理	ADJ	JJ	_	0	root	_	SpaceAfter=No|Translit=hélǐ|LTranslit=hélǐ
+11	的	的	PART	UH	_	10	discourse:sp	_	SpaceAfter=No|Translit=de|LTranslit=de
+12	。	。	PUNCT	.	_	10	punct	_	Translit=.|LTranslit=.
+
+# newdoc id = n01087
+# sent_id = n01087035
+# text = “我以前喜欢五彩缤纷的颜色”，他说。
+# translit = “wǒyǐqiánxǐhuanwǔcǎi缤fēndeyánsè”,tāshuō.
+# text_en = “I loved the tropical colours,” he says.
+1	“	“	PUNCT	``	_	4	punct	_	SpaceAfter=No|Translit=“|LTranslit=“
+2	我	我	PRON	PRP	Person=1	4	nsubj	_	SpaceAfter=No|Translit=wǒ|LTranslit=wǒ
+3	以前	以前	NOUN	NN	_	4	obl:tmod	_	SpaceAfter=No|Translit=yǐqián|LTranslit=yǐqián
+4	喜欢	喜欢	VERB	VV	_	11	dep	_	SpaceAfter=No|Translit=xǐhuan|LTranslit=xǐhuan
+5	五彩缤纷	五彩缤纷	VERB	VV	_	7	acl:relcl	_	SpaceAfter=No|Translit=wǔcǎi缤fēn|LTranslit=wǔcǎi缤fēn
+6	的	的	PART	DEC	_	5	mark:rel	_	SpaceAfter=No|Translit=de|LTranslit=de
+7	颜色	颜色	NOUN	NN	_	4	obj	_	SpaceAfter=No|Translit=yánsè|LTranslit=yánsè
+8	”	”	PUNCT	''	_	4	punct	_	SpaceAfter=No|Translit=”|LTranslit=”
+9	，	，	PUNCT	,	_	4	punct	_	SpaceAfter=No|Translit=,|LTranslit=,
+10	他	他	PRON	PRP	Person=3	11	nsubj	_	SpaceAfter=No|Translit=tā|LTranslit=tā
+11	说	说	VERB	VV	_	0	root	_	SpaceAfter=No|Translit=shuō|LTranslit=shuō
+12	。	。	PUNCT	.	_	11	punct	_	Translit=.|LTranslit=.
+
+# newdoc id = w01115
+# sent_id = w01115026
+# text = 随后他回到了基里缪尔。
+# translit = suíhòutāhuídàolejīlǐ缪'ěr.
+# text_en = He then returned to Kirriemuir.
+1	随后	随后	ADV	RB	_	3	advmod	_	SpaceAfter=No|Translit=suíhòu|LTranslit=suíhòu
+2	他	他	PRON	PRP	Person=3	3	nsubj	_	SpaceAfter=No|Translit=tā|LTranslit=tā
+3	回到	回到	VERB	VV	_	0	root	_	SpaceAfter=No|Translit=huídào|LTranslit=huídào
+4	了	了	AUX	AS	Aspect=Perf	3	aux	_	SpaceAfter=No|Translit=le|LTranslit=le
+5	基里缪尔	基里缪尔	PROPN	NNP	_	3	obj	_	SpaceAfter=No|Translit=jīlǐ缪'ěr|LTranslit=jīlǐ缪'ěr
+6	。	。	PUNCT	.	_	3	punct	_	Translit=.|LTranslit=.
+
+# newdoc id = w01129
+# sent_id = w01129019
+# text = 汽车突然著火，肯瑟斯转身离开。
+# translit = qìchētūránzhehuǒ,kěn瑟sīzhuǎnshēnlíkāi.
+# text_en = The car burst into flames, and Kenseth walked away.
+1	汽车	汽车	NOUN	NN	_	3	nsubj	_	SpaceAfter=No|Translit=qìchē|LTranslit=qìchē
+2	突然	突然	ADV	RB	_	3	advmod	_	SpaceAfter=No|Translit=tūrán|LTranslit=tūrán
+3	著火	著火	VERB	VV	_	7	dep	_	SpaceAfter=No|Translit=zhehuǒ|LTranslit=zhehuǒ
+4	，	，	PUNCT	,	_	3	punct	_	SpaceAfter=No|Translit=,|LTranslit=,
+5	肯瑟斯	肯瑟斯	PROPN	NNP	_	7	nsubj	_	SpaceAfter=No|Translit=kěn瑟sī|LTranslit=kěn瑟sī
+6	转身	转身	ADV	RB	_	7	advmod	_	SpaceAfter=No|Translit=zhuǎnshēn|LTranslit=zhuǎnshēn
+7	离开	离开	VERB	VV	_	0	root	_	SpaceAfter=No|Translit=líkāi|LTranslit=líkāi
+8	。	。	PUNCT	.	_	7	punct	_	Translit=.|LTranslit=.
+
+# newdoc id = w01041
+# sent_id = w01041046
+# text = 但泰国的城镇化也导致了问题的激增，如肥胖。
+# translit = dàntàiguódechéngzhènhuàyědǎozhìlewèntídejīzēng,rúféipàng.
+# text_en = However, in Thailand, urbanization has also resulted in massive increases in problems such as obesity.
+1	但	但	ADV	RB	_	6	advmod	_	SpaceAfter=No|Translit=dàn|LTranslit=dàn
+2	泰国	泰国	PROPN	NNP	_	4	nmod	_	SpaceAfter=No|Translit=tàiguó|LTranslit=tàiguó
+3	的	的	PART	DEC	Case=Gen	2	case	_	SpaceAfter=No|Translit=de|LTranslit=de
+4	城镇化	城镇化	NOUN	NN	_	6	nsubj	_	SpaceAfter=No|Translit=chéngzhènhuà|LTranslit=chéngzhènhuà
+5	也	也	ADV	RB	_	6	advmod	_	SpaceAfter=No|Translit=yě|LTranslit=yě
+6	导致	导致	VERB	VV	_	12	dep	_	SpaceAfter=No|Translit=dǎozhì|LTranslit=dǎozhì
+7	了	了	AUX	AS	Aspect=Perf	6	aux	_	SpaceAfter=No|Translit=le|LTranslit=le
+8	问题	问题	NOUN	NN	_	10	nmod	_	SpaceAfter=No|Translit=wèntí|LTranslit=wèntí
+9	的	的	PART	DEC	Case=Gen	8	case	_	SpaceAfter=No|Translit=de|LTranslit=de
+10	激增	激增	NOUN	NN	_	6	obj	_	SpaceAfter=No|Translit=jīzēng|LTranslit=jīzēng
+11	，	，	PUNCT	,	_	6	punct	_	SpaceAfter=No|Translit=,|LTranslit=,
+12	如	如	VERB	VV	_	0	root	_	SpaceAfter=No|Translit=rú|LTranslit=rú
+13	肥胖	肥胖	NOUN	NN	_	12	obj	_	SpaceAfter=No|Translit=féipàng|LTranslit=féipàng
+14	。	。	PUNCT	.	_	12	punct	_	Translit=.|LTranslit=.
+
+# newdoc id = w01068
+# sent_id = w01068027
+# text = 2002年9月9日，阿特灵被人以接受日本儿童电视节目有关太空的问题的采访为借口，引诱前往比佛利山庄酒店。
+# translit = 2002nián9yuè9rì,'ātèlíngbèirényǐjiēshòurìběnrtóngdiànshìjiémùyǒuguāntàikōngdewèntídecǎifǎngwèi藉kǒu,yǐnyòuqiánwǎngbǐfúlìshānzhuāngjiǔdiàn.
+# text_en = On September 9, 2002, Aldrin was lured to a Beverly Hills hotel on the pretext of being interviewed for a Japanese children's television show on the subject of space.
+1	2002	2002	NUM	CD	NumType=Card	2	nummod	_	SpaceAfter=No|Translit=2002|LTranslit=2002
+2	年	年	NOUN	NNB	_	6	compound	_	SpaceAfter=No|Translit=nián|LTranslit=nián
+3	9	9	NUM	CD	NumType=Card	4	nummod	_	SpaceAfter=No|Translit=9|LTranslit=9
+4	月	月	NOUN	NNB	_	6	compound	_	SpaceAfter=No|Translit=yuè|LTranslit=yuè
+5	9	9	NUM	CD	NumType=Card	6	nummod	_	SpaceAfter=No|Translit=9|LTranslit=9
+6	日	日	NOUN	NNB	_	26	obl:tmod	_	SpaceAfter=No|Translit=rì|LTranslit=rì
+7	，	，	PUNCT	,	_	6	punct	_	SpaceAfter=No|Translit=,|LTranslit=,
+8	阿特灵	阿特灵	PROPN	NNP	_	26	nsubj:pass	_	SpaceAfter=No|Translit='ātèlíng|LTranslit='ātèlíng
+9	被	被	ADP	BB	Voice=Pass	10	case	_	SpaceAfter=No|Translit=bèi|LTranslit=bèi
+10	人	人	NOUN	NN	_	26	obl:agent	_	SpaceAfter=No|Translit=rén|LTranslit=rén
+11	以	以	VERB	VV	Voice=Cau	26	advcl	_	SpaceAfter=No|Translit=yǐ|LTranslit=yǐ
+12	接受	接受	VERB	VV	_	24	csubj	_	SpaceAfter=No|Translit=jiēshòu|LTranslit=jiēshòu
+13	日本	日本	PROPN	NNP	_	22	compound	_	SpaceAfter=No|Translit=rìběn|LTranslit=rìběn
+14	儿童	儿童	NOUN	NN	_	22	compound	_	SpaceAfter=No|Translit=rtóng|LTranslit=rtóng
+15	电视	电视	NOUN	NN	_	22	compound	_	SpaceAfter=No|Translit=diànshì|LTranslit=diànshì
+16	节目	节目	NOUN	NN	_	22	compound	_	SpaceAfter=No|Translit=jiémù|LTranslit=jiémù
+17	有关	有关	ADP	IN	_	20	nmod	_	SpaceAfter=No|Translit=yǒuguān|LTranslit=yǒuguān
+18	太空	太空	NOUN	NN	_	17	obj	_	SpaceAfter=No|Translit=tàikōng|LTranslit=tàikōng
+19	的	的	PART	DEC	Case=Gen	17	case	_	SpaceAfter=No|Translit=de|LTranslit=de
+20	问题	问题	NOUN	NN	_	22	nmod	_	SpaceAfter=No|Translit=wèntí|LTranslit=wèntí
+21	的	的	PART	DEC	Case=Gen	20	case	_	SpaceAfter=No|Translit=de|LTranslit=de
+22	采访	采访	NOUN	NN	_	12	obj	_	SpaceAfter=No|Translit=cǎifǎng|LTranslit=cǎifǎng
+23	为	为	AUX	VC	_	24	cop	_	SpaceAfter=No|Translit=wèi|LTranslit=wèi
+24	借口	借口	NOUN	NN	_	11	ccomp	_	SpaceAfter=No|Translit=藉kǒu|LTranslit=藉kǒu
+25	，	，	PUNCT	,	_	11	punct	_	SpaceAfter=No|Translit=,|LTranslit=,
+26	引诱	引诱	VERB	VV	_	0	root	_	SpaceAfter=No|Translit=yǐnyòu|LTranslit=yǐnyòu
+27	前往	前往	VERB	VV	_	26	xcomp	_	SpaceAfter=No|Translit=qiánwǎng|LTranslit=qiánwǎng
+28	比佛利	比佛利	PROPN	NNP	_	30	compound	_	SpaceAfter=No|Translit=bǐfúlì|LTranslit=bǐfúlì
+29	山庄	山庄	NOUN	NN	_	30	compound	_	Proper=True|SpaceAfter=No|Translit=shānzhuāng|LTranslit=shānzhuāng
+30	酒店	酒店	NOUN	NN	_	27	obj	_	Proper=True|SpaceAfter=No|Translit=jiǔdiàn|LTranslit=jiǔdiàn
+31	。	。	PUNCT	.	_	26	punct	_	Translit=.|LTranslit=.
+
+# newdoc id = n01139
+# sent_id = n01139016
+# text = 据说，互联网的成果是该单位资本支出的主要驱动力。
+# translit = jùshuō,hùliánwǎngdechéngguǒshìgāidānwèizīběnzhīchūdezhǔyàoqūdònglì.
+# text_en = The Internet effort was said to be the main driver of capital expenditures for the unit.
+1	据说	据说	VERB	VV	_	0	root	_	SpaceAfter=No|Translit=jùshuō|LTranslit=jùshuō
+2	，	，	PUNCT	,	_	13	punct	_	SpaceAfter=No|Translit=,|LTranslit=,
+3	互联网	互联网	VERB	VV	_	5	nmod	_	SpaceAfter=No|Translit=hùliánwǎng|LTranslit=hùliánwǎng
+4	的	的	PART	DEC	Case=Gen	3	case	_	SpaceAfter=No|Translit=de|LTranslit=de
+5	成果	成果	NOUN	NN	_	13	nsubj	_	SpaceAfter=No|Translit=chéngguǒ|LTranslit=chéngguǒ
+6	是	是	AUX	VC	_	13	cop	_	SpaceAfter=No|Translit=shì|LTranslit=shì
+7	该	该	DET	DT	_	8	det	_	SpaceAfter=No|Translit=gāi|LTranslit=gāi
+8	单位	单位	NOUN	NN	_	10	compound	_	SpaceAfter=No|Translit=dānwèi|LTranslit=dānwèi
+9	资本	资本	NOUN	NN	_	10	compound	_	SpaceAfter=No|Translit=zīběn|LTranslit=zīběn
+10	支出	支出	NOUN	NN	_	13	obl	_	SpaceAfter=No|Translit=zhīchū|LTranslit=zhīchū
+11	的	的	PART	DEC	Case=Gen	10	case	_	SpaceAfter=No|Translit=de|LTranslit=de
+12	主要	主要	ADJ	JJ	_	13	amod	_	SpaceAfter=No|Translit=zhǔyào|LTranslit=zhǔyào
+13	驱动力	驱动力	VERB	VV	_	1	ccomp	_	SpaceAfter=No|Translit=qūdònglì|LTranslit=qūdònglì
+14	。	。	PUNCT	.	_	1	punct	_	Translit=.|LTranslit=.
+
+# newdoc id = n01038
+# sent_id = n01038021
+# text = 我们看到很多很多国家，特别是像巴西丶南非丶印度和中国等大型新兴排放国家，逐渐担负起了减少温室气体排放中的责任，Guilbeault说。
+# translit = wǒmenkàndàohěnduōhěnduōguójiā,tèbiéshìxiàngbaxi丶nánfēi丶yìndùhézhōngguóděngdàxíngxīnxìngpáifàngguójiā,zhújiàndānfùqǐlejiǎnshǎowēnshìqìtǐpáifàngzhōngdezérèn,Guilbeaultshuō.
+# text_en = "We are seeing many, many countries and especially large new emitters like Brazil, South Africa, India and China stepping up to the plate in terms of playing a role in reducing emissions," said Guilbeault.
+1	我们	我	PRON	PRP	Number=Plur|Person=1	2	nsubj	_	SpaceAfter=No|Translit=wǒmen|LTranslit=wǒ
+2	看到	看到	VERB	VV	_	36	dep	_	SpaceAfter=No|Translit=kàndào|LTranslit=kàndào
+3	很多	很多	NUM	CD	NumType=Card	5	nummod	_	SpaceAfter=No|Translit=hěnduō|LTranslit=hěnduō
+4	很多	很多	NUM	CD	NumType=Card	5	nummod	_	SpaceAfter=No|Translit=hěnduō|LTranslit=hěnduō
+5	国家	国家	NOUN	NN	_	24	nsubj	_	SpaceAfter=No|Translit=guójiā|LTranslit=guójiā
+6	，	，	PUNCT	,	_	5	punct	_	SpaceAfter=No|Translit=,|LTranslit=,
+7	特别	特别	ADV	RB	_	21	advmod	_	SpaceAfter=No|Translit=tèbié|LTranslit=tèbié
+8	是	是	AUX	VC	_	21	cop	_	SpaceAfter=No|Translit=shì|LTranslit=shì
+9	像	像	VERB	VV	_	21	amod	_	SpaceAfter=No|Translit=xiàng|LTranslit=xiàng
+10	巴西	巴西	PROPN	NNP	_	9	obj	_	SpaceAfter=No|Translit=baxi|LTranslit=baxi
+11	丶	丶	PUNCT	EC	_	12	punct	_	SpaceAfter=No|Translit=丶|LTranslit=丶
+12	南非	南非	PROPN	NNP	_	10	conj	_	SpaceAfter=No|Translit=nánfēi|LTranslit=nánfēi
+13	丶	丶	PUNCT	EC	_	14	punct	_	SpaceAfter=No|Translit=丶|LTranslit=丶
+14	印度	印度	PROPN	NNP	_	10	conj	_	SpaceAfter=No|Translit=yìndù|LTranslit=yìndù
+15	和	和	CCONJ	CC	_	16	cc	_	SpaceAfter=No|Translit=hé|LTranslit=hé
+16	中国	中国	PROPN	NNP	_	10	conj	_	SpaceAfter=No|Translit=zhōngguó|LTranslit=zhōngguó
+17	等	等	ADP	NN	_	10	case:loc	_	SpaceAfter=No|Translit=děng|LTranslit=děng
+18	大型	大型	NOUN	NN	_	21	compound	_	SpaceAfter=No|Translit=dàxíng|LTranslit=dàxíng
+19	新兴	新兴	ADJ	JJ	_	21	amod	_	SpaceAfter=No|Translit=xīnxìng|LTranslit=xīnxìng
+20	排放	排放	NOUN	NN	_	21	compound	_	SpaceAfter=No|Translit=páifàng|LTranslit=páifàng
+21	国家	国家	NOUN	NN	_	24	advcl	_	SpaceAfter=No|Translit=guójiā|LTranslit=guójiā
+22	，	，	PUNCT	,	_	21	punct	_	SpaceAfter=No|Translit=,|LTranslit=,
+23	逐渐	逐渐	ADV	RB	_	24	advmod	_	SpaceAfter=No|Translit=zhújiàn|LTranslit=zhújiàn
+24	担负	担负	VERB	VV	_	2	ccomp	_	SpaceAfter=No|Translit=dānfù|LTranslit=dānfù
+25	起	起	VERB	VV	_	24	mark:prt	_	SpaceAfter=No|Translit=qǐ|LTranslit=qǐ
+26	了	了	AUX	AS	Aspect=Perf	24	aux	_	SpaceAfter=No|Translit=le|LTranslit=le
+27	减少	减少	VERB	VV	_	33	acl:relcl	_	SpaceAfter=No|Translit=jiǎnshǎo|LTranslit=jiǎnshǎo
+28	温室	温室	NOUN	NN	_	30	compound	_	SpaceAfter=No|Translit=wēnshì|LTranslit=wēnshì
+29	气体	气体	NOUN	NN	_	30	compound	_	SpaceAfter=No|Translit=qìtǐ|LTranslit=qìtǐ
+30	排放	排放	NOUN	NN	_	27	obj	_	SpaceAfter=No|Translit=páifàng|LTranslit=páifàng
+31	中	中	X	XX	_	27	dep	_	SpaceAfter=No|Translit=zhōng|LTranslit=zhōng
+32	的	的	PART	DEC	_	27	mark:rel	_	SpaceAfter=No|Translit=de|LTranslit=de
+33	责任	责任	NOUN	NN	_	24	obj	_	SpaceAfter=No|Translit=zérèn|LTranslit=zérèn
+34	，	，	PUNCT	,	_	2	punct	_	SpaceAfter=No|Translit=,|LTranslit=,
+35	Guilbeault	Guilbeault	X	FW	_	36	nsubj	_	Proper=True|SpaceAfter=No|Translit=Guilbeault|LTranslit=Guilbeault
+36	说	说	VERB	VV	_	0	root	_	SpaceAfter=No|Translit=shuō|LTranslit=shuō
+37	。	。	PUNCT	.	_	36	punct	_	Translit=.|LTranslit=.
+
+# newdoc id = n04005
+# sent_id = n04005003
+# text = 政府会为老年人提供500欧元，这500欧元需要在2017年12月31日之前花完。
+# translit = zhèngfǔhuìwèilǎoniánréntígōng500'ōuyuán,zhè500'ōuyuánxūyàozài2017nián12yuè31rìzhīqiánhuāwán.
+# text_en = Those of age will be offered 500 euros by the state, to be spent by 31st December 2017.
+1	政府	政府	NOUN	NN	_	5	nsubj	_	SpaceAfter=No|Translit=zhèngfǔ|LTranslit=zhèngfǔ
+2	会	会	AUX	MD	_	5	aux	_	SpaceAfter=No|Translit=huì|LTranslit=huì
+3	为	为	ADP	IN	_	4	case	_	SpaceAfter=No|Translit=wèi|LTranslit=wèi
+4	老年人	老年人	NOUN	NN	_	5	obl	_	SpaceAfter=No|Translit=lǎoniánrén|LTranslit=lǎoniánrén
+5	提供	提供	VERB	VV	_	23	dep	_	SpaceAfter=No|Translit=tígōng|LTranslit=tígōng
+6	500	500	NUM	CD	NumType=Card	8	nummod	_	SpaceAfter=No|Translit=500|LTranslit=500
+7	欧	欧	PROPN	NNP	_	8	compound	_	SpaceAfter=No|Translit='ōu|LTranslit='ōu
+8	元	元	NOUN	NNB	_	5	obj	_	Proper=True|SpaceAfter=No|Translit=yuán|LTranslit=yuán
+9	，	，	PUNCT	,	_	5	punct	_	SpaceAfter=No|Translit=,|LTranslit=,
+10	这	这	DET	DT	_	13	det	_	SpaceAfter=No|Translit=zhè|LTranslit=zhè
+11	500	500	NUM	CD	NumType=Card	13	nummod	_	SpaceAfter=No|Translit=500|LTranslit=500
+12	欧	欧	PROPN	NNP	_	13	compound	_	SpaceAfter=No|Translit='ōu|LTranslit='ōu
+13	元	元	NOUN	NNB	_	23	nsubj	_	Proper=True|SpaceAfter=No|Translit=yuán|LTranslit=yuán
+14	需要	需要	AUX	MD	_	23	aux	_	SpaceAfter=No|Translit=xūyào|LTranslit=xūyào
+15	在	在	ADP	IN	_	21	case	_	SpaceAfter=No|Translit=zài|LTranslit=zài
+16	2017	2017	NUM	CD	NumType=Card	17	nummod	_	SpaceAfter=No|Translit=2017|LTranslit=2017
+17	年	年	NOUN	NNB	_	21	compound	_	SpaceAfter=No|Translit=nián|LTranslit=nián
+18	12	12	NUM	CD	NumType=Card	19	nummod	_	SpaceAfter=No|Translit=12|LTranslit=12
+19	月	月	NOUN	NNB	_	21	compound	_	SpaceAfter=No|Translit=yuè|LTranslit=yuè
+20	31	31	NUM	CD	NumType=Card	21	nummod	_	SpaceAfter=No|Translit=31|LTranslit=31
+21	日	日	NOUN	NNB	_	23	obl	_	SpaceAfter=No|Translit=rì|LTranslit=rì
+22	之前	之前	ADP	IN	_	21	case:loc	_	SpaceAfter=No|Translit=zhīqián|LTranslit=zhīqián
+23	花完	花完	VERB	VV	_	0	root	_	SpaceAfter=No|Translit=huāwán|LTranslit=huāwán
+24	。	。	PUNCT	.	_	23	punct	_	Translit=.|LTranslit=.
+
+# newdoc id = n01055
+# sent_id = n01055008
+# text = 这些CRTC听证会的目的是处理来自行业利益相关者和公众的反馈。
+# translit = zhèxiēCRTCtīngzhènghuìdemùdeshìchùlǐláizìxíngyèlìyìxiāngguānzhěhégōngzhòngdefǎn馈.
+# text_en = The purpose of these CRTC hearings is to field responses from industry stakeholders and the public.
+1	这些	这些	DET	DT	_	3	det	_	SpaceAfter=No|Translit=zhèxiē|LTranslit=zhèxiē
+2	CRTC	CRTC	X	FW	_	3	compound	_	Proper=True|SpaceAfter=No|Translit=CRTC|LTranslit=CRTC
+3	听证会	听证会	VERB	VV	_	5	nmod	_	Proper=True|SpaceAfter=No|Translit=tīngzhènghuì|LTranslit=tīngzhènghuì
+4	的	的	PART	DEC	Case=Gen	3	case	_	SpaceAfter=No|Translit=de|LTranslit=de
+5	目的	目的	NOUN	NN	_	6	nsubj	_	SpaceAfter=No|Translit=mùde|LTranslit=mùde
+6	是	是	VERB	VC	_	0	root	_	SpaceAfter=No|Translit=shì|LTranslit=shì
+7	处理	处理	VERB	VV	_	6	xcomp	_	SpaceAfter=No|Translit=chùlǐ|LTranslit=chùlǐ
+8	来	来	VERB	VV	_	16	acl:relcl	_	SpaceAfter=No|Translit=lái|LTranslit=lái
+9	自	自	VERB	VV	_	8	mark:prt	_	SpaceAfter=No|Translit=zì|LTranslit=zì
+10	行业	行业	NOUN	NN	_	12	compound	_	SpaceAfter=No|Translit=xíngyè|LTranslit=xíngyè
+11	利益	利益	NOUN	NN	_	12	compound	_	SpaceAfter=No|Translit=lìyì|LTranslit=lìyì
+12	相关者	相关者	ADJ	JJ	_	8	obj	_	SpaceAfter=No|Translit=xiāngguānzhě|LTranslit=xiāngguānzhě
+13	和	和	CCONJ	CC	_	14	cc	_	SpaceAfter=No|Translit=hé|LTranslit=hé
+14	公众	公众	NOUN	NN	_	12	conj	_	SpaceAfter=No|Translit=gōngzhòng|LTranslit=gōngzhòng
+15	的	的	PART	DEC	_	8	mark:rel	_	SpaceAfter=No|Translit=de|LTranslit=de
+16	反馈	反馈	VERB	VV	_	7	obj	_	SpaceAfter=No|Translit=fǎn馈|LTranslit=fǎn馈
+17	。	。	PUNCT	.	_	6	punct	_	Translit=.|LTranslit=.
+
+# newdoc id = w01137
+# sent_id = w01137087
+# text = 五月，捷克边境士兵枪杀了苏台德地区两个德国农民，他们在试图穿过边境进入捷克斯洛伐克时拒绝接受边境检查。
+# translit = wǔyuè,jiékèbiānjìngshìbīngqiāngshālesūtáidédeqūliǎnggèdéguónóngmín,tāmenzàishìtúchuānguòbiānjìngjìnrùjiékèsīluòfákèshíjùjuéjiēshòubiānjìngjiǎnchá.
+# text_en = In May, Czech border guards shot two Sudeten German farmers who were trying to cross the border into Czechoslovakia without stopping for border controls.
+1	五	五	NUM	CD	NumType=Card	2	nummod	_	SpaceAfter=No|Translit=wǔ|LTranslit=wǔ
+2	月	月	NOUN	NNB	_	24	obl:tmod	_	SpaceAfter=No|Translit=yuè|LTranslit=yuè
+3	，	，	PUNCT	,	_	2	punct	_	SpaceAfter=No|Translit=,|LTranslit=,
+4	捷克	捷克	PROPN	NNP	_	6	compound	_	SpaceAfter=No|Translit=jiékè|LTranslit=jiékè
+5	边境	边境	NOUN	NN	_	6	compound	_	SpaceAfter=No|Translit=biānjìng|LTranslit=biānjìng
+6	士兵	士兵	NOUN	NN	_	7	nsubj	_	SpaceAfter=No|Translit=shìbīng|LTranslit=shìbīng
+7	枪杀	枪杀	VERB	VV	_	24	dep	_	SpaceAfter=No|Translit=qiāngshā|LTranslit=qiāngshā
+8	了	了	AUX	AS	Aspect=Perf	7	aux	_	SpaceAfter=No|Translit=le|LTranslit=le
+9	苏台德	苏台德	PROPN	NNP	_	14	compound	_	SpaceAfter=No|Translit=sūtáidé|LTranslit=sūtáidé
+10	地区	地区	NOUN	NN	_	14	compound	_	Proper=True|SpaceAfter=No|Translit=deqū|LTranslit=deqū
+11	两	两	NUM	CD	NumType=Card	12	nummod	_	SpaceAfter=No|Translit=liǎng|LTranslit=liǎng
+12	个	个	NOUN	NNB	_	14	clf	_	SpaceAfter=No|Translit=gè|LTranslit=gè
+13	德国	德国	PROPN	NNP	_	14	compound	_	SpaceAfter=No|Translit=déguó|LTranslit=déguó
+14	农民	农民	NOUN	NN	_	7	obj	_	SpaceAfter=No|Translit=nóngmín|LTranslit=nóngmín
+15	，	，	PUNCT	,	_	7	punct	_	SpaceAfter=No|Translit=,|LTranslit=,
+16	他们	他	PRON	PRP	Number=Plur|Person=3	24	nsubj	_	SpaceAfter=No|Translit=tāmen|LTranslit=tā
+17	在	在	ADP	IN	_	18	mark	_	SpaceAfter=No|Translit=zài|LTranslit=zài
+18	试图	试图	VERB	VV	_	24	xcomp	_	SpaceAfter=No|Translit=shìtú|LTranslit=shìtú
+19	穿过	穿过	VERB	VV	_	21	advcl	_	SpaceAfter=No|Translit=chuānguò|LTranslit=chuānguò
+20	边境	边境	NOUN	NN	_	19	obj	_	SpaceAfter=No|Translit=biānjìng|LTranslit=biānjìng
+21	进入	进入	VERB	VV	_	18	xcomp	_	SpaceAfter=No|Translit=jìnrù|LTranslit=jìnrù
+22	捷克斯洛伐克	捷克斯洛伐克	PROPN	NNP	_	21	obj	_	SpaceAfter=No|Translit=jiékèsīluòfákè|LTranslit=jiékèsīluòfákè
+23	时	时	ADP	IN	_	18	mark	_	SpaceAfter=No|Translit=shí|LTranslit=shí
+24	拒绝	拒绝	VERB	VV	_	0	root	_	SpaceAfter=No|Translit=jùjué|LTranslit=jùjué
+25	接受	接受	VERB	VV	_	24	xcomp	_	SpaceAfter=No|Translit=jiēshòu|LTranslit=jiēshòu
+26	边境	边境	NOUN	NN	_	27	compound	_	SpaceAfter=No|Translit=biānjìng|LTranslit=biānjìng
+27	检查	检查	NOUN	NN	_	25	obj	_	SpaceAfter=No|Translit=jiǎnchá|LTranslit=jiǎnchá
+28	。	。	PUNCT	.	_	24	punct	_	Translit=.|LTranslit=.
+
+# newdoc id = n01103
+# sent_id = n01103013
+# text = 他的梦想就是在此终结他的职业生涯。
+# translit = tādemèngxiǎngjiùshìzàicǐzhōngjiétādezhíyèshēng涯.
+# text_en = It is his dream to end his career here.
+1	他	他	PRON	PRP	Person=3	3	nmod	_	SpaceAfter=No|Translit=tā|LTranslit=tā
+2	的	的	PART	DEC	Case=Gen	1	case	_	SpaceAfter=No|Translit=de|LTranslit=de
+3	梦想	梦想	NOUN	NN	_	4	nsubj	_	SpaceAfter=No|Translit=mèngxiǎng|LTranslit=mèngxiǎng
+4	就是	是	VERB	VC	_	0	root	_	SpaceAfter=No|Translit=jiùshì|LTranslit=shì
+5	在此	在此	VERB	VV	_	6	advcl	_	SpaceAfter=No|Translit=zàicǐ|LTranslit=zàicǐ
+6	终结	终结	VERB	VV	_	4	xcomp	_	SpaceAfter=No|Translit=zhōngjié|LTranslit=zhōngjié
+7	他	他	PRON	PRP	Person=3	10	nmod	_	SpaceAfter=No|Translit=tā|LTranslit=tā
+8	的	的	PART	DEC	Case=Gen	7	case	_	SpaceAfter=No|Translit=de|LTranslit=de
+9	职业	职业	NOUN	NN	_	10	compound	_	SpaceAfter=No|Translit=zhíyè|LTranslit=zhíyè
+10	生涯	生涯	NOUN	NN	_	6	obj	_	SpaceAfter=No|Translit=shēng涯|LTranslit=shēng涯
+11	。	。	PUNCT	.	_	4	punct	_	Translit=.|LTranslit=.
+
+# newdoc id = w01017
+# sent_id = w01017046
+# text = 后者让伊斯兰教传播到沿岸一带，但大部分的班图人从未接触过伊斯兰教，并保留了非洲传统宗教信徒的身份。
+# translit = hòuzhěràngyīsīlánjiàochuánbōdàoyán'ànyīdài,dàndàbùfēndebāntúréncóngwèijiēchùguòyīsīlánjiào,bìngbǎoliúlefēizhōuchuántǒngzōngjiàoxìntúdeshēnfèn.
+# text_en = The latter also spread Islam to the coastal belt, but most Bantu never had contact with Islam and remained African Traditional Religion adherents.
+1	后者	后者	NOUN	NN	_	2	nsubj	_	SpaceAfter=No|Translit=hòuzhě|LTranslit=hòuzhě
+2	让	让	VERB	VV	Voice=Cau	20	dep	_	SpaceAfter=No|Translit=ràng|LTranslit=ràng
+3	伊斯兰教	伊斯兰教	PROPN	NNP	_	4	nsubj	_	SpaceAfter=No|Translit=yīsīlánjiào|LTranslit=yīsīlánjiào
+4	传播	传播	VERB	VV	_	2	ccomp	_	SpaceAfter=No|Translit=chuánbō|LTranslit=chuánbō
+5	到	到	VERB	VV	_	4	mark:prt	_	SpaceAfter=No|Translit=dào|LTranslit=dào
+6	沿岸	沿岸	NOUN	NN	_	7	compound	_	SpaceAfter=No|Translit=yán'àn|LTranslit=yán'àn
+7	一带	一带	NOUN	NN	_	4	obj	_	SpaceAfter=No|Translit=yīdài|LTranslit=yīdài
+8	，	，	PUNCT	,	_	2	punct	_	SpaceAfter=No|Translit=,|LTranslit=,
+9	但	但	ADV	RB	_	20	advmod	_	SpaceAfter=No|Translit=dàn|LTranslit=dàn
+10	大部分	大部分	NOUN	NN	_	13	nmod	_	SpaceAfter=No|Translit=dàbùfēn|LTranslit=dàbùfēn
+11	的	的	PART	DEC	Case=Gen	10	case	_	SpaceAfter=No|Translit=de|LTranslit=de
+12	班图	班图	NOUN	NN	_	13	compound	_	Proper=True|SpaceAfter=No|Translit=bāntú|LTranslit=bāntú
+13	人	人	NOUN	NN	_	20	nsubj	_	SpaceAfter=No|Translit=rén|LTranslit=rén
+14	从未	从未	ADV	RB	_	15	advmod	_	SpaceAfter=No|Translit=cóngwèi|LTranslit=cóngwèi
+15	接触	接触	VERB	VV	_	20	advcl	_	SpaceAfter=No|Translit=jiēchù|LTranslit=jiēchù
+16	过	过	AUX	AS	Aspect=Perf	15	aux	_	SpaceAfter=No|Translit=guò|LTranslit=guò
+17	伊斯兰教	伊斯兰教	PROPN	NNP	_	15	obj	_	SpaceAfter=No|Translit=yīsīlánjiào|LTranslit=yīsīlánjiào
+18	，	，	PUNCT	,	_	15	punct	_	SpaceAfter=No|Translit=,|LTranslit=,
+19	并	并	ADV	RB	_	20	advmod	_	SpaceAfter=No|Translit=bìng|LTranslit=bìng
+20	保留	保留	VERB	VV	_	0	root	_	SpaceAfter=No|Translit=bǎoliú|LTranslit=bǎoliú
+21	了	了	AUX	AS	Aspect=Perf	20	aux	_	SpaceAfter=No|Translit=le|LTranslit=le
+22	非洲	非洲	PROPN	NNP	_	25	compound	_	SpaceAfter=No|Translit=fēizhōu|LTranslit=fēizhōu
+23	传统	传统	NOUN	NN	_	25	compound	_	SpaceAfter=No|Translit=chuántǒng|LTranslit=chuántǒng
+24	宗教	宗教	NOUN	NN	_	25	compound	_	SpaceAfter=No|Translit=zōngjiào|LTranslit=zōngjiào
+25	信徒	信徒	NOUN	NN	_	27	nmod	_	SpaceAfter=No|Translit=xìntú|LTranslit=xìntú
+26	的	的	PART	DEC	Case=Gen	25	case	_	SpaceAfter=No|Translit=de|LTranslit=de
+27	身份	身份	NOUN	NN	_	20	obj	_	SpaceAfter=No|Translit=shēnfèn|LTranslit=shēnfèn
+28	。	。	PUNCT	.	_	20	punct	_	Translit=.|LTranslit=.
+
+# newdoc id = w05001
+# sent_id = w05001036
+# text = 在后殿有三个平行的小教堂，拱璧之间有许多横向的小教堂。
+# translit = zàihòudiànyǒusāngèpíngxíngdexiǎojiàotáng,gǒng璧zhījiānyǒuxǔduōhéngxiàngdexiǎojiàotáng.
+# text_en = It has three parallel chapels at the apse and many lateral chapels between the buttresses.
+1	在	在	VERB	VV	_	12	dep	_	SpaceAfter=No|Translit=zài|LTranslit=zài
+2	后殿	后殿	NOUN	NN	_	3	nsubj	_	Proper=True|SpaceAfter=No|Translit=hòudiàn|LTranslit=hòudiàn
+3	有	有	VERB	VV	_	1	ccomp	_	SpaceAfter=No|Translit=yǒu|LTranslit=yǒu
+4	三	三	NUM	CD	NumType=Card	5	nummod	_	SpaceAfter=No|Translit=sān|LTranslit=sān
+5	个	个	NOUN	NNB	_	8	clf	_	SpaceAfter=No|Translit=gè|LTranslit=gè
+6	平行	平行	VERB	VV	_	8	acl:relcl	_	SpaceAfter=No|Translit=píngxíng|LTranslit=píngxíng
+7	的	的	PART	DEC	_	6	mark:rel	_	SpaceAfter=No|Translit=de|LTranslit=de
+8	小教堂	小教堂	NOUN	NN	_	3	obj	_	SpaceAfter=No|Translit=xiǎojiàotáng|LTranslit=xiǎojiàotáng
+9	，	，	PUNCT	,	_	1	punct	_	SpaceAfter=No|Translit=,|LTranslit=,
+10	拱璧	拱璧	NOUN	NN	_	12	nsubj	_	SpaceAfter=No|Translit=gǒng璧|LTranslit=gǒng璧
+11	之间	之间	ADP	NN	_	10	case:loc	_	SpaceAfter=No|Translit=zhījiān|LTranslit=zhījiān
+12	有	有	VERB	VV	_	0	root	_	SpaceAfter=No|Translit=yǒu|LTranslit=yǒu
+13	许多	许多	NUM	CD	NumType=Card	16	nummod	_	SpaceAfter=No|Translit=xǔduō|LTranslit=xǔduō
+14	横向	横向	ADJ	JJ	_	16	nmod	_	SpaceAfter=No|Translit=héngxiàng|LTranslit=héngxiàng
+15	的	的	PART	DEC	Case=Gen	14	case	_	SpaceAfter=No|Translit=de|LTranslit=de
+16	小教堂	小教堂	NOUN	NN	_	12	obj	_	SpaceAfter=No|Translit=xiǎojiàotáng|LTranslit=xiǎojiàotáng
+17	。	。	PUNCT	.	_	12	punct	_	Translit=.|LTranslit=.
+
+# newdoc id = n01089
+# sent_id = n01089033
+# text = 温特只出现了一会，并且被拍到在接受采访前戴上了太阳眼镜。
+# translit = wēntèzhǐchūxiànleyīhuì,bìngqiěbèipāidàozàijiēshòucǎifǎngqiándàishàngletàiyángyǎnjìng.
+# text_en = Wintour herself appears briefly, and is filmed putting her sunglasses on before being interviewed.
+1	温特	温特	PROPN	NNP	_	9	nsubj:pass	_	SpaceAfter=No|Translit=wēntè|LTranslit=wēntè
+2	只	只	ADV	RB	_	3	advmod	_	SpaceAfter=No|Translit=zhǐ|LTranslit=zhǐ
+3	出现	出现	VERB	VV	_	9	advcl	_	SpaceAfter=No|Translit=chūxiàn|LTranslit=chūxiàn
+4	了	了	AUX	AS	Aspect=Perf	3	aux	_	SpaceAfter=No|Translit=le|LTranslit=le
+5	一会	一会	NOUN	NN	_	3	obl:tmod	_	SpaceAfter=No|Translit=yīhuì|LTranslit=yīhuì
+6	，	，	PUNCT	,	_	3	punct	_	SpaceAfter=No|Translit=,|LTranslit=,
+7	并且	并且	ADV	RB	_	9	advmod	_	SpaceAfter=No|Translit=bìngqiě|LTranslit=bìngqiě
+8	被	被	AUX	BB	Voice=Pass	9	aux:pass	_	SpaceAfter=No|Translit=bèi|LTranslit=bèi
+9	拍到	拍到	VERB	VV	_	0	root	_	SpaceAfter=No|Translit=pāidào|LTranslit=pāidào
+10	在	在	ADP	IN	_	11	mark	_	SpaceAfter=No|Translit=zài|LTranslit=zài
+11	接受	接受	VERB	VV	_	14	xcomp	_	SpaceAfter=No|Translit=jiēshòu|LTranslit=jiēshòu
+12	采访	采访	NOUN	NN	_	11	obj	_	SpaceAfter=No|Translit=cǎifǎng|LTranslit=cǎifǎng
+13	前	前	ADP	IN	_	11	mark	_	SpaceAfter=No|Translit=qián|LTranslit=qián
+14	戴上	戴上	VERB	VV	_	9	xcomp	_	SpaceAfter=No|Translit=dàishàng|LTranslit=dàishàng
+15	了	了	AUX	AS	Aspect=Perf	14	aux	_	SpaceAfter=No|Translit=le|LTranslit=le
+16	太阳	太阳	NOUN	NN	_	17	compound	_	SpaceAfter=No|Translit=tàiyáng|LTranslit=tàiyáng
+17	眼镜	眼镜	NOUN	NN	_	14	obj	_	SpaceAfter=No|Translit=yǎnjìng|LTranslit=yǎnjìng
+18	。	。	PUNCT	.	_	9	punct	_	Translit=.|LTranslit=.
+
+# newdoc id = n01117
+# sent_id = n01117007
+# text = 数十年来，他一直在从事广播和电视的新闻及时事工作。
+# translit = shùshíniánlái,tāyīzhízàicóngshìguǎngbōhédiànshìdexīnwénjíshíshìgōngzuò.
+# text_en = He worked on the news and current affairs side of radio and TV for decades.
+1	数十	数十	NUM	CD	NumType=Card	2	nummod	_	SpaceAfter=No|Translit=shùshí|LTranslit=shùshí
+2	年	年	NOUN	NNB	_	8	obl:tmod	_	SpaceAfter=No|Translit=nián|LTranslit=nián
+3	来	来	ADP	IN	_	2	case:loc	_	SpaceAfter=No|Translit=lái|LTranslit=lái
+4	，	，	PUNCT	,	_	2	punct	_	SpaceAfter=No|Translit=,|LTranslit=,
+5	他	他	PRON	PRP	Person=3	8	nsubj	_	SpaceAfter=No|Translit=tā|LTranslit=tā
+6	一直	一直	ADV	RB	_	8	advmod	_	SpaceAfter=No|Translit=yīzhí|LTranslit=yīzhí
+7	在	在	ADV	RB	_	8	advmod	_	SpaceAfter=No|Translit=zài|LTranslit=zài
+8	从事	从事	VERB	VV	_	0	root	_	SpaceAfter=No|Translit=cóngshì|LTranslit=cóngshì
+9	广播	广播	NOUN	NN	_	16	nmod	_	SpaceAfter=No|Translit=guǎngbō|LTranslit=guǎngbō
+10	和	和	CCONJ	CC	_	11	cc	_	SpaceAfter=No|Translit=hé|LTranslit=hé
+11	电视	电视	NOUN	NN	_	9	conj	_	SpaceAfter=No|Translit=diànshì|LTranslit=diànshì
+12	的	的	PART	DEC	Case=Gen	9	case	_	SpaceAfter=No|Translit=de|LTranslit=de
+13	新闻	新闻	NOUN	NN	_	16	compound	_	SpaceAfter=No|Translit=xīnwén|LTranslit=xīnwén
+14	及	及	CCONJ	CC	_	15	cc	_	SpaceAfter=No|Translit=jí|LTranslit=jí
+15	时事	时事	NOUN	NN	_	13	conj	_	SpaceAfter=No|Translit=shíshì|LTranslit=shíshì
+16	工作	工作	NOUN	NN	_	8	obj	_	SpaceAfter=No|Translit=gōngzuò|LTranslit=gōngzuò
+17	。	。	PUNCT	.	_	8	punct	_	Translit=.|LTranslit=.
+
+# newdoc id = w01075
+# sent_id = w01075040
+# text = 已有人提出较低的人均收入是抱怨愤懑的起因，会推动武装暴乱。
+# translit = yǐyǒuréntíchūjiàodīderénjūnshōurùshìbàoyuànfèn懑deqǐyīn,huìtuīdòngwǔzhuāngbàoluàn.
+# text_en = Low per capita income has been proposed as a cause for grievance, prompting armed rebellion.
+1	已	已	ADV	RB	_	2	advmod	_	SpaceAfter=No|Translit=yǐ|LTranslit=yǐ
+2	有	有	VERB	VV	_	0	root	_	SpaceAfter=No|Translit=yǒu|LTranslit=yǒu
+3	人	人	NOUN	NN	_	4	nsubj	_	SpaceAfter=No|Translit=rén|LTranslit=rén
+4	提出	提出	VERB	VV	_	2	ccomp	_	SpaceAfter=No|Translit=tíchū|LTranslit=tíchū
+5	较低	较低	ADJ	JJ	_	8	amod	_	SpaceAfter=No|Translit=jiàodī|LTranslit=jiàodī
+6	的	的	PART	DEC	_	5	mark:rel	_	SpaceAfter=No|Translit=de|LTranslit=de
+7	人均	人均	ADJ	JJ	_	8	amod	_	SpaceAfter=No|Translit=rénjūn|LTranslit=rénjūn
+8	收入	收入	NOUN	NN	_	16	nsubj	_	SpaceAfter=No|Translit=shōurù|LTranslit=shōurù
+9	是	是	AUX	VC	_	13	cop	_	SpaceAfter=No|Translit=shì|LTranslit=shì
+10	抱怨	抱怨	VERB	VV	_	11	advcl	_	SpaceAfter=No|Translit=bàoyuàn|LTranslit=bàoyuàn
+11	愤懑	愤懑	ADJ	JJ	_	13	acl:relcl	_	SpaceAfter=No|Translit=fèn懑|LTranslit=fèn懑
+12	的	的	PART	DEC	_	11	mark:rel	_	SpaceAfter=No|Translit=de|LTranslit=de
+13	起因	起因	NOUN	NN	_	16	advcl	_	SpaceAfter=No|Translit=qǐyīn|LTranslit=qǐyīn
+14	，	，	PUNCT	,	_	13	punct	_	SpaceAfter=No|Translit=,|LTranslit=,
+15	会	会	AUX	MD	_	16	aux	_	SpaceAfter=No|Translit=huì|LTranslit=huì
+16	推动	推动	VERB	VV	_	4	ccomp	_	SpaceAfter=No|Translit=tuīdòng|LTranslit=tuīdòng
+17	武装	武装	NOUN	NN	_	18	compound	_	SpaceAfter=No|Translit=wǔzhuāng|LTranslit=wǔzhuāng
+18	暴乱	暴乱	NOUN	NN	_	16	obj	_	SpaceAfter=No|Translit=bàoluàn|LTranslit=bàoluàn
+19	。	。	PUNCT	.	_	2	punct	_	Translit=.|LTranslit=.
+
+# newdoc id = w01022
+# sent_id = w01022092
+# text = 如峡湾一样，淡水湖通常较深。
+# translit = rúxiáwānyīyàng,dànshuǐhútōngchángjiàoshēn.
+# text_en = Like fjords, freshwater lakes are often deep.
+1	如	如	ADP	IN	_	2	case	_	SpaceAfter=No|Translit=rú|LTranslit=rú
+2	峡湾	峡湾	NOUN	NN	_	3	nmod	_	SpaceAfter=No|Translit=xiáwān|LTranslit=xiáwān
+3	一样	一样	ADJ	JJ	_	7	advcl	_	SpaceAfter=No|Translit=yīyàng|LTranslit=yīyàng
+4	，	，	PUNCT	,	_	3	punct	_	SpaceAfter=No|Translit=,|LTranslit=,
+5	淡水湖	淡水湖	NOUN	NN	_	7	nsubj	_	SpaceAfter=No|Translit=dànshuǐhú|LTranslit=dànshuǐhú
+6	通常	通常	ADV	RB	_	7	advmod	_	SpaceAfter=No|Translit=tōngcháng|LTranslit=tōngcháng
+7	较深	较深	ADJ	JJ	_	0	root	_	SpaceAfter=No|Translit=jiàoshēn|LTranslit=jiàoshēn
+8	。	。	PUNCT	.	_	7	punct	_	Translit=.|LTranslit=.
+
+# newdoc id = w01098
+# sent_id = w01098043
+# text = 对罗马人常染色体的基因研究表明，罗马人的南亚祖先来自印度西北部。
+# translit = duìluómǎrénchángrǎnsètǐdejīyīnyánjiūbiǎomíng,luómǎréndenányàzǔxiānláizìyìndùxiběibù.
+# text_en = According to a genetic study on autosomal data on Roma the source of Southasian Ancestry in Roma is North-West India.
+1	对	对	ADP	IN	_	7	nmod	_	SpaceAfter=No|Translit=duì|LTranslit=duì
+2	罗马人	罗马人	PROPN	NNP	_	4	compound	_	SpaceAfter=No|Translit=luómǎrén|LTranslit=luómǎrén
+3	常染色	常染色	VERB	VV	_	4	dep	_	OrigDeprel=suff|SpaceAfter=No|Translit=chángrǎnsè|LTranslit=chángrǎnsè
+4	体	体	PART	SFN	_	1	obj	_	SpaceAfter=No|Translit=tǐ|LTranslit=tǐ
+5	的	的	PART	DEC	Case=Gen	1	case	_	SpaceAfter=No|Translit=de|LTranslit=de
+6	基因	基因	NOUN	NN	_	7	compound	_	SpaceAfter=No|Translit=jīyīn|LTranslit=jīyīn
+7	研究	研究	NOUN	NN	_	8	nsubj	_	SpaceAfter=No|Translit=yánjiū|LTranslit=yánjiū
+8	表明	表明	VERB	VV	_	0	root	_	SpaceAfter=No|Translit=biǎomíng|LTranslit=biǎomíng
+9	，	，	PUNCT	,	_	15	punct	_	SpaceAfter=No|Translit=,|LTranslit=,
+10	罗马人	罗马人	PROPN	NNP	_	14	nmod	_	SpaceAfter=No|Translit=luómǎrén|LTranslit=luómǎrén
+11	的	的	PART	DEC	Case=Gen	10	case	_	SpaceAfter=No|Translit=de|LTranslit=de
+12	南	南	NOUN	NN	_	14	compound	_	Proper=True|SpaceAfter=No|Translit=nán|LTranslit=nán
+13	亚	亚	PROPN	NNP	_	14	compound	_	SpaceAfter=No|Translit=yà|LTranslit=yà
+14	祖先	祖先	NOUN	NN	_	15	nsubj	_	SpaceAfter=No|Translit=zǔxiān|LTranslit=zǔxiān
+15	来	来	VERB	VV	_	8	ccomp	_	SpaceAfter=No|Translit=lái|LTranslit=lái
+16	自	自	ADP	IN	_	18	case	_	SpaceAfter=No|Translit=zì|LTranslit=zì
+17	印度	印度	PROPN	NNP	_	18	compound	_	SpaceAfter=No|Translit=yìndù|LTranslit=yìndù
+18	西北部	西北部	NOUN	NN	_	15	obl	_	SpaceAfter=No|Translit=xiběibù|LTranslit=xiběibù
+19	。	。	PUNCT	.	_	8	punct	_	Translit=.|LTranslit=.
+
+# newdoc id = w01007
+# sent_id = w01007070
+# text = 其警察队伍包括一个负责巡逻和监管船只的特别单元。
+# translit = qíjǐngcháduìwubāokuòyīgèfùzéxúnluóhéjiānguǎnchuán只detèbiédānyuán.
+# text_en = Its police includes a special unit which operates patrol and surveillance boats.
+1	其	其	PRON	PRP	Person=3	3	compound	_	SpaceAfter=No|Translit=qí|LTranslit=qí
+2	警察	警察	NOUN	NN	_	3	compound	_	SpaceAfter=No|Translit=jǐngchá|LTranslit=jǐngchá
+3	队伍	队伍	NOUN	NN	_	4	nsubj	_	SpaceAfter=No|Translit=duìwu|LTranslit=duìwu
+4	包括	包括	VERB	VV	_	0	root	_	SpaceAfter=No|Translit=bāokuò|LTranslit=bāokuò
+5	一	一	NUM	CD	NumType=Card	6	nummod	_	SpaceAfter=No|Translit=yī|LTranslit=yī
+6	个	个	NOUN	NNB	_	14	clf	_	SpaceAfter=No|Translit=gè|LTranslit=gè
+7	负责	负责	VERB	VV	_	14	acl:relcl	_	SpaceAfter=No|Translit=fùzé|LTranslit=fùzé
+8	巡逻	巡逻	VERB	VV	_	7	xcomp	_	SpaceAfter=No|Translit=xúnluó|LTranslit=xúnluó
+9	和	和	CCONJ	CC	_	10	cc	_	SpaceAfter=No|Translit=hé|LTranslit=hé
+10	监管	监管	VERB	VV	_	8	conj	_	SpaceAfter=No|Translit=jiānguǎn|LTranslit=jiānguǎn
+11	船只	船只	NOUN	NN	_	10	obj	_	SpaceAfter=No|Translit=chuán只|LTranslit=chuán只
+12	的	的	PART	DEC	_	7	mark:rel	_	SpaceAfter=No|Translit=de|LTranslit=de
+13	特别	特别	ADJ	JJ	_	14	amod	_	SpaceAfter=No|Translit=tèbié|LTranslit=tèbié
+14	单元	单元	NOUN	NN	_	4	obj	_	SpaceAfter=No|Translit=dānyuán|LTranslit=dānyuán
+15	。	。	PUNCT	.	_	4	punct	_	Translit=.|LTranslit=.
+
+# newdoc id = n03007
+# sent_id = n03007006
+# text = 这两个组织提交了上诉，但是在10月12日被最高法院驳回了。
+# translit = zhèliǎnggèzǔzhītíjiāoleshàngsu,dànshìzài10yuè12rìbèizuìgāofǎyuànbóhuíle.
+# text_en = The two organisations launched an appeal which was thrown out by the Court of Cassation on the 12th of October.
+1	这	这	DET	DT	_	3	det	_	SpaceAfter=No|Translit=zhè|LTranslit=zhè
+2	两	两	NUM	CD	NumType=Card	3	nummod	_	SpaceAfter=No|Translit=liǎng|LTranslit=liǎng
+3	个	个	NOUN	NNB	_	4	clf	_	SpaceAfter=No|Translit=gè|LTranslit=gè
+4	组织	组织	NOUN	NN	_	5	nsubj	_	SpaceAfter=No|Translit=zǔzhī|LTranslit=zǔzhī
+5	提交	提交	VERB	VV	_	0	root	_	SpaceAfter=No|Translit=tíjiāo|LTranslit=tíjiāo
+6	了	了	AUX	AS	Aspect=Perf	5	aux	_	SpaceAfter=No|Translit=le|LTranslit=le
+7	上诉	上诉	NOUN	NN	_	18	nsubj:pass	_	SpaceAfter=No|Translit=shàngsu|LTranslit=shàngsu
+8	，	，	PUNCT	,	_	7	punct	_	SpaceAfter=No|Translit=,|LTranslit=,
+9	但是	但是	ADV	RB	_	18	advmod	_	SpaceAfter=No|Translit=dànshì|LTranslit=dànshì
+10	在	在	ADP	IN	_	14	case	_	SpaceAfter=No|Translit=zài|LTranslit=zài
+11	10	10	NUM	CD	NumType=Card	12	nummod	_	SpaceAfter=No|Translit=10|LTranslit=10
+12	月	月	NOUN	NNB	_	14	compound	_	SpaceAfter=No|Translit=yuè|LTranslit=yuè
+13	12	12	NUM	CD	NumType=Card	14	nummod	_	SpaceAfter=No|Translit=12|LTranslit=12
+14	日	日	NOUN	NNB	_	18	obl	_	SpaceAfter=No|Translit=rì|LTranslit=rì
+15	被	被	ADP	BB	Voice=Pass	17	case	_	SpaceAfter=No|Translit=bèi|LTranslit=bèi
+16	最高	最高	ADJ	JJ	_	17	amod	_	SpaceAfter=No|Translit=zuìgāo|LTranslit=zuìgāo
+17	法院	法院	NOUN	NN	_	18	obl:agent	_	SpaceAfter=No|Translit=fǎyuàn|LTranslit=fǎyuàn
+18	驳回	驳回	VERB	VV	_	5	ccomp	_	SpaceAfter=No|Translit=bóhuí|LTranslit=bóhuí
+19	了	了	PART	UH	_	18	discourse:sp	_	SpaceAfter=No|Translit=le|LTranslit=le
+20	。	。	PUNCT	.	_	5	punct	_	Translit=.|LTranslit=.
+
+# newdoc id = w01037
+# sent_id = w01037024
+# text = 在七大洲的模型中，北美洲和南美洲被视为两个独立的大陆。
+# translit = zàiqīdàzhōudemóxíngzhōng,běiměizhōuhénánměizhōubèishìwèiliǎnggèdúlìdedàlù.
+# text_en = North America and South America are treated as separate continents in the seven-continent model.
+1	在	在	ADP	IN	_	5	case	_	SpaceAfter=No|Translit=zài|LTranslit=zài
+2	七	七	NUM	CD	NumType=Card	3	nummod	_	SpaceAfter=No|Translit=qī|LTranslit=qī
+3	大洲	大洲	NOUN	NN	_	5	nmod	_	SpaceAfter=No|Translit=dàzhōu|LTranslit=dàzhōu
+4	的	的	PART	DEC	Case=Gen	3	case	_	SpaceAfter=No|Translit=de|LTranslit=de
+5	模型	模型	NOUN	NN	_	14	obl	_	SpaceAfter=No|Translit=móxíng|LTranslit=móxíng
+6	中	中	ADP	IN	_	5	case:loc	_	SpaceAfter=No|Translit=zhōng|LTranslit=zhōng
+7	，	，	PUNCT	,	_	5	punct	_	SpaceAfter=No|Translit=,|LTranslit=,
+8	北	北	NOUN	NN	_	9	compound	_	Proper=True|SpaceAfter=No|Translit=běi|LTranslit=běi
+9	美洲	美洲	PROPN	NNP	_	14	nsubj:pass	_	SpaceAfter=No|Translit=měizhōu|LTranslit=měizhōu
+10	和	和	CCONJ	CC	_	12	cc	_	SpaceAfter=No|Translit=hé|LTranslit=hé
+11	南	南	NOUN	NN	_	12	compound	_	Proper=True|SpaceAfter=No|Translit=nán|LTranslit=nán
+12	美洲	美洲	PROPN	NNP	_	9	conj	_	SpaceAfter=No|Translit=měizhōu|LTranslit=měizhōu
+13	被	被	AUX	BB	Voice=Pass	14	aux:pass	_	SpaceAfter=No|Translit=bèi|LTranslit=bèi
+14	视	视	VERB	VV	_	0	root	_	SpaceAfter=No|Translit=shì|LTranslit=shì
+15	为	为	VERB	VC	_	14	mark:prt	_	SpaceAfter=No|Translit=wèi|LTranslit=wèi
+16	两	两	NUM	CD	NumType=Card	17	nummod	_	SpaceAfter=No|Translit=liǎng|LTranslit=liǎng
+17	个	个	NOUN	NNB	_	20	clf	_	SpaceAfter=No|Translit=gè|LTranslit=gè
+18	独立	独立	VERB	VV	_	20	acl:relcl	_	SpaceAfter=No|Translit=dúlì|LTranslit=dúlì
+19	的	的	PART	DEC	_	18	mark:rel	_	SpaceAfter=No|Translit=de|LTranslit=de
+20	大陆	大陆	NOUN	NN	_	14	obj	_	SpaceAfter=No|Translit=dàlù|LTranslit=dàlù
+21	。	。	PUNCT	.	_	14	punct	_	Translit=.|LTranslit=.
+
+# newdoc id = w05010
+# sent_id = w05010024
+# text = 那时已经结束了自己的政期的Curio亲自将庞培的行动告诉了凯撒。
+# translit = nàshíyǐjīngjiéshùlezìjǐdezhèngqīdeCurioqīnzìjiāngpángpéidexíngdònggàosule凯sā.
+# text_en = César was personally informed of Pompey's actions by Curio, who at that time had finished his term in office.
+1	那	那	DET	DT	_	2	det	_	SpaceAfter=No|Translit=nà|LTranslit=nà
+2	时	时	NOUN	NN	_	4	obl:tmod	_	SpaceAfter=No|Translit=shí|LTranslit=shí
+3	已经	已经	ADV	RB	_	4	advmod	_	SpaceAfter=No|Translit=yǐjīng|LTranslit=yǐjīng
+4	结束	结束	VERB	VV	_	10	acl:relcl	_	SpaceAfter=No|Translit=jiéshù|LTranslit=jiéshù
+5	了	了	AUX	AS	Aspect=Perf	4	aux	_	SpaceAfter=No|Translit=le|LTranslit=le
+6	自己	自己	PRON	PRD	_	8	nmod	_	SpaceAfter=No|Translit=zìjǐ|LTranslit=zìjǐ
+7	的	的	PART	DEC	Case=Gen	6	case	_	SpaceAfter=No|Translit=de|LTranslit=de
+8	政期	政期	NOUN	NN	_	4	obj	_	SpaceAfter=No|Translit=zhèngqī|LTranslit=zhèngqī
+9	的	的	PART	DEC	_	4	mark:rel	_	SpaceAfter=No|Translit=de|LTranslit=de
+10	Curio	Curio	X	FW	_	16	nsubj	_	Proper=True|SpaceAfter=No|Translit=Curio|LTranslit=Curio
+11	亲自	亲自	ADV	RB	_	16	advmod	_	SpaceAfter=No|Translit=qīnzì|LTranslit=qīnzì
+12	将	将	ADP	BB	Voice=Cau	15	case	_	SpaceAfter=No|Translit=jiāng|LTranslit=jiāng
+13	庞培	庞培	PROPN	NNP	_	15	nmod	_	SpaceAfter=No|Translit=pángpéi|LTranslit=pángpéi
+14	的	的	PART	DEC	Case=Gen	13	case	_	SpaceAfter=No|Translit=de|LTranslit=de
+15	行动	行动	NOUN	NN	_	16	obl:patient	_	SpaceAfter=No|Translit=xíngdòng|LTranslit=xíngdòng
+16	告诉	告诉	VERB	VV	_	0	root	_	SpaceAfter=No|Translit=gàosu|LTranslit=gàosu
+17	了	了	AUX	AS	Aspect=Perf	16	aux	_	SpaceAfter=No|Translit=le|LTranslit=le
+18	凯撒	凯撒	PROPN	NNP	_	16	iobj	_	SpaceAfter=No|Translit=凯sā|LTranslit=凯sā
+19	。	。	PUNCT	.	_	16	punct	_	Translit=.|LTranslit=.
+
+# newdoc id = n02027
+# sent_id = n02027019
+# text = 十月初，俄国宣布合同暂停。
+# translit = shíyuèchū,'éguóxuānbùhétóngzàntíng.
+# text_en = Russia announced a suspension of the contract at the beginning of October.
+1	十	十	NUM	CD	NumType=Card	2	nummod	_	SpaceAfter=No|Translit=shí|LTranslit=shí
+2	月	月	NOUN	NNB	_	6	obl:tmod	_	SpaceAfter=No|Translit=yuè|LTranslit=yuè
+3	初	初	ADP	IN	_	2	case:loc	_	SpaceAfter=No|Translit=chū|LTranslit=chū
+4	，	，	PUNCT	,	_	2	punct	_	SpaceAfter=No|Translit=,|LTranslit=,
+5	俄国	俄国	PROPN	NNP	_	6	nsubj	_	SpaceAfter=No|Translit='éguó|LTranslit='éguó
+6	宣布	宣布	VERB	VV	_	0	root	_	SpaceAfter=No|Translit=xuānbù|LTranslit=xuānbù
+7	合同	合同	NOUN	NN	_	8	nsubj	_	SpaceAfter=No|Translit=hétóng|LTranslit=hétóng
+8	暂停	暂停	VERB	VV	_	6	ccomp	_	SpaceAfter=No|Translit=zàntíng|LTranslit=zàntíng
+9	。	。	PUNCT	.	_	6	punct	_	Translit=.|LTranslit=.
+
+# newdoc id = n01015
+# sent_id = n01015033
+# text = 显而易见的是，名人的名字最开始是相当罕见的。
+# translit = xiǎn'éryìjiàndeshì,míngréndemíngzìzuìkāishǐshìxiāngdāng罕jiànde.
+# text_en = It's most obvious when a celebrity's name is initially quite rare.
+1	显而易见	显而易见	VERB	VV	_	3	csubj	_	SpaceAfter=No|Translit=xiǎn'éryìjiàn|LTranslit=xiǎn'éryìjiàn
+2	的	的	PART	DEC	_	1	mark:rel	_	SpaceAfter=No|Translit=de|LTranslit=de
+3	是	是	VERB	VC	_	0	root	_	SpaceAfter=No|Translit=shì|LTranslit=shì
+4	，	，	PUNCT	,	_	11	punct	_	SpaceAfter=No|Translit=,|LTranslit=,
+5	名人	名人	NOUN	NN	_	7	nmod	_	SpaceAfter=No|Translit=míngrén|LTranslit=míngrén
+6	的	的	PART	DEC	Case=Gen	5	case	_	SpaceAfter=No|Translit=de|LTranslit=de
+7	名字	名字	NOUN	NN	_	11	nsubj	_	SpaceAfter=No|Translit=míngzì|LTranslit=míngzì
+8	最开始	最开始	NOUN	NN	_	11	obl:tmod	_	SpaceAfter=No|Translit=zuìkāishǐ|LTranslit=zuìkāishǐ
+9	是	是	AUX	VC	_	11	cop	_	SpaceAfter=No|Translit=shì|LTranslit=shì
+10	相当	相当	ADV	RB	_	11	advmod	_	SpaceAfter=No|Translit=xiāngdāng|LTranslit=xiāngdāng
+11	罕见	罕见	ADJ	JJ	_	3	ccomp	_	SpaceAfter=No|Translit=罕jiàn|LTranslit=罕jiàn
+12	的	的	PART	UH	_	11	discourse:sp	_	SpaceAfter=No|Translit=de|LTranslit=de
+13	。	。	PUNCT	.	_	3	punct	_	Translit=.|LTranslit=.
+
+# newdoc id = w01107
+# sent_id = w01107013
+# text = 在生命的最后二十年内，希区柯克因为身体欠佳，作品也少了很多。
+# translit = zàishēngmìngdezuìhòu'èrshíniánnèi,xīqū柯kèyīnwèishēntǐqiànjiā,zuòpǐnyěshǎolehěnduō.
+# text_en = Failing health reduced Hitchcock's output during the last two decades of his life.
+1	在	在	ADP	IN	_	6	case	_	SpaceAfter=No|Translit=zài|LTranslit=zài
+2	生命	生命	NOUN	NN	_	6	nmod	_	SpaceAfter=No|Translit=shēngmìng|LTranslit=shēngmìng
+3	的	的	PART	DEC	Case=Gen	2	case	_	SpaceAfter=No|Translit=de|LTranslit=de
+4	最后	最后	NOUN	NN	_	6	compound	_	SpaceAfter=No|Translit=zuìhòu|LTranslit=zuìhòu
+5	二十	二十	NUM	CD	NumType=Card	6	nummod	_	SpaceAfter=No|Translit='èrshí|LTranslit='èrshí
+6	年	年	NOUN	NNB	_	9	nmod	_	SpaceAfter=No|Translit=nián|LTranslit=nián
+7	内	内	ADP	IN	_	6	case:loc	_	SpaceAfter=No|Translit=nèi|LTranslit=nèi
+8	，	，	PUNCT	,	_	6	punct	_	SpaceAfter=No|Translit=,|LTranslit=,
+9	希区柯克	希区柯克	PROPN	NNP	_	0	root	_	SpaceAfter=No|Translit=xīqū柯kè|LTranslit=xīqū柯kè
+10	因为	因为	ADP	IN	_	12	mark	_	SpaceAfter=No|Translit=yīnwèi|LTranslit=yīnwèi
+11	身体	身体	NOUN	NN	_	12	nsubj	_	SpaceAfter=No|Translit=shēntǐ|LTranslit=shēntǐ
+12	欠佳	欠佳	VERB	VV	_	16	xcomp	_	SpaceAfter=No|Translit=qiànjiā|LTranslit=qiànjiā
+13	，	，	PUNCT	,	_	12	punct	_	SpaceAfter=No|Translit=,|LTranslit=,
+14	作品	作品	NOUN	NN	_	16	nsubj	_	SpaceAfter=No|Translit=zuòpǐn|LTranslit=zuòpǐn
+15	也	也	ADV	RB	_	16	advmod	_	SpaceAfter=No|Translit=yě|LTranslit=yě
+16	少	少	VERB	VV	_	9	dislocated	_	SpaceAfter=No|Translit=shǎo|LTranslit=shǎo
+17	了	了	AUX	AS	Aspect=Perf	16	aux	_	SpaceAfter=No|Translit=le|LTranslit=le
+18	很多	很多	NUM	CD	NumType=Card	16	obj	_	SpaceAfter=No|Translit=hěnduō|LTranslit=hěnduō
+19	。	。	PUNCT	.	_	9	punct	_	Translit=.|LTranslit=.
+
+# newdoc id = n03004
+# sent_id = n03004003
+# text = 11月3日星期四，圣戈当（上加龙地区）市长决定暂停于2014年与政府签订的城市发展条约。
+# translit = 11yuè3rìxīngqīsì,shèng戈dāng(shàngjiālóngdeqū)shìzhǎngjuédìngzàntíngyú2014niányǔzhèngfǔqiāndìngdechéngshìfāzhǎntiáoyuē.
+# text_en = On Thursday, the 3rd of November, the mayor of Saint-Gaudens (in the Haute-Garonne region) decided to suspend the urban development agreement with the government formed in 2014.
+1	11	11	NUM	CD	NumType=Card	2	nummod	_	SpaceAfter=No|Translit=11|LTranslit=11
+2	月	月	NOUN	NNB	_	4	compound	_	SpaceAfter=No|Translit=yuè|LTranslit=yuè
+3	3	3	NUM	CD	NumType=Card	4	nummod	_	SpaceAfter=No|Translit=3|LTranslit=3
+4	日	日	NOUN	NNB	_	15	obl:tmod	_	SpaceAfter=No|Translit=rì|LTranslit=rì
+5	星期	星期	NOUN	NN	_	4	appos	_	SpaceAfter=No|Translit=xīngqī|LTranslit=xīngqī
+6	四	四	NUM	CD	NumType=Card	5	nummod	_	SpaceAfter=No|Translit=sì|LTranslit=sì
+7	，	，	PUNCT	,	_	4	punct	_	SpaceAfter=No|Translit=,|LTranslit=,
+8	圣戈当	圣戈当	PROPN	NNP	_	14	compound	_	SpaceAfter=No|Translit=shèng戈dāng|LTranslit=shèng戈dāng
+9	（	（	PUNCT	(	_	12	punct	_	SpaceAfter=No|Translit=(|LTranslit=(
+10	上	上	NOUN	NN	_	12	compound	_	Proper=True|SpaceAfter=No|Translit=shàng|LTranslit=shàng
+11	加龙	加龙	PROPN	NNP	_	12	compound	_	SpaceAfter=No|Translit=jiālóng|LTranslit=jiālóng
+12	地区	地区	NOUN	NN	_	14	compound	_	Proper=True|SpaceAfter=No|Translit=deqū|LTranslit=deqū
+13	）	）	PUNCT	)	_	12	punct	_	SpaceAfter=No|Translit=)|LTranslit=)
+14	市长	市长	NOUN	NN	_	15	nsubj	_	SpaceAfter=No|Translit=shìzhǎng|LTranslit=shìzhǎng
+15	决定	决定	VERB	VV	_	0	root	_	SpaceAfter=No|Translit=juédìng|LTranslit=juédìng
+16	暂停	暂停	VERB	VV	_	15	xcomp	_	SpaceAfter=No|Translit=zàntíng|LTranslit=zàntíng
+17	于	于	ADP	IN	_	19	case	_	SpaceAfter=No|Translit=yú|LTranslit=yú
+18	2014	2014	NUM	CD	NumType=Card	19	nummod	_	SpaceAfter=No|Translit=2014|LTranslit=2014
+19	年	年	NOUN	NNB	_	22	obl	_	SpaceAfter=No|Translit=nián|LTranslit=nián
+20	与	与	ADP	IN	_	21	case	_	SpaceAfter=No|Translit=yǔ|LTranslit=yǔ
+21	政府	政府	NOUN	NN	_	22	obl	_	SpaceAfter=No|Translit=zhèngfǔ|LTranslit=zhèngfǔ
+22	签订	签订	VERB	VV	_	26	acl:relcl	_	SpaceAfter=No|Translit=qiāndìng|LTranslit=qiāndìng
+23	的	的	PART	DEC	_	22	mark:rel	_	SpaceAfter=No|Translit=de|LTranslit=de
+24	城市	城市	NOUN	NN	_	26	compound	_	SpaceAfter=No|Translit=chéngshì|LTranslit=chéngshì
+25	发展	发展	NOUN	NN	_	26	compound	_	SpaceAfter=No|Translit=fāzhǎn|LTranslit=fāzhǎn
+26	条约	条约	NOUN	NN	_	16	obj	_	SpaceAfter=No|Translit=tiáoyuē|LTranslit=tiáoyuē
+27	。	。	PUNCT	.	_	15	punct	_	Translit=.|LTranslit=.
+
+# newdoc id = w05002
+# sent_id = w05002032
+# text = 安第斯山脉中心属于被称作“Andes de tipo andino”的地区，该地区是由于海洋地壳潜没形成的。
+# translit = 'āndìsīshānmàizhōngxīnshǔyúbèichēngzuò“Andes de tipo andino”dedeqū,gāideqūshìyóuyúhǎiyángdekéqiánméixíngchéngde.
+# text_en = The central Andes belong to the so-called 'Andes de tipo andino' which were formed by the subduction of the oceanic crust.
+1	安第斯	安第斯	PROPN	NNP	_	3	compound	_	SpaceAfter=No|Translit='āndìsī|LTranslit='āndìsī
+2	山脉	山脉	NOUN	NN	_	3	compound	_	Proper=True|SpaceAfter=No|Translit=shānmài|LTranslit=shānmài
+3	中心	中心	NOUN	NN	_	4	nsubj	_	SpaceAfter=No|Translit=zhōngxīn|LTranslit=zhōngxīn
+4	属	属	VERB	VV	_	19	dep	_	SpaceAfter=No|Translit=shǔ|LTranslit=shǔ
+5	于	于	VERB	VV	_	4	mark:prt	_	SpaceAfter=No|Translit=yú|LTranslit=yú
+6	被	被	AUX	BB	Voice=Pass	7	aux:pass	_	SpaceAfter=No|Translit=bèi|LTranslit=bèi
+7	称作	称作	VERB	VV	_	15	acl:relcl	_	SpaceAfter=No|Translit=chēngzuò|LTranslit=chēngzuò
+8	“	“	PUNCT	``	_	9	punct	_	SpaceAfter=No|Translit=“|LTranslit=“
+9	Andes	Andes	X	FW	_	7	obj	_	Proper=True|Translit=Andes|LTranslit=Andes
+10	de	de	X	FW	Foreign=Yes	9	flat	_	Proper=True|Translit=de|LTranslit=de
+11	tipo	tipo	X	FW	Foreign=Yes	9	flat	_	Proper=True|Translit=tipo|LTranslit=tipo
+12	andino	andino	X	FW	Foreign=Yes	9	flat	_	Proper=True|SpaceAfter=No|Translit=andino|LTranslit=andino
+13	”	”	PUNCT	''	_	9	punct	_	SpaceAfter=No|Translit=”|LTranslit=”
+14	的	的	PART	DEC	_	7	mark:rel	_	SpaceAfter=No|Translit=de|LTranslit=de
+15	地区	地区	NOUN	NN	_	4	obj	_	SpaceAfter=No|Translit=deqū|LTranslit=deqū
+16	，	，	PUNCT	,	_	4	punct	_	SpaceAfter=No|Translit=,|LTranslit=,
+17	该	该	DET	DT	_	18	det	_	SpaceAfter=No|Translit=gāi|LTranslit=gāi
+18	地区	地区	NOUN	NN	_	19	nsubj	_	SpaceAfter=No|Translit=deqū|LTranslit=deqū
+19	是	是	VERB	VC	_	0	root	_	SpaceAfter=No|Translit=shì|LTranslit=shì
+20	由于	由于	ADP	IN	_	23	mark	_	SpaceAfter=No|Translit=yóuyú|LTranslit=yóuyú
+21	海洋	海洋	NOUN	NN	_	22	compound	_	SpaceAfter=No|Translit=hǎiyáng|LTranslit=hǎiyáng
+22	地壳	地壳	NOUN	NN	_	23	nsubj	_	SpaceAfter=No|Translit=deké|LTranslit=deké
+23	潜没	潜没	VERB	VV	_	24	xcomp	_	SpaceAfter=No|Translit=qiánméi|LTranslit=qiánméi
+24	形成	形成	VERB	VV	_	19	xcomp	_	SpaceAfter=No|Translit=xíngchéng|LTranslit=xíngchéng
+25	的	的	PART	UH	_	19	discourse:sp	_	SpaceAfter=No|Translit=de|LTranslit=de
+26	。	。	PUNCT	.	_	19	punct	_	Translit=.|LTranslit=.
+
+# newdoc id = n01064
+# sent_id = n01064113
+# text = 卡普兰驳回追溯投票，引用学者的说话“不比在尼罗河没有泛滥时杀掉法老王理智”。
+# translit = kǎpǔlánbóhuízhuī溯tóupiào,yǐnyòngxuézhědeshuōhuà“bùbǐzàiníluóhéméiyǒu泛lànshíshādiàofǎlǎowánglǐzhì”.
+# text_en = Caplan dismisses retrospective voting, quoting a pair of scholars who call it “no more rational than killing the pharaoh when the Nile does not flood.”
+1	卡普兰	卡普兰	PROPN	NNP	_	6	nsubj	_	SpaceAfter=No|Translit=kǎpǔlán|LTranslit=kǎpǔlán
+2	驳回	驳回	VERB	VV	_	6	advcl	_	SpaceAfter=No|Translit=bóhuí|LTranslit=bóhuí
+3	追溯	追溯	NOUN	NN	_	4	compound	_	SpaceAfter=No|Translit=zhuī溯|LTranslit=zhuī溯
+4	投票	投票	NOUN	NN	_	2	obj	_	SpaceAfter=No|Translit=tóupiào|LTranslit=tóupiào
+5	，	，	PUNCT	,	_	2	punct	_	SpaceAfter=No|Translit=,|LTranslit=,
+6	引用	引用	VERB	VV	_	0	root	_	SpaceAfter=No|Translit=yǐnyòng|LTranslit=yǐnyòng
+7	学者	学者	NOUN	NN	_	9	nmod	_	SpaceAfter=No|Translit=xuézhě|LTranslit=xuézhě
+8	的	的	PART	DEC	Case=Gen	7	case	_	SpaceAfter=No|Translit=de|LTranslit=de
+9	说话	说话	NOUN	NN	_	6	obj	_	SpaceAfter=No|Translit=shuōhuà|LTranslit=shuōhuà
+10	“	“	PUNCT	``	_	20	punct	_	SpaceAfter=No|Translit=“|LTranslit=“
+11	不	不	ADV	RB	Polarity=Neg	20	advmod	_	SpaceAfter=No|Translit=bù|LTranslit=bù
+12	比	比	ADP	IN	_	18	mark	_	SpaceAfter=No|Translit=bǐ|LTranslit=bǐ
+13	在	在	ADP	IN	_	15	mark	_	SpaceAfter=No|Translit=zài|LTranslit=zài
+14	尼罗河	尼罗河	PROPN	NNP	_	15	nsubj	_	SpaceAfter=No|Translit=níluóhé|LTranslit=níluóhé
+15	没有	有	VERB	VV	Polarity=Neg	18	xcomp	_	SpaceAfter=No|Translit=méiyǒu|LTranslit=yǒu
+16	泛滥	泛滥	VERB	VV	_	15	xcomp	_	SpaceAfter=No|Translit=泛làn|LTranslit=泛làn
+17	时	时	ADP	IN	_	15	mark	_	SpaceAfter=No|Translit=shí|LTranslit=shí
+18	杀掉	杀掉	VERB	VV	_	20	xcomp	_	SpaceAfter=No|Translit=shādiào|LTranslit=shādiào
+19	法老王	法老王	NOUN	NN	_	18	obj	_	SpaceAfter=No|Translit=fǎlǎowáng|LTranslit=fǎlǎowáng
+20	理智	理智	ADJ	JJ	_	9	appos	_	SpaceAfter=No|Translit=lǐzhì|LTranslit=lǐzhì
+21	”	”	PUNCT	''	_	20	punct	_	SpaceAfter=No|Translit=”|LTranslit=”
+22	。	。	PUNCT	.	_	6	punct	_	Translit=.|LTranslit=.
+
+# newdoc id = n01017
+# sent_id = n01017010
+# text = 该公司向BBC表示，是否向乘客收取使用费，应该由航空公司自行决定。
+# translit = gāigōngsīxiàngBBCbiǎoshì,shìfǒuxiàngchéngkèshōuqǔshǐyòngfèi,yīnggāiyóuhángkōnggōngsīzìxíngjuédìng.
+# text_en = The company told the BBC it would be the responsibility of each airline brand to decide whether to charge passengers an access fee.
+1	该	该	DET	DT	_	2	det	_	SpaceAfter=No|Translit=gāi|LTranslit=gāi
+2	公司	公司	NOUN	NN	_	5	nsubj	_	SpaceAfter=No|Translit=gōngsī|LTranslit=gōngsī
+3	向	向	ADP	IN	_	4	case	_	SpaceAfter=No|Translit=xiàng|LTranslit=xiàng
+4	BBC	BBC	X	FW	_	5	obl	_	Proper=True|SpaceAfter=No|Translit=BBC|LTranslit=BBC
+5	表示	表示	VERB	VV	_	0	root	_	SpaceAfter=No|Translit=biǎoshì|LTranslit=biǎoshì
+6	，	，	PUNCT	,	_	14	punct	_	SpaceAfter=No|Translit=,|LTranslit=,
+7	是否	是	VERB	VC	_	14	csubj	_	SpaceAfter=No|Translit=shìfǒu|LTranslit=shì
+8	向	向	ADP	IN	_	9	case	_	SpaceAfter=No|Translit=xiàng|LTranslit=xiàng
+9	乘客	乘客	NOUN	NN	_	10	obl	_	SpaceAfter=No|Translit=chéngkè|LTranslit=chéngkè
+10	收取	收取	VERB	VV	_	7	xcomp	_	SpaceAfter=No|Translit=shōuqǔ|LTranslit=shōuqǔ
+11	使用费	使用费	VERB	VV	_	10	obj	_	SpaceAfter=No|Translit=shǐyòngfèi|LTranslit=shǐyòngfèi
+12	，	，	PUNCT	,	_	7	punct	_	SpaceAfter=No|Translit=,|LTranslit=,
+13	应该	应该	AUX	MD	_	14	aux	_	SpaceAfter=No|Translit=yīnggāi|LTranslit=yīnggāi
+14	由	由	VERB	VV	_	5	ccomp	_	SpaceAfter=No|Translit=yóu|LTranslit=yóu
+15	航空	航空	NOUN	NN	_	16	compound	_	SpaceAfter=No|Translit=hángkōng|LTranslit=hángkōng
+16	公司	公司	NOUN	NN	_	18	nsubj	_	SpaceAfter=No|Translit=gōngsī|LTranslit=gōngsī
+17	自行	自行	ADV	RB	_	18	advmod	_	SpaceAfter=No|Translit=zìxíng|LTranslit=zìxíng
+18	决定	决定	VERB	VV	_	14	ccomp	_	SpaceAfter=No|Translit=juédìng|LTranslit=juédìng
+19	。	。	PUNCT	.	_	5	punct	_	Translit=.|LTranslit=.
+
+# newdoc id = w01109
+# sent_id = w01109009
+# text = 在其中的一集中，他扮演了一名灵巧的吉他手。
+# translit = zàiqízhōngdeyījízhōng,tābanyǎnleyīmínglíngqiǎodejítāshǒu.
+# text_en = During one episode, he is shown to be an adept guitar player.
+1	在	在	ADP	IN	_	5	case	_	SpaceAfter=No|Translit=zài|LTranslit=zài
+2	其中	其中	NOUN	NN	_	5	nmod	_	SpaceAfter=No|Translit=qízhōng|LTranslit=qízhōng
+3	的	的	PART	DEC	Case=Gen	2	case	_	SpaceAfter=No|Translit=de|LTranslit=de
+4	一	一	NUM	CD	NumType=Card	5	nummod	_	SpaceAfter=No|Translit=yī|LTranslit=yī
+5	集	集	NOUN	NNB	_	9	obl	_	SpaceAfter=No|Translit=jí|LTranslit=jí
+6	中	中	ADP	IN	_	5	case:loc	_	SpaceAfter=No|Translit=zhōng|LTranslit=zhōng
+7	，	，	PUNCT	,	_	5	punct	_	SpaceAfter=No|Translit=,|LTranslit=,
+8	他	他	PRON	PRP	Person=3	9	nsubj	_	SpaceAfter=No|Translit=tā|LTranslit=tā
+9	扮演	扮演	VERB	VV	_	0	root	_	SpaceAfter=No|Translit=banyǎn|LTranslit=banyǎn
+10	了	了	AUX	AS	Aspect=Perf	9	aux	_	SpaceAfter=No|Translit=le|LTranslit=le
+11	一	一	NUM	CD	NumType=Card	12	nummod	_	SpaceAfter=No|Translit=yī|LTranslit=yī
+12	名	名	NOUN	NNB	_	15	clf	_	SpaceAfter=No|Translit=míng|LTranslit=míng
+13	灵巧	灵巧	ADJ	JJ	_	15	acl:relcl	_	SpaceAfter=No|Translit=língqiǎo|LTranslit=língqiǎo
+14	的	的	PART	DEC	_	13	mark:rel	_	SpaceAfter=No|Translit=de|LTranslit=de
+15	吉他手	吉他手	NOUN	NN	_	9	obj	_	SpaceAfter=No|Translit=jítāshǒu|LTranslit=jítāshǒu
+16	。	。	PUNCT	.	_	9	punct	_	Translit=.|LTranslit=.
+
+# newdoc id = w01053
+# sent_id = w01053031
+# text = 鉴于希律当时在耶路撒冷，彼拉多决定派耶稣去希罗底那接受审讯。
+# translit = 鉴yúxīlǜdāngshízàiyélùsālěng,bǐlāduōjuédìngpàiyé稣qùxīluódǐnàjiēshòushěnxùn.
+# text_en = Given that Herod was in Jerusalem at that time, Pilate decided to send Jesus to Herod to be tried.
+1	鉴	鉴	VERB	VV	_	9	advcl	_	SpaceAfter=No|Translit=鉴|LTranslit=鉴
+2	于	于	VERB	VV	_	1	mark:prt	_	SpaceAfter=No|Translit=yú|LTranslit=yú
+3	希律	希律	PROPN	NNP	_	5	nsubj	_	SpaceAfter=No|Translit=xīlǜ|LTranslit=xīlǜ
+4	当时	当时	NOUN	NN	_	5	obl:tmod	_	SpaceAfter=No|Translit=dāngshí|LTranslit=dāngshí
+5	在	在	VERB	VV	_	1	ccomp	_	SpaceAfter=No|Translit=zài|LTranslit=zài
+6	耶路撒冷	耶路撒冷	PROPN	NNP	_	5	obj	_	SpaceAfter=No|Translit=yélùsālěng|LTranslit=yélùsālěng
+7	，	，	PUNCT	,	_	1	punct	_	SpaceAfter=No|Translit=,|LTranslit=,
+8	彼拉多	彼拉多	PROPN	NNP	_	9	nsubj	_	SpaceAfter=No|Translit=bǐlāduō|LTranslit=bǐlāduō
+9	决定	决定	VERB	VV	_	0	root	_	SpaceAfter=No|Translit=juédìng|LTranslit=juédìng
+10	派	派	VERB	VV	Voice=Cau	9	xcomp	_	SpaceAfter=No|Translit=pài|LTranslit=pài
+11	耶稣	耶稣	PROPN	NNP	_	15	nsubj	_	SpaceAfter=No|Translit=yé稣|LTranslit=yé稣
+12	去	去	VERB	VV	_	15	advcl	_	SpaceAfter=No|Translit=qù|LTranslit=qù
+13	希罗底	希罗底	PROPN	NNP	_	12	obj	_	SpaceAfter=No|Translit=xīluódǐ|LTranslit=xīluódǐ
+14	那	那	PRON	PRD	_	13	appos	_	SpaceAfter=No|Translit=nà|LTranslit=nà
+15	接受	接受	VERB	VV	_	10	ccomp	_	SpaceAfter=No|Translit=jiēshòu|LTranslit=jiēshòu
+16	审讯	审讯	VERB	VV	_	15	xcomp	_	SpaceAfter=No|Translit=shěnxùn|LTranslit=shěnxùn
+17	。	。	PUNCT	.	_	9	punct	_	Translit=.|LTranslit=.
+
+# newdoc id = w01113
+# sent_id = w01113046
+# text = 他还在2013年建造并修葺了五座传统市场，在2014年建了四座市场。
+# translit = tāháizài2013niánjiànzàobìngxiū葺lewǔzuòchuántǒngshìchǎng,zài2014niánjiànlesìzuòshìchǎng.
+# text_en = He also built and renovated five traditional markets in 2013 and four traditional markets in 2014.
+1	他	他	PRON	PRP	Person=3	18	nsubj	_	SpaceAfter=No|Translit=tā|LTranslit=tā
+2	还	还	ADV	RB	_	18	advmod	_	SpaceAfter=No|Translit=hái|LTranslit=hái
+3	在	在	ADP	IN	_	5	case	_	SpaceAfter=No|Translit=zài|LTranslit=zài
+4	2013	2013	NUM	CD	NumType=Card	5	nummod	_	SpaceAfter=No|Translit=2013|LTranslit=2013
+5	年	年	NOUN	NNB	_	6	obl	_	SpaceAfter=No|Translit=nián|LTranslit=nián
+6	建造	建造	VERB	VV	_	18	advcl	_	SpaceAfter=No|Translit=jiànzào|LTranslit=jiànzào
+7	并	并	CCONJ	CC	_	8	cc	_	SpaceAfter=No|Translit=bìng|LTranslit=bìng
+8	修葺	修葺	VERB	VV	_	6	conj	_	SpaceAfter=No|Translit=xiū葺|LTranslit=xiū葺
+9	了	了	AUX	AS	Aspect=Perf	6	aux	_	SpaceAfter=No|Translit=le|LTranslit=le
+10	五	五	NUM	CD	NumType=Card	11	nummod	_	SpaceAfter=No|Translit=wǔ|LTranslit=wǔ
+11	座	座	NOUN	NNB	_	13	clf	_	SpaceAfter=No|Translit=zuò|LTranslit=zuò
+12	传统	传统	NOUN	NN	_	13	compound	_	SpaceAfter=No|Translit=chuántǒng|LTranslit=chuántǒng
+13	市场	市场	NOUN	NN	_	6	obj	_	SpaceAfter=No|Translit=shìchǎng|LTranslit=shìchǎng
+14	，	，	PUNCT	,	_	6	punct	_	SpaceAfter=No|Translit=,|LTranslit=,
+15	在	在	ADP	IN	_	17	case	_	SpaceAfter=No|Translit=zài|LTranslit=zài
+16	2014	2014	NUM	CD	NumType=Card	17	nummod	_	SpaceAfter=No|Translit=2014|LTranslit=2014
+17	年	年	NOUN	NNB	_	18	obl	_	SpaceAfter=No|Translit=nián|LTranslit=nián
+18	建	建	VERB	VV	_	0	root	_	SpaceAfter=No|Translit=jiàn|LTranslit=jiàn
+19	了	了	AUX	AS	Aspect=Perf	18	aux	_	SpaceAfter=No|Translit=le|LTranslit=le
+20	四	四	NUM	CD	NumType=Card	21	nummod	_	SpaceAfter=No|Translit=sì|LTranslit=sì
+21	座	座	NOUN	NNB	_	22	clf	_	SpaceAfter=No|Translit=zuò|LTranslit=zuò
+22	市场	市场	NOUN	NN	_	18	obj	_	SpaceAfter=No|Translit=shìchǎng|LTranslit=shìchǎng
+23	。	。	PUNCT	.	_	18	punct	_	Translit=.|LTranslit=.
+
+# newdoc id = w01028
+# sent_id = w01028069
+# text = 全国对于堪萨斯州事件的反应说明了这个国家的分化现像是多么严重。
+# translit = quánguóduìyúkānsàsīzhōushìjiàndefǎnyīngshuōmínglezhègèguójiādefēnhuàxiànxiàngshìduōmeyánzhòng.
+# text_en = National reaction to the events in Kansas demonstrated how deeply divided the country had become.
+1	全国	全国	NOUN	NN	_	6	compound	_	SpaceAfter=No|Translit=quánguó|LTranslit=quánguó
+2	对于	对于	ADP	IN	_	6	nmod	_	SpaceAfter=No|Translit=duìyú|LTranslit=duìyú
+3	堪萨斯州	堪萨斯州	PROPN	NNP	_	4	compound	_	SpaceAfter=No|Translit=kānsàsīzhōu|LTranslit=kānsàsīzhōu
+4	事件	事件	NOUN	NN	_	2	obj	_	SpaceAfter=No|Translit=shìjiàn|LTranslit=shìjiàn
+5	的	的	PART	DEC	Case=Gen	2	case	_	SpaceAfter=No|Translit=de|LTranslit=de
+6	反应	反应	NOUN	NN	_	7	nsubj	_	SpaceAfter=No|Translit=fǎnyīng|LTranslit=fǎnyīng
+7	说明	说明	VERB	VV	_	0	root	_	SpaceAfter=No|Translit=shuōmíng|LTranslit=shuōmíng
+8	了	了	AUX	AS	Aspect=Perf	7	aux	_	SpaceAfter=No|Translit=le|LTranslit=le
+9	这	这	DET	DT	_	10	det	_	SpaceAfter=No|Translit=zhè|LTranslit=zhè
+10	个	个	NOUN	NNB	_	11	clf	_	SpaceAfter=No|Translit=gè|LTranslit=gè
+11	国家	国家	NOUN	NN	_	14	nmod	_	SpaceAfter=No|Translit=guójiā|LTranslit=guójiā
+12	的	的	PART	DEC	Case=Gen	11	case	_	SpaceAfter=No|Translit=de|LTranslit=de
+13	分化	分化	NOUN	NN	_	14	compound	_	SpaceAfter=No|Translit=fēnhuà|LTranslit=fēnhuà
+14	现像	现像	NOUN	NN	_	17	nsubj	_	SpaceAfter=No|Translit=xiànxiàng|LTranslit=xiànxiàng
+15	是	是	AUX	VC	_	17	cop	_	SpaceAfter=No|Translit=shì|LTranslit=shì
+16	多么	多么	ADV	RB	_	17	advmod	_	SpaceAfter=No|Translit=duōme|LTranslit=duōme
+17	严重	严重	ADJ	JJ	_	7	ccomp	_	SpaceAfter=No|Translit=yánzhòng|LTranslit=yánzhòng
+18	。	。	PUNCT	.	_	7	punct	_	Translit=.|LTranslit=.
+
+# newdoc id = w01127
+# sent_id = w01127096
+# text = 此时，她的投资人极度奢华的花费和一系列错误的投资，使得她几乎破产。
+# translit = cǐshí,tādetóuzīrénjídù奢huádehuāfèihéyīxìliècuòwùdetóuzī,shǐdetājǐhupòchǎn.
+# text_en = By this time, extravagant spending and a string of bad investments by her investors had left her nearly broke.
+1	此时	此时	NOUN	NN	_	18	obl:tmod	_	SpaceAfter=No|Translit=cǐshí|LTranslit=cǐshí
+2	，	，	PUNCT	,	_	1	punct	_	SpaceAfter=No|Translit=,|LTranslit=,
+3	她	她	PRON	PRP	Person=3	6	nmod	_	SpaceAfter=No|Translit=tā|LTranslit=tā
+4	的	的	PART	DEC	Case=Gen	3	case	_	SpaceAfter=No|Translit=de|LTranslit=de
+5	投资	投资	NOUN	NN	_	6	compound	_	SpaceAfter=No|Translit=tóuzī|LTranslit=tóuzī
+6	人	人	NOUN	NN	_	10	nsubj	_	SpaceAfter=No|Translit=rén|LTranslit=rén
+7	极度	极度	ADV	RB	_	8	advmod	_	SpaceAfter=No|Translit=jídù|LTranslit=jídù
+8	奢华	奢华	ADJ	JJ	_	10	acl:relcl	_	SpaceAfter=No|Translit=奢huá|LTranslit=奢huá
+9	的	的	PART	DEC	_	8	mark:rel	_	SpaceAfter=No|Translit=de|LTranslit=de
+10	花费	花费	NOUN	NN	_	18	nsubj	_	SpaceAfter=No|Translit=huāfèi|LTranslit=huāfèi
+11	和	和	CCONJ	CC	_	16	cc	_	SpaceAfter=No|Translit=hé|LTranslit=hé
+12	一	一	NUM	CD	NumType=Card	13	nummod	_	SpaceAfter=No|Translit=yī|LTranslit=yī
+13	系列	系列	NOUN	NN	_	16	compound	_	SpaceAfter=No|Translit=xìliè|LTranslit=xìliè
+14	错误	错误	ADJ	JJ	_	16	amod	_	SpaceAfter=No|Translit=cuòwù|LTranslit=cuòwù
+15	的	的	PART	DEC	_	14	mark:rel	_	SpaceAfter=No|Translit=de|LTranslit=de
+16	投资	投资	NOUN	NN	_	10	conj	_	SpaceAfter=No|Translit=tóuzī|LTranslit=tóuzī
+17	，	，	PUNCT	,	_	10	punct	_	SpaceAfter=No|Translit=,|LTranslit=,
+18	使得	使得	VERB	VV	Voice=Cau	0	root	_	SpaceAfter=No|Translit=shǐde|LTranslit=shǐde
+19	她	她	PRON	PRP	Person=3	21	nsubj	_	SpaceAfter=No|Translit=tā|LTranslit=tā
+20	几乎	几乎	ADV	RB	_	21	advmod	_	SpaceAfter=No|Translit=jǐhu|LTranslit=jǐhu
+21	破产	破产	VERB	VV	_	18	ccomp	_	SpaceAfter=No|Translit=pòchǎn|LTranslit=pòchǎn
+22	。	。	PUNCT	.	_	18	punct	_	Translit=.|LTranslit=.
+
+# newdoc id = w01142
+# sent_id = w01142031
+# text = 冈特的约翰死于1399年。
+# translit = gāngtèdeyuē翰sǐyú1399nián.
+# text_en = John of Gaunt died in 1399.
+1	冈特	冈特	PROPN	NNP	_	3	nmod	_	SpaceAfter=No|Translit=gāngtè|LTranslit=gāngtè
+2	的	的	PART	DEC	Case=Gen	1	case	_	Proper=True|SpaceAfter=No|Translit=de|LTranslit=de
+3	约翰	约翰	PROPN	NNP	_	4	nsubj	_	SpaceAfter=No|Translit=yuē翰|LTranslit=yuē翰
+4	死	死	VERB	VV	_	0	root	_	SpaceAfter=No|Translit=sǐ|LTranslit=sǐ
+5	于	于	ADP	IN	_	7	case	_	SpaceAfter=No|Translit=yú|LTranslit=yú
+6	1399	1399	NUM	CD	NumType=Card	7	nummod	_	SpaceAfter=No|Translit=1399|LTranslit=1399
+7	年	年	NOUN	NNB	_	4	obl	_	SpaceAfter=No|Translit=nián|LTranslit=nián
+8	。	。	PUNCT	.	_	4	punct	_	Translit=.|LTranslit=.
+
+# newdoc id = w02018
+# sent_id = w02018030
+# text = 科隆和不来梅分别授予了韦斯（Weiss）文学奖的殊荣。
+# translit = kēlónghébùláiméifēnbiéshòuyǔle韦sī(Weiss)wénxuéjiǎngdeshūróng.
+# text_en = Weiss was honored with the literature prizes from the cities of Cologne and Bremen.
+1	科隆	科隆	PROPN	NNP	_	5	nsubj	_	SpaceAfter=No|Translit=kēlóng|LTranslit=kēlóng
+2	和	和	CCONJ	CC	_	3	cc	_	SpaceAfter=No|Translit=hé|LTranslit=hé
+3	不来梅	不来梅	PROPN	NNP	_	1	conj	_	SpaceAfter=No|Translit=bùláiméi|LTranslit=bùláiméi
+4	分别	分别	ADV	RB	_	5	advmod	_	SpaceAfter=No|Translit=fēnbié|LTranslit=fēnbié
+5	授予	授予	VERB	VV	_	0	root	_	SpaceAfter=No|Translit=shòuyǔ|LTranslit=shòuyǔ
+6	了	了	AUX	AS	Aspect=Perf	5	aux	_	SpaceAfter=No|Translit=le|LTranslit=le
+7	韦斯	韦斯	PROPN	NNP	_	5	iobj	_	SpaceAfter=No|Translit=韦sī|LTranslit=韦sī
+8	（	（	PUNCT	(	_	9	punct	_	SpaceAfter=No|Translit=(|LTranslit=(
+9	Weiss	Weiss	X	FW	_	7	appos	_	Proper=True|SpaceAfter=No|Translit=Weiss|LTranslit=Weiss
+10	）	）	PUNCT	)	_	9	punct	_	SpaceAfter=No|Translit=)|LTranslit=)
+11	文学奖	文学奖	NOUN	NN	_	13	nmod	_	SpaceAfter=No|Translit=wénxuéjiǎng|LTranslit=wénxuéjiǎng
+12	的	的	PART	DEC	Case=Gen	11	case	_	SpaceAfter=No|Translit=de|LTranslit=de
+13	殊荣	殊荣	NOUN	NN	_	5	obj	_	SpaceAfter=No|Translit=shūróng|LTranslit=shūróng
+14	。	。	PUNCT	.	_	5	punct	_	Translit=.|LTranslit=.
+
+# newdoc id = w01039
+# sent_id = w01039058
+# text = 随著布里斯班的发展，河流状况恶化至最糟糕的状况，情况宛如露天的下水道和污水池。
+# translit = suízhebùlǐsībāndefāzhǎn,héliúzhuàngkuàng'èhuàzhìzuìzāogāodezhuàngkuàng,qíngkuàng宛rúlùtiāndexiàshuǐdàohéwūshuǐchí.
+# text_en = As Brisbane grew, the condition of the river worsened until at its worst it was no more than an open sewer and waste dump.
+1	随	随	VERB	VV	_	9	advcl	_	SpaceAfter=No|Translit=suí|LTranslit=suí
+2	著	著	AUX	AS	Aspect=Prog	1	aux	_	SpaceAfter=No|Translit=zhe|LTranslit=zhe
+3	布里斯班	布里斯班	PROPN	NNP	_	5	nmod	_	SpaceAfter=No|Translit=bùlǐsībān|LTranslit=bùlǐsībān
+4	的	的	PART	DEC	Case=Gen	3	case	_	SpaceAfter=No|Translit=de|LTranslit=de
+5	发展	发展	NOUN	NN	_	1	obj	_	SpaceAfter=No|Translit=fāzhǎn|LTranslit=fāzhǎn
+6	，	，	PUNCT	,	_	1	punct	_	SpaceAfter=No|Translit=,|LTranslit=,
+7	河流	河流	NOUN	NN	_	8	compound	_	SpaceAfter=No|Translit=héliú|LTranslit=héliú
+8	状况	状况	NOUN	NN	_	9	nsubj	_	SpaceAfter=No|Translit=zhuàngkuàng|LTranslit=zhuàngkuàng
+9	恶化	恶化	VERB	VV	_	17	dep	_	SpaceAfter=No|Translit='èhuà|LTranslit='èhuà
+10	至	至	VERB	VV	_	9	mark:prt	_	SpaceAfter=No|Translit=zhì|LTranslit=zhì
+11	最	最	ADV	RB	_	12	advmod	_	SpaceAfter=No|Translit=zuì|LTranslit=zuì
+12	糟糕	糟糕	ADJ	JJ	_	14	amod	_	SpaceAfter=No|Translit=zāogāo|LTranslit=zāogāo
+13	的	的	PART	DEC	_	12	mark:rel	_	SpaceAfter=No|Translit=de|LTranslit=de
+14	状况	状况	NOUN	NN	_	9	obj	_	SpaceAfter=No|Translit=zhuàngkuàng|LTranslit=zhuàngkuàng
+15	，	，	PUNCT	,	_	9	punct	_	SpaceAfter=No|Translit=,|LTranslit=,
+16	情况	情况	NOUN	NN	_	17	nsubj	_	SpaceAfter=No|Translit=qíngkuàng|LTranslit=qíngkuàng
+17	宛如	宛如	VERB	VV	_	0	root	_	SpaceAfter=No|Translit=宛rú|LTranslit=宛rú
+18	露天	露天	ADJ	JJ	_	21	nmod	_	SpaceAfter=No|Translit=lùtiān|LTranslit=lùtiān
+19	的	的	PART	DEC	Case=Gen	18	case	_	SpaceAfter=No|Translit=de|LTranslit=de
+20	下	下	NOUN	NN	_	21	compound	_	SpaceAfter=No|Translit=xià|LTranslit=xià
+21	水道	水道	NOUN	NN	_	17	obj	_	SpaceAfter=No|Translit=shuǐdào|LTranslit=shuǐdào
+22	和	和	CCONJ	CC	_	23	cc	_	SpaceAfter=No|Translit=hé|LTranslit=hé
+23	污水池	污水池	NOUN	NN	_	21	conj	_	SpaceAfter=No|Translit=wūshuǐchí|LTranslit=wūshuǐchí
+24	。	。	PUNCT	.	_	17	punct	_	Translit=.|LTranslit=.
+
+# newdoc id = w01063
+# sent_id = w01063048
+# text = 每位神祗都独特的代表了日常生活的实际所需，而且被人们小心翼翼的用恰当的仪式和祭品供奉。
+# translit = měiwèishén祗dōudútèdedàibiǎolerìchángshēnghuódeshíjìsuǒxū,'érqiěbèirénmenxiǎoxīnyìyìdeyòngqiàdāngdeyíshìhé祭pǐngōngfèng.
+# text_en = The gods represented distinctly the practical needs of daily life, and they were scrupulously accorded the rites and offerings considered proper.
+1	每位	每位	DET	DT	_	2	det	_	SpaceAfter=No|Translit=měiwèi|LTranslit=měiwèi
+2	神祗	神祗	NOUN	NN	_	25	nsubj:pass	_	SpaceAfter=No|Translit=shén祗|LTranslit=shén祗
+3	都	都	ADV	RB	_	6	advmod	_	SpaceAfter=No|Translit=dōu|LTranslit=dōu
+4	独特	独特	ADJ	JJ	_	6	advmod	_	SpaceAfter=No|Translit=dútè|LTranslit=dútè
+5	的	的	PART	DEV	_	6	mark:prt	_	SpaceAfter=No|Translit=de|LTranslit=de
+6	代表	代表	VERB	VV	_	25	advcl	_	SpaceAfter=No|Translit=dàibiǎo|LTranslit=dàibiǎo
+7	了	了	AUX	AS	Aspect=Perf	6	aux	_	SpaceAfter=No|Translit=le|LTranslit=le
+8	日常	日常	ADJ	JJ	_	9	amod	_	SpaceAfter=No|Translit=rìcháng|LTranslit=rìcháng
+9	生活	生活	NOUN	NN	_	12	nmod	_	SpaceAfter=No|Translit=shēnghuó|LTranslit=shēnghuó
+10	的	的	PART	DEC	Case=Gen	9	case	_	SpaceAfter=No|Translit=de|LTranslit=de
+11	实际	实际	NOUN	NN	_	12	compound	_	SpaceAfter=No|Translit=shíjì|LTranslit=shíjì
+12	所需	所需	NOUN	NN	_	6	obj	_	SpaceAfter=No|Translit=suǒxū|LTranslit=suǒxū
+13	，	，	PUNCT	,	_	6	punct	_	SpaceAfter=No|Translit=,|LTranslit=,
+14	而且	而且	ADV	RB	_	25	advmod	_	SpaceAfter=No|Translit='érqiě|LTranslit='érqiě
+15	被	被	ADP	BB	Voice=Pass	16	case	_	SpaceAfter=No|Translit=bèi|LTranslit=bèi
+16	人们	人	NOUN	NN	Number=Plur	25	obl:agent	_	SpaceAfter=No|Translit=rénmen|LTranslit=rén
+17	小心翼翼	小心翼翼	VERB	VV	_	25	advcl	_	SpaceAfter=No|Translit=xiǎoxīnyìyì|LTranslit=xiǎoxīnyìyì
+18	的	的	PART	DEV	_	25	mark:prt	_	SpaceAfter=No|Translit=de|LTranslit=de
+19	用	用	VERB	VV	_	25	advcl	_	SpaceAfter=No|Translit=yòng|LTranslit=yòng
+20	恰当	恰当	ADJ	JJ	_	22	amod	_	SpaceAfter=No|Translit=qiàdāng|LTranslit=qiàdāng
+21	的	的	PART	DEC	_	20	mark:rel	_	SpaceAfter=No|Translit=de|LTranslit=de
+22	仪式	仪式	NOUN	NN	_	19	obj	_	SpaceAfter=No|Translit=yíshì|LTranslit=yíshì
+23	和	和	CCONJ	CC	_	24	cc	_	SpaceAfter=No|Translit=hé|LTranslit=hé
+24	祭品	祭品	NOUN	NN	_	22	conj	_	SpaceAfter=No|Translit=祭pǐn|LTranslit=祭pǐn
+25	供奉	供奉	VERB	VV	_	0	root	_	SpaceAfter=No|Translit=gōngfèng|LTranslit=gōngfèng
+26	。	。	PUNCT	.	_	25	punct	_	Translit=.|LTranslit=.
+
+# newdoc id = n04007
+# sent_id = n04007018
+# text = 这是在前部长决定退党之后写在一张给西雅那银行的通知上的信息。
+# translit = zhèshìzàiqiánbùzhǎngjuédìngtuìdǎngzhīhòuxiězàiyīzhānggěixi雅nàyínxíngdetōngzhīshàngdexìnxi.
+# text_en = This is what has been written in a note to Mps after the decision of the ex-minister to leave the party.
+1	这	这	PRON	PRD	_	19	nsubj	_	SpaceAfter=No|Translit=zhè|LTranslit=zhè
+2	是	是	AUX	VC	_	19	cop	_	SpaceAfter=No|Translit=shì|LTranslit=shì
+3	在	在	ADP	IN	_	5	mark	_	SpaceAfter=No|Translit=zài|LTranslit=zài
+4	前部长	前部长	NOUN	NN	_	5	nsubj	_	SpaceAfter=No|Translit=qiánbùzhǎng|LTranslit=qiánbùzhǎng
+5	决定	决定	VERB	VV	_	8	xcomp	_	SpaceAfter=No|Translit=juédìng|LTranslit=juédìng
+6	退党	退党	VERB	VV	_	5	xcomp	_	SpaceAfter=No|Translit=tuìdǎng|LTranslit=tuìdǎng
+7	之后	之后	ADP	IN	_	5	mark	_	SpaceAfter=No|Translit=zhīhòu|LTranslit=zhīhòu
+8	写	写	VERB	VV	_	19	acl:relcl	_	SpaceAfter=No|Translit=xiě|LTranslit=xiě
+9	在	在	ADP	IN	_	16	case	_	SpaceAfter=No|Translit=zài|LTranslit=zài
+10	一	一	NUM	CD	NumType=Card	11	nummod	_	SpaceAfter=No|Translit=yī|LTranslit=yī
+11	张	张	NOUN	NNB	_	16	clf	_	SpaceAfter=No|Translit=zhāng|LTranslit=zhāng
+12	给	给	VERB	VV	_	16	acl:relcl	_	SpaceAfter=No|Translit=gěi|LTranslit=gěi
+13	西雅那	西雅那	PROPN	NNP	_	14	compound	_	SpaceAfter=No|Translit=xi雅nà|LTranslit=xi雅nà
+14	银行	银行	NOUN	NN	_	12	obj	_	Proper=True|SpaceAfter=No|Translit=yínxíng|LTranslit=yínxíng
+15	的	的	PART	DEC	_	12	mark:rel	_	SpaceAfter=No|Translit=de|LTranslit=de
+16	通知	通知	NOUN	NN	_	8	obl	_	SpaceAfter=No|Translit=tōngzhī|LTranslit=tōngzhī
+17	上	上	ADP	NN	_	16	case:loc	_	SpaceAfter=No|Translit=shàng|LTranslit=shàng
+18	的	的	PART	DEC	_	8	mark:rel	_	SpaceAfter=No|Translit=de|LTranslit=de
+19	信息	信息	NOUN	NN	_	0	root	_	SpaceAfter=No|Translit=xìnxi|LTranslit=xìnxi
+20	。	。	PUNCT	.	_	19	punct	_	Translit=.|LTranslit=.
+
+# newdoc id = n01097
+# sent_id = n01097041
+# text = 我发现了几个。
+# translit = wǒfāxiànlejǐgè.
+# text_en = I spotted a few.
+1	我	我	PRON	PRP	Person=1	2	nsubj	_	SpaceAfter=No|Translit=wǒ|LTranslit=wǒ
+2	发现	发现	VERB	VV	_	0	root	_	SpaceAfter=No|Translit=fāxiàn|LTranslit=fāxiàn
+3	了	了	AUX	AS	Aspect=Perf	2	aux	_	SpaceAfter=No|Translit=le|LTranslit=le
+4	几	几	NUM	CD	NumType=Card	5	nummod	_	SpaceAfter=No|Translit=jǐ|LTranslit=jǐ
+5	个	个	NOUN	NNB	_	2	obj	_	SpaceAfter=No|Translit=gè|LTranslit=gè
+6	。	。	PUNCT	.	_	2	punct	_	Translit=.|LTranslit=.
+
