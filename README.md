@@ -4,8 +4,8 @@ Code for the paper **ParalleLM: Parallel Training Does Not Guarantee Parallel Le
 
 This repository includes code for model evaluation, task fine-tuning, language-level analyses, and visualizations.
 
-The training data, German grambank features, and preregistration can be found at [OSF](https://osf.io/xh2bv/overview)
-Models are available on [🤗Hugging Face](https://huggingface.co/parallelm).
+- The training data, German grambank features, and preregistration can be found at [OSF](https://osf.io/xh2bv/overview)
+- Models are available on [🤗Hugging Face](https://huggingface.co/parallelm).
 
 ⚠️ **Note:** When loading tokenizers, use `PreTrainedTokenizerFast` rather than `AutoTokenizer`.
 
