@@ -20,7 +20,7 @@ Models are available on [🤗Hugging Face](https://huggingface.co/parallelm).
 ~~~text
 grambank/                 Grambank and language-level feature processing
 r_script/                 R analyses
-results/                  Aggregated evaluation results
+results/                  Aggregated evaluation results (if you want raw results including the hyperparameter searching results, feel free to contact me!)
 task-zero-shot/           Zero-shot evaluation scripts
 task-fine-tune/           Fine-tuning scripts and task data
 vis/                      Visualization and ranking scripts
